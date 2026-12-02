@@ -1,0 +1,31 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Local Antigravity Workspace Scratch Note
+PROJECT_CONTEXT.md
+
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+tmp/
+
+# Node & Vite PWA
+node_modules/
+web/node_modules/
+web/dist/
+web/dev-dist/
+*.tsbuildinfo
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log

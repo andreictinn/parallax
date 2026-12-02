@@ -1,0 +1,94 @@
+# Parallax.
+
+> **Seeing structural depth beyond flat headlines.**  
+> An offline-first Android microlearning intelligence briefing (Chrome WebAPK) powered by a deterministic, zero-cost (`$0.00/month`) daily AI synthesis pipeline.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-9E2A2B.svg)](LICENSE)
+[![Schema: v1.0](https://img.shields.io/badge/Contract-JSON_Schema_v1.0-211D19.svg)](schemas/edition.v1.json)
+[![Cost: $0/mo](https://img.shields.io/badge/Operating_Cost-%240.00%2Fmo-2D6A4F.svg)](docs/product-spec.md#5-unit-economics--zero-cost-architecture)
+
+---
+
+## Overview
+
+Most news products fail in one of two ways: **infinite-scroll headline feeds** that induce noise without context, or **3,000-word essays** too dense for a morning commute. Basic RSS summarizers merely paraphrase single articles—causing readers to read the same announcement four times from four outlets without learning *why* it matters.
+
+**Parallax** applies **Lean "just-in-time" pull principles** and **microlearning UX** to daily intelligence:
+- **Finite Morning Ritual (~3 mins):** One **Push** track (*Core: Geopolitics & IR*) capped at 3 essential stories, paired with 5 optional **Pull** tabs (*Enterprise AI & Cloud*, *UK, North West & Money*, *Macro, Energy & Climate*, *Frontier Science 101*, and *PC Gaming, Film & Sci-Fi*).
+- **4-Card Swipeable Decks:** Every story is distilled from multiple primary sources into four structured cards: *The Signal* → *Structural Context* → *Tailored Ripple Effects* → *Watch Next & Grounded Sources*.
+- **0ms Pre-Baked Microlearning:** Inline dotted terms open instant offline **Tap-to-Explain** bottom sheets, while ongoing sagas link to a rolling **`"Previously on..."` Story Ledger**—all pre-computed at 05:30 UK time with zero live server latency.
+- **Warm Editorial Craft:** *Warm Paper & Burgundy Ink* (`#FAF6F0` / `#9E2A2B`) by day; *Espresso OLED* (`#12100E`) by night, installed natively on Android via Chrome WebAPK.
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart LR
+    subgraph Config["Declarative Config"]
+        C1["config/sources.yaml"]
+        C2["config/editorial_profile.md"]
+        C3["config/prompts/*.md"]
+    end
+
+    subgraph Pipeline["05:30 UK GitHub Actions (Python + uv)"]
+        P1["RSS Fetch & HTML Sanitizer"]
+        P2["Stage 1: Triage & Story Ledger Dedupe"]
+        P3["Stage 2: Constrained Gemini Synthesis"]
+        P4["Poka-Yoke Quality & URL Provenance Gates"]
+    end
+
+    subgraph Storage["Static Repo State"]
+        S1["schemas/edition.v1.json"]
+        S2["data/editions/YYYY-MM-DD.json"]
+        S3["data/story_ledger.json"]
+    end
+
+    subgraph Client["Android Chrome WebAPK (GitHub Pages)"]
+        W1["Workbox Offline Cache"]
+        W2["4-Card Editorial Reader"]
+    end
+
+    Config --> P1 --> P2 --> P3 --> P4
+    S3 <--> P2
+    S1 -. "Pydantic Contract" .-> P3
+    P4 -- "Atomic Publish" --> S2 & S3
+    S2 --> W1 --> W2
+```
+
+---
+
+## Key AI & Software Engineering Highlights
+
+1. **Contract-First Architecture:** [`schemas/edition.v1.json`](schemas/edition.v1.json) acts as the strict versioned contract between Pydantic v2 (`pipeline/`) and TypeScript (`web/`), ensuring offline cached editions remain backwards-compatible across UI deployments.
+2. **Prompts as Declarative Data:** Zero editorial prompts or source URLs are hardcoded in Python. Tuning tone, track caps, or RSS sources requires only declarative edits in [`config/`](config/).
+3. **Two-Stage Context Engineering:** Rather than stuffing 150 raw RSS items into a single prompt ("lost in the middle" degradation), Stage 1 deduplicates candidates against a 21-day `story_ledger.json`, and Stage 2 synthesizes only the winning multi-source cluster per deck.
+4. **Deterministic Anti-Hallucination Gates (Poka-Yoke):** Before any edition commits to `main`, code-level validators verify card count, mobile word-count budgets (≤65 words/card), 100% referential integrity on `{{term_id|Text}}` explainers, and **100% URL provenance** (every cited URL must exist verbatim in that morning's fetched RSS bundle).
+5. **OWASP LLM01 & LLM05 Hardening:** Untrusted RSS feeds are stripped of HTML/scripts and isolated inside `<untrusted_rss_item>` delimiters; the frontend renders inline tokens via deterministic AST/token parsing (`zero dangerouslySetInnerHTML`) and enforces `https://` link allowlists.
+
+---
+
+## Documentation Index
+
+| Document | Purpose |
+| :--- | :--- |
+| [**Product Specification & Case Study**](docs/product-spec.md) | Problem framing, Lean push/pull information architecture, user flows, AI trade-offs, and `$0.00/mo` unit economics. |
+| [**System & Security Architecture**](docs/architecture.md) | Pipeline internals, schema contract, deterministic gates, OWASP threat model, and Workbox WebAPK caching strategy. |
+| [**Operations Runbook**](docs/operations.md) | Day-2 guide for tuning RSS feeds, updating the editorial persona, running offline golden evals, and rotating secrets. |
+| [**Architecture Decision Records (`docs/adr/`)**](docs/adr/) | Immutable rationale behind static JSON state ([ADR-001](docs/adr/001-static-json-over-database.md)), direct SDK over LangChain ([ADR-002](docs/adr/002-direct-genai-sdk-over-frameworks.md)), Android WebAPK ([ADR-003](docs/adr/003-offline-first-android-webapk.md)), and two-stage synthesis ([ADR-004](docs/adr/004-two-stage-grounded-synthesis-and-gates.md)). |
+| [**`AGENTS.md`**](AGENTS.md) | Machine-readable repository boundaries, CLI commands, and architectural invariants for AI-assisted engineering. |
+
+---
+
+## Delivery Roadmap
+
+- [x] **Milestone 0 — Foundation, Contracts & Portfolio Governance:** JSON Schema v1, declarative `config/`, ADRs, security boundaries, and full product/engineering documentation.
+- [ ] **Milestone 1 — Offline-First Android WebAPK (`web/`):** Warm Paper / Espresso OLED PWA, 6-track funnel, 4-card swipe deck, instant `Tap-to-Explain` bottom sheets, `"Previously on..."` drawer, and 7-day edition switcher.
+- [ ] **Milestone 2 — Resilient Ingestion & Grounded AI Pipeline (`pipeline/` & `evals/`):** Async RSS fetcher/sanitizer, Story Ledger deduplication, Gemini constrained structured outputs, Poka-Yoke validators, and offline golden eval runner.
+- [ ] **Milestone 3 — CI/CD, 05:30 UK Cron & GitHub Pages Go-Live (`.github/workflows/`):** Automated lint/type/test CI, scheduled morning edition workflow with Markdown Job Summaries, and live Android installation.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright © 2026 Andrei Constantin.

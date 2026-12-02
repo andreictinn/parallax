@@ -1,0 +1,145 @@
+# Parallax — Declarative Feed Registry
+# Add, swap, or disable RSS/Atom sources here with zero Python code changes.
+
+edition_settings:
+  timezone: "Europe/London"
+  lookback_hours: 36
+  max_total_decks: 13
+  archive_window_days: 7
+  ledger_memory_days: 21
+
+tracks:
+  - id: "core-geopolitics"
+    title: "Core: Geopolitics & IR"
+    layer: "push"
+    daily_cap: 3
+    feeds:
+      - name: "BBC World"
+        url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+        tier: 1
+      - name: "BBC Europe"
+        url: "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
+        tier: 1
+      - name: "Deutsche Welle World"
+        url: "https://rss.dw.com/rdf/rss-en-world"
+        tier: 1
+      - name: "RUSI Commentary"
+        url: "https://www.rusi.org/rss.xml"
+        tier: 1
+      - name: "War on the Rocks"
+        url: "https://warontherocks.com/feed/"
+        tier: 1
+      - name: "ECFR"
+        url: "https://ecfr.eu/feed/"
+        tier: 1
+      - name: "Balkan Insight"
+        url: "https://balkaninsight.com/feed/"
+        tier: 2
+      - name: "Romania Insider"
+        url: "https://www.romania-insider.com/feed"
+        tier: 2
+
+  - id: "enterprise-ai"
+    title: "Enterprise AI & Cloud"
+    layer: "pull"
+    daily_cap: 2
+    feeds:
+      - name: "MIT Technology Review AI"
+        url: "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+        tier: 1
+      - name: "Ars Technica Biz & IT"
+        url: "https://feeds.arstechnica.com/arstechnica/technology-lab"
+        tier: 1
+      - name: "AWS Architecture Blog"
+        url: "https://aws.amazon.com/blogs/architecture/feed/"
+        tier: 1
+      - name: "Microsoft Azure & AI Blog"
+        url: "https://azure.microsoft.com/en-us/blog/feed/"
+        tier: 1
+      - name: "Simon Willison Weblog"
+        url: "https://simonwillison.net/atom/everything/"
+        tier: 1
+      - name: "The Register AI & Cloud"
+        url: "https://www.theregister.com/software/ai_ml/headlines.atom"
+        tier: 1
+
+  - id: "uk-northwest-money"
+    title: "UK, North West & Money"
+    layer: "pull"
+    daily_cap: 2
+    feeds:
+      - name: "Bank of England News"
+        url: "https://www.bankofengland.co.uk/rss/news"
+        tier: 1
+      - name: "Institute for Fiscal Studies"
+        url: "https://ifs.org.uk/rss.xml"
+        tier: 1
+      - name: "Resolution Foundation"
+        url: "https://www.resolutionfoundation.org/feed/"
+        tier: 1
+      - name: "BBC UK Business"
+        url: "https://feeds.bbci.co.uk/news/business/rss.xml"
+        tier: 1
+      - name: "Computer Weekly UK IT"
+        url: "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml"
+        tier: 2
+      - name: "Place North West"
+        url: "https://www.placenorthwest.co.uk/feed/"
+        tier: 2
+
+  - id: "macro-energy-climate"
+    title: "Macro, Energy & Climate"
+    layer: "pull"
+    daily_cap: 2
+    feeds:
+      - name: "Bruegel"
+        url: "https://www.bruegel.org/rss.xml"
+        tier: 1
+      - name: "ECB Press Releases"
+        url: "https://www.ecb.europa.eu/rss/press.html"
+        tier: 1
+      - name: "Carbon Brief"
+        url: "https://www.carbonbrief.org/feed/"
+        tier: 1
+      - name: "Ember Energy"
+        url: "https://ember-energy.org/feed/"
+        tier: 1
+
+  - id: "frontier-science"
+    title: "Frontier Science 101"
+    layer: "pull"
+    daily_cap: 2
+    feeds:
+      - name: "Quanta Magazine"
+        url: "https://api.quantamagazine.org/feed/"
+        tier: 1
+      - name: "Nature News"
+        url: "https://www.nature.com/nature.rss"
+        tier: 1
+      - name: "Phys.org Spotlight"
+        url: "https://phys.org/rss-feed/breaking/"
+        tier: 1
+      - name: "ESA Top News"
+        url: "https://www.esa.int/rssfeed/Our_Activities/Space_Science"
+        tier: 2
+
+  - id: "pc-film-sff"
+    title: "PC Gaming, Film & Sci-Fi"
+    layer: "pull"
+    daily_cap: 2
+    feeds:
+      - name: "Rock Paper Shotgun"
+        url: "https://www.rockpapershotgun.com/feed"
+        tier: 1
+      - name: "Eurogamer"
+        url: "https://www.eurogamer.net/feed"
+        tier: 1
+      - name: "GamesIndustry.biz"
+        url: "https://www.gamesindustry.biz/feed"
+        tier: 1
+      - name: "IndieWire Film"
+        url: "https://www.indiewire.com/c/film/feed/"
+        tier: 1
+      - name: "Reactor Magazine (SFF)"
+        url: "https://reactormag.com/feed/"
+        tier: 1
