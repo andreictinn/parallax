@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='paper'] {
+  --bg-page: #faf6f0;
+  --bg-card: #fffdf9;
+  --bg-chip: #f2ece1;
+  --text-primary: #1c1917;
+  --text-muted: #6b635b;
+  --border-subtle: #e6dfd3;
+  --accent-primary: #9e2a2b;
+  --accent-soft: rgba(158, 42, 43, 0.09);
+  --status-success: #2d6a4f;
+  --backdrop-overlay: rgba(28, 25, 23, 0.48);
+  color-scheme: light;
+}
+
+[data-theme='oled'] {
+  --bg-page: #12100e;
+  --bg-card: #1e1a17;
+  --bg-chip: #28231f;
+  --text-primary: #f5efe6;
+  --text-muted: #a69c91;
+  --border-subtle: #312b26;
+  --accent-primary: #e07a7b;
+  --accent-soft: rgba(224, 122, 123, 0.14);
+  --status-success: #52b788;
+  --backdrop-overlay: rgba(0, 0, 0, 0.72);
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.safe-bottom {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.explainer-pill {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--accent-primary);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}

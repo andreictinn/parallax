@@ -80,10 +80,26 @@ flowchart LR
 
 ---
 
+## Local Quickstart (Android WebAPK Preview)
+
+```powershell
+# Install frontend dependencies
+npm --prefix web ci
+
+# Run strict TypeScript + ESLint + Vitest contract & UI tests
+npm --prefix web run check
+npm --prefix web test
+
+# Start local dev server or production PWA preview
+npm --prefix web run dev
+```
+
+---
+
 ## Delivery Roadmap
 
 - [x] **Milestone 0 — Foundation, Contracts & Portfolio Governance:** JSON Schema v1, declarative `config/`, ADRs, security boundaries, and full product/engineering documentation.
-- [ ] **Milestone 1 — Offline-First Android WebAPK (`web/`):** Warm Paper / Espresso OLED PWA, 6-track funnel, 4-card swipe deck, instant `Tap-to-Explain` bottom sheets, `"Previously on..."` drawer, and 7-day edition switcher.
+- [x] **Milestone 1 — Offline-First Android WebAPK (`web/`):** Warm Paper / Espresso OLED PWA, 6-track funnel, 4-card swipe deck, instant `Tap-to-Explain` bottom sheets, `"Previously on..."` drawer, and 7-day edition switcher.
 - [ ] **Milestone 2 — Resilient Ingestion & Grounded AI Pipeline (`pipeline/` & `evals/`):** Async RSS fetcher/sanitizer, Story Ledger deduplication, Gemini constrained structured outputs, Poka-Yoke validators, and offline golden eval runner.
 - [ ] **Milestone 3 — CI/CD, 05:30 UK Cron & GitHub Pages Go-Live (`.github/workflows/`):** Automated lint/type/test CI, scheduled morning edition workflow with Markdown Job Summaries, and live Android installation.
 

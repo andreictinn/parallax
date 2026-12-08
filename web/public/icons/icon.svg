@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Parallax">
+  <rect width="512" height="512" rx="112" fill="#FAF6F0" />
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="#E6DFD3" stroke-width="6" />
+  <text
+    x="224"
+    y="356"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-weight="700"
+    font-size="300"
+    fill="#1C1917"
+  >P</text>
+  <circle cx="358" cy="332" r="30" fill="#9E2A2B" />
+</svg>

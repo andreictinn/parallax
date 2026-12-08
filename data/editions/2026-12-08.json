@@ -1,0 +1,734 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-08",
+  "generated_at": "2026-12-08T05:30:00Z",
+  "edition_summary": "Black Sea sensor integration deepens NATO littoral deterrence, cloud vendors tighten agentic FinOps controls, and Greater Manchester advances commuter rail integration.",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-08-black-sea-sensor-fusion",
+          "kicker": "BLACK SEA · DETERRENCE",
+          "headline": "Romania and Littoral Allies Link Coastal Radar Into Unified NATO Maritime Picture",
+          "reading_seconds": 50,
+          "thread": {
+            "thread_id": "thr-black-sea-corridor",
+            "thread_title": "Black Sea Maritime Security & NATO Eastern Flank",
+            "prior_beats": [
+              {
+                "date": "2026-11-24",
+                "summary": "Romania, Bulgaria, and Türkiye expanded joint MCM Black Sea mine-clearing patrols covering grain and energy transit lanes."
+              },
+              {
+                "date": "2026-12-02",
+                "summary": "Allied air policing rotations at Mihail Kogălniceanu Air Base added persistent maritime radar surveillance packages."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Persistent Littoral Surveillance Replaces Episodic Patrols",
+              "body": "Romania, Bulgaria, and allied commands finalized real-time {{maritime_domain_awareness|Maritime Domain Awareness}} data sharing around Constanța and western Black Sea shipping corridors.",
+              "bullets": [
+                "Integrates coastal radar, drone feeds, and mine-countermeasure telemetry.",
+                "Protects subsea energy infrastructure around the Neptun Deep gas zone."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Working Within Montreux Naval Constraints",
+              "body": "Because the {{montreux_convention|Montreux Convention}} restricts non-littoral warship tonnage entering through Turkish straits, NATO cannot rely on heavy outside surface fleets in the Black Sea.",
+              "bullets": [
+                "Shifts deterrence toward networked coastal sensors and unmanned systems.",
+                "Elevates Romania's Dobruja hub into NATO's primary southeastern sensor anchor."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Lower War-Risk Premiums and Stronger Eastern Flank Leverage",
+              "body": "Continuous tracking directly compresses maritime insurance spreads for Danube-Constanța grain and industrial exports while hardening European gas diversification.",
+              "bullets": [
+                "Strengthens Bucharest's weight inside EU and NATO defence procurement.",
+                "Reduces grey-zone sabotage ambiguity around Black Sea telecom cables."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "Q1 Allied Interoperability Drills & Subsea Cable Mandate",
+              "body": "Watch NATO's upcoming winter command verification exercises and EU Critical Entities directives covering Black Sea offshore gas platforms.",
+              "bullets": [
+                "Romanian defence ministry radar procurement contract awards.",
+                "Lloyd's Joint War Committee quarterly Black Sea risk review."
+              ]
+            }
+          ],
+          "explainers": {
+            "maritime_domain_awareness": {
+              "term": "Maritime Domain Awareness (MDA)",
+              "category": "Defense & ISR",
+              "definition": "The real-time fusion of coastal radar, satellite AIS transponders, acoustic sensors, and reconnaissance aircraft into a single operational map of sea traffic.",
+              "why_it_matters": "Allows littoral states to attribute GPS spoofing, drifting mines, or subsea infrastructure tampering immediately without deploying large naval task groups."
+            },
+            "montreux_convention": {
+              "term": "Montreux Convention (1936)",
+              "category": "International Law",
+              "definition": "Treaty granting Türkiye control over the Bosporus and Dardanelles straits, capping tonnage and stay duration (21 days) for warships of non-Black Sea states.",
+              "why_it_matters": "Prevents US or UK naval task forces from permanently stationing destroyers in the Black Sea, making Romanian and allied coastal capabilities decisive."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "RUSI Commentary",
+              "title": "Littoral Deterrence and Sensor Integration on NATO's Black Sea Flank",
+              "url": "https://www.rusi.org/explore-our-research/publications/commentary",
+              "published_at": "2026-12-08T04:15:00Z"
+            },
+            {
+              "outlet": "Romania Insider",
+              "title": "Constanța Naval Command Expands Allied Maritime Surveillance Links",
+              "url": "https://www.romania-insider.com/index.php/romania-allied-maritime-surveillance",
+              "published_at": "2026-12-07T21:40:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-uk-eu-defence-procurement",
+          "kicker": "EUROPE · DEFENCE INDUSTRY",
+          "headline": "Brussels Signals Pragmatic Component Rules for UK Firms in Joint Munitions Bids",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-eu-defence-edis",
+            "thread_title": "European Defence Industrial Strategy (EDIS) Financing",
+            "prior_beats": [
+              {
+                "date": "2026-11-28",
+                "summary": "EU finance ministers debated local-content thresholds for joint air-defence and artillery procurement grants."
+              },
+              {
+                "date": "2026-12-07",
+                "summary": "Draft compromise proposed 65% European value-chain rules with structured exemptions for third-country security partners."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Supply-Chain Speed Wins Over Strict Industrial Autarky",
+              "body": "European Council negotiators outlined pathway terms allowing UK-manufactured subsystems inside {{edis_programme|EDIS}} joint procurement tenders where security-of-supply agreements apply.",
+              "bullets": [
+                "Retains 65% allied European content floor while easing subsystem bottlenecks.",
+                "Targets complex missile propulsion, seekers, and artillery propellant."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Cross-Channel Entanglement in Complex Weapons",
+              "body": "European primes such as MBDA and Thales operate deeply integrated UK-French-Italian engineering lines that cannot be duplicated rapidly without delaying deliveries.",
+              "bullets": [
+                "Eastern flank states pushed for speed over strict single-market exclusivity.",
+                "Requires reciprocal {{itar_free|design authority}} assurances on export licensing."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Boost for UK North West Aerospace & Advanced Manufacturing",
+              "body": "Pragmatic eligibility directly supports order visibility across UK defence engineering clusters, including Lancashire and Greater Manchester supply chains.",
+              "bullets": [
+                "Stabilizes multi-year capex planning for Tier-2 UK precision suppliers.",
+                "Anchors broader UK-EU security pact negotiations into 2027."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "Formal UK-EU Security Administrative Arrangement Text",
+              "body": "Monitor European Parliament defense committee amendments and UK Ministry of Defence reciprocal procurement framework briefings.",
+              "bullets": [
+                "Final Council regulation vote scheduled ahead of Q1 budget allocations."
+              ]
+            }
+          ],
+          "explainers": {
+            "edis_programme": {
+              "term": "European Defence Industrial Strategy (EDIS)",
+              "category": "EU Policy",
+              "definition": "The European Commission's framework to incentivize joint weapons procurement and scale domestic ammunition and defence manufacturing across Europe.",
+              "why_it_matters": "Determines which defence contractors qualify for multi-billion-euro EU collaborative funding subsidies."
+            },
+            "itar_free": {
+              "term": "Design Authority & Export Control Autonomy",
+              "category": "Defense Procurement",
+              "definition": "Legal and engineering control over weapon sub-components ensuring no third country can veto export or operational deployment of the finished system.",
+              "why_it_matters": "EU procurement rules require legal guarantees that partner components will not block urgent transfers to frontline allies."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "ECFR",
+              "title": "Industrial Pragmatism: Bridging UK and EU Defence Supply Chains",
+              "url": "https://ecfr.eu/article/uk-eu-defence-industrial-pragmatism/",
+              "published_at": "2026-12-08T03:50:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-red-sea-cape-routing",
+          "kicker": "MARITIME TRADE · CHOKEPOINTS",
+          "headline": "Major Container Alliances Lock In Cape of Good Hope Schedules Through Mid-2027",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Temporary Rerouting Becomes Structural Network Baseline",
+              "body": "Top Asia-Europe shipping alliances published 2027 network timetables retaining Cape of Good Hope transit rather than assuming near-term Suez normalization.",
+              "bullets": [
+                "Absorbs roughly 9–11% of global container vessel capacity in longer voyages.",
+                "Adds 10–14 days consistently to Asia-to-UK/Northern Europe lead times."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Schedule Reliability Beats Unpredictable Insurance Spikes",
+              "body": "Carriers and European enterprise shippers prefer deterministic 12-day longer transits over sudden {{general_average|war-risk}} cancellations and port bunching.",
+              "bullets": [
+                "New vessel deliveries in 2026 cushioned capacity shortages.",
+                "West Mediterranean transshipment hubs expanded feeder links."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Permanent Working-Capital Shift for UK Retailers & Manufacturers",
+              "body": "UK and EU supply chains must finance two extra weeks of inventory-in-transit permanently, accelerating ERP safety-stock recalibration.",
+              "bullets": [
+                "Sustains elevated demand for supply-chain forecasting and analytics.",
+                "Keeps subtle floor under European goods freight inflation."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "Annual Q1 Asia-Europe Contract Freight Rate Settlements",
+              "body": "Track contracted container rate renewals in January to see whether new ship tonnage offsets Cape distance surcharges.",
+              "bullets": [
+                "Suez Canal transit revenue impact on Egyptian sovereign external balances."
+              ]
+            }
+          ],
+          "explainers": {
+            "general_average": {
+              "term": "Maritime War-Risk & General Average",
+              "category": "Trade & Insurance",
+              "definition": "Additional hull premiums charged per voyage through contested waters, paired with maritime law sharing emergency cargo-salvage losses across all shippers onboard.",
+              "why_it_matters": "Once war-risk premiums pass ~0.5–0.7% of hull value, sailing around Africa becomes cheaper than paying Suez tolls plus insurance."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Shipping Giants Keep Cape of Good Hope Routes in 2027 Schedules",
+              "url": "https://www.bbc.co.uk/news/world-shipping-schedules-2027",
+              "published_at": "2026-12-08T02:10:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-08-agentic-finops-guardrails",
+          "kicker": "CLOUD FINOPS · AI AGENTS",
+          "headline": "AWS and Microsoft Introduce Hard Token Circuit-Breakers for Multi-Step Enterprise Agents",
+          "reading_seconds": 50,
+          "thread": {
+            "thread_id": "thr-enterprise-agent-finops",
+            "thread_title": "Enterprise AI Agent Governance & Token Economics",
+            "prior_beats": [
+              {
+                "date": "2026-11-30",
+                "summary": "Cloud providers introduced per-agent identity principals separating autonomous tool calls from human session tokens."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Runtime Cost Controls Move Into Native Agent Gateways",
+              "body": "Enterprise cloud platforms rolled out policy-level {{agentic_finops|Agentic FinOps}} controls enforcing per-workflow token ceilings, step limits, and model-downgrade thresholds.",
+              "bullets": [
+                "Prevents recursive tool-calling loops from burning monthly departmental budgets.",
+                "Tags inference spend directly to business cost centres and ServiceNow workflows."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Why Agent Cost Profiles Break Classic SaaS Seat Models",
+              "body": "Unlike deterministic CRUD apps or fixed per-seat Copilot licenses, autonomous agents exhibit heavy-tailed compute variance when handling messy enterprise data.",
+              "bullets": [
+                "A single stuck retry loop can consume 50x median task tokens.",
+                "CFOs increasingly block production rollouts lacking {{bounded_hitl|Bounded HITL}} cost gates."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Direct Product Ownership Edge in Enterprise AI Pitches",
+              "body": "AI Product Owners and Consultants who bake unit-cost telemetry and circuit-breakers into pilot PRDs clear CFO and security sign-off dramatically faster.",
+              "bullets": [
+                "Makes tiered routing (Flash for triage, reasoning models for exceptions) standard.",
+                "Links cloud renewal commitments directly to governed AI workload consumption."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "FinOps Foundation Open Cost Specification for GenAI",
+              "body": "Watch FOCUS specification updates standardizing per-agent token and tool-invocation billing schemas across AWS, Azure, and Snowflake.",
+              "bullets": [
+                "Q1 enterprise cloud renewal commit negotiations incorporating AI quota pools."
+              ]
+            }
+          ],
+          "explainers": {
+            "agentic_finops": {
+              "term": "Agentic FinOps",
+              "category": "Cloud Economics",
+              "definition": "Financial operations discipline measuring and bounding variable LLM token, reasoning, and tool-call costs per completed business outcome rather than raw API spend.",
+              "why_it_matters": "Proves positive ROI to finance stakeholders by guaranteeing an automated workflow cannot exceed the cost of manual handling."
+            },
+            "bounded_hitl": {
+              "term": "Bounded Human-in-the-Loop (HITL)",
+              "category": "AI Governance",
+              "definition": "Architecture allowing agents to execute routine low-risk actions autonomously while pausing for human approval when confidence drops or financial/step thresholds trip.",
+              "why_it_matters": "Captures 80%+ automation efficiency without exposing enterprises to unbounded financial or compliance failures."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "AWS Architecture Blog",
+              "title": "Designing Cost-Bounded Multi-Step Agents in Enterprise Production",
+              "url": "https://aws.amazon.com/blogs/architecture/cost-bounded-enterprise-agents/",
+              "published_at": "2026-12-07T19:30:00Z"
+            },
+            {
+              "outlet": "Microsoft Azure & AI Blog",
+              "title": "Governance and FinOps Telemetry for Production Enterprise Agents",
+              "url": "https://azure.microsoft.com/en-us/blog/agent-governance-finops/",
+              "published_at": "2026-12-07T22:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-08-bee-network-stockport-rail",
+          "kicker": "GREATER MANCHESTER · INFRASTRUCTURE",
+          "headline": "Greater Manchester Finalizes Contactless Rail Integration Milestones for Stockport Corridor",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Commuter Rail Joins Unified Bee Network Fare Cap",
+              "body": "Transport for Greater Manchester confirmed operational readiness milestones bringing Stockport-to-Piccadilly suburban rail lines into {{bee_network_cap|Bee Network}} tap-in, tap-out daily capping.",
+              "bullets": [
+                "Unifies bus, Metrolink tram, and commuter rail under single multimodal caps.",
+                "Pairs with Stockport interchange regeneration and town-centre office growth."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Trailblazer Devolution Turns Transport Into Productivity Policy",
+              "body": "Under Greater Manchester's {{trailblazer_devolution|Trailblazer Devolution}} settlement, local leadership gained London-style fare integration powers over fragmented national rail ticketing.",
+              "bullets": [
+                "Removes double-fare penalties for multimodal Stockport-Manchester commuters.",
+                "Supports dense commercial clustering around Piccadilly and MediaCity."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Stronger Manchester Hybrid Tech Hub Appeal",
+              "body": "Frictionless 10-minute rail integration strengthens Stockport's position as Greater Manchester's highest-connected residential base for hybrid tech and consulting roles.",
+              "bullets": [
+                "Supports commercial enterprise relocations into Manchester city-centre Grade-A offices.",
+                "Reduces annual multimodal commuting costs relative to fragmented season tickets."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "Metrolink Stockport Extension Business Case Submission",
+              "body": "Watch TfGM's formal outline business case review with the Department for Transport for extending Metrolink directly into Stockport Interchange.",
+              "bullets": [
+                "Live validator gate performance metrics during January peak commuter weeks."
+              ]
+            }
+          ],
+          "explainers": {
+            "bee_network_cap": {
+              "term": "Bee Network Multimodal Fare Cap",
+              "category": "UK Regional Infrastructure",
+              "definition": "Greater Manchester's integrated transport ticketing system automatically calculating the lowest daily or weekly fare cap across buses, Metrolink trams, and participating rail stations.",
+              "why_it_matters": "Eliminates operator-specific ticket friction, directly lowering hybrid commuting costs across Greater Manchester boroughs."
+            },
+            "trailblazer_devolution": {
+              "term": "Trailblazer Devolution Deal",
+              "category": "UK Governance",
+              "definition": "Single multi-year departmental-style funding settlement giving the Greater Manchester Combined Authority consolidated control over transport, skills, housing, and regeneration budgets.",
+              "why_it_matters": "Allows Manchester to execute multi-year infrastructure and digital skills investments without bidding into dozens of short-term Whitehall pots."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Place North West",
+              "title": "Greater Manchester Locks In Stockport Rail Bee Network Rollout",
+              "url": "https://www.placenorthwest.co.uk/bee-network-stockport-rail-integration/",
+              "published_at": "2026-12-08T04:00:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-boe-services-disinflation",
+          "kicker": "UK MACRO · BANK OF ENGLAND",
+          "headline": "IFS Flags Cooling Private-Sector Wage Persistence Ahead of Bank of England Rate Vote",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Services Inflation Gradualism Keeps Measured Cut Cadence Alive",
+              "body": "Fresh labour-market analysis shows UK private-sector wage settlements easing toward 3.7%, narrowing the gap with the Bank of England's {{services_cpi|services inflation}} comfort band.",
+              "bullets": [
+                "Employer National Insurance pass-through trimmed hiring volumes rather than spiking pay.",
+                "Markets price steady quarterly Bank Rate reductions rather than rapid cuts."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Why the MPC Watches Services Over Headline Energy",
+              "body": "Goods prices reflect global shipping and FX, whereas services prices directly measure domestic UK wage-setting power and sticky margin pressure.",
+              "bullets": [
+                "5-year {{sonia_swaps|SONIA swap rates}} anchor UK fixed mortgage and corporate loan pricing.",
+                "Gilt yields remain sensitive to fiscal headroom and global bond supply."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Selective Enterprise IT Hiring Favours Measurable AI Efficiency",
+              "body": "With UK employers guarding payroll headcount growth, consulting and contract budgets tilt sharply toward automation, data platform consolidation, and FinOps cost take-out.",
+              "bullets": [
+                "Stabilizes 2- and 5-year UK mortgage refinancing bands.",
+                "Keeps cash ISA and short-dated gilt yields constructive in real terms."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "ONS Labour Market Print & MPC Vote Split",
+              "body": "Watch next week's ONS private-sector regular pay series and the Monetary Policy Committee's 9-member vote split for 2027 guidance.",
+              "bullets": [
+                "Decision Maker Panel survey of CFO wage and price expectations."
+              ]
+            }
+          ],
+          "explainers": {
+            "services_cpi": {
+              "term": "Services CPI",
+              "category": "Macroeconomics",
+              "definition": "Consumer inflation across labour-intensive domestic sectors—hospitality, insurance, transport, telecoms, and professional services—excluding volatile food and energy goods.",
+              "why_it_matters": "Acts as the Bank of England's primary gauge of underlying domestic inflation persistence."
+            },
+            "sonia_swaps": {
+              "term": "SONIA Swap Rates",
+              "category": "UK Financial Markets",
+              "definition": "Interbank market interest rates reflecting traders' expectations for the Bank of England base rate averaged over 2, 5, or 10 years.",
+              "why_it_matters": "UK retail banks price fixed-rate mortgages directly off 2-year and 5-year SONIA swaps rather than today's overnight base rate."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Institute for Fiscal Studies",
+              "title": "Payroll Costs, Hiring Cooling, and UK Disinflation Dynamics",
+              "url": "https://ifs.org.uk/articles/payroll-costs-and-uk-disinflation",
+              "published_at": "2026-12-07T18:20:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-08-european-grid-battery-co-location",
+          "kicker": "POWER GRIDS · CLEAN ENERGY",
+          "headline": "Ember Report Shows Grid-Scale Battery Co-Location Halving European Solar Cannibalization",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Storage Shifts From Grid Backup to Core Revenue Engine",
+              "body": "European utility data published by Ember reveals 4-hour lithium-iron-phosphate battery co-location capturing midday negative-price solar and dispatching into evening gas peaks.",
+              "bullets": [
+                "Battery pack capex declines unlocked unsubsidized merchant arbitrage across Europe.",
+                "Cuts grid {{curtailment|curtailment}} waste in congested UK and German transmission zones."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Solving the Midday Price Collapse",
+              "body": "Rapid solar buildouts depress wholesale power prices toward zero at noon while gas turbines still set expensive marginal prices at 18:00.",
+              "bullets": [
+                "Sharing an existing grid connection bypasses multi-year transformer queues.",
+                "Reduces exposure to {{marginal_pricing|gas-set marginal pricing}} volatility."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Relief for European Data-Centre Power Procurement",
+              "body": "Firm, time-shifted clean power contracts help cloud operators expand UK and European AI data-centre capacity without breaching corporate emissions commitments.",
+              "bullets": [
+                "Lowers evening industrial peak spreads over the medium term.",
+                "Shifts clean-tech investment returns from generation alone toward grid flexibility software."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "NESO Grid Queue Reform Milestones in Great Britain",
+              "body": "Track Britain's National Energy System Operator connection queue cull clearing zombie projects in favour of ready-to-build storage.",
+              "bullets": [
+                "Q1 European wholesale intraday spread benchmarks."
+              ]
+            }
+          ],
+          "explainers": {
+            "curtailment": {
+              "term": "Renewable Curtailment",
+              "category": "Grid Infrastructure",
+              "definition": "Deliberately paying wind or solar farms to power down during high generation because local transmission cables lack capacity to move the electricity to demand centres.",
+              "why_it_matters": "Adds ratusan of millions of pounds directly onto UK consumer energy bills until storage or grid upgrades absorb the surplus."
+            },
+            "marginal_pricing": {
+              "term": "Wholesale Marginal Pricing",
+              "category": "Energy Markets",
+              "definition": "Electricity market design where the most expensive power plant needed to meet demand in a given half-hour—usually natural gas—sets the clearing price paid to all generators.",
+              "why_it_matters": "Displacing gas turbines during the 17:00–20:00 peak via batteries directly lowers wholesale power prices."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Ember Energy",
+              "title": "Co-Located Battery Storage Reshapes European Power Economics",
+              "url": "https://ember-energy.org/latest-insights/european-battery-colocation/",
+              "published_at": "2026-12-08T01:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-08-epigenetic-silencing-cholesterol",
+          "kicker": "BIOTECH 101 · GENE REGULATION",
+          "headline": "Epigenetic Editors Silence Cholesterol Gene Durable in Primates Without Cutting DNA",
+          "reading_seconds": 55,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Dimmer Switches Replace Molecular Scissors",
+              "body": "Researchers demonstrated single-dose {{epigenetic_silencing|epigenetic silencing}} shutting down liver {{pcsk9_gene|PCSK9}} expression for over a year without breaking a single DNA strand.",
+              "bullets": [
+                "Reduced LDL cholesterol levels by ~65% stably across cell divisions.",
+                "Delivered via biodegradable {{lipid_nanoparticle|lipid nanoparticles}} targeting liver tissue."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "How Epigenetics Differs From Classic CRISPR Cutting",
+              "body": "First-generation CRISPR snaps double-stranded DNA to disable a faulty gene—effective, but carrying small risks of unintended chromosome rearrangements.",
+              "bullets": [
+                "Epigenetic editors leave the DNA letters A-T-C-G completely intact.",
+                "Instead, they attach chemical methyl tags telling cells never to read that gene."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Safer Path From Rare Diseases to Mainstream Preventive Medicine",
+              "body": "Because epigenetic marks are theoretically reversible with counter-enzymes, regulators view non-cutting therapies far more favourably for common chronic conditions.",
+              "bullets": [
+                "Opens 'one-and-done' cardiovascular prevention alternatives to daily statins.",
+                "Accelerates pharma R&D platform partnerships in RNA-guided delivery."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "First-in-Human Phase 1 Safety Readouts",
+              "body": "Watch early human clinical trial safety cohorts tracking liver enzyme tolerability and off-target methylation specificity over 6-month windows.",
+              "bullets": [
+                "Durability benchmarks after natural liver cell turnover."
+              ]
+            }
+          ],
+          "explainers": {
+            "epigenetic_silencing": {
+              "term": "Epigenetic Silencing (Methylation)",
+              "category": "Biology 101",
+              "definition": "Adding tiny chemical tags (methyl groups) onto DNA packaging that physically fold a gene closed so cellular machinery skips reading it—without altering the underlying genetic code.",
+              "why_it_matters": "Achieves permanent-like gene shutoff while avoiding the DNA double-strand damage risks of traditional gene editing."
+            },
+            "pcsk9_gene": {
+              "term": "PCSK9 Protein",
+              "category": "Cardiovascular Biology",
+              "definition": "A liver protein that destroys the receptors responsible for clearing 'bad' LDL cholesterol from the bloodstream. Humans born without working PCSK9 have naturally ultra-low heart disease rates.",
+              "why_it_matters": "Turning off PCSK9 lets the liver clear LDL cholesterol far more efficiently for years."
+            },
+            "lipid_nanoparticle": {
+              "term": "Lipid Nanoparticle (LNP)",
+              "category": "Drug Delivery 101",
+              "definition": "Microscopic protective fat bubbles (first made famous in mRNA vaccines) engineered to ferry fragile RNA medicines safely through the bloodstream into target cells like the liver.",
+              "why_it_matters": "Solves how to deliver genetic instructions without using engineered viruses, allowing clean metabolism afterward."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Nature News",
+              "title": "Epigenetic Editing Achieves Durable Gene Silencing Without DNA Breaks",
+              "url": "https://www.nature.com/articles/epigenetic-silencing-durable-primates",
+              "published_at": "2026-12-07T20:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-08-crpg-systemic-reactivity-steam",
+          "kicker": "PC GAMING · CRPG & STRATEGY",
+          "headline": "AA Tactical CRPGs Outperform Bloated Live-Service Launches in Steam Year-End Retention",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Deep Systemic Design Wins Over Photorealistic Budget Bloat",
+              "body": "Steam telemetry and GamesIndustry year-end data show mid-budget ($15m–$35m) {{systemic_crpg|systemic CRPGs}} and grand-strategy titles holding 4x higher 60-day player retention than recent $200m live-service shooters.",
+              "bullets": [
+                "First-day Steam Workshop mod tooling drove long-tail organic word-of-mouth.",
+                "Steam Deck verification accounted for nearly 18% of active play sessions."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Sustainable 3-Year Dev Cycles vs. 7-Year AAA Risk",
+              "body": "Independent European studios kept scope disciplined around deep faction reactivity, turn-based tactical clarity, and literary worldbuilding rather than expensive mocap cinematics.",
+              "bullets": [
+                "Break-even arrives at ~400k Steam copies rather than 6 million.",
+                "Echoes literary SFF design where hard rule systems reward reader experimentation."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Golden Era for PC Strategy, CRPGs & Faithful SFF Adaptations",
+              "body": "Publisher capital is rotating back toward focused AA PC tactical RPGs and RTS revivals, while film/TV studios show stronger appetite for author-led speculative fiction.",
+              "bullets": [
+                "Expect deeper Lua/JSON modding APIs shipped at launch on PC.",
+                "Higher creative control retained by veteran narrative and systems directors."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "Steam Next Fest Strategy Demos & Winter Indie Showcases",
+              "body": "Watch upcoming Q1 Steam Next Fest vertical slices from veteran Eastern and Northern European CRPG and RTS teams.",
+              "bullets": [
+                "Reactor Magazine's annual speculative fiction screen adaptation tracker."
+              ]
+            }
+          ],
+          "explainers": {
+            "systemic_crpg": {
+              "term": "Systemic CRPG",
+              "category": "Game Design",
+              "definition": "Computer role-playing games built around interlocking world rules—faction reputation, physics/terrain tactics, and branching dialogue flags—that react dynamically rather than forcing linear scripted cutscenes.",
+              "why_it_matters": "Generates high replayability and emergent storytelling without requiring $200m blockbuster asset budgets."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Rock Paper Shotgun",
+              "title": "Why Mid-Budget Tactical RPGs and Strategy Games Owned PC Gaming This Year",
+              "url": "https://www.rockpapershotgun.com/mid-budget-crpg-strategy-retention",
+              "published_at": "2026-12-07T17:45:00Z"
+            },
+            {
+              "outlet": "GamesIndustry.biz",
+              "title": "AA PC Strategy and RPG Economics Outshine Live-Service Gambles",
+              "url": "https://www.gamesindustry.biz/aa-pc-rpg-economics-steam",
+              "published_at": "2026-12-08T03:00:00Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-07",
+  "generated_at": "2026-12-07T05:30:00Z",
+  "edition_summary": "Draft EU defence procurement local-content thresholds take shape, European sovereign cloud patterns mature, and Quanta explores quantum error-correction thresholds.",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-07-edis-local-content-draft",
+          "kicker": "BRUSSELS · DEFENCE POLICY",
+          "headline": "EU Negotiators Converge on 65% European Value-Chain Rule for Joint Defence Grants",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-eu-defence-edis",
+            "thread_title": "European Defence Industrial Strategy (EDIS) Financing",
+            "prior_beats": [
+              {
+                "date": "2026-11-28",
+                "summary": "EU finance ministers debated local-content thresholds for joint air-defence and artillery procurement grants."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Compromise Balances Strategic Autonomy With Urgent Frontline Delivery",
+              "body": "EU member-state envoys reached provisional language requiring 65% European component value in subsidized {{joint_procurement|joint defence procurement}} while preserving structured partner derogations.",
+              "bullets": [
+                "Breaks a multi-month Franco-Polish deadlock over off-the-shelf imports.",
+                "Prioritizes air defence, artillery shells, and counter-drone electronics."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Fragmented National Orders Inflated Unit Costs",
+              "body": "Europe historically operated 17 different main battle tanks and 20+ artillery calibres, preventing defence primes from investing in automated mass production lines.",
+              "bullets": [
+                "Pooled multi-country orders unlock 5-to-7-year factory order books.",
+                "Frontline CEE states demanded fast exemptions where EU capacity lags."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Opening for Associated Partners With Security Pacts",
+              "body": "Structured derogations create clear diplomatic incentives for UK, Norwegian, and EU industrial alignment on shared subsystems.",
+              "bullets": [
+                "Accelerates Eastern European munitions plant joint ventures.",
+                "Pressures Tier-1 primes to audit sub-supplier geographic origin."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "Third-Country Partner Eligibility Clauses",
+              "body": "Watch follow-up technical annexes defining how UK-based joint-venture subsidiaries count toward the 65% threshold.",
+              "bullets": [
+                "Council ambassadorial sign-off early this week."
+              ]
+            }
+          ],
+          "explainers": {
+            "joint_procurement": {
+              "term": "EU Joint Defence Procurement",
+              "category": "Defense Economics",
+              "definition": "Collaborative purchasing where at least three countries pool defence orders into a single contract to qualify for EU budget co-financing and lower unit prices.",
+              "why_it_matters": "Replaces bespoke small national runs with standardized NATO-interoperable production scale."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Deutsche Welle World",
+              "title": "EU States Near Compromise on European Defence Industrial Rules",
+              "url": "https://www.dw.com/en/eu-defence-industrial-compromise",
+              "published_at": "2026-12-07T03:30:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-danube-rail-corridor-upgrades",
+          "kicker": "CENTRAL & EASTERN EUROPE · LOGISTICS",
+          "headline": "EU Connecting Europe Facility Allocates Dual-Use Rail Funding Along Danube-Black Sea Axis",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Dual-Use Freight Bridges Double as Military Mobility Upgrades",
+              "body": "Brussels approved co-financing tranches upgrading bridge axle-load ratings and rail signalling linking Central Europe through Romania toward Constanța.",
+              "bullets": [
+                "Funded under the {{military_mobility|Military Mobility}} envelope of Connecting Europe.",
+                "Cuts customs and gauge-transfer bottlenecks on eastern freight arteries."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Infrastructure Is Deterrence Logistics",
+              "body": "Legacy bridges and single-track bottlenecks historically delayed heavy equipment movement across NATO's southeastern corridor far more than troop availability.",
+              "bullets": [
+                "Civilian freight operators gain higher capacity year-round.",
+                "Aligns Schengen land-border friction reductions with rail throughput."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Industrial Nearshoring Tailwind for Romania & CEE",
+              "body": "Reliable rail freight links into Western European manufacturing grids strengthen Romania's competitiveness for automotive, grid-equipment, and industrial nearshoring.",
+              "bullets": [
+                "Boosts Constanța's multimodal hinterland reach into Central Europe."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "CFR Infrastructure Tender Awards in Q1",
+              "body": "Track Romanian rail engineering tender milestones and next multi-annual EU dual-use transport budget proposals.",
+              "bullets": [
+                "Cross-border Danube bridge engineering timeline milestones."
+              ]
+            }
+          ],
+          "explainers": {
+            "military_mobility": {
+              "term": "Dual-Use Military Mobility",
+              "category": "Infrastructure & Defense",
+              "definition": "Upgrading civilian roads, railways, bridges, and ports so they carry daily commercial freight while meeting NATO weight and clearance standards for heavy armored vehicles.",
+              "why_it_matters": "Delivers immediate economic productivity gains while removing physical chokepoints in allied reinforcement."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Balkan Insight",
+              "title": "Southeastern Europe Secures Dual-Use Rail and Danube Corridor Upgrades",
+              "url": "https://balkaninsight.com/2026/12/07/danube-dual-use-rail-corridor/",
+              "published_at": "2026-12-06T22:15:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-07-rag-semantic-layer-snowflake",
+          "kicker": "DATA ARCHITECTURE · ENTERPRISE AI",
+          "headline": "Regulated Enterprises Shift AI Agents From Raw SQL Generation to Governed Semantic Layers",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Semantic Metric Definitions Cure Hallucinated Financial Queries",
+              "body": "Enterprise data teams in pharma and financial services are restricting BI agents to curated {{semantic_layer|semantic layers}} rather than letting LLMs write raw SQL against warehouse tables.",
+              "bullets": [
+                "Eliminates inconsistent joins across SAP, Snowflake, and Power BI models.",
+                "Enforces row-level permissions deterministically at query time."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Why Text-to-SQL Fails on Real Enterprise Schemas",
+              "body": "Legacy enterprise databases contain hundreds of cryptic table codes where 'net revenue' requires exact rebate, FX, and fiscal-calendar exclusions.",
+              "bullets": [
+                "Two plausible SQL queries can return wildly different executive numbers.",
+                "Codifying metrics once turns data analysts into high-leverage AI enablers."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "High-Value Sweet Spot for Business-Technical Translators",
+              "body": "Consultants who combine stakeholder requirements gathering with SQL, Snowflake, and Power BI semantic modeling hold the decisive bottleneck in forecasting agent success.",
+              "bullets": [
+                "Speeds audit sign-off for financial and PMO reporting agents."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "Interoperable Semantic Layer Standards Across BI & Warehouses",
+              "body": "Monitor native semantic-model sync between Snowflake Cortex, Microsoft Fabric/Power BI, and enterprise agent orchestrators.",
+              "bullets": [
+                "Enterprise adoption of automated metric regression tests."
+              ]
+            }
+          ],
+          "explainers": {
+            "semantic_layer": {
+              "term": "Governed Semantic Layer",
+              "category": "Data Engineering",
+              "definition": "A centralized metadata layer sitting above raw warehouse tables that defines official business formulas (such as Gross Margin or Forecast Variance) and access rules once.",
+              "why_it_matters": "Guarantees dashboards and AI agents return the exact same verified number for any executive metric."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "MIT Technology Review AI",
+              "title": "Why Enterprise AI Agents Need Governed Data Semantics Before Autonomy",
+              "url": "https://www.technologyreview.com/2026/12/06/enterprise-agents-semantic-layers/",
+              "published_at": "2026-12-06T19:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-07-uk-ai-po-hiring-demand",
+          "kicker": "UK TECH MARKET · CAREERS",
+          "headline": "Computer Weekly Survey Highlights Surge in UK Demand for Domain-Grounded AI Product Owners",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Delivery Governance Overtakes Prompt Prototyping in UK Hiring",
+              "body": "UK enterprise CIO survey data shows 2027 hiring priorities shifting away from standalone prompt engineers toward AI Product Owners and Business Analysts fluent in {{eval_driven_prd|evaluation-driven PRDs}}.",
+              "bullets": [
+                "Strongest regional growth outside London recorded across Manchester and Leeds.",
+                "Regulated sectors prize Lean process mapping prior to automation."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Cleaning Up 2024–2025 Proof-of-Concept Sprawl",
+              "body": "Many UK enterprises built dozens of unmeasured GenAI pilots that stalled before production because nobody defined error tolerances, process baselines, or change management.",
+              "bullets": [
+                "Automating a broken workflow simply produces bad outputs faster.",
+                "Lean Six Sigma baseline measurement directly proves time and cost saved."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Clear Positioning Advantage for Hybrid BA / PO Profiles",
+              "body": "Candidates demonstrating end-to-end delivery—process mapping, stakeholder alignment, deterministic evals, and working agent builds—command top permanent and contract differentiation.",
+              "bullets": [
+                "Remote-first and Greater Manchester hybrid mandates remain robust."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "Q1 UK IT Budget Releases & IR35 Contract Volume",
+              "body": "Track January Q1 permanent and outside-IR35 contract requisitions across UK cloud, ServiceNow, and AI transformation programmes.",
+              "bullets": [
+                "Tech North West quarterly salary and hiring benchmark report."
+              ]
+            }
+          ],
+          "explainers": {
+            "eval_driven_prd": {
+              "term": "Evaluation-Driven PRD",
+              "category": "AI Product Management",
+              "definition": "A Product Requirements Document for AI features that specifies measurable accuracy thresholds, golden test cases, latency/cost ceilings, and human fallback rules before coding starts.",
+              "why_it_matters": "Replaces subjective 'vibe checks' with objective release criteria that risk and business leaders trust."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Computer Weekly UK IT",
+              "title": "UK CIOs Prioritize AI Product Ownership and Process Discipline for 2027",
+              "url": "https://www.computerweekly.com/news/uk-cios-ai-product-ownership-2027",
+              "published_at": "2026-12-06T16:40:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-07-bruegel-industrial-electricity-gap",
+          "kicker": "EUROPEAN MACRO · COMPETITIVENESS",
+          "headline": "Bruegel Maps How Grid Transmission Bottlenecks Drive Intra-European Power Price Gaps",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Interconnectors Matter as Much as New Generation",
+              "body": "Bruegel researchers documented widening wholesale electricity price gaps between Nordic/Iberian clean-power surpluses and Central European industrial hubs due to {{interconnector|interconnector}} limits.",
+              "bullets": [
+                "Industrial power in Europe remains ~2x US Henry Hub-linked equivalents.",
+                "Cross-border HVDC cables offer highest return per euro of public capex."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Generation Built in 3 Years; Permitting Grids Takes 8",
+              "body": "Wind and solar projects scale rapidly, whereas high-voltage transmission lines face multi-jurisdiction permitting delays and transformer supply backlogs.",
+              "bullets": [
+                "Bottlenecks trap cheap clean electricity inside localized price zones."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Data-Centre & Heavy Industry Siting Follows Cheap Clean Electrons",
+              "body": "Expect continued hyperscaler capex clustering near Nordic, Iberian, and Scottish/North Sea landing points unless grid upgrades accelerate.",
+              "bullets": [
+                "Sustains order books for European cable, switchgear, and HVDC makers."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "European Grids Action Plan Permitting Fast-Tracks",
+              "body": "Watch EU Energy Council implementation of overriding-public-interest permitting waivers for cross-border transmission projects.",
+              "bullets": [
+                "EIB counter-guarantee utilization by transformer manufacturers."
+              ]
+            }
+          ],
+          "explainers": {
+            "interconnector": {
+              "term": "HVDC Grid Interconnector",
+              "category": "Energy Infrastructure",
+              "definition": "High-Voltage Direct Current subsea or underground cables linking separate national electricity grids so surplus wind or hydro power in one region can supply peak demand in another.",
+              "why_it_matters": "Smooths weather-driven renewable swings across an entire continent, lowering average industrial power costs."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Bruegel",
+              "title": "Transmission Bottlenecks and European Industrial Electricity Competitiveness",
+              "url": "https://www.bruegel.org/policy-brief/transmission-bottlenecks-europe",
+              "published_at": "2026-12-06T15:10:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-07-quanta-logical-qubits-101",
+          "kicker": "PHYSICS 101 · QUANTUM COMPUTING",
+          "headline": "Below-Threshold Error Correction Proves Adding Qubits Now Reduces Noise Instead of Multiplying It",
+          "reading_seconds": 50,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 · The Signal",
+              "title": "Crossing the Make-or-Break Scaling Threshold",
+              "body": "Multiple physics labs verified {{below_threshold|below-threshold}} quantum error correction, showing bundled {{logical_qubit|logical qubits}} surviving exponentially longer as physical array sizes grow.",
+              "bullets": [
+                "Historically, adding fragile qubits introduced errors faster than code fixed them.",
+                "Confirms fault-tolerant quantum hardware is an engineering scale challenge, not a physics dead-end."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 · Structural Context",
+              "title": "Why Quantum Bits Break When You Look at Them",
+              "body": "Classical computer bits are sturdy voltage switches (0 or 1), whereas qubits rely on delicate {{decoherence|quantum superposition}} disturbed by stray heat or magnetic vibration.",
+              "bullets": [
+                "Measuring a qubit directly collapses its calculation.",
+                "Helper qubits check parity neighbours indirectly without peeking at the answer."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 · Ripple Effects",
+              "title": "Chemistry Simulation First; Post-Quantum Cryptography Prep Now",
+              "body": "Practical quantum advantage remains years away for business apps, landing first in catalyst, battery, and drug-molecule simulation—while post-quantum encryption upgrades continue steadily.",
+              "bullets": [
+                "Cuts through vendor 'quantum hype' when advising enterprise leaders."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 · Watch Next",
+              "title": "Multi-Logical-Qubit Gate Operations",
+              "body": "Watch experiments demonstrating dozens of error-corrected logical qubits performing real multi-step entangling gates together, not just storing memory.",
+              "bullets": [
+                "NIST post-quantum cryptography migration deadlines across cloud providers."
+              ]
+            }
+          ],
+          "explainers": {
+            "logical_qubit": {
+              "term": "Logical Qubit vs. Physical Qubit",
+              "category": "Quantum 101",
+              "definition": "A single reliable 'virtual' quantum bit created by linking dozens or hundreds of noisy physical hardware qubits together in a self-checking grid.",
+              "why_it_matters": "Raw physical qubit counts in press releases mean little; real algorithms require stable logical qubits."
+            },
+            "below_threshold": {
+              "term": "Error-Correction Threshold",
+              "category": "Quantum Engineering",
+              "definition": "The critical crossover point where hardware error rates drop low enough (<~0.5%) that grouping more physical qubits together decreases net calculation errors rather than worsening them.",
+              "why_it_matters": "Proves scaling up chip size will actually yield usable fault-tolerant machines."
+            },
+            "decoherence": {
+              "term": "Quantum Decoherence",
+              "category": "Physics 101",
+              "definition": "The rapid loss of delicate quantum wave behaviour when a qubit accidentally interacts with warmth, stray photons, or vibrations in its surroundings.",
+              "why_it_matters": "Explains why quantum processors need near-absolute-zero cooling or vacuum laser traps."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Quanta Magazine",
+              "title": "Quantum Error Correction Crosses Critical Scaling Milestone",
+              "url": "https://www.quantamagazine.org/quantum-error-correction-below-threshold/",
+              "published_at": "2026-12-06T14:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    }
+  ]
+}

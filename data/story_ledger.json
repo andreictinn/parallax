@@ -1,5 +1,62 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02T05:30:00Z",
-  "threads": []
+  "updated_at": "2026-12-08T05:30:00Z",
+  "threads": [
+    {
+      "thread_id": "thr-black-sea-corridor",
+      "thread_title": "Black Sea Maritime Security & NATO Eastern Flank",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-08",
+      "beats": [
+        {
+          "date": "2026-11-24",
+          "summary": "Romania, Bulgaria, and Türkiye expanded joint MCM Black Sea mine-clearing patrols covering grain and energy transit lanes."
+        },
+        {
+          "date": "2026-12-02",
+          "summary": "Allied air policing rotations at Mihail Kogălniceanu Air Base added persistent maritime radar surveillance packages."
+        },
+        {
+          "date": "2026-12-08",
+          "summary": "Littoral allies agreed shared coastal sensor fusion protocols linking Constanța naval command into NATO maritime domain awareness."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-eu-defence-edis",
+      "thread_title": "European Defence Industrial Strategy (EDIS) Financing",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-08",
+      "beats": [
+        {
+          "date": "2026-11-28",
+          "summary": "EU finance ministers debated local-content thresholds for joint air-defence and artillery procurement grants."
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "Draft compromise proposed 65% European value-chain rules with structured exemptions for third-country security partners."
+        },
+        {
+          "date": "2026-12-08",
+          "summary": "UK-EU defence industrial dialogue gained momentum around reciprocal component eligibility for munitions supply chains."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-enterprise-agent-finops",
+      "thread_title": "Enterprise AI Agent Governance & Token Economics",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-08",
+      "beats": [
+        {
+          "date": "2026-11-30",
+          "summary": "Cloud providers introduced per-agent identity principals separating autonomous tool calls from human session tokens."
+        },
+        {
+          "date": "2026-12-08",
+          "summary": "Hyperscalers rolled out hard circuit-breaker budgets and deterministic audit logs for multi-step enterprise workflows."
+        }
+      ]
+    }
+  ]
 }

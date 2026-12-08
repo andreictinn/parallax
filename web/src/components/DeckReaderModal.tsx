@@ -1,0 +1,304 @@
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { sanitizeExternalUrl } from '../lib/url';
+import type { InlineExplainer, StoryDeck, StoryThread } from '../types/edition';
+import { RichTextWithExplainers } from './RichTextWithExplainers';
+
+interface DeckReaderModalProps {
+  deck: StoryDeck;
+  editionDate: string;
+  isCompleted: boolean;
+  onCompleteDeck: (deckId: string) => void;
+  onSelectExplainer: (termId: string, explainer: InlineExplainer) => void;
+  onOpenThread: (thread: StoryThread, headline: string, date: string) => void;
+  onClose: () => void;
+}
+
+const SWIPE_THRESHOLD_PX = 45;
+
+export function DeckReaderModal({
+  deck,
+  editionDate,
+  isCompleted,
+  onCompleteDeck,
+  onSelectExplainer,
+  onOpenThread,
+  onClose,
+}: DeckReaderModalProps) {
+  const [cardIndex, setCardIndex] = useState(0);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
+
+  const totalCards = deck.cards.length;
+  const activeCard = deck.cards[cardIndex] ?? deck.cards[0];
+  const explainerCount = Object.keys(deck.explainers).length;
+
+  useEffect(() => {
+    setCardIndex(0);
+  }, [deck.id]);
+
+  useEffect(() => {
+    if (cardIndex === totalCards - 1 && !isCompleted) {
+      onCompleteDeck(deck.id);
+    }
+  }, [cardIndex, deck.id, isCompleted, onCompleteDeck, totalCards]);
+
+  const goPrev = useCallback(() => {
+    setCardIndex((idx) => Math.max(0, idx - 1));
+  }, []);
+
+  const goNext = useCallback(() => {
+    setCardIndex((idx) => Math.min(totalCards - 1, idx + 1));
+  }, [totalCards]);
+
+  useEffect(() => {
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'ArrowLeft') {
+        goPrev();
+      } else if (event.key === 'ArrowRight') {
+        goNext();
+      } else if (event.key === 'Escape') {
+        onClose();
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [goNext, goPrev, onClose]);
+
+  const handleTouchStart = (event: React.TouchEvent<HTMLDivElement>) => {
+    const firstTouch = event.touches[0];
+    if (!firstTouch) return;
+    touchStartRef.current = { x: firstTouch.clientX, y: firstTouch.clientY };
+  };
+
+  const handleTouchEnd = (event: React.TouchEvent<HTMLDivElement>) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    const endTouch = event.changedTouches[0];
+    if (!start || !endTouch) return;
+
+    const deltaX = endTouch.clientX - start.x;
+    const deltaY = endTouch.clientY - start.y;
+
+    // Ignore predominantly vertical scroll gestures
+    if (Math.abs(deltaX) < SWIPE_THRESHOLD_PX || Math.abs(deltaY) > Math.abs(deltaX)) {
+      return;
+    }
+
+    if (deltaX < 0) {
+      goNext();
+    } else {
+      goPrev();
+    }
+  };
+
+  return (
+    <div
+      className="fixed inset-0 z-40 bg-paper flex flex-col"
+      role="dialog"
+      aria-modal="true"
+      aria-label={deck.headline}
+    >
+      {/* Top Reader Chrome */}
+      <header className="max-w-xl w-full mx-auto px-4 pt-3 pb-2">
+        <div className="flex items-center justify-between gap-2 mb-3">
+          <button
+            type="button"
+            onClick={onClose}
+            className="text-xs font-medium px-3 py-1.5 rounded-lg bg-chip text-ink hover:opacity-85 transition-opacity cursor-pointer"
+          >
+            ← Briefs
+          </button>
+
+          <div className="flex items-center gap-2">
+            {deck.thread && (
+              <button
+                type="button"
+                onClick={() => {
+                  if (deck.thread) {
+                    onOpenThread(deck.thread, deck.headline, editionDate);
+                  }
+                }}
+                className="text-[11px] font-medium px-2.5 py-1 rounded-full bg-accent-soft text-accent hover:opacity-85 cursor-pointer"
+              >
+                ↺ Previously on
+              </button>
+            )}
+            <span className="text-xs font-semibold tabular-nums text-muted">
+              {cardIndex + 1} / {totalCards}
+            </span>
+          </div>
+        </div>
+
+        {/* 4-Segment Progress Bar */}
+        <div
+          className="grid grid-cols-4 gap-1.5"
+          role="tablist"
+          aria-label="Story cards"
+        >
+          {deck.cards.map((card, idx) => (
+            <button
+              key={card.slot}
+              type="button"
+              role="tab"
+              aria-selected={idx === cardIndex}
+              aria-label={`Card ${String(idx + 1)}: ${card.label}`}
+              onClick={() => {
+                setCardIndex(idx);
+              }}
+              className={`h-1.5 rounded-full transition-colors cursor-pointer ${
+                idx <= cardIndex ? 'bg-accent' : 'bg-line'
+              }`}
+            />
+          ))}
+        </div>
+      </header>
+
+      {/* Main Swipeable Card Surface */}
+      <main
+        className="flex-1 max-w-xl w-full mx-auto px-4 py-3 flex flex-col overflow-y-auto"
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+      >
+        <div className="text-[11px] font-semibold uppercase tracking-wider text-muted mb-1">
+          {deck.kicker}
+        </div>
+        <h2 className="font-serif text-base sm:text-lg font-bold text-ink leading-snug mb-3">
+          {deck.headline}
+        </h2>
+
+        <article className="flex-1 bg-card border border-line rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <div className="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-accent-soft text-accent mb-3">
+              {activeCard.label}
+            </div>
+
+            <h3 className="font-serif text-xl sm:text-2xl font-bold text-ink leading-snug mb-3.5">
+              {activeCard.title}
+            </h3>
+
+            <p className="text-[15px] sm:text-base text-ink leading-relaxed mb-4">
+              <RichTextWithExplainers
+                text={activeCard.body}
+                explainers={deck.explainers}
+                onSelectExplainer={onSelectExplainer}
+              />
+            </p>
+
+            {activeCard.bullets.length > 0 && (
+              <ul className="space-y-2.5 border-t border-line pt-3.5">
+                {activeCard.bullets.map((bullet, bIdx) => (
+                  <li
+                    key={bIdx}
+                    className="flex items-start gap-2.5 text-sm text-ink leading-relaxed"
+                  >
+                    <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-accent shrink-0" />
+                    <span>
+                      <RichTextWithExplainers
+                        text={bullet}
+                        explainers={deck.explainers}
+                        onSelectExplainer={onSelectExplainer}
+                      />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            {/* Card 4: Verified Grounded Sources */}
+            {activeCard.slot === 'watch_next' && deck.sources.length > 0 && (
+              <div className="mt-5 pt-4 border-t border-line">
+                <div className="text-[11px] font-semibold uppercase tracking-wider text-muted mb-2">
+                  Grounded Sources ({deck.sources.length})
+                </div>
+                <ul className="space-y-2">
+                  {deck.sources.map((src, sIdx) => {
+                    const safeUrl = sanitizeExternalUrl(src.url);
+                    return (
+                      <li key={sIdx} className="text-xs">
+                        {safeUrl ? (
+                          <a
+                            href={safeUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="group flex items-start justify-between gap-2 p-2.5 rounded-xl bg-paper border border-line hover:border-accent transition-colors"
+                          >
+                            <div>
+                              <span className="font-semibold text-accent">
+                                {src.outlet}
+                              </span>
+                              <span className="block text-ink mt-0.5 leading-snug">
+                                {src.title}
+                              </span>
+                            </div>
+                            <span
+                              className="text-muted group-hover:text-accent shrink-0"
+                              aria-hidden="true"
+                            >
+                              ↗
+                            </span>
+                          </a>
+                        ) : (
+                          <div className="p-2.5 rounded-xl bg-paper border border-line">
+                            <span className="font-semibold text-muted">
+                              {src.outlet}
+                            </span>
+                            <span className="block text-ink mt-0.5">
+                              {src.title}
+                            </span>
+                          </div>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            )}
+          </div>
+
+          {explainerCount > 0 && (
+            <div className="mt-5 pt-3 border-t border-line flex items-center justify-between text-[11px] text-muted">
+              <span>Tap dotted terms for instant offline explainers</span>
+              <span>Swipe ← / →</span>
+            </div>
+          )}
+        </article>
+      </main>
+
+      {/* Bottom Thumb Navigation Bar */}
+      <footer className="max-w-xl w-full mx-auto px-4 pt-2 safe-bottom">
+        <div className="flex items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={goPrev}
+            disabled={cardIndex === 0}
+            className="px-4 py-3 rounded-xl border border-line bg-card text-sm font-medium text-ink disabled:opacity-35 cursor-pointer disabled:cursor-not-allowed"
+          >
+            ← Prev
+          </button>
+
+          {cardIndex < totalCards - 1 ? (
+            <button
+              type="button"
+              onClick={goNext}
+              className="flex-1 py-3 px-5 rounded-xl bg-accent text-white text-sm font-semibold hover:opacity-95 transition-opacity cursor-pointer"
+            >
+              Next Card ({cardIndex + 2}/{totalCards}) →
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={() => {
+                onCompleteDeck(deck.id);
+                onClose();
+              }}
+              className="flex-1 py-3 px-5 rounded-xl bg-accent text-white text-sm font-semibold hover:opacity-95 transition-opacity cursor-pointer"
+            >
+              ✓ Brief Complete · Done
+            </button>
+          )}
+        </div>
+      </footer>
+    </div>
+  );
+}
