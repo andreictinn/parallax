@@ -101,7 +101,7 @@ npm --prefix web run dev
 - [x] **Milestone 0 — Foundation, Contracts & Portfolio Governance:** JSON Schema v1, declarative `config/`, ADRs, security boundaries, and full product/engineering documentation.
 - [x] **Milestone 1 — Offline-First Android WebAPK (`web/`):** Warm Paper / Espresso OLED PWA, 6-track funnel, 4-card swipe deck, instant `Tap-to-Explain` bottom sheets, `"Previously on..."` drawer, and 7-day edition switcher.
 - [x] **Milestone 2 — Resilient Ingestion & Grounded AI Pipeline (`pipeline/` & `evals/`):** Async RSS fetcher/sanitizer, Story Ledger deduplication, Gemini constrained structured outputs, Poka-Yoke validators, and offline golden eval runner.
-- [ ] **Milestone 3 — CI/CD, 05:30 UK Cron & GitHub Pages Go-Live (`.github/workflows/`):** Automated lint/type/test CI, scheduled morning edition workflow with Markdown Job Summaries, and live Android installation.
+- [x] **Milestone 3 — CI/CD, 05:30 UK Cron & GitHub Pages Go-Live (`.github/workflows/`):** Automated lint/type/test CI, scheduled morning edition workflow with Markdown Job Summaries, and live Android installation at **[andreictinn.github.io/parallax](https://andreictinn.github.io/parallax/)**.
 
 ---
 

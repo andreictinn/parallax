@@ -5,6 +5,14 @@ All notable changes to **Parallax** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0] - 2026-12-09
+
+### Added
+- **Milestone 3 — CI/CD, 05:30 UK Cron & GitHub Pages Go-Live (`.github/workflows/`):**
+  - Added automated `ci.yml` gating every push/PR to `main` on Python (`ruff`, `mypy --strict`, `pytest`, `export_schema --check`, `pipeline.eval`) and TypeScript/PWA (`tsc`, `eslint`, `vitest`, `vite build`).
+  - Added `daily-briefing.yml` (`05:30 UTC` daily cron + `workflow_dispatch`) with automated `data/` commits, Markdown Job Summaries, and `pipeline-alert` issue creation on failure.
+  - Added `deploy-pages.yml` publishing the offline-first Android WebAPK directly to GitHub Pages (`https://andreictinn.github.io/parallax/`).
+
 ## [0.3.0] - 2026-12-09
 
 ### Added

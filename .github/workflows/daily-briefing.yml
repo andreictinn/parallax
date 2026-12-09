@@ -1,0 +1,80 @@
+name: Daily Briefing
+
+on:
+  schedule:
+    # 05:30 UTC (05:30 UK GMT / 06:30 UK BST)
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Optional override date (YYYY-MM-DD)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Stage in tmp/ without committing to data/"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  generate-edition:
+    name: Fetch, Synthesize & Validate Briefing
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --all-extras --frozen
+
+      - name: Run daily synthesis pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PRIVATE_EDITORIAL_NOTES: ${{ secrets.PRIVATE_EDITORIAL_NOTES }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.date }}" ]; then
+            ARGS="$ARGS --date ${{ inputs.date }}"
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          uv run python -m pipeline.run_daily $ARGS
+
+      - name: Commit and push updated editions
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "parallax-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/editions/ data/story_ledger.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          TODAY=$(date -u +%Y-%m-%d)
+          git commit -m "chore(data): publish daily briefing ${TODAY}"
+          git push
+
+      - name: Open or update alert issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          EXISTING=$(gh issue list --label pipeline-alert --state open --json number --jq '.[0].number // empty')
+          BODY="The scheduled **Daily Briefing** workflow failed on $(date -u +%Y-%m-%dT%H:%M:%SZ). Existing 7-day editions remain live and unbroken. See run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body "$BODY"
+          else
+            gh label create pipeline-alert --color 9E2A2B --description "Automated daily pipeline alerts" --force || true
+            gh issue create --title "Daily Briefing Pipeline Failure" --label pipeline-alert --body "$BODY"
+          fi

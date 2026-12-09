@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  pipeline-ci:
+    name: Python Pipeline (uv)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --all-extras --frozen
+
+      - name: Lint and format check
+        run: |
+          uv run ruff check pipeline evals
+          uv run ruff format --check pipeline evals
+
+      - name: Strict type check
+        run: uv run mypy --strict pipeline
+
+      - name: Run unit and contract tests
+        run: uv run pytest
+
+      - name: Verify JSON Schema parity
+        run: uv run python -m pipeline.export_schema --check
+
+      - name: Run offline Golden Eval suite
+        run: uv run python -m pipeline.eval
+
+  web-ci:
+    name: Android WebAPK (Vite + TS)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install dependencies
+        run: npm --prefix web ci
+
+      - name: Typecheck and lint
+        run: npm --prefix web run check
+
+      - name: Run Vitest contract and UI tests
+        run: npm --prefix web test
+
+      - name: Build production PWA
+        run: npm --prefix web run build
