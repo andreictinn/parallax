@@ -1,0 +1,157 @@
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from unittest.mock import MagicMock
+
+from pipeline.config_loader import load_pipeline_config
+from pipeline.models import (
+    DeckCard,
+    ExplainerEntryOutput,
+    FeedItem,
+    ParallaxDailyEdition,
+    SourceCitation,
+    StoryLedger,
+    SynthesizedDeckOutput,
+    Track,
+    TriageCluster,
+)
+from pipeline.run_daily import update_edition_index
+from pipeline.synthesizer import GeminiSynthesizer
+
+
+def _build_draft(*, source_url: str) -> SynthesizedDeckOutput:
+    return SynthesizedDeckOutput(
+        slug="mock-deck",
+        kicker="AI · GOVERNANCE",
+        headline="Mocked Deck Headline",
+        reading_seconds=45,
+        cards=[
+            DeckCard(
+                slot="signal",
+                label="01 · Signal",
+                title="Signal",
+                body="Using {{finops|FinOps}} controls.",
+                bullets=[],
+            ),
+            DeckCard(
+                slot="context",
+                label="02 · Context",
+                title="Context",
+                body="Context summary.",
+                bullets=[],
+            ),
+            DeckCard(
+                slot="ripples",
+                label="03 · Ripples",
+                title="Ripples",
+                body="Ripple summary.",
+                bullets=[],
+            ),
+            DeckCard(
+                slot="watch_next",
+                label="04 · Watch Next",
+                title="Watch",
+                body="Next milestone.",
+                bullets=[],
+            ),
+        ],
+        explainers=[
+            ExplainerEntryOutput(
+                term_id="finops",
+                term="Agentic FinOps",
+                category="Cloud",
+                definition="Cost governance for AI agents.",
+                why_it_matters="Prevents runaway token spend.",
+            )
+        ],
+        sources=[
+            SourceCitation(
+                outlet="AWS Blog",
+                title="Cost-Bounded Agents",
+                url=source_url,
+            )
+        ],
+        thread_beat_summary="Cloud vendors introduced agentic FinOps gates.",
+    )
+
+
+def test_synthesizer_auto_repairs_once_on_validation_failure(monkeypatch: object) -> None:
+    config = load_pipeline_config()
+    synth = GeminiSynthesizer(api_key="test-key", config=config)
+
+    bad_draft = _build_draft(source_url="https://hallucinated.example.com/bad")
+    good_draft = _build_draft(source_url="https://aws.amazon.com/blogs/architecture/agents")
+
+    mock_generate = MagicMock(side_effect=[bad_draft, good_draft])
+    monkeypatch.setattr(synth, "_generate_structured", mock_generate)  # type: ignore[attr-defined]
+
+    track_cfg = next(t for t in config.sources.tracks if t.id == "enterprise-ai")
+    cluster = TriageCluster(
+        cluster_title="Agentic FinOps",
+        item_ids=["ente-1234"],
+        rationale="Direct enterprise AI governance signal.",
+    )
+    items = [
+        FeedItem(
+            item_id="ente-1234",
+            track_id="enterprise-ai",
+            outlet="AWS Blog",
+            title="Cost-Bounded Agents",
+            summary="Hard token limits.",
+            url="https://aws.amazon.com/blogs/architecture/agents",
+        )
+    ]
+    ledger = StoryLedger(updated_at="2026-12-08T05:30:00Z", threads=[])
+
+    result = synth.synthesize_cluster(
+        edition_date="2026-12-09",
+        track=track_cfg,
+        cluster=cluster,
+        cluster_items=items,
+        ledger=ledger,
+    )
+    assert result is not None
+    deck, _ = result
+    assert deck.sources[0].url == "https://aws.amazon.com/blogs/architecture/agents"
+    assert synth.usage.repair_retries == 1
+    assert mock_generate.call_count == 2
+
+
+def test_update_edition_index_prunes_beyond_archive_window(tmp_path: Path) -> None:
+    for day in ["2026-12-01", "2026-12-02", "2026-12-03"]:
+        (tmp_path / f"{day}.json").write_text("{}", encoding="utf-8")
+
+    edition = ParallaxDailyEdition(
+        edition_date="2026-12-03",
+        generated_at="2026-12-03T05:30:00Z",
+        edition_summary="Day 3 summary.",
+        tracks=[
+            Track(
+                id="core-geopolitics",
+                title="Core: Geopolitics & IR",
+                layer="push",
+                daily_cap=3,
+                decks=[],
+            )
+        ],
+    )
+    # Seed index with 3 dates, prune to 2
+    (tmp_path / "index.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "1.0",
+                "updated_at": "2026-12-02T05:30:00Z",
+                "editions": [
+                    {"date": "2026-12-02", "summary": "D2", "deck_count": 1, "core_count": 1},
+                    {"date": "2026-12-01", "summary": "D1", "deck_count": 1, "core_count": 1},
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    updated = update_edition_index(tmp_path, edition, archive_window_days=2)
+    assert [e.date for e in updated.editions] == ["2026-12-03", "2026-12-02"]
+    assert not (tmp_path / "2026-12-01.json").exists()
+    assert (tmp_path / "2026-12-02.json").exists()

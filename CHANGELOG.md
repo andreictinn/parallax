@@ -5,6 +5,15 @@ All notable changes to **Parallax** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0] - 2026-12-09
+
+### Added
+- **Milestone 2 — Resilient Ingestion & Grounded AI Pipeline (`pipeline/` & `evals/`):**
+  - Added Python 3.12+ `uv` project (`pyproject.toml`, `uv.lock`) with Pydantic v2 Contract-First models (`pipeline/models.py`) and automated `schemas/edition.v1.json` drift verification (`pipeline/export_schema.py --check`).
+  - Built OWASP LLM01-hardened async RSS/Atom ingestion (`pipeline/ingest.py`) with HTML/script stripping, `<untrusted_rss_item>` isolation, per-feed fault isolation, and `https://` URL normalization.
+  - Implemented rolling 21-day `story_ledger.json` memory (`pipeline/ledger.py`), two-stage `google-genai` constrained structured-output synthesis with exponential backoff & single auto-repair retry (`pipeline/synthesizer.py`), and deterministic Poka-Yoke quality & URL provenance gates (`pipeline/validators.py`).
+  - Built daily atomic staging & publishing orchestrator (`pipeline/run_daily.py`) with GitHub Actions Markdown Job Summary observability, offline Golden Eval suite (`pipeline/eval.py`, `evals/fixtures/golden_rss.json`), and 10 `pytest` unit/security/contract tests.
+
 ## [0.2.0] - 2026-12-08
 
 ### Added

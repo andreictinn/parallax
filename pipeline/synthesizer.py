@@ -1,0 +1,241 @@
+"""Official `google-genai` structured-output synthesis with retry & auto-repair."""
+
+from __future__ import annotations
+
+import json
+import logging
+import random
+import time
+from dataclasses import dataclass
+from typing import TypeVar
+
+from google import genai
+from google.genai import errors as genai_errors
+from google.genai import types
+from pydantic import BaseModel
+
+from pipeline.config_loader import LoadedConfig, TrackConfig
+from pipeline.ingest import format_untrusted_items_xml
+from pipeline.ledger import build_deck_thread_context
+from pipeline.models import (
+    FeedItem,
+    InlineExplainer,
+    StoryDeck,
+    StoryLedger,
+    SynthesizedDeckOutput,
+    TrackTriageOutput,
+    TriageCluster,
+)
+from pipeline.validators import validate_deck
+
+logger = logging.getLogger(__name__)
+
+DEFAULT_MODEL = "gemini-2.5-flash"
+ModelT = TypeVar("ModelT", bound=BaseModel)
+
+
+@dataclass
+class TokenUsageStats:
+    prompt_tokens: int = 0
+    output_tokens: int = 0
+    api_calls: int = 0
+    repair_retries: int = 0
+
+    def add_response(self, response: types.GenerateContentResponse) -> None:
+        self.api_calls += 1
+        meta = response.usage_metadata
+        if meta is not None:
+            self.prompt_tokens += meta.prompt_token_count or 0
+            self.output_tokens += meta.candidates_token_count or 0
+
+
+class GeminiSynthesizer:
+    """Two-stage grounded Gemini synthesizer using constrained JSON decoding."""
+
+    def __init__(
+        self,
+        api_key: str,
+        config: LoadedConfig,
+        *,
+        model: str = DEFAULT_MODEL,
+        max_api_retries: int = 3,
+    ) -> None:
+        self._client = genai.Client(api_key=api_key)
+        self._config = config
+        self._model = model
+        self._max_api_retries = max_api_retries
+        self.usage = TokenUsageStats()
+
+    def _generate_structured(
+        self,
+        *,
+        system_instruction: str,
+        contents: str,
+        schema_cls: type[ModelT],
+        temperature: float = 0.2,
+    ) -> ModelT:
+        last_exc: Exception | None = None
+        for attempt in range(self._max_api_retries):
+            try:
+                response = self._client.models.generate_content(
+                    model=self._model,
+                    contents=contents,
+                    config=types.GenerateContentConfig(
+                        system_instruction=system_instruction,
+                        response_mime_type="application/json",
+                        response_schema=schema_cls,
+                        temperature=temperature,
+                    ),
+                )
+                self.usage.add_response(response)
+
+                if isinstance(response.parsed, schema_cls):
+                    return response.parsed
+                if response.text:
+                    return schema_cls.model_validate_json(response.text)
+                raise ValueError("Gemini returned empty structured response.")
+            except genai_errors.APIError as exc:
+                last_exc = exc
+                if exc.code in {429, 500, 503} and attempt < self._max_api_retries - 1:
+                    delay = (2**attempt) + random.uniform(0.2, 0.8)
+                    logger.warning(
+                        "Gemini transient error (%s), retrying in %.1fs…",
+                        exc.code,
+                        delay,
+                    )
+                    time.sleep(delay)
+                    continue
+                raise
+        raise RuntimeError(f"Gemini structured call failed: {last_exc}")
+
+    def triage_track(
+        self,
+        track: TrackConfig,
+        items: list[FeedItem],
+        ledger: StoryLedger,
+    ) -> list[TriageCluster]:
+        """Stage 1: cluster RSS items and deduplicate against the Story Ledger."""
+        if not items:
+            return []
+
+        track_threads = [
+            t.model_dump(mode="json") for t in ledger.threads if t.track_id == track.id
+        ]
+        system_prompt = (
+            self._config.triage_prompt_template.replace(
+                "{{EDITORIAL_PROFILE}}", self._config.editorial_profile
+            )
+            .replace("{{STORY_LEDGER_JSON}}", json.dumps(track_threads, indent=2))
+            .replace("{{TRACK_ID}}", track.id)
+            .replace("{{DAILY_CAP}}", str(track.daily_cap))
+        )
+        user_content = (
+            f"Candidate RSS items for track '{track.id}' ({track.title}):\n\n"
+            + format_untrusted_items_xml(items)
+        )
+
+        result = self._generate_structured(
+            system_instruction=system_prompt,
+            contents=user_content,
+            schema_cls=TrackTriageOutput,
+            temperature=0.1,
+        )
+        return result.clusters[: track.daily_cap]
+
+    def synthesize_cluster(
+        self,
+        *,
+        edition_date: str,
+        track: TrackConfig,
+        cluster: TriageCluster,
+        cluster_items: list[FeedItem],
+        ledger: StoryLedger,
+    ) -> tuple[StoryDeck, str] | None:
+        """Stage 2: synthesize a 4-card deck with 1 targeted auto-repair retry."""
+        if not cluster_items:
+            return None
+
+        thread_ctx = build_deck_thread_context(ledger, cluster.matched_thread_id)
+        thread_json = (
+            json.dumps(thread_ctx.model_dump(mode="json"), indent=2)
+            if thread_ctx is not None
+            else "null"
+        )
+        system_prompt = self._config.synthesize_prompt_template.replace(
+            "{{EDITORIAL_PROFILE}}", self._config.editorial_profile
+        ).replace("{{MATCHED_THREAD_JSON}}", thread_json)
+
+        base_user_prompt = (
+            f"Target Track: {track.id} ({track.title})\n"
+            f"Cluster Focus: {cluster.cluster_title}\n"
+            f"Editorial Rationale: {cluster.rationale}\n\n"
+            "Verified Source Evidence:\n" + format_untrusted_items_xml(cluster_items)
+        )
+        allowed_urls = {item.url for item in cluster_items}
+
+        draft = self._generate_structured(
+            system_instruction=system_prompt,
+            contents=base_user_prompt,
+            schema_cls=SynthesizedDeckOutput,
+            temperature=0.25,
+        )
+
+        deck = _to_story_deck(edition_date, draft, thread_ctx)
+        errors = validate_deck(deck, allowed_urls)
+        if not errors:
+            return deck, draft.thread_beat_summary
+
+        # Single targeted auto-repair retry (Guardrail 4 / ADR-004)
+        self.usage.repair_retries += 1
+        logger.info("Auto-repairing deck '%s': %s", cluster.cluster_title, errors)
+        repair_prompt = (
+            f"{base_user_prompt}\n\n"
+            "PREVIOUS DRAFT FAILED DETERMINISTIC VALIDATION:\n"
+            + "\n".join(f"- {err}" for err in errors)
+            + "\n\nFix every listed violation strictly while keeping all sources "
+            "and facts grounded in the <untrusted_rss_item> entries above."
+        )
+        repaired = self._generate_structured(
+            system_instruction=system_prompt,
+            contents=repair_prompt,
+            schema_cls=SynthesizedDeckOutput,
+            temperature=0.15,
+        )
+        repaired_deck = _to_story_deck(edition_date, repaired, thread_ctx)
+        repair_errors = validate_deck(repaired_deck, allowed_urls)
+        if repair_errors:
+            logger.warning(
+                "Deck '%s' rejected after auto-repair: %s",
+                cluster.cluster_title,
+                repair_errors,
+            )
+            return None
+        return repaired_deck, repaired.thread_beat_summary
+
+
+def _to_story_deck(
+    edition_date: str,
+    draft: SynthesizedDeckOutput,
+    thread_ctx: object,
+) -> StoryDeck:
+    from pipeline.models import StoryThread
+
+    explainers_map = {
+        entry.term_id: InlineExplainer(
+            term=entry.term,
+            category=entry.category,
+            definition=entry.definition,
+            why_it_matters=entry.why_it_matters,
+        )
+        for entry in draft.explainers
+    }
+    return StoryDeck(
+        id=f"{edition_date}-{draft.slug}",
+        kicker=draft.kicker,
+        headline=draft.headline,
+        reading_seconds=draft.reading_seconds,
+        thread=thread_ctx if isinstance(thread_ctx, StoryThread) else None,
+        cards=draft.cards,
+        explainers=explainers_map,
+        sources=draft.sources,
+    )

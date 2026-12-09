@@ -1,0 +1,296 @@
+"""Daily batch orchestrator for Parallax (`05:30 Europe/London`)."""
+
+from __future__ import annotations
+
+import argparse
+import asyncio
+import json
+import logging
+import os
+import sys
+import time
+from datetime import UTC, datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from pydantic import BaseModel, ConfigDict, Field
+
+from pipeline.config_loader import REPO_ROOT, LoadedConfig, load_pipeline_config
+from pipeline.ingest import FeedHealth, fetch_track_items
+from pipeline.ledger import load_story_ledger, prune_ledger, record_beat_in_ledger
+from pipeline.models import (
+    EditionIndex,
+    EditionIndexEntry,
+    FeedItem,
+    ParallaxDailyEdition,
+    StoryDeck,
+    Track,
+)
+from pipeline.synthesizer import DEFAULT_MODEL, GeminiSynthesizer
+
+logger = logging.getLogger(__name__)
+
+DATA_DIR = REPO_ROOT / "data"
+EDITIONS_DIR = DATA_DIR / "editions"
+TMP_DIR = REPO_ROOT / "tmp"
+
+
+class EditionSummaryOutput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    edition_summary: str = Field(min_length=1, max_length=240)
+
+
+def _load_dotenv_if_present(env_path: Path) -> None:
+    if not env_path.exists():
+        return
+    for line in env_path.read_text(encoding="utf-8").splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#") or "=" not in stripped:
+            continue
+        key, value = stripped.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip())
+
+
+def _build_fallback_summary(tracks: list[Track]) -> str:
+    headlines = [deck.headline for track in tracks for deck in track.decks[:1]]
+    if not headlines:
+        return "Quiet intelligence day across monitored feeds."
+    joined = "; ".join(headlines[:3])
+    return joined[:237].rstrip() + "…" if len(joined) > 240 else joined
+
+
+def update_edition_index(
+    editions_dir: Path,
+    new_edition: ParallaxDailyEdition,
+    archive_window_days: int,
+) -> EditionIndex:
+    """Update `data/editions/index.json` and prune stale edition files."""
+    index_path = editions_dir / "index.json"
+    if index_path.exists():
+        index = EditionIndex.model_validate_json(index_path.read_text(encoding="utf-8"))
+    else:
+        index = EditionIndex(
+            updated_at=new_edition.generated_at,
+            editions=[],
+        )
+
+    deck_count = sum(len(t.decks) for t in new_edition.tracks)
+    core_count = sum(len(t.decks) for t in new_edition.tracks if t.id == "core-geopolitics")
+    entry = EditionIndexEntry(
+        date=new_edition.edition_date,
+        summary=new_edition.edition_summary,
+        deck_count=deck_count,
+        core_count=core_count,
+    )
+
+    filtered = [e for e in index.editions if e.date != new_edition.edition_date]
+    filtered.append(entry)
+    filtered.sort(key=lambda e: e.date, reverse=True)
+    kept = filtered[:archive_window_days]
+    kept_dates = {e.date for e in kept}
+
+    # Prune old YYYY-MM-DD.json files outside the rolling window
+    for file_path in editions_dir.glob("????-??-??.json"):
+        if file_path.stem not in kept_dates:
+            file_path.unlink(missing_ok=True)
+
+    updated = EditionIndex(
+        updated_at=new_edition.generated_at,
+        latest_date=kept[0].date if kept else None,
+        editions=kept,
+    )
+    index_path.write_text(
+        json.dumps(updated.model_dump(mode="json"), indent=2) + "\n",
+        encoding="utf-8",
+    )
+    return updated
+
+
+def format_job_summary(
+    *,
+    edition: ParallaxDailyEdition,
+    health_reports: list[FeedHealth],
+    synthesizer: GeminiSynthesizer,
+    duration_seconds: float,
+) -> str:
+    """Generate a Markdown Job Summary for GitHub Actions observability."""
+    ok_feeds = sum(1 for h in health_reports if h.ok)
+    degraded = [h for h in health_reports if not h.ok]
+    total_decks = sum(len(t.decks) for t in edition.tracks)
+
+    lines = [
+        f"## Parallax Daily Briefing — `{edition.edition_date}`",
+        "",
+        f"- **Decks Published:** {total_decks}",
+        f"- **Feeds Healthy:** {ok_feeds} / {len(health_reports)}",
+        f"- **Gemini API Calls:** {synthesizer.usage.api_calls} "
+        f"(repair retries: {synthesizer.usage.repair_retries})",
+        f"- **Tokens:** {synthesizer.usage.prompt_tokens:,} in / "
+        f"{synthesizer.usage.output_tokens:,} out",
+        f"- **Duration:** {duration_seconds:.1f}s",
+        "",
+        "| Track | Decks |",
+        "| :--- | :---: |",
+    ]
+    for track in edition.tracks:
+        lines.append(f"| {track.title} | {len(track.decks)} / {track.daily_cap} |")
+
+    if degraded:
+        lines.extend(["", "### Degraded Feeds (Isolated & Skipped)"])
+        for h in degraded:
+            lines.append(f"- `{h.outlet}` ({h.url}): {h.error}")
+
+    return "\n".join(lines) + "\n"
+
+
+async def run_pipeline(
+    *,
+    edition_date: str | None = None,
+    dry_run: bool = False,
+    model: str = DEFAULT_MODEL,
+) -> int:
+    started = time.monotonic()
+    _load_dotenv_if_present(REPO_ROOT / ".env")
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        logger.error("GEMINI_API_KEY is not set.")
+        return 1
+
+    config: LoadedConfig = load_pipeline_config()
+    tz = ZoneInfo(config.sources.edition_settings.timezone)
+    target_date = edition_date or datetime.now(tz).strftime("%Y-%m-%d")
+
+    ledger_path = DATA_DIR / "story_ledger.json"
+    ledger = prune_ledger(
+        load_story_ledger(ledger_path),
+        reference_date=target_date,
+        memory_days=config.sources.edition_settings.ledger_memory_days,
+    )
+
+    synthesizer = GeminiSynthesizer(api_key=api_key, config=config, model=model)
+
+    # 1. Concurrent RSS ingestion per track
+    ingest_results = await asyncio.gather(
+        *[
+            fetch_track_items(
+                track,
+                lookback_hours=config.sources.edition_settings.lookback_hours,
+            )
+            for track in config.sources.tracks
+        ]
+    )
+
+    all_health: list[FeedHealth] = []
+    published_tracks: list[Track] = []
+    remaining_budget = config.sources.edition_settings.max_total_decks
+
+    for track_cfg, (items, health) in zip(config.sources.tracks, ingest_results, strict=True):
+        all_health.extend(health)
+        item_by_id: dict[str, FeedItem] = {item.item_id: item for item in items}
+
+        clusters = synthesizer.triage_track(track_cfg, items, ledger)
+        decks: list[StoryDeck] = []
+
+        for cluster in clusters:
+            if remaining_budget <= 0 or len(decks) >= track_cfg.daily_cap:
+                break
+            cluster_items = [item_by_id[iid] for iid in cluster.item_ids if iid in item_by_id]
+            synthesized = synthesizer.synthesize_cluster(
+                edition_date=target_date,
+                track=track_cfg,
+                cluster=cluster,
+                cluster_items=cluster_items,
+                ledger=ledger,
+            )
+            if synthesized is None:
+                continue
+            deck, beat_summary = synthesized
+            decks.append(deck)
+            remaining_budget -= 1
+
+            record_beat_in_ledger(
+                ledger,
+                edition_date=target_date,
+                track_id=track_cfg.id,
+                beat_summary=beat_summary,
+                matched_thread_id=cluster.matched_thread_id,
+                new_thread_title=cluster.new_thread_title,
+            )
+
+        published_tracks.append(
+            Track(
+                id=track_cfg.id,
+                title=track_cfg.title,
+                layer=track_cfg.layer,
+                daily_cap=track_cfg.daily_cap,
+                decks=decks,
+            )
+        )
+
+    total_decks = sum(len(t.decks) for t in published_tracks)
+    if total_decks == 0:
+        logger.error("Zero valid decks synthesized; aborting publish to protect live edition.")
+        return 1
+
+    edition = ParallaxDailyEdition(
+        schema_version="1.0",
+        edition_date=target_date,
+        generated_at=datetime.now(UTC).isoformat().replace("+00:00", "Z"),
+        edition_summary=_build_fallback_summary(published_tracks),
+        tracks=published_tracks,
+    )
+
+    # Atomic staging in tmp/ before touching data/editions/
+    TMP_DIR.mkdir(parents=True, exist_ok=True)
+    staged_path = TMP_DIR / f"{target_date}.json"
+    staged_json = json.dumps(edition.model_dump(mode="json"), indent=2) + "\n"
+    staged_path.write_text(staged_json, encoding="utf-8")
+    ParallaxDailyEdition.model_validate_json(staged_path.read_text(encoding="utf-8"))
+
+    if not dry_run:
+        EDITIONS_DIR.mkdir(parents=True, exist_ok=True)
+        final_path = EDITIONS_DIR / f"{target_date}.json"
+        final_path.write_text(staged_json, encoding="utf-8")
+        update_edition_index(
+            EDITIONS_DIR,
+            edition,
+            archive_window_days=config.sources.edition_settings.archive_window_days,
+        )
+        ledger_path.write_text(
+            json.dumps(ledger.model_dump(mode="json"), indent=2) + "\n",
+            encoding="utf-8",
+        )
+
+    summary_md = format_job_summary(
+        edition=edition,
+        health_reports=all_health,
+        synthesizer=synthesizer,
+        duration_seconds=time.monotonic() - started,
+    )
+    print(summary_md)
+
+    step_summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if step_summary_path:
+        with Path(step_summary_path).open("a", encoding="utf-8") as fh:
+            fh.write(summary_md)
+
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+    parser = argparse.ArgumentParser(description="Run Parallax daily briefing pipeline.")
+    parser.add_argument("--date", help="Override edition date (YYYY-MM-DD).", default=None)
+    parser.add_argument("--model", help="Gemini model ID.", default=DEFAULT_MODEL)
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Stage output in tmp/ without modifying data/.",
+    )
+    args = parser.parse_args(argv)
+    return asyncio.run(run_pipeline(edition_date=args.date, dry_run=args.dry_run, model=args.model))
+
+
+if __name__ == "__main__":
+    sys.exit(main())
