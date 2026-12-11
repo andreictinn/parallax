@@ -196,13 +196,21 @@ async def run_pipeline(
             if remaining_budget <= 0 or len(decks) >= track_cfg.daily_cap:
                 break
             cluster_items = [item_by_id[iid] for iid in cluster.item_ids if iid in item_by_id]
-            synthesized = synthesizer.synthesize_cluster(
-                edition_date=target_date,
-                track=track_cfg,
-                cluster=cluster,
-                cluster_items=cluster_items,
-                ledger=ledger,
-            )
+            try:
+                synthesized = synthesizer.synthesize_cluster(
+                    edition_date=target_date,
+                    track=track_cfg,
+                    cluster=cluster,
+                    cluster_items=cluster_items,
+                    ledger=ledger,
+                )
+            except Exception as exc:
+                logger.warning(
+                    "Skipping cluster '%s' after synthesis failure: %s",
+                    cluster.cluster_title,
+                    exc,
+                )
+                continue
             if synthesized is None:
                 continue
             deck, beat_summary = synthesized

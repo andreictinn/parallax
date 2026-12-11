@@ -31,6 +31,7 @@ from pipeline.validators import validate_deck
 logger = logging.getLogger(__name__)
 
 DEFAULT_MODEL = "gemini-2.5-flash"
+FALLBACK_MODEL = "gemini-2.5-flash-lite"
 ModelT = TypeVar("ModelT", bound=BaseModel)
 
 
@@ -79,11 +80,13 @@ class GeminiSynthesizer:
         config: LoadedConfig,
         *,
         model: str = DEFAULT_MODEL,
-        max_api_retries: int = 3,
+        fallback_model: str = FALLBACK_MODEL,
+        max_api_retries: int = 4,
     ) -> None:
         self._client = genai.Client(api_key=api_key)
         self._config = config
         self._model = model
+        self._fallback_model = fallback_model
         self._max_api_retries = max_api_retries
         self.usage = TokenUsageStats()
 
@@ -95,38 +98,51 @@ class GeminiSynthesizer:
         schema_cls: type[ModelT],
         temperature: float = 0.2,
     ) -> ModelT:
-        last_exc: Exception | None = None
-        for attempt in range(self._max_api_retries):
-            try:
-                response = self._client.models.generate_content(
-                    model=self._model,
-                    contents=contents,
-                    config=types.GenerateContentConfig(
-                        system_instruction=system_instruction,
-                        response_mime_type="application/json",
-                        response_schema=build_gemini_response_schema(schema_cls),
-                        temperature=temperature,
-                    ),
-                )
-                self.usage.add_response(response)
+        models_to_try = [self._model]
+        if self._fallback_model and self._fallback_model != self._model:
+            models_to_try.append(self._fallback_model)
 
-                if isinstance(response.parsed, schema_cls):
-                    return response.parsed
-                if response.text:
-                    return schema_cls.model_validate_json(response.text)
-                raise ValueError("Gemini returned empty structured response.")
-            except genai_errors.APIError as exc:
-                last_exc = exc
-                if exc.code in {429, 500, 503} and attempt < self._max_api_retries - 1:
-                    delay = (2**attempt) + random.uniform(0.2, 0.8)
-                    logger.warning(
-                        "Gemini transient error (%s), retrying in %.1fs…",
-                        exc.code,
-                        delay,
+        last_exc: Exception | None = None
+        for active_model in models_to_try:
+            for attempt in range(self._max_api_retries):
+                try:
+                    response = self._client.models.generate_content(
+                        model=active_model,
+                        contents=contents,
+                        config=types.GenerateContentConfig(
+                            system_instruction=system_instruction,
+                            response_mime_type="application/json",
+                            response_schema=build_gemini_response_schema(schema_cls),
+                            temperature=temperature,
+                        ),
                     )
-                    time.sleep(delay)
-                    continue
-                raise
+                    self.usage.add_response(response)
+
+                    if isinstance(response.parsed, schema_cls):
+                        return response.parsed
+                    if response.text:
+                        return schema_cls.model_validate_json(response.text)
+                    raise ValueError("Gemini returned empty structured response.")
+                except genai_errors.APIError as exc:
+                    last_exc = exc
+                    if exc.code in {429, 500, 503}:
+                        if attempt < self._max_api_retries - 1:
+                            delay = min(16.0, (2 ** (attempt + 1)) + random.uniform(0.3, 1.0))
+                            logger.warning(
+                                "Gemini transient error (%s on %s), retrying in %.1fs…",
+                                exc.code,
+                                active_model,
+                                delay,
+                            )
+                            time.sleep(delay)
+                            continue
+                        logger.warning(
+                            "Switching from %s after %s; trying fallback model if available.",
+                            active_model,
+                            exc.code,
+                        )
+                        break
+                    raise
         raise RuntimeError(f"Gemini structured call failed: {last_exc}")
 
     def triage_track(
