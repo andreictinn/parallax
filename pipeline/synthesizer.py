@@ -7,7 +7,7 @@ import logging
 import random
 import time
 from dataclasses import dataclass
-from typing import TypeVar
+from typing import Any, TypeVar
 
 from google import genai
 from google.genai import errors as genai_errors
@@ -32,6 +32,27 @@ logger = logging.getLogger(__name__)
 
 DEFAULT_MODEL = "gemini-2.5-flash"
 ModelT = TypeVar("ModelT", bound=BaseModel)
+
+
+def _strip_unsupported_schema_keys(node: Any) -> Any:
+    """Remove JSON Schema keywords rejected by Gemini's OpenAPI `response_schema`."""
+    if isinstance(node, dict):
+        return {
+            k: _strip_unsupported_schema_keys(v)
+            for k, v in node.items()
+            if k not in {"additionalProperties", "$schema"}
+        }
+    if isinstance(node, list):
+        return [_strip_unsupported_schema_keys(item) for item in node]
+    return node
+
+
+def build_gemini_response_schema(schema_cls: type[BaseModel]) -> dict[str, Any]:
+    """Build a Gemini-compatible `response_schema` dict from a Pydantic v2 model."""
+    raw = schema_cls.model_json_schema()
+    cleaned = _strip_unsupported_schema_keys(raw)
+    assert isinstance(cleaned, dict)
+    return cleaned
 
 
 @dataclass
@@ -83,7 +104,7 @@ class GeminiSynthesizer:
                     config=types.GenerateContentConfig(
                         system_instruction=system_instruction,
                         response_mime_type="application/json",
-                        response_schema=schema_cls,
+                        response_schema=build_gemini_response_schema(schema_cls),
                         temperature=temperature,
                     ),
                 )

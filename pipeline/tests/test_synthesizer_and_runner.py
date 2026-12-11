@@ -17,7 +17,13 @@ from pipeline.models import (
     TriageCluster,
 )
 from pipeline.run_daily import update_edition_index
-from pipeline.synthesizer import GeminiSynthesizer
+from pipeline.synthesizer import GeminiSynthesizer, build_gemini_response_schema
+
+
+def test_build_gemini_response_schema_strips_additional_properties() -> None:
+    schema_json = json.dumps(build_gemini_response_schema(SynthesizedDeckOutput))
+    assert "additionalProperties" not in schema_json
+    assert "$schema" not in schema_json
 
 
 def _build_draft(*, source_url: str) -> SynthesizedDeckOutput:
