@@ -1,0 +1,759 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-11",
+  "generated_at": "2026-12-11T09:34:20.310868Z",
+  "edition_summary": "Gadi Eisenkot Assumes Office as Israel's Prime Minister; Critical Unpatched Vulnerabilities Discovered in Python's orjson Library; Blackpool Advances \u00a357m Coastal Defences to Protect 6,000 Properties",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-11-gadi-eisenkot-israel-prime-minister",
+          "kicker": "Geopolitical Realignment",
+          "headline": "Gadi Eisenkot Assumes Office as Israel's Prime Minister",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A New Executive Chapter",
+              "body": "Former military chief {{gadi_eisenkot|Gadi Eisenkot}} has assumed office as Israel's new prime minister, chairing his inaugural cabinet meeting after unseating {{benjamin_netanyahu|Benjamin Netanyahu}}.",
+              "bullets": [
+                "Eisenkot vowed to fundamentally change the country's political course.",
+                "He leads the most diverse coalition in Israeli parliamentary history."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Breaking the Longest Tenure",
+              "body": "The transition follows parliamentary elections that dismantled the coalition supporting Netanyahu, Israel's longest-serving premier. Eisenkot united a broad, diverse political bloc to secure the mandate.",
+              "bullets": [
+                "The pivotal election took place in October, shifting executive power.",
+                "Eisenkot brings extensive military leadership experience into the civilian premiership."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "International Posture and Alliances",
+              "body": "The leadership change alters diplomatic dynamics across Western capitals and regional partners. While Netanyahu maintained close ties with US President Donald Trump, early international engagement has been swift.",
+              "bullets": [
+                "Trump extended formal congratulations to the incoming prime minister.",
+                "Romanian Prime Minister Luca Niculescu publicly congratulated Eisenkot on X, signaling continued European diplomatic engagement."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Early Legislative and Policy Milestones",
+              "body": "Observers will monitor how Eisenkot's ideologically diverse coalition manages domestic legislation and foreign policy priorities in its first 100 days.",
+              "bullets": [
+                "Watch for cabinet policy announcements regarding regional security and budget allocations.",
+                "Observe legislative cohesion among the coalition parties during initial parliamentary votes."
+              ]
+            }
+          ],
+          "explainers": {
+            "gadi_eisenkot": {
+              "term": "Gadi Eisenkot",
+              "category": "Political Leadership",
+              "definition": "Former military chief and general who became Israel's prime minister after leading a diverse coalition.",
+              "why_it_matters": "His premiership marks a sharp break from the long-standing tenure of Benjamin Netanyahu and reshapes Israeli domestic and foreign policy."
+            },
+            "benjamin_netanyahu": {
+              "term": "Benjamin Netanyahu",
+              "category": "Political Leadership",
+              "definition": "Israel's longest-serving former prime minister and leader whose coalition was defeated in recent parliamentary elections.",
+              "why_it_matters": "His removal ends a defining era of Israeli governance and alters transatlantic and regional diplomatic alignments."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+              "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-11T04:22:31Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
+              "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-11T00:12:22Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+              "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-10T22:12:55Z"
+            },
+            {
+              "outlet": "Romania Insider",
+              "title": "Romanian prime minister Luca Niculescu congratulates new Israeli PM Gadi Eisenkot",
+              "url": "https://www.romania-insider.com/romanian-prime-minister-luca-niculescu-congratulates-new-israeli",
+              "published_at": "2026-12-11T08:22:51Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-fbi-director-patel-moscow-visit-putin",
+          "kicker": "Intelligence Channels",
+          "headline": "US Confirms Unannounced Moscow Visit by FBI Director Kash Patel Amid Putin's War Vows",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Unannounced Moscow Mission Confirmed",
+              "body": "Attorney General Todd Blanche confirmed an unannounced visit to Moscow by FBI Director {{kash_patel|Kash Patel}}, following public sightings of a US aircraft. The diplomatic and security outreach coincides with Vladimir Putin's annual televised marathon.",
+              "bullets": [
+                "US plane sighting in Moscow sparked immediate international rumors.",
+                "Attorney General Todd Blanche formally verified the high-level trip."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Parallel Messaging and Hardened Stances",
+              "body": "While US intelligence channels engaged in direct Moscow contact, Putin used his annual four-hour televised phone-in to project confidence. He declared the conquest of eastern Ukraine 'inevitable' and vowed to fight on.",
+              "bullets": [
+                "Putin maintained a relaxed front during his marathon public broadcast.",
+                "Little mention was made of substantive peace negotiations despite heavy losses."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Transatlantic Strain and Deterrence Calculus",
+              "body": "Unvetted direct bilateral channels risk unnerving European allies who rely on unified deterrence. As the Kremlin signals zero compromise on territorial conquest, western intelligence dialogues face acute pressure to balance back-channel talks with alliance cohesion.",
+              "bullets": [
+                "European capitals monitor back-channel diplomacy for potential policy shifts.",
+                "Transatlantic defense coordination requires careful management to prevent fractures."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Indicators to Track",
+              "body": "Monitor upcoming Department of Justice briefings for readouts on the Moscow mission, alongside any formal diplomatic responses from NATO allies regarding unilateral intelligence contacts with the Kremlin.",
+              "bullets": [
+                "Official US readout disclosures following the FBI Director's return.",
+                "Reactions from UK and European foreign ministries regarding bilateral talks."
+              ]
+            }
+          ],
+          "explainers": {
+            "kash_patel": {
+              "term": "Kash Patel",
+              "category": "Intelligence Leadership",
+              "definition": "The Director of the Federal Bureau of Investigation heading US domestic and international security operations.",
+              "why_it_matters": "Direct engagement by the FBI director in Moscow marks a significant departure from standard diplomatic isolation protocols."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-10T11:20:41Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-10T13:44:50Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+              "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-10T21:37:53Z"
+            },
+            {
+              "outlet": "BBC Europe",
+              "title": "What Russians wanted to know from Putin at his press conference",
+              "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-10T20:06:57Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-11-orjson-critical-vulnerabilities-enterprise-ai",
+          "kicker": "Supply Chain Security",
+          "headline": "Critical Unpatched Vulnerabilities Discovered in Python's orjson Library",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Severe Flaws in High-Speed Parsing",
+              "body": "Trail of Bits uncovered unpatched critical security vulnerabilities in {{orjson|orjson}}, a widely used Python and C-based JSON parsing library. Despite notifications, maintainers have failed to release security patches.",
+              "bullets": [
+                "Ranked 155th on PyPI with 227 million monthly downloads.",
+                "Crucial dependency for high-performance AI engines including vLLM and DSPy."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Why Enterprise AI Relies on orjson",
+              "body": "Modern {{enterprise_ai|Enterprise AI}} workloads demand ultra-low latency serialization and parsing for high-throughput model inference, agent loops, and streaming applications. Because orjson is written in Rust and C for maximum speed, it became a default dependency across the data tooling ecosystem.",
+              "bullets": [
+                "Unsafe when handling arbitrary JSON payload streams from untrusted web inputs.",
+                "Abandonment by maintainers leaves downstream enterprise stacks exposed indefinitely."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Architectural Risk for AI Product Teams",
+              "body": "Cloud architects and AI product owners must immediately audit dependency trees for transient orjson usage. Enterprise security governance teams should block unpatched builds and migrate production pipelines to forks or alternative parsers like meteorjson to prevent remote code execution vectors.",
+              "bullets": [
+                "Immediate compliance burden for engineering teams managing LLM serving endpoints.",
+                "Potential disruption to automated CI/CD pipelines deploying agentic frameworks."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Migration Milestones & Fork Adoption",
+              "body": "Monitor enterprise security advisories and PyPI ecosystem migration rates toward the new meteorjson fork or complete removal of orjson from core AI frameworks like vLLM and Streamlit.",
+              "bullets": [
+                "Track dependency graph updates across major open-source AI orchestration packages.",
+                "Watch for formal CVE advisories impacting enterprise software compliance audits."
+              ]
+            }
+          ],
+          "explainers": {
+            "orjson": {
+              "term": "orjson",
+              "category": "Software Library",
+              "definition": "A fast, correct Python JSON library supporting serialization and parsing, optimized for performance.",
+              "why_it_matters": "Its extreme speed made it a standard dependency in high-throughput enterprise AI and LLM infrastructure."
+            },
+            "enterprise_ai": {
+              "term": "Enterprise AI",
+              "category": "Technology Architecture",
+              "definition": "The deployment of machine learning models and generative AI agents at scale within corporate infrastructure.",
+              "why_it_matters": "Security vulnerabilities in foundational libraries compromise the entire operational data pipeline."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "Unpatched critical vulnerabilities in orjson",
+              "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+              "published_at": "2026-12-11T08:30:19Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-11-blackpool-coastal-defences-57m",
+          "kicker": "North West Infrastructure",
+          "headline": "Blackpool Advances \u00a357m Coastal Defences to Protect 6,000 Properties",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Securing the Fylde Coast",
+              "body": "Blackpool councillors have voted to advance a {{coastal_defence|\u00a357 million coastal protection project}} aimed at safeguarding thousands of local homes and assets.",
+              "bullets": [
+                "Involves installing 17 rock groynes between South and North Pier.",
+                "Designed to directly shield 6,000 properties from escalating flood risks."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Engineering Against Erosion",
+              "body": "Coastal towns across the North West face rising sea levels and intensifying storm surges, requiring robust {{capital_expenditure|long-term capital investment}} to maintain regional economic viability and public safety.",
+              "bullets": [
+                "Rock groynes stabilize beaches by trapping sand and dissipating wave energy.",
+                "Proactive engineering prevents millions in future emergency disaster recovery costs."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Local Economy & Insurance Impact",
+              "body": "Infrastructure investments of this scale provide predictable pipeline work for regional construction contractors while stabilizing property valuations and insurance premiums for homeowners across the Fylde peninsula.",
+              "bullets": [
+                "Bolsters investor confidence in Greater Manchester and North West municipal assets.",
+                "Mitigates climate risk downgrades for commercial and residential real estate portfolios."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Procurement & Construction Milestones",
+              "body": "Track upcoming main contractor appointments, Environment Agency funding allocations, and scheduled on-site maritime engineering start dates.",
+              "bullets": [
+                "Monitor Blackpool Council procurement notices for primary civil engineering awards.",
+                "Watch for final statutory maritime license approvals."
+              ]
+            }
+          ],
+          "explainers": {
+            "coastal_defence": {
+              "term": "\u00a357 million coastal protection project",
+              "category": "Infrastructure",
+              "definition": "Engineered structures designed to protect coastal land and properties from flooding and erosion.",
+              "why_it_matters": "Secures urban centers and real estate values against extreme weather and rising sea levels."
+            },
+            "capital_expenditure": {
+              "term": "long-term capital investment",
+              "category": "Finance",
+              "definition": "Funds used by organizations or municipalities to acquire, upgrade, and maintain physical assets.",
+              "why_it_matters": "Essential for sustaining regional economic productivity and mitigating future climate liabilities."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Place North West",
+              "title": "Blackpool pushes on with \u00a357m coastal defences",
+              "url": "https://www.placenorthwest.co.uk/blackpool-pushes-on-with-57m-coastal-defences/",
+              "published_at": "2026-12-10T14:40:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-tj-hughes-birkenhead-return",
+          "kicker": "North West High Street",
+          "headline": "TJ Hughes Secures 19,000 Sq Ft Retail Return in Birkenhead",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A 19,000 Sq Ft High Street Boost",
+              "body": "Department store retailer TJ Hughes has agreed terms on a 19,000 sq ft {{commercial_lease|commercial lease}} in Birkenhead, delivering a significant welcome boost to the Wirral town's retail core.",
+              "bullets": [
+                "Major 19,000 sq ft retail space secured.",
+                "Provides fresh footfall momentum for the Wirral."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Revitalising Regional Town Centres",
+              "body": "Regional retail leasing activity across the North West remains selective as town centres pivot away from legacy department store models toward agile footprints and community-focused retail anchors.",
+              "bullets": [
+                "Targets high-street spaces undergoing regeneration.",
+                "Reflects shifting landlord incentives across Merseyside."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Local Supply Chains & Regional Sentiment",
+              "body": "For North West property consultants and local authorities, anchor store commitments provide vital confidence indicators for adjacent hospitality venues, local supply chains, and municipal regeneration pipelines across Merseyside.",
+              "bullets": [
+                "Supports adjacent footfall for Wirral independent businesses.",
+                "Informs commercial property valuation and leasing demand."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Fit-Out Milestones & Opening Schedule",
+              "body": "Monitor upcoming contractor appointments for store fit-out milestones, official opening announcements, and subsequent footfall metrics across Birkenhead's primary shopping district.",
+              "bullets": [
+                "Track store fit-out and official opening timelines.",
+                "Assess follow-on commercial leasing interest nearby."
+              ]
+            }
+          ],
+          "explainers": {
+            "commercial_lease": {
+              "term": "commercial lease",
+              "category": "Real Estate",
+              "definition": "A legally binding contract between a business tenant and a property landlord allowing occupation of commercial premises.",
+              "why_it_matters": "Determines long-term financial commitments, rental yields, and spatial planning for regional retail developments."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Place North West",
+              "title": "TJ Hughes makes Birkenhead return",
+              "url": "https://www.placenorthwest.co.uk/tj-hughes-makes-birkenhead-return/",
+              "published_at": "2026-12-11T08:51:28Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-11-un-land-degradation-desertification-report-2026",
+          "kicker": "Macro, Energy & Climate",
+          "headline": "UN Report Warns Desertification and Degradation Pose Grave Threat to Global Food and Climate Stability",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A Grave Warning on Global Land Degradation",
+              "body": "A landmark UN report warns that widespread {{land_degradation|land degradation}} and {{desertification|desertification}} represent an immediate and severe danger to human societies, agricultural yields, and global natural systems.",
+              "bullets": [
+                "Published by United Nations bodies detailing escalating systemic pressures.",
+                "Targets food security, climate adaptation, and biodiversity simultaneously."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "The Mechanics of Soil Collapse",
+              "body": "Intensive industrial farming practices, compounding climate shifts, and poorly managed water extraction accelerate topsoil erosion. This strips arable land of vital nutrients, shrinking the global carrying capacity for food production.",
+              "bullets": [
+                "Directly undermines global efforts to stay within climate temperature limits.",
+                "Triggers feedback loops that release stored carbon from damaged soils."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Industrial and Macroeconomic Headwinds",
+              "body": "For enterprise supply chains, agricultural conglomerates, and institutional investors, degrading soils mean permanent commodity price volatility and strict new {{industrial_policy|industrial policy}} mandates regarding sustainable land use and water access.",
+              "bullets": [
+                "Forces corporate supply chain redesigns to mitigate agricultural input shocks.",
+                "Drives capital toward precision agtech and resilient grid infrastructure."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators to Monitor",
+              "body": "Track upcoming international convention announcements and national adaptation funding allocations to see which governments and agribusinesses commit capital to soil restoration.",
+              "bullets": [
+                "Monitor upcoming UN convention implementation deadlines.",
+                "Observe shifts in institutional agricultural lending standards."
+              ]
+            }
+          ],
+          "explainers": {
+            "land_degradation": {
+              "term": "Land Degradation",
+              "category": "Macro & Climate",
+              "definition": "The deterioration or loss of the productive capacity of soils for crops, grazing, and forestry.",
+              "why_it_matters": "Directly threatens global food security and economic stability by destroying agricultural yields."
+            },
+            "desertification": {
+              "term": "Desertification",
+              "category": "Climate Science",
+              "definition": "A type of land degradation in drylands in which biological productivity is lost due to natural processes or human-induced activities.",
+              "why_it_matters": "Permanently transforms arable and pastoral land into unproductive desert, triggering mass climate migration."
+            },
+            "industrial_policy": {
+              "term": "Industrial Policy",
+              "category": "Macroeconomics",
+              "definition": "Government-led strategies to actively steer economic development and shape domestic industrial sectors.",
+              "why_it_matters": "Dictates regulatory compliance standards, subsidy allocations, and corporate risk profiles."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Carbon Brief",
+              "title": "UN land report: Five key takeaways for climate, food, nature and people",
+              "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+              "published_at": "2026-12-10T06:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-11-bepicolombo-mercury-arrival",
+          "kicker": "Deep-Space Milestone",
+          "headline": "BepiColombo Becomes First Two-Spacecraft Mission at Mercury",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Dual Spacecraft Arrival at Mercury",
+              "body": "After an eight-year journey through the inner Solar System, the ESA and JAXA {{bepicolombo|BepiColombo}} mission successfully placed two independent probes into orbit around Mercury following separation on 9 December 2026.",
+              "bullets": [
+                "Comprises the European MPO and Japanese Mio orbiters.",
+                "Represents the first time two distinct spacecraft simultaneously observe Mercury."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Navigating Extreme Solar Gravity",
+              "body": "Reaching Mercury requires overcoming intense gravitational pull from the Sun, necessitating complex {{gravity_assist|gravity assist}} maneuvers past Earth, Venus, and Mercury itself to shed momentum before final orbital insertion.",
+              "bullets": [
+                "Long transit times are required to gradually match Mercury's orbital speed.",
+                "Separate orbiters allow simultaneous atmospheric, surface, and magnetic field data collection."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Unlocking Terrestrial Planet Evolution",
+              "body": "Simultaneous multi-point measurements from two distinct orbital planes will resolve long-standing puzzles about Mercury's shrinking core, volatile-rich polar deposits, and highly dynamic {{magnetosphere|magnetosphere}}.",
+              "bullets": [
+                "Provides unprecedented comparative data for understanding rocky planet formation.",
+                "Advances deep-space thermal mitigation and propulsion technologies for future inner-system probes."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next & Sources",
+              "title": "First Science Data and Orbital Adjustments",
+              "body": "Watch for initial telemetry reports and calibration test results as both orbiters maneuver into their final science mapping configurations.",
+              "bullets": [
+                "Monitor ESA and JAXA operational updates for early scientific observations.",
+                "Track upcoming downlink milestones detailing surface mineralogy and magnetic field maps."
+              ]
+            }
+          ],
+          "explainers": {
+            "bepicolombo": {
+              "term": "BepiColombo",
+              "category": "Space Exploration",
+              "definition": "A joint European Space Agency and Japan Aerospace Exploration Agency mission to Mercury consisting of two distinct orbiters.",
+              "why_it_matters": "Using two simultaneous platforms enables complementary observations of Mercury's surface, interior, and magnetic environment from different vantage points."
+            },
+            "gravity_assist": {
+              "term": "Gravity Assist",
+              "category": "Orbital Mechanics",
+              "definition": "A maneuver that uses the relative movement and gravity of a planet or other astronomical body to alter the path and speed of a spacecraft.",
+              "why_it_matters": "It allows spacecraft to travel across the inner solar system using minimal propellant by stealing momentum from planetary flybys."
+            },
+            "magnetosphere": {
+              "term": "Magnetosphere",
+              "category": "Planetary Science",
+              "definition": "The region around a planet dominated by its magnetic field, which shields the surface from solar wind and cosmic radiation.",
+              "why_it_matters": "Mercury's weak magnetosphere interacts uniquely with the solar wind close to the Sun, offering clues into planetary dynamo processes."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "ESA Top News",
+              "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+              "published_at": "2026-12-10T09:40:00Z"
+            },
+            {
+              "outlet": "ESA Top News",
+              "title": "Latest updates: BepiColombo ' s arrival at Mercury",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+              "published_at": "2026-12-10T09:00:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-alphafold-kinase-activity-mapping",
+          "kicker": "Frontier Science 101",
+          "headline": "AlphaFold Model Maps Hidden Cellular Kinase Activity",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Mapping Cellular Signals with AI",
+              "body": "Researchers have extended {{alphafold|AlphaFold}} structural modeling to map hidden chemical signals and predict the activity of {{kinase|kinase enzymes}} within living cells.",
+              "bullets": [
+                "Published in Nature on December 10, 2026.",
+                "Aims to predict complex enzymatic reactions directly from structural data.",
+                "Serves as a foundational component for building a complete virtual cell."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Unlocking Enzyme Mechanics",
+              "body": "Proteins rely on precise three-dimensional shapes to function. While earlier AI models predicted static structures, this new iteration decodes dynamic biochemical interactions like phosphorylation, providing a window into active cell signaling.",
+              "bullets": [
+                "Focuses on protein modifications that drive intracellular communication.",
+                "Bridges the gap between static structural biology and active biochemistry."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Toward Virtual Cell Simulations",
+              "body": "Accurate prediction of enzymatic pathways accelerates drug discovery by illuminating how small molecules alter protein functions. This capability moves computational biology closer to running whole-cell simulations in silico.",
+              "bullets": [
+                "Reduces trial-and-error phases in pharmaceutical development.",
+                "Enhances target validation for oncology and immunology therapeutics."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones and Adoption",
+              "body": "Watch for peer-reviewed validation of the model's predictive accuracy across diverse cellular assays and its integration into open-access computational biology platforms.",
+              "bullets": [
+                "Track independent laboratory replication studies.",
+                "Monitor release schedules for broader academic tool deployment."
+              ]
+            }
+          ],
+          "explainers": {
+            "alphafold": {
+              "term": "AlphaFold",
+              "category": "Artificial Intelligence & Biology",
+              "definition": "An artificial intelligence system developed by Google DeepMind that predicts protein three-dimensional structures from amino acid sequences.",
+              "why_it_matters": "It revolutionized structural biology by solving a 50-year-old protein folding problem, enabling rapid analysis of biological macromolecules."
+            },
+            "kinase": {
+              "term": "Kinase",
+              "category": "Biochemistry",
+              "definition": "An enzyme that modifies other proteins by chemically adding phosphate groups to them, a process known as phosphorylation.",
+              "why_it_matters": "Kinases act as master switches in cellular signaling, regulating cell division, metabolism, and responses to external drugs."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Nature News",
+              "title": "New AlphaFold model maps hidden chemical signals in cells",
+              "url": "https://www.nature.com/articles/d41586-026-04042-7",
+              "published_at": "2026-12-10T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-11-the-game-awards-2026-announcements-gta-6-sweep",
+          "kicker": "The Game Awards 2026",
+          "headline": "GTA 6 Dominates The Game Awards 2026 as Major Remakes and FromSoftware Sequels Steal the Show",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "GTA 6 Sweeps Eight Awards as Major Reveals Break Out",
+              "body": "Grand Theft Auto 6 dominated The Game Awards 2026, capturing eight of nine nominations including {{goty|Game of the Year}}. Meanwhile, a flurry of blockbusters and leaks defined the evening.",
+              "bullets": [
+                "GTA 6 won GOTY and Best Performance for Manni L. Perez.",
+                "FromSoftware dropped news for The Duskbloods and Armored Core Prisoner's Vigil.",
+                "Saber's KOTOR Remake leaked early via the Microsoft Store."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "FromStudio Double-Downs and High-Profile Leaks",
+              "body": "The showcase highlighted massive industry shifts, balancing unprecedented platform sweeps with high-concept announcements. FromSoftware secured a March 18 date for {{pvpve|The Duskbloods}} exclusively on Switch 2 alongside a new Armored Core.",
+              "bullets": [
+                "Cloud Chamber showcased BioShock 4 alongside a 2028 original remake.",
+                "Lady Gaga was revealed as Orellia in CD Projekt Red's The Witcher 4.",
+                "Activision unveiled a modern take on The Simpsons: Hit & Run."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Platform Strategy and Remake Dominance",
+              "body": "The heavy reliance on legacy IPs and pre-announcement leaks highlights shifting publisher strategies across PC and console ecosystems, forcing studios to lean heavily on established multi-generational franchises.",
+              "bullets": [
+                "Switch 2 secure exclusive windows for major titles like FromSoftware's latest.",
+                "Persistent leaks via storefronts continue to disrupt traditional event marketing.",
+                "Remakes and sequels dominate capital allocation amid rising development costs."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Upcoming Milestones and Launch Windows",
+              "body": "Track upcoming 2027 release cadences and storefront pre-orders to gauge market reception for these massive franchise revivals.",
+              "bullets": [
+                "The Duskbloods launch on March 18, 2027.",
+                "Spyro: A Realm Beyond arrives on April 2, 2027."
+              ]
+            }
+          ],
+          "explainers": {
+            "goty": {
+              "term": "Game of the Year",
+              "category": "Industry Accolade",
+              "definition": "The highest annual peer-voted recognition awarded to a premier video game release.",
+              "why_it_matters": "Drives massive long-tail sales spikes, studio prestige, and sustained corporate valuation."
+            },
+            "pvpve": {
+              "term": "PvPvE",
+              "category": "Game Design",
+              "definition": "Multiplayer gameplay combining player-versus-player combat with environmental computer-controlled threats.",
+              "why_it_matters": "Creates complex tactical risk management and high-retention engagement loops for modern online titles."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "GamesIndustry.biz",
+              "title": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
+              "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
+              "published_at": "2026-12-11T08:44:00Z"
+            },
+            {
+              "outlet": "Eurogamer",
+              "title": "Here's everything announced at The Game Awards 2026",
+              "url": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026",
+              "published_at": "2026-12-11T01:22:00Z"
+            },
+            {
+              "outlet": "Eurogamer",
+              "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
+              "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
+              "published_at": "2026-12-11T03:31:20Z"
+            },
+            {
+              "outlet": "Eurogamer",
+              "title": "FromSoftware's The Duskbloods finally gets a release date at The Game Awards 2026",
+              "url": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
+              "published_at": "2026-12-11T02:09:30Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

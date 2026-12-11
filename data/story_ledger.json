@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T05:30:00Z",
+  "updated_at": "2026-12-11T09:30:52.567741Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -10,15 +10,15 @@
       "beats": [
         {
           "date": "2026-11-24",
-          "summary": "Romania, Bulgaria, and Türkiye expanded joint MCM Black Sea mine-clearing patrols covering grain and energy transit lanes."
+          "summary": "Romania, Bulgaria, and T\u00fcrkiye expanded joint MCM Black Sea mine-clearing patrols covering grain and energy transit lanes."
         },
         {
           "date": "2026-12-02",
-          "summary": "Allied air policing rotations at Mihail Kogălniceanu Air Base added persistent maritime radar surveillance packages."
+          "summary": "Allied air policing rotations at Mihail Kog\u0103lniceanu Air Base added persistent maritime radar surveillance packages."
         },
         {
           "date": "2026-12-08",
-          "summary": "Littoral allies agreed shared coastal sensor fusion protocols linking Constanța naval command into NATO maritime domain awareness."
+          "summary": "Littoral allies agreed shared coastal sensor fusion protocols linking Constan\u021ba naval command into NATO maritime domain awareness."
         }
       ]
     },
@@ -55,6 +55,114 @@
         {
           "date": "2026-12-08",
           "summary": "Hyperscalers rolled out hard circuit-breaker budgets and deterministic audit logs for multi-step enterprise workflows."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
+      "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister after leading a diverse coalition to oust Benjamin Netanyahu."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
+      "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "US Attorney General Todd Blanche confirms FBI Director Kash Patel made an unannounced visit to Moscow, occurring simultaneously with Putin's defiant declarations on eastern Ukraine."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-orjson-supply-chain-vulnerability-ecosystem-",
+      "thread_title": "orjson Supply Chain Vulnerability & Ecosystem Impact",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "Trail of Bits discovered critical unpatched vulnerabilities in the high-performance orjson library, exposing millions of enterprise AI installations relying on packages like vLLM and DSPy."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-blackpool-57m-coastal-defences",
+      "thread_title": "Blackpool \u00a357m Coastal Defences",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "Blackpool councillors approved a \u00a357 million coastal defence initiative featuring 17 rock groynes to protect 6,000 properties from flooding."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-tj-hughes-birkenhead-return",
+      "thread_title": "TJ Hughes Birkenhead Return",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "TJ Hughes has agreed terms on a 19,000 sq ft retail space in Birkenhead, providing a boost to the Wirral town's high street."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-un-global-land-degradation-report",
+      "thread_title": "UN Global Land Degradation Report",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "The UN released a major report warning that land degradation and desertification present an immediate and severe threat to global food security, climate stability, and ecosystems."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-bepicolombo-mercury-orbital-arrival",
+      "thread_title": "BepiColombo Mercury Orbital Arrival",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "The ESA and JAXA BepiColombo mission successfully separated into two orbiters at Mercury on 9 December 2026, marking the first time a dual-spacecraft mission has arrived at the planet."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-alphafold-kinase-activity-prediction",
+      "thread_title": "AlphaFold Kinase Activity Prediction",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "An extension of the AlphaFold model has been unveiled in Nature to predict hidden chemical signals and kinase enzyme activity within cells."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-the-game-awards-2026-revelations",
+      "thread_title": "The Game Awards 2026 Revelations",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "GTA 6 swept The Game Awards 2026 with eight wins while major announcements revealed new FromSoftware titles, a KOTOR remake leak, and extensive franchise revivals."
         }
       ]
     }

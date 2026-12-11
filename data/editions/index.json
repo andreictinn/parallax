@@ -1,8 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T05:30:00Z",
-  "latest_date": "2026-12-08",
+  "updated_at": "2026-12-11T09:34:20.310868Z",
+  "latest_date": "2026-12-11",
   "editions": [
+    {
+      "date": "2026-12-11",
+      "summary": "Gadi Eisenkot Assumes Office as Israel's Prime Minister; Critical Unpatched Vulnerabilities Discovered in Python's orjson Library; Blackpool Advances \u00a357m Coastal Defences to Protect 6,000 Properties",
+      "deck_count": 9,
+      "core_count": 2
+    },
     {
       "date": "2026-12-08",
       "summary": "Black Sea maritime deterrence shifts, enterprise AI agent FinOps guardrails, and North West rail devolution.",
