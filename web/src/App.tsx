@@ -510,54 +510,50 @@ export function App() {
                   return (
                     <article
                       key={deck.id}
-                      onClick={() => {
-                        openDeck(deck);
-                      }}
-                      onKeyDown={(e) => {
-                        if (e.key === 'Enter' || e.key === ' ') {
-                          e.preventDefault();
-                          openDeck(deck);
-                        }
-                      }}
-                      tabIndex={0}
-                      role="button"
-                      aria-label={`Open 4-card brief: ${deck.headline}`}
-                      className={`group rounded-2xl border p-4 sm:p-5 transition-all cursor-pointer ${
+                      className={`group rounded-2xl border p-4 sm:p-5 transition-shadow ${
                         isRead
                           ? 'bg-paper border-line opacity-80 hover:opacity-100'
                           : 'bg-card border-line hover:border-accent shadow-sm'
                       }`}
                     >
-                      <div className="flex items-center justify-between gap-2 mb-1.5">
-                        <span className="text-[11px] font-semibold uppercase tracking-wider text-accent">
-                          {deck.kicker}
-                        </span>
-                        <div className="flex items-center gap-2 text-xs">
-                          <span className="text-muted">
-                            ~{deck.reading_seconds}s · 4 cards
+                      <button
+                        type="button"
+                        onClick={() => {
+                          openDeck(deck);
+                        }}
+                        aria-label={`Open 4-card brief: ${deck.headline}`}
+                        className="w-full text-left cursor-pointer"
+                      >
+                        <div className="flex items-center justify-between gap-2 mb-1.5">
+                          <span className="text-[11px] font-semibold uppercase tracking-wider text-accent">
+                            {deck.kicker}
                           </span>
-                          {isRead && (
-                            <span
-                              className="font-semibold text-success"
-                              aria-label="Completed"
-                            >
-                              ✓ Read
+                          <div className="flex items-center gap-2 text-xs">
+                            <span className="text-muted">
+                              ~{deck.reading_seconds}s · 4 cards
                             </span>
-                          )}
+                            {isRead && (
+                              <span
+                                className="font-semibold text-success"
+                                aria-label="Completed"
+                              >
+                                ✓ Read
+                              </span>
+                            )}
+                          </div>
                         </div>
-                      </div>
 
-                      <h3 className="font-serif text-lg font-bold text-ink leading-snug group-hover:text-accent transition-colors mb-2.5">
-                        {deck.headline}
-                      </h3>
+                        <h3 className="font-serif text-lg font-bold text-ink leading-snug group-hover:text-accent mb-2.5">
+                          {deck.headline}
+                        </h3>
+                      </button>
 
                       <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-line text-xs text-muted">
                         <div className="flex flex-wrap items-center gap-2">
                           {deck.thread && (
                             <button
                               type="button"
-                              onClick={(e) => {
-                                e.stopPropagation();
+                              onClick={() => {
                                 if (deck.thread) {
                                   setActiveThread({
                                     thread: deck.thread,
@@ -566,22 +562,28 @@ export function App() {
                                   });
                                 }
                               }}
-                              className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-chip text-ink hover:bg-accent-soft hover:text-accent transition-colors cursor-pointer"
+                              className="min-h-[44px] inline-flex items-center text-xs font-medium px-3 py-2 rounded-full bg-chip text-ink hover:bg-accent-soft hover:text-accent cursor-pointer"
                             >
                               ↺ Previously on ({deck.thread.prior_beats.length})
                             </button>
                           )}
                           {termCount > 0 && (
-                            <span className="text-[11px] px-2 py-0.5 rounded-full bg-chip">
+                            <span className="text-[11px] px-2.5 py-1 rounded-full bg-chip">
                               {termCount}{' '}
                               {termCount === 1 ? 'explainer' : 'explainers'}
                             </span>
                           )}
                         </div>
 
-                        <span className="font-medium text-accent">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            openDeck(deck);
+                          }}
+                          className="min-h-[44px] inline-flex items-center px-2 font-medium text-accent hover:underline cursor-pointer"
+                        >
                           Read deck →
-                        </span>
+                        </button>
                       </div>
                     </article>
                   );
