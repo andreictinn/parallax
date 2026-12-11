@@ -144,14 +144,32 @@ export async function fetchEditionIndex(): Promise<EditionIndex> {
   );
 }
 
-export async function fetchDailyEdition(date: string): Promise<DailyEdition> {
+export async function fetchDailyEdition(
+  date: string,
+  onRevalidated?: (updated: DailyEdition) => void,
+): Promise<DailyEdition> {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) {
     throw new Error(`Invalid edition date format: ${date}`);
   }
 
   if (isNativeCapacitorRuntime()) {
     const cached = readNativeCache(`edition.${date}`, isValidDailyEdition);
-    if (cached) return cached;
+    if (cached) {
+      void fetchJsonWithValidator(
+        `${REMOTE_EDITIONS_BASE}/${date}.json`,
+        isValidDailyEdition,
+        `remote edition ${date}`,
+        FETCH_TIMEOUT_MS,
+      )
+        .then((remote) => {
+          if (remote.generated_at !== cached.generated_at) {
+            writeNativeCache(`edition.${date}`, remote);
+            onRevalidated?.(remote);
+          }
+        })
+        .catch(() => {});
+      return cached;
+    }
 
     try {
       const remote = await fetchJsonWithValidator(

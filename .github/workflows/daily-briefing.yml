@@ -65,6 +65,16 @@ jobs:
           git commit -m "chore(data): publish daily briefing ${TODAY}"
           git push
 
+      - name: Close open alert issue on recovery
+        if: ${{ success() && inputs.dry_run != true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          EXISTING=$(gh issue list --label pipeline-alert --state open --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue close "$EXISTING" --comment "Daily Briefing recovered on $(date -u +%Y-%m-%dT%H:%M:%SZ). See run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi
+
       - name: Open or update alert issue on failure
         if: failure()
         env:

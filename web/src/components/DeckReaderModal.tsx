@@ -206,7 +206,7 @@ export function DeckReaderModal({
                   setCardIndex(idx);
                 }
               }}
-              className="py-3 flex items-center cursor-pointer"
+              className="min-h-[44px] py-3 flex items-center cursor-pointer"
             >
               <span
                 className={`h-1.5 w-full rounded-full transition-colors ${

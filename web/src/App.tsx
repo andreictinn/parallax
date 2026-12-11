@@ -224,7 +224,11 @@ export function App() {
       setLoading(true);
       setError(null);
       try {
-        const loaded = await fetchDailyEdition(activeDate);
+        const loaded = await fetchDailyEdition(activeDate, (updated) => {
+          if (!cancelled) {
+            setEdition(updated);
+          }
+        });
         if (cancelled) return;
         setEdition(loaded);
       } catch (err) {
