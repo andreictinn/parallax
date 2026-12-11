@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "edition_date": "2026-12-11",
-  "generated_at": "2026-12-11T09:34:20.310868Z",
-  "edition_summary": "Gadi Eisenkot Assumes Office as Israel's Prime Minister; Critical Unpatched Vulnerabilities Discovered in Python's orjson Library; Blackpool Advances \u00a357m Coastal Defences to Protect 6,000 Properties",
+  "generated_at": "2026-12-11T22:16:43.549285Z",
+  "edition_summary": "Gadi Eisenkot Assumes Office as Israel's New Prime Minister; Unpatched orjson Vulnerabilities Threaten Millions of Enterprise AI Installations; Relentless submits \u00a3535m Manchester mixed-use plan for council approval",
   "tracks": [
     {
       "id": "core-geopolitics",
@@ -12,49 +12,58 @@
       "decks": [
         {
           "id": "2026-12-11-gadi-eisenkot-israel-prime-minister",
-          "kicker": "Geopolitical Realignment",
-          "headline": "Gadi Eisenkot Assumes Office as Israel's Prime Minister",
+          "kicker": "Geopolitics & Alliance Dynamics",
+          "headline": "Gadi Eisenkot Assumes Office as Israel's New Prime Minister",
           "reading_seconds": 45,
-          "thread": null,
+          "thread": {
+            "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
+            "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister after leading a diverse coalition to oust Benjamin Netanyahu."
+              }
+            ]
+          },
           "cards": [
             {
               "slot": "signal",
               "label": "The Signal",
-              "title": "A New Executive Chapter",
-              "body": "Former military chief {{gadi_eisenkot|Gadi Eisenkot}} has assumed office as Israel's new prime minister, chairing his inaugural cabinet meeting after unseating {{benjamin_netanyahu|Benjamin Netanyahu}}.",
+              "title": "A New Era in Jerusalem",
+              "body": "Former military chief {{gadi_eisenkot|Gadi Eisenkot}} has assumed office as Israel's new prime minister, leading the most diverse coalition in the nation's history to oust long-serving leader Benjamin Netanyahu.",
               "bullets": [
-                "Eisenkot vowed to fundamentally change the country's political course.",
-                "He leads the most diverse coalition in Israeli parliamentary history."
+                "Eisenkot was sworn in following parliamentary elections held in October.",
+                "Netanyahu vowed to fight on from the opposition benches."
               ]
             },
             {
               "slot": "context",
               "label": "Structural Context",
-              "title": "Breaking the Longest Tenure",
-              "body": "The transition follows parliamentary elections that dismantled the coalition supporting Netanyahu, Israel's longest-serving premier. Eisenkot united a broad, diverse political bloc to secure the mandate.",
+              "title": "Shifting Political Realities",
+              "body": "The transition ends a protracted period of polarizing governance under Netanyahu. Eisenkot's ascent via a broad alliance signals a domestic realignment aimed at altering the country's strategic and political course.",
               "bullets": [
-                "The pivotal election took place in October, shifting executive power.",
-                "Eisenkot brings extensive military leadership experience into the civilian premiership."
+                "The coalition bridges unprecedented ideological divides within the Knesset.",
+                "Eisenkot brings decades of high-level military command experience to the executive office."
               ]
             },
             {
               "slot": "ripples",
-              "label": "Ripple Effects",
-              "title": "International Posture and Alliances",
-              "body": "The leadership change alters diplomatic dynamics across Western capitals and regional partners. While Netanyahu maintained close ties with US President Donald Trump, early international engagement has been swift.",
+              "label": "Tailored Ripple Effects",
+              "title": "Transatlantic and Regional Reception",
+              "body": "International partners are rapidly recalibrating diplomatic channels following the transition. US President Donald Trump promptly congratulated Eisenkot and extended an invitation to the White House.",
               "bullets": [
-                "Trump extended formal congratulations to the incoming prime minister.",
-                "Romanian Prime Minister Luca Niculescu publicly congratulated Eisenkot on X, signaling continued European diplomatic engagement."
+                "Romanian Prime Minister Luca Niculescu publicly congratulated Eisenkot, reinforcing European diplomatic ties.",
+                "The shift tests traditional alliances given Netanyahu's historical closeness to Washington."
               ]
             },
             {
               "slot": "watch_next",
               "label": "Watch Next",
-              "title": "Early Legislative and Policy Milestones",
-              "body": "Observers will monitor how Eisenkot's ideologically diverse coalition manages domestic legislation and foreign policy priorities in its first 100 days.",
+              "title": "Upcoming Milestones",
+              "body": "Monitor Eisenkot's upcoming White House visit and the domestic stability of his diverse coalition as the new administration drafts its primary legislative and security agendas.",
               "bullets": [
-                "Watch for cabinet policy announcements regarding regional security and budget allocations.",
-                "Observe legislative cohesion among the coalition parties during initial parliamentary votes."
+                "Watch for potential policy shifts regarding regional security and cabinet appointments.",
+                "Track how Netanyahu organizes political opposition within the Knesset."
               ]
             }
           ],
@@ -62,34 +71,28 @@
             "gadi_eisenkot": {
               "term": "Gadi Eisenkot",
               "category": "Political Leadership",
-              "definition": "Former military chief and general who became Israel's prime minister after leading a diverse coalition.",
-              "why_it_matters": "His premiership marks a sharp break from the long-standing tenure of Benjamin Netanyahu and reshapes Israeli domestic and foreign policy."
-            },
-            "benjamin_netanyahu": {
-              "term": "Benjamin Netanyahu",
-              "category": "Political Leadership",
-              "definition": "Israel's longest-serving former prime minister and leader whose coalition was defeated in recent parliamentary elections.",
-              "why_it_matters": "His removal ends a defining era of Israeli governance and alters transatlantic and regional diplomatic alignments."
+              "definition": "Israel's former military chief of staff and newly sworn-in prime minister heading a diverse governing coalition.",
+              "why_it_matters": "His leadership represents a major political realignment away from long-time premier Benjamin Netanyahu."
             }
           },
           "sources": [
             {
               "outlet": "BBC World",
-              "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+              "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
               "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-              "published_at": "2026-12-11T04:22:31Z"
-            },
-            {
-              "outlet": "BBC World",
-              "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
-              "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-              "published_at": "2026-12-11T00:12:22Z"
+              "published_at": "2026-12-11T11:40:39Z"
             },
             {
               "outlet": "BBC World",
               "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
               "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
               "published_at": "2026-12-10T22:12:55Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
+              "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-11T00:12:22Z"
             },
             {
               "outlet": "Romania Insider",
@@ -100,85 +103,199 @@
           ]
         },
         {
-          "id": "2026-12-11-fbi-director-patel-moscow-visit-putin",
-          "kicker": "Intelligence Channels",
-          "headline": "US Confirms Unannounced Moscow Visit by FBI Director Kash Patel Amid Putin's War Vows",
+          "id": "2026-12-11-putin-phone-in-fbi-moscow-visit-escalation",
+          "kicker": "Geopolitical Friction",
+          "headline": "Putin Claims Eastern Conquest as Fatal Strikes and Backchannel Diplomacy Collide",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
+            "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "US Attorney General Todd Blanche confirms FBI Director Kash Patel made an unannounced visit to Moscow, occurring simultaneously with Putin's defiant declarations on eastern Ukraine."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Escalating Strikes and Marathon Rhetoric",
+              "body": "Russian President {{vladimir_putin|Vladimir Putin}} declared the conquest of eastern Ukraine inevitable during his marathon annual phone-in, while coordinated attacks left 29 dead across Ukraine following a targeted Kyiv car bombing.",
+              "bullets": [
+                "At least 25 killed in strikes hitting civilian buses.",
+                "Car blast in Kyiv kills three senior Ukrainian military chiefs."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Sabre-Rattling and Backchannel Moves",
+              "body": "Putin used his four-hour televised {{marathon_phone_in|marathon phone-in}} to project confidence and sideline peace talks. Simultaneously, US Attorney General Todd Blanche confirmed FBI Director Kash Patel made an unannounced visit to Moscow.",
+              "bullets": [
+                "Putin vowed absolute continuation of military operations.",
+                "US government plane sighting in Moscow sparked intense global speculation."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Transatlantic Strain and Alliance Cohesion",
+              "body": "Unannounced intelligence contacts test {{transatlantic_alignment|transatlantic alignment}} and Ukrainian security posture as high-ranking military losses expose domestic counter-intelligence vulnerabilities in Kyiv.",
+              "bullets": [
+                "Heightened friction between Western allies and backchannel US engagements.",
+                "Increased vulnerability of command infrastructure in urban centers."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators to Monitor",
+              "body": "Watch for formal readouts clarifying the agenda behind high-level intelligence delegations visiting Moscow, alongside battlefield casualty trends and air defense resupply rates across eastern frontlines.",
+              "bullets": []
+            }
+          ],
+          "explainers": {
+            "vladimir_putin": {
+              "term": "Vladimir Putin",
+              "category": "Geopolitics",
+              "definition": "President of the Russian Federation directing state and military strategy in the war against Ukraine.",
+              "why_it_matters": "His public rhetoric dictates whether domestic audiences and foreign adversaries perceive any openings for negotiated settlements."
+            },
+            "marathon_phone_in": {
+              "term": "Marathon Phone-In",
+              "category": "State Media",
+              "definition": "An annual televised broadcast where the Russian leader takes questions from citizens and journalists.",
+              "why_it_matters": "It serves as a key domestic signaling tool to reinforce political control and outline state strategic narratives."
+            },
+            "transatlantic_alignment": {
+              "term": "Transatlantic Alignment",
+              "category": "International Relations",
+              "definition": "The diplomatic and security consensus between North American and European allies.",
+              "why_it_matters": "Uncoordinated bilateral intelligence contacts can strain allied trust and complicate unified deterrence postures."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+              "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-11T21:09:39Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+              "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-11T16:43:48Z"
+            },
+            {
+              "outlet": "BBC Europe",
+              "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-10T13:44:50Z"
+            },
+            {
+              "outlet": "BBC Europe",
+              "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-10T11:20:41Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-eu-enlargement-friction-bilateral-disputes",
+          "kicker": "Geopolitics & IR",
+          "headline": "EU Enlargement Stalls Amid Bilateral Disputes and Delayed Budgets",
           "reading_seconds": 45,
           "thread": null,
           "cards": [
             {
               "slot": "signal",
               "label": "The Signal",
-              "title": "Unannounced Moscow Mission Confirmed",
-              "body": "Attorney General Todd Blanche confirmed an unannounced visit to Moscow by FBI Director {{kash_patel|Kash Patel}}, following public sightings of a US aircraft. The diplomatic and security outreach coincides with Vladimir Putin's annual televised marathon.",
+              "title": "Gridlock on Multiple Fronts",
+              "body": "European integration faces mounting structural friction. Delayed budget showdowns have left {{ukraine|Ukraine support}} in limbo, while bilateral disputes and US blockages stall regional accessions.",
               "bullets": [
-                "US plane sighting in Moscow sparked immediate international rumors.",
-                "Attorney General Todd Blanche formally verified the high-level trip."
+                "EU budget negotiations pushed back.",
+                "Croatia issues ultimatums to Montenegro.",
+                "US blocks Romania, Bulgaria, and Croatia from {{oecd|OECD}}."
               ]
             },
             {
               "slot": "context",
               "label": "Structural Context",
-              "title": "Parallel Messaging and Hardened Stances",
-              "body": "While US intelligence channels engaged in direct Moscow contact, Putin used his annual four-hour televised phone-in to project confidence. He declared the conquest of eastern Ukraine 'inevitable' and vowed to fight on.",
+              "title": "Weaponized Accession Processes",
+              "body": "Candidate countries face severe institutional bottlenecks. Member states increasingly weaponize accession talks to pursue historical grievances, while broader transatlantic trade disputes spill over into international organization bids.",
               "bullets": [
-                "Putin maintained a relaxed front during his marathon public broadcast.",
-                "Little mention was made of substantive peace negotiations despite heavy losses."
+                "Bilateral demands threaten the entire {{enlargement|EU enlargement}} process.",
+                "Washington blocks OECD accession over EU trade rows."
               ]
             },
             {
               "slot": "ripples",
               "label": "Ripple Effects",
-              "title": "Transatlantic Strain and Deterrence Calculus",
-              "body": "Unvetted direct bilateral channels risk unnerving European allies who rely on unified deterrence. As the Kremlin signals zero compromise on territorial conquest, western intelligence dialogues face acute pressure to balance back-channel talks with alliance cohesion.",
+              "title": "Regional Security and Trust",
+              "body": "Unresolved bilateral feuds undermine European alliance cohesion in Central and Eastern Europe. Prolonged financial limbo weakens credible deterrence and dampens reform incentives for aspiring member states.",
               "bullets": [
-                "European capitals monitor back-channel diplomacy for potential policy shifts.",
-                "Transatlantic defense coordination requires careful management to prevent fractures."
+                "Strains Black Sea and Balkan stability.",
+                "Complicates transatlantic defense and economic alignment."
               ]
             },
             {
               "slot": "watch_next",
               "label": "Watch Next",
-              "title": "Indicators to Track",
-              "body": "Monitor upcoming Department of Justice briefings for readouts on the Moscow mission, alongside any formal diplomatic responses from NATO allies regarding unilateral intelligence contacts with the Kremlin.",
+              "title": "Key Milestones",
+              "body": "Monitor upcoming European Council budgetary resolutions and any diplomatic breakthroughs regarding bilateral border or property disputes between Zagreb and Podgorica.",
               "bullets": [
-                "Official US readout disclosures following the FBI Director's return.",
-                "Reactions from UK and European foreign ministries regarding bilateral talks."
+                "EU budgetary summit outcomes.",
+                "Shifts in Washington's OECD Trade Committee stance."
               ]
             }
           ],
           "explainers": {
-            "kash_patel": {
-              "term": "Kash Patel",
-              "category": "Intelligence Leadership",
-              "definition": "The Director of the Federal Bureau of Investigation heading US domestic and international security operations.",
-              "why_it_matters": "Direct engagement by the FBI director in Moscow marks a significant departure from standard diplomatic isolation protocols."
+            "ukraine": {
+              "term": "Ukraine support",
+              "category": "Geopolitics",
+              "definition": "Financial, military, and humanitarian aid provided by Western allies to sustain Kyiv's defense.",
+              "why_it_matters": "Delayed funding directly impacts frontline stability and the broader security architecture of Europe."
+            },
+            "oecd": {
+              "term": "OECD",
+              "category": "International Organization",
+              "definition": "Organisation for Economic Co-operation and Development, an international body promoting economic progress and trade.",
+              "why_it_matters": "Membership signals advanced market-economy status and institutional alignment with Western standards."
+            },
+            "enlargement": {
+              "term": "EU enlargement",
+              "category": "European Governance",
+              "definition": "The process by which candidate countries accede to the European Union.",
+              "why_it_matters": "Serves as the primary geopolitical tool for stabilizing and anchoring Eastern and Southeastern Europe."
             }
           },
           "sources": [
             {
-              "outlet": "BBC World",
-              "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-              "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-              "published_at": "2026-12-10T11:20:41Z"
+              "outlet": "Deutsche Welle World",
+              "title": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+              "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf",
+              "published_at": "2026-12-11T16:56:00Z"
             },
             {
-              "outlet": "BBC World",
-              "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-              "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-              "published_at": "2026-12-10T13:44:50Z"
+              "outlet": "Balkan Insight",
+              "title": "Balkan Bilateral Battles Risk Gridlocking EU Enlargement Process",
+              "url": "https://balkaninsight.com/2026/12/11/balkan-bilateral-battles-risk-gridlocking-eu-enlargement-process/bi/",
+              "published_at": "2026-12-11T07:07:43Z"
             },
             {
-              "outlet": "BBC World",
-              "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-              "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-              "published_at": "2026-12-10T21:37:53Z"
+              "outlet": "Balkan Insight",
+              "title": "Montenegro-Croatia Dispute Escalates as Accession Talks Near Closure",
+              "url": "https://balkaninsight.com/2026/12/10/montenegro-croatia-dispute-escalates-as-accession-talks-near-closure/bi/",
+              "published_at": "2026-12-10T13:25:44Z"
             },
             {
-              "outlet": "BBC Europe",
-              "title": "What Russians wanted to know from Putin at his press conference",
-              "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss",
-              "published_at": "2026-12-10T20:06:57Z"
+              "outlet": "Romania Insider",
+              "title": "United States reportedly blocking Romania, two other states from joining OECD",
+              "url": "https://www.romania-insider.com/united-states-currently-blocking-romania-two-other-states",
+              "published_at": "2026-12-10T12:48:42Z"
             }
           ]
         }
@@ -191,65 +308,92 @@
       "daily_cap": 2,
       "decks": [
         {
-          "id": "2026-12-11-orjson-critical-vulnerabilities-enterprise-ai",
-          "kicker": "Supply Chain Security",
-          "headline": "Critical Unpatched Vulnerabilities Discovered in Python's orjson Library",
+          "id": "2026-12-11-orjson-critical-vulnerabilities-ecosystem-threat",
+          "kicker": "Enterprise AI Security",
+          "headline": "Unpatched orjson Vulnerabilities Threaten Millions of Enterprise AI Installations",
           "reading_seconds": 45,
-          "thread": null,
+          "thread": {
+            "thread_id": "thr-orjson-supply-chain-vulnerability-ecosystem-",
+            "thread_title": "orjson Supply Chain Vulnerability & Ecosystem Impact",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "Trail of Bits discovered critical unpatched vulnerabilities in the high-performance orjson library, exposing millions of enterprise AI installations relying on packages like vLLM and DSPy."
+              }
+            ]
+          },
           "cards": [
             {
               "slot": "signal",
               "label": "The Signal",
-              "title": "Severe Flaws in High-Speed Parsing",
-              "body": "Trail of Bits uncovered unpatched critical security vulnerabilities in {{orjson|orjson}}, a widely used Python and C-based JSON parsing library. Despite notifications, maintainers have failed to release security patches.",
+              "title": "Critical Flaws Found in 227M-Download Python Library",
+              "body": "{{trail_of_bits|Trail of Bits}} discovered unpatched critical vulnerabilities in {{orjson|orjson}}, a high-performance Python JSON parsing library handling 227 million monthly downloads, while the maintainer remains completely unresponsive to patches.",
               "bullets": [
-                "Ranked 155th on PyPI with 227 million monthly downloads.",
-                "Crucial dependency for high-performance AI engines including vLLM and DSPy."
+                "Ranked 155th on PyPI with massive enterprise footprint.",
+                "Crucial parser for untrusted external payloads."
               ]
             },
             {
               "slot": "context",
               "label": "Structural Context",
-              "title": "Why Enterprise AI Relies on orjson",
-              "body": "Modern {{enterprise_ai|Enterprise AI}} workloads demand ultra-low latency serialization and parsing for high-throughput model inference, agent loops, and streaming applications. Because orjson is written in Rust and C for maximum speed, it became a default dependency across the data tooling ecosystem.",
+              "title": "Silent Upstream Breakdown Threatens Downstream Stacks",
+              "body": "When high-velocity open-source maintainers go dark, {{supply_chain|supply chain risk}} spikes. Because libraries silently embed fast C-extensions, downstream packages inherit critical memory corruption vulnerabilities without direct alerts.",
               "bullets": [
-                "Unsafe when handling arbitrary JSON payload streams from untrusted web inputs.",
-                "Abandonment by maintainers leaves downstream enterprise stacks exposed indefinitely."
+                "Unresponsive maintainer blocks standard security disclosures.",
+                "Transitive dependencies hide vulnerable C-code bindings."
               ]
             },
             {
               "slot": "ripples",
               "label": "Ripple Effects",
-              "title": "Architectural Risk for AI Product Teams",
-              "body": "Cloud architects and AI product owners must immediately audit dependency trees for transient orjson usage. Enterprise security governance teams should block unpatched builds and migrate production pipelines to forks or alternative parsers like meteorjson to prevent remote code execution vectors.",
+              "title": "AI Orchestration Engines & Agents Exposed",
+              "body": "Production {{ai_agents|Enterprise AI agents}} and inference engines face immediate remote execution exposure. Cloud platforms running {{vllm|vLLM}}, AutoGPT, and DSPy must urgently audit dependency trees.",
               "bullets": [
-                "Immediate compliance burden for engineering teams managing LLM serving endpoints.",
-                "Potential disruption to automated CI/CD pipelines deploying agentic frameworks."
+                "Cloud FinOps teams forced to patch custom inference runners.",
+                "Mandatory migration paths include forking or meteorjson."
               ]
             },
             {
               "slot": "watch_next",
               "label": "Watch Next",
-              "title": "Migration Milestones & Fork Adoption",
-              "body": "Monitor enterprise security advisories and PyPI ecosystem migration rates toward the new meteorjson fork or complete removal of orjson from core AI frameworks like vLLM and Streamlit.",
+              "title": "Ecosystem Migration & Fork Adoption Milestones",
+              "body": "Monitor enterprise software repositories for widespread adoption of the meteorjson fork or complete removal of the package from major LLM orchestration frameworks.",
               "bullets": [
-                "Track dependency graph updates across major open-source AI orchestration packages.",
-                "Watch for formal CVE advisories impacting enterprise software compliance audits."
+                "Track vLLM and DSPy dependency update commits.",
+                "Verify internal PyPI mirror blocklists for unpatched versions."
               ]
             }
           ],
           "explainers": {
+            "trail_of_bits": {
+              "term": "Trail of Bits",
+              "category": "Cybersecurity",
+              "definition": "A prominent computer security research and auditing firm specializing in software assurance.",
+              "why_it_matters": "Their discovery of unpatched flaws in foundational libraries forces immediate industry-wide emergency patching."
+            },
             "orjson": {
               "term": "orjson",
-              "category": "Software Library",
-              "definition": "A fast, correct Python JSON library supporting serialization and parsing, optimized for performance.",
-              "why_it_matters": "Its extreme speed made it a standard dependency in high-throughput enterprise AI and LLM infrastructure."
+              "category": "Python Ecosystem",
+              "definition": "A fast, correct JSON library for Python implemented largely in Rust and C for high-throughput serialization.",
+              "why_it_matters": "Its extreme speed makes it a default choice for high-load backend and AI inference pipelines."
             },
-            "enterprise_ai": {
-              "term": "Enterprise AI",
-              "category": "Technology Architecture",
-              "definition": "The deployment of machine learning models and generative AI agents at scale within corporate infrastructure.",
-              "why_it_matters": "Security vulnerabilities in foundational libraries compromise the entire operational data pipeline."
+            "supply_chain": {
+              "term": "Supply Chain Risk",
+              "category": "Software Architecture",
+              "definition": "The exposure introduced by relying on third-party open-source codebases, transitive dependencies, and maintainers.",
+              "why_it_matters": "A single unmaintained utility library can instantly compromise thousands of downstream commercial applications."
+            },
+            "ai_agents": {
+              "term": "Enterprise AI Agents",
+              "category": "Artificial Intelligence",
+              "definition": "Autonomous software systems powered by Large Language Models executing multi-step workflows and tools.",
+              "why_it_matters": "They frequently process untrusted external data, amplifying the severity of input parsing exploits."
+            },
+            "vllm": {
+              "term": "vLLM",
+              "category": "Cloud Infrastructure",
+              "definition": "A high-throughput, memory-efficient serving engine for Large Language Models.",
+              "why_it_matters": "As a core inference dependency, any underlying parser flaw directly imperils cloud AI deployments."
             }
           },
           "sources": [
@@ -258,6 +402,77 @@
               "title": "Unpatched critical vulnerabilities in orjson",
               "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
               "published_at": "2026-12-11T08:30:19Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-broadcom-vmware-entitlement-verified-support",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Broadcom Imposes Entitlement-Verified Logins for VMware Support Access",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Gated Support Portals",
+              "body": "Broadcom has implemented strict {{entitlement_verification|entitlement-verified logins}} for accessing VMware knowledge base articles and technical support resources, citing platform security enhancements.",
+              "bullets": [
+                "Knowledge base articles now locked behind active support contracts.",
+                "Directly impacts IT administrators troubleshooting enterprise infrastructure."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Monetizing the Stack",
+              "body": "Following its acquisition of VMware, Broadcom has systematically restructured licensing models and customer touchpoints to maximize high-margin recurring revenue and eliminate unmonetized support overhead across enterprise accounts.",
+              "bullets": [
+                "Shifts away from perpetual licenses toward strict subscription ecosystems.",
+                "Tightens control over intellectual property and technical documentation."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Cloud FinOps & Risk",
+              "body": "Enterprise AI and cloud architecture teams must factor immediate documentation gating into {{cloud_finops|Cloud FinOps}} risk modeling, potentially driving migrations away from VMware toward alternative hypervisors or hyperscaler native services.",
+              "bullets": [
+                "Increased friction for incident response and technical troubleshooting.",
+                "Consultancy demand rises for virtualization exit strategies."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Adoption & Backlash",
+              "body": "Monitor enterprise customer churn rates, regulatory inquiries regarding software lock-in, and competitor platform migration announcements through Q1 2027.",
+              "bullets": [
+                "Track enterprise migration velocity to alternative platforms.",
+                "Observe potential industry body responses to restricted knowledge access."
+              ]
+            }
+          ],
+          "explainers": {
+            "entitlement_verification": {
+              "term": "entitlement-verified logins",
+              "category": "Security & Licensing",
+              "definition": "Authentication mechanisms that cross-reference user login credentials against an active, paid enterprise support contract before granting access.",
+              "why_it_matters": "Prevents unauthorized or former customers from utilizing vendor knowledge bases, shifting support into a strictly controlled commercial asset."
+            },
+            "cloud_finops": {
+              "term": "Cloud Finops",
+              "category": "Cloud Economics",
+              "definition": "An operational framework that brings financial accountability to the variable spend model of cloud computing.",
+              "why_it_matters": "Helps organizations navigate unexpected licensing and support cost shifts imposed by infrastructure monopolies."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Ars Technica Biz & IT",
+              "title": "VMware now requires \u201centitlement-verified logins\u201d to access support articles",
+              "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+              "published_at": "2026-12-11T21:21:37Z"
             }
           ]
         }
@@ -270,138 +485,138 @@
       "daily_cap": 2,
       "decks": [
         {
-          "id": "2026-12-11-blackpool-coastal-defences-57m",
-          "kicker": "North West Infrastructure",
-          "headline": "Blackpool Advances \u00a357m Coastal Defences to Protect 6,000 Properties",
+          "id": "2026-12-11-relentless-535m-manchester-mixed-use-plan",
+          "kicker": "North West Investment",
+          "headline": "Relentless submits \u00a3535m Manchester mixed-use plan for council approval",
           "reading_seconds": 45,
           "thread": null,
           "cards": [
             {
               "slot": "signal",
               "label": "The Signal",
-              "title": "Securing the Fylde Coast",
-              "body": "Blackpool councillors have voted to advance a {{coastal_defence|\u00a357 million coastal protection project}} aimed at safeguarding thousands of local homes and assets.",
+              "title": "A \u00a3535m skyscraper vision for Manchester",
+              "body": "Gary Neville\u2019s Relentless development vehicle has officially submitted a \u00a3535m planning application to Manchester City Council, featuring towering mixed-use architectural additions.",
               "bullets": [
-                "Involves installing 17 rock groynes between South and North Pier.",
-                "Designed to directly shield 6,000 properties from escalating flood risks."
+                "Proposes striking buildings rising to 46 and 35 storeys.",
+                "Includes a 172-room luxury hotel and 433 branded residences."
               ]
             },
             {
               "slot": "context",
               "label": "Structural Context",
-              "title": "Engineering Against Erosion",
-              "body": "Coastal towns across the North West face rising sea levels and intensifying storm surges, requiring robust {{capital_expenditure|long-term capital investment}} to maintain regional economic viability and public safety.",
+              "title": "Scaling urban density and luxury hospitality",
+              "body": "The massive capital injection reflects sustained investor appetite for high-density urban regeneration in Greater Manchester, combining premium hospitality with prime residential stock.",
               "bullets": [
-                "Rock groynes stabilize beaches by trapping sand and dissipating wave energy.",
-                "Proactive engineering prevents millions in future emergency disaster recovery costs."
+                "Aims to transform core city-center real estate through vertical growth.",
+                "Tests regional planning appetite for ultra-tall skyscraper footprints."
               ]
             },
             {
               "slot": "ripples",
               "label": "Ripple Effects",
-              "title": "Local Economy & Insurance Impact",
-              "body": "Infrastructure investments of this scale provide predictable pipeline work for regional construction contractors while stabilizing property valuations and insurance premiums for homeowners across the Fylde peninsula.",
+              "title": "Consultancy demand and regional construction pipeline",
+              "body": "Major {{green_belt|mixed-use developments}} of this scale drive robust commercial demand for local architecture, engineering, and digital planning consultancy contracts across the North West.",
               "bullets": [
-                "Bolsters investor confidence in Greater Manchester and North West municipal assets.",
-                "Mitigates climate risk downgrades for commercial and residential real estate portfolios."
+                "Bolsters regional contractor pipelines amid broader UK economic caution.",
+                "Reinforces Manchester's status as a primary destination for institutional real estate capital."
               ]
             },
             {
               "slot": "watch_next",
               "label": "Watch Next",
-              "title": "Procurement & Construction Milestones",
-              "body": "Track upcoming main contractor appointments, Environment Agency funding allocations, and scheduled on-site maritime engineering start dates.",
+              "title": "Key planning committee milestones ahead",
+              "body": "Monitor Manchester City Council\u2019s planning committee schedule for formal review dates, statutory consultee feedback, and potential alterations to building heights or section 106 contributions.",
               "bullets": [
-                "Monitor Blackpool Council procurement notices for primary civil engineering awards.",
-                "Watch for final statutory maritime license approvals."
+                "Watch for upcoming council planning committee debate timelines.",
+                "Track commercial contractor procurement and financing announcements."
               ]
             }
           ],
           "explainers": {
-            "coastal_defence": {
-              "term": "\u00a357 million coastal protection project",
-              "category": "Infrastructure",
-              "definition": "Engineered structures designed to protect coastal land and properties from flooding and erosion.",
-              "why_it_matters": "Secures urban centers and real estate values against extreme weather and rising sea levels."
-            },
-            "capital_expenditure": {
-              "term": "long-term capital investment",
-              "category": "Finance",
-              "definition": "Funds used by organizations or municipalities to acquire, upgrade, and maintain physical assets.",
-              "why_it_matters": "Essential for sustaining regional economic productivity and mitigating future climate liabilities."
+            "green_belt": {
+              "term": "mixed-use developments",
+              "category": "Urban Economics",
+              "definition": "Real estate projects that combine residential, commercial, cultural, or industrial uses into a single integrated space.",
+              "why_it_matters": "Maximizes urban land efficiency and creates localized economic hubs that reduce commuter dependency."
             }
           },
           "sources": [
             {
               "outlet": "Place North West",
-              "title": "Blackpool pushes on with \u00a357m coastal defences",
-              "url": "https://www.placenorthwest.co.uk/blackpool-pushes-on-with-57m-coastal-defences/",
-              "published_at": "2026-12-10T14:40:00Z"
+              "title": "Relentless tables \u00a3535m Manchester mixed-use plan",
+              "url": "https://www.placenorthwest.co.uk/relentless-tables-535m-manchester-mixed-use-plan/",
+              "published_at": "2026-12-11T11:37:18Z"
             }
           ]
         },
         {
-          "id": "2026-12-11-tj-hughes-birkenhead-return",
-          "kicker": "North West High Street",
-          "headline": "TJ Hughes Secures 19,000 Sq Ft Retail Return in Birkenhead",
+          "id": "2026-12-11-manchester-weis-group-dispute",
+          "kicker": "North West Governance",
+          "headline": "Manchester City Council Rebukes Weis Group Over 'Oppressive' Correspondence",
           "reading_seconds": 45,
           "thread": null,
           "cards": [
             {
               "slot": "signal",
               "label": "The Signal",
-              "title": "A 19,000 Sq Ft High Street Boost",
-              "body": "Department store retailer TJ Hughes has agreed terms on a 19,000 sq ft {{commercial_lease|commercial lease}} in Birkenhead, delivering a significant welcome boost to the Wirral town's retail core.",
+              "title": "Legal Rebuke Highlights Investor Conflict",
+              "body": "Manchester {{city_council|City Council}} solicitor Fiona Ledden issued a sharp rebuke to advisors representing investor Weis Group, warning that relentless correspondence is draining municipal capacity.",
               "bullets": [
-                "Major 19,000 sq ft retail space secured.",
-                "Provides fresh footfall momentum for the Wirral."
+                "Advisors' persistent inquiries are forcing the authority to divert limited public administrative resources.",
+                "Council officials report that the volume of communication is causing disruption and distress among staff."
               ]
             },
             {
               "slot": "context",
               "label": "Structural Context",
-              "title": "Revitalising Regional Town Centres",
-              "body": "Regional retail leasing activity across the North West remains selective as town centres pivot away from legacy department store models toward agile footprints and community-focused retail anchors.",
+              "title": "Strain on Municipal Legal Capacity",
+              "body": "Local authorities operate under severe budget constraints and statutory duties. When high-net-worth investors or developers engage in exhaustive legal correspondence, it creates asymmetric friction against regional administrative bodies.",
               "bullets": [
-                "Targets high-street spaces undergoing regeneration.",
-                "Reflects shifting landlord incentives across Merseyside."
+                "Legal teams must balance routine civic administration with heavy disclosure and correspondence demands.",
+                "Escalating rows risk freezing collaborative development projects across Greater Manchester."
               ]
             },
             {
               "slot": "ripples",
               "label": "Tailored Ripple Effects",
-              "title": "Local Supply Chains & Regional Sentiment",
-              "body": "For North West property consultants and local authorities, anchor store commitments provide vital confidence indicators for adjacent hospitality venues, local supply chains, and municipal regeneration pipelines across Merseyside.",
+              "title": "Impact on Regional Investment Climate",
+              "body": "For tech and infrastructure consultants operating across the North West, adversarial investor-council dynamics signal potential friction points in local {{devolution|devolution frameworks}} and project execution timelines.",
               "bullets": [
-                "Supports adjacent footfall for Wirral independent businesses.",
-                "Informs commercial property valuation and leasing demand."
+                "Consultancy teams must factor heightened municipal legal scrutiny and administrative delays into project risk matrices.",
+                "Strained relations could prompt tighter dueire-diligence protocols for incoming private capital."
               ]
             },
             {
               "slot": "watch_next",
               "label": "Watch Next",
-              "title": "Fit-Out Milestones & Opening Schedule",
-              "body": "Monitor upcoming contractor appointments for store fit-out milestones, official opening announcements, and subsequent footfall metrics across Birkenhead's primary shopping district.",
+              "title": "Key Indicators to Monitor",
+              "body": "Watch for formal responses from Weis Group advisors regarding the council solicitor's warning, and track whether the dispute triggers formal regulatory interventions or arbitration.",
               "bullets": [
-                "Track store fit-out and official opening timelines.",
-                "Assess follow-on commercial leasing interest nearby."
+                "Monitor upcoming Manchester City Council executive committee filings for updates on regional development partnerships.",
+                "Observe any changes in council procurement or investor engagement policies."
               ]
             }
           ],
           "explainers": {
-            "commercial_lease": {
-              "term": "commercial lease",
-              "category": "Real Estate",
-              "definition": "A legally binding contract between a business tenant and a property landlord allowing occupation of commercial premises.",
-              "why_it_matters": "Determines long-term financial commitments, rental yields, and spatial planning for regional retail developments."
+            "city_council": {
+              "term": "City Council",
+              "category": "Governance",
+              "definition": "The local government authority responsible for public services, planning, and administration within a specific urban municipal district.",
+              "why_it_matters": "City councils balance economic development goals with statutory public duties under tight financial constraints."
+            },
+            "devolution": {
+              "term": "Devolution Frameworks",
+              "category": "Public Policy",
+              "definition": "The statutory transfer of powers and fiscal responsibilities from central government to regional or municipal authorities.",
+              "why_it_matters": "Devolved regions like Greater Manchester manage their own local investment strategies, planning rules, and economic growth initiatives."
             }
           },
           "sources": [
             {
               "outlet": "Place North West",
-              "title": "TJ Hughes makes Birkenhead return",
-              "url": "https://www.placenorthwest.co.uk/tj-hughes-makes-birkenhead-return/",
-              "published_at": "2026-12-11T08:51:28Z"
+              "title": "Manchester, Weis Group row reaches boiling point amid \u2018oppressive\u2019 questioning",
+              "url": "https://www.placenorthwest.co.uk/manchester-weis-group-row-reaches-boiling-point-amid-oppressive-questioning/",
+              "published_at": "2026-12-11T17:00:48Z"
             }
           ]
         }
@@ -414,79 +629,73 @@
       "daily_cap": 2,
       "decks": [
         {
-          "id": "2026-12-11-un-land-degradation-desertification-report-2026",
+          "id": "2026-12-11-panama-cop31-shipping-decarbonization",
           "kicker": "Macro, Energy & Climate",
-          "headline": "UN Report Warns Desertification and Degradation Pose Grave Threat to Global Food and Climate Stability",
+          "headline": "Panama's Dual Stance at COP31 and Global Shipping Talks",
           "reading_seconds": 45,
           "thread": null,
           "cards": [
             {
               "slot": "signal",
               "label": "The Signal",
-              "title": "A Grave Warning on Global Land Degradation",
-              "body": "A landmark UN report warns that widespread {{land_degradation|land degradation}} and {{desertification|desertification}} represent an immediate and severe danger to human societies, agricultural yields, and global natural systems.",
+              "title": "Calling Out the Petroleum Mafia",
+              "body": "Panamanian environment minister Juan Carlos Navarro won international praise at the {{cop31|COP31 climate summit}} by publicly denouncing the petroleum mafia's lobbying influence.",
               "bullets": [
-                "Published by United Nations bodies detailing escalating systemic pressures.",
-                "Targets food security, climate adaptation, and biodiversity simultaneously."
+                "Delivered sharp criticism against fossil fuel interference.",
+                "Highlighted tensions in international {{shipping_decarbonization|shipping decarbonization}} negotiations."
               ]
             },
             {
               "slot": "context",
               "label": "Structural Context",
-              "title": "The Mechanics of Soil Collapse",
-              "body": "Intensive industrial farming practices, compounding climate shifts, and poorly managed water extraction accelerate topsoil erosion. This strips arable land of vital nutrients, shrinking the global carrying capacity for food production.",
+              "title": "Sovereign Interests and Maritime Friction",
+              "body": "As steward of a vital global trade chokepoint, Panama navigates competing economic pressures between aggressive climate mandates and traditional maritime fossil fuel dependencies.",
               "bullets": [
-                "Directly undermines global efforts to stay within climate temperature limits.",
-                "Triggers feedback loops that release stored carbon from damaged soils."
+                "Balancing international climate diplomacy with domestic maritime revenue structures.",
+                "Navigating heavy lobbying from vested fossil fuel interests."
               ]
             },
             {
               "slot": "ripples",
-              "label": "Tailored Ripple Effects",
-              "title": "Industrial and Macroeconomic Headwinds",
-              "body": "For enterprise supply chains, agricultural conglomerates, and institutional investors, degrading soils mean permanent commodity price volatility and strict new {{industrial_policy|industrial policy}} mandates regarding sustainable land use and water access.",
+              "label": "Ripple Effects",
+              "title": "Hard Infrastructure and Trade Policy",
+              "body": "For industrial policy and global logistics, diplomatic friction at multilateral forums directly impacts bunker fuel pricing, compliance timelines, and the capital expenditure needed for green fleet transitions.",
               "bullets": [
-                "Forces corporate supply chain redesigns to mitigate agricultural input shocks.",
-                "Drives capital toward precision agtech and resilient grid infrastructure."
+                "Heightened regulatory scrutiny on maritime carbon levies.",
+                "Increased friction for global supply chain and maritime infrastructure investors."
               ]
             },
             {
               "slot": "watch_next",
               "label": "Watch Next",
-              "title": "Key Indicators to Monitor",
-              "body": "Track upcoming international convention announcements and national adaptation funding allocations to see which governments and agribusinesses commit capital to soil restoration.",
+              "title": "Upcoming Maritime and Climate Milestones",
+              "body": "Monitor upcoming International Maritime Organization regulatory votes and subsequent policy statements from Panama regarding binding fuel standards to gauge true structural alignment.",
               "bullets": [
-                "Monitor upcoming UN convention implementation deadlines.",
-                "Observe shifts in institutional agricultural lending standards."
+                "Track upcoming IMO regulatory committee voting records.",
+                "Observe Panamanian legislative follow-through on fossil fuel lobby transparency."
               ]
             }
           ],
           "explainers": {
-            "land_degradation": {
-              "term": "Land Degradation",
-              "category": "Macro & Climate",
-              "definition": "The deterioration or loss of the productive capacity of soils for crops, grazing, and forestry.",
-              "why_it_matters": "Directly threatens global food security and economic stability by destroying agricultural yields."
+            "cop31": {
+              "term": "COP31 climate summit",
+              "category": "Diplomacy & Climate",
+              "definition": "The 31st Conference of the Parties to the United Nations Framework Convention on Climate Change.",
+              "why_it_matters": "Serves as the primary multilateral arena where sovereign states negotiate binding emissions targets, carbon pricing frameworks, and industrial transition timelines."
             },
-            "desertification": {
-              "term": "Desertification",
-              "category": "Climate Science",
-              "definition": "A type of land degradation in drylands in which biological productivity is lost due to natural processes or human-induced activities.",
-              "why_it_matters": "Permanently transforms arable and pastoral land into unproductive desert, triggering mass climate migration."
-            },
-            "industrial_policy": {
-              "term": "Industrial Policy",
-              "category": "Macroeconomics",
-              "definition": "Government-led strategies to actively steer economic development and shape domestic industrial sectors.",
-              "why_it_matters": "Dictates regulatory compliance standards, subsidy allocations, and corporate risk profiles."
+            "shipping_decarbonization": {
+              "term": "shipping decarbonization",
+              "category": "Hard Infrastructure",
+              "definition": "The transition of global maritime transport away from heavy bunker fuel oils toward zero-emission propulsion and alternative fuels like green ammonia and methanol.",
+              "why_it_matters": "Essential for meeting global net-zero targets but faces intense capital expenditure hurdles and fierce resistance from traditional energy incumbents."
             }
           },
           "sources": [
             {
               "outlet": "Carbon Brief",
-              "title": "UN land report: Five key takeaways for climate, food, nature and people",
-              "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
-              "published_at": "2026-12-10T06:00:00Z"
+              "title": "\u2018Petroleum mafia\u2019: What drove Panama\u2019s contrary positions at COP31 and shipping talks?",
+              "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+              "published_at": "2026-12-11T12:36:10Z"
             }
           ]
         }
@@ -499,157 +708,150 @@
       "daily_cap": 2,
       "decks": [
         {
-          "id": "2026-12-11-bepicolombo-mercury-arrival",
-          "kicker": "Deep-Space Milestone",
-          "headline": "BepiColombo Becomes First Two-Spacecraft Mission at Mercury",
+          "id": "2026-12-11-ai-avalanche-sweeps-over-mathematics",
+          "kicker": "Frontier Science",
+          "headline": "AI Models Accelerate Major Proofs Across Topology and Analysis",
           "reading_seconds": 45,
           "thread": null,
           "cards": [
             {
               "slot": "signal",
               "label": "The Signal",
-              "title": "Dual Spacecraft Arrival at Mercury",
-              "body": "After an eight-year journey through the inner Solar System, the ESA and JAXA {{bepicolombo|BepiColombo}} mission successfully placed two independent probes into orbit around Mercury following separation on 9 December 2026.",
+              "title": "An Avalanche of Mathematical Proofs",
+              "body": "Artificial intelligence models have rapidly resolved major open questions across {{topology|topology}}, analysis, and number theory, fundamentally shifting the landscape of theoretical mathematics.",
               "bullets": [
-                "Comprises the European MPO and Japanese Mio orbiters.",
-                "Represents the first time two distinct spacecraft simultaneously observe Mercury."
+                "Quanta Magazine reports AI sweeping across multiple hard fields since early December 2026.",
+                "Nature highlights that AI has successfully torn through some of the toughest historical problems."
               ]
             },
             {
               "slot": "context",
               "label": "Structural Context",
-              "title": "Navigating Extreme Solar Gravity",
-              "body": "Reaching Mercury requires overcoming intense gravitational pull from the Sun, necessitating complex {{gravity_assist|gravity assist}} maneuvers past Earth, Venus, and Mercury itself to shed momentum before final orbital insertion.",
+              "title": "Beyond Initial Predictions",
+              "body": "Major AI labs note that their architectures were never explicitly engineered to 'solve' mathematics. Instead, scaling statistical pattern recognition and automated theorem provers unlocked unexpected reasoning capabilities.",
               "bullets": [
-                "Long transit times are required to gradually match Mercury's orbital speed.",
-                "Separate orbiters allow simultaneous atmospheric, surface, and magnetic field data collection."
-              ]
-            },
-            {
-              "slot": "ripples",
-              "label": "Tailored Ripple Effects",
-              "title": "Unlocking Terrestrial Planet Evolution",
-              "body": "Simultaneous multi-point measurements from two distinct orbital planes will resolve long-standing puzzles about Mercury's shrinking core, volatile-rich polar deposits, and highly dynamic {{magnetosphere|magnetosphere}}.",
-              "bullets": [
-                "Provides unprecedented comparative data for understanding rocky planet formation.",
-                "Advances deep-space thermal mitigation and propulsion technologies for future inner-system probes."
-              ]
-            },
-            {
-              "slot": "watch_next",
-              "label": "Watch Next & Sources",
-              "title": "First Science Data and Orbital Adjustments",
-              "body": "Watch for initial telemetry reports and calibration test results as both orbiters maneuver into their final science mapping configurations.",
-              "bullets": [
-                "Monitor ESA and JAXA operational updates for early scientific observations.",
-                "Track upcoming downlink milestones detailing surface mineralogy and magnetic field maps."
-              ]
-            }
-          ],
-          "explainers": {
-            "bepicolombo": {
-              "term": "BepiColombo",
-              "category": "Space Exploration",
-              "definition": "A joint European Space Agency and Japan Aerospace Exploration Agency mission to Mercury consisting of two distinct orbiters.",
-              "why_it_matters": "Using two simultaneous platforms enables complementary observations of Mercury's surface, interior, and magnetic environment from different vantage points."
-            },
-            "gravity_assist": {
-              "term": "Gravity Assist",
-              "category": "Orbital Mechanics",
-              "definition": "A maneuver that uses the relative movement and gravity of a planet or other astronomical body to alter the path and speed of a spacecraft.",
-              "why_it_matters": "It allows spacecraft to travel across the inner solar system using minimal propellant by stealing momentum from planetary flybys."
-            },
-            "magnetosphere": {
-              "term": "Magnetosphere",
-              "category": "Planetary Science",
-              "definition": "The region around a planet dominated by its magnetic field, which shields the surface from solar wind and cosmic radiation.",
-              "why_it_matters": "Mercury's weak magnetosphere interacts uniquely with the solar wind close to the Sun, offering clues into planetary dynamo processes."
-            }
-          },
-          "sources": [
-            {
-              "outlet": "ESA Top News",
-              "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-              "published_at": "2026-12-10T09:40:00Z"
-            },
-            {
-              "outlet": "ESA Top News",
-              "title": "Latest updates: BepiColombo ' s arrival at Mercury",
-              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-              "published_at": "2026-12-10T09:00:00Z"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-11-alphafold-kinase-activity-mapping",
-          "kicker": "Frontier Science 101",
-          "headline": "AlphaFold Model Maps Hidden Cellular Kinase Activity",
-          "reading_seconds": 45,
-          "thread": null,
-          "cards": [
-            {
-              "slot": "signal",
-              "label": "The Signal",
-              "title": "Mapping Cellular Signals with AI",
-              "body": "Researchers have extended {{alphafold|AlphaFold}} structural modeling to map hidden chemical signals and predict the activity of {{kinase|kinase enzymes}} within living cells.",
-              "bullets": [
-                "Published in Nature on December 10, 2026.",
-                "Aims to predict complex enzymatic reactions directly from structural data.",
-                "Serves as a foundational component for building a complete virtual cell."
-              ]
-            },
-            {
-              "slot": "context",
-              "label": "Structural Context",
-              "title": "Unlocking Enzyme Mechanics",
-              "body": "Proteins rely on precise three-dimensional shapes to function. While earlier AI models predicted static structures, this new iteration decodes dynamic biochemical interactions like phosphorylation, providing a window into active cell signaling.",
-              "bullets": [
-                "Focuses on protein modifications that drive intracellular communication.",
-                "Bridges the gap between static structural biology and active biochemistry."
+                "Anthropic co-founder Jared Kaplan noted that solving math was not an initial primary design target.",
+                "The models now assist researchers by bridging massive combinatorial search spaces."
               ]
             },
             {
               "slot": "ripples",
               "label": "Ripple Effects",
-              "title": "Toward Virtual Cell Simulations",
-              "body": "Accurate prediction of enzymatic pathways accelerates drug discovery by illuminating how small molecules alter protein functions. This capability moves computational biology closer to running whole-cell simulations in silico.",
+              "title": "Enduring Frontiers and Limitations",
+              "body": "Despite rapid breakthroughs, severe computational and structural hurdles remain. Iconic hurdles like the {{twin_primes|twin prime conjecture}} and complex polynomial constraints continue to resist fully automated proof systems.",
               "bullets": [
-                "Reduces trial-and-error phases in pharmaceutical development.",
-                "Enhances target validation for oncology and immunology therapeutics."
+                "Nature outlines three stubborn classes of problems yet to be cracked by current neural architectures.",
+                "Translating raw heuristic outputs into rigorous peer-reviewed proofs still requires deep human intervention."
               ]
             },
             {
               "slot": "watch_next",
               "label": "Watch Next",
-              "title": "Milestones and Adoption",
-              "body": "Watch for peer-reviewed validation of the model's predictive accuracy across diverse cellular assays and its integration into open-access computational biology platforms.",
+              "title": "Milestones Ahead",
+              "body": "Track upcoming peer-reviewed publications and formal verification benchmarks to see if AI systems transition from heuristic assistants to autonomous discoverers in pure mathematics.",
               "bullets": [
-                "Track independent laboratory replication studies.",
-                "Monitor release schedules for broader academic tool deployment."
+                "Monitor formal math repository integrations like Lean and Metamath.",
+                "Observe expanding lab investments moving from abstract math into complex biomedical research."
               ]
             }
           ],
           "explainers": {
-            "alphafold": {
-              "term": "AlphaFold",
-              "category": "Artificial Intelligence & Biology",
-              "definition": "An artificial intelligence system developed by Google DeepMind that predicts protein three-dimensional structures from amino acid sequences.",
-              "why_it_matters": "It revolutionized structural biology by solving a 50-year-old protein folding problem, enabling rapid analysis of biological macromolecules."
+            "topology": {
+              "term": "Topology",
+              "category": "Mathematics",
+              "definition": "A branch of mathematics studying properties preserved through continuous deformations, such as stretching or bending.",
+              "why_it_matters": "It allows mathematicians to classify abstract shapes and spaces without relying on rigid geometric measurements."
             },
-            "kinase": {
-              "term": "Kinase",
-              "category": "Biochemistry",
-              "definition": "An enzyme that modifies other proteins by chemically adding phosphate groups to them, a process known as phosphorylation.",
-              "why_it_matters": "Kinases act as master switches in cellular signaling, regulating cell division, metabolism, and responses to external drugs."
+            "twin_primes": {
+              "term": "Twin Prime Conjecture",
+              "category": "Number Theory",
+              "definition": "A famous mathematical hypothesis stating that there are infinitely many pairs of prime numbers that differ by exactly two.",
+              "why_it_matters": "It represents a core frontier of number theory that has resisted formal proof for over a century."
             }
           },
           "sources": [
             {
+              "outlet": "Quanta Magazine",
+              "title": "The AI Avalanche Continues to Sweep Over Math",
+              "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+              "published_at": "2026-12-11T16:15:03Z"
+            },
+            {
               "outlet": "Nature News",
-              "title": "New AlphaFold model maps hidden chemical signals in cells",
-              "url": "https://www.nature.com/articles/d41586-026-04042-7",
-              "published_at": "2026-12-10T00:00:00Z"
+              "title": "Three maths problems AI is yet to crack: \u2018twin primes\u2019, polynomials and well-behaved shapes",
+              "url": "https://www.nature.com/articles/d41586-026-03914-2",
+              "published_at": "2026-12-11T00:00:00Z"
+            },
+            {
+              "outlet": "Nature News",
+              "title": "\u2018Almost all important scientific discoveries will involve AI\u2019: Anthropic co-founder on what\u2019s coming",
+              "url": "https://www.nature.com/articles/d41586-026-04061-4",
+              "published_at": "2026-12-11T00:00:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-next-gen-alma-band-6-receiver",
+          "kicker": "Frontier Science 101",
+          "headline": "Next-Gen ALMA Band 6 Receiver Achieves First Light",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "First Light for ALMA Band 6 v2",
+              "body": "The upgraded Band 6 Version 2 receiver for the {{alma|Atacama Large Millimeter/submillimeter Array}} has successfully detected its first radio signals from the sky on an antenna.",
+              "bullets": [
+                "Core milestone for ALMA's Wideband Sensitivity Upgrade (WSU).",
+                "Designed to dramatically accelerate sky survey speeds."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Unlocking Fainter Cosmic Signals",
+              "body": "Millimeter and submillimeter astronomy observes cold gas and dust where stars and planets form. Upgrading receiver hardware improves system sensitivity, allowing telescopes to capture fainter signals that were previously lost to thermal noise.",
+              "bullets": [
+                "Targets molecular gas lines across the universe.",
+                "Crucial hardware iteration for high-resolution imaging arrays."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Accelerating Astrophysical Discovery",
+              "body": "Enhanced survey speeds mean global research consortia can map protoplanetary disks and distant galaxies with unprecedented fidelity, feeding high-performance computing pipelines with massive new datasets.",
+              "bullets": [
+                "Expands data throughput for global radio astronomy networks.",
+                "Improves constraints on early star formation models."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Full Array Integration Milestones",
+              "body": "Watch for subsequent deployment schedules as additional prototype receivers are integrated across the remaining ALMA antennas in Chile's Atacama Desert.",
+              "bullets": [
+                "Monitor technical validation reports from the Joint ALMA Observatory.",
+                "Track timeline for full array rollout under the WSU project."
+              ]
+            }
+          ],
+          "explainers": {
+            "alma": {
+              "term": "Atacama Large Millimeter/submillimeter Array",
+              "category": "Astronomy Infrastructure",
+              "definition": "An international radio telescope facility composed of 66 high-precision antennas located in the Atacama Desert of northern Chile.",
+              "why_it_matters": "It allows astronomers to peer into cold, obscured regions of space where stars and planets are born."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "Next-generation ALMA Band 6 receiver achieves first light",
+              "url": "https://phys.org/news/2026-12-generation-alma-band.html",
+              "published_at": "2026-12-11T22:00:04Z"
             }
           ]
         }
@@ -662,94 +864,172 @@
       "daily_cap": 2,
       "decks": [
         {
-          "id": "2026-12-11-the-game-awards-2026-announcements-gta-6-sweep",
+          "id": "2026-12-11-the-game-awards-2026-reveals",
           "kicker": "The Game Awards 2026",
-          "headline": "GTA 6 Dominates The Game Awards 2026 as Major Remakes and FromSoftware Sequels Steal the Show",
+          "headline": "GTA 6 Sweeps With Eight Wins While FromSoftware and BioShock Headline Major 2026 Trailers",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-the-game-awards-2026-revelations",
+            "thread_title": "The Game Awards 2026 Revelations",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "GTA 6 swept The Game Awards 2026 with eight wins while major announcements revealed new FromSoftware titles, a KOTOR remake leak, and extensive franchise revivals."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "GTA 6 Dominates and Industry Heavyweights Drop Major Reveals",
+              "body": "Rockstar's {{gta6|Grand Theft Auto 6}} claimed eight awards at The Game Awards 2026, including Game of the Year. Meanwhile, studios unveiled high-profile projects like FromSoftware's Armored Core Prisoner's Vigil and CD Projekt Red's casting updates.",
+              "bullets": [
+                "GTA 6 won eight of nine nominated categories.",
+                "Manni L. Perez won Best Performance for portraying Lucia.",
+                "FromSoftware announced Armored Core Prisoner's Vigil for 2027."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "A Conjunction of Sequels, Remakes, and Star-Studded Casts",
+              "body": "The showcase leaned heavily into major franchise revivals, balancing nostalgic remakes against risky narrative departures. CD Projekt Red confirmed pop megastar Lady Gaga as a villainous governor in The Witcher 4, highlighting a second cosmic {{conjunction_of_spheres|conjunction of spheres}}.",
+              "bullets": [
+                "BioShock 4 surfaced as Memento Mori alongside a ground-up remake of the original Rapture classic.",
+                "Crystal Dynamics revealed a Lord of the Rings: Legolas action title."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Platform Shifts and Franchise Expansions",
+              "body": "The heavy presence of Nintendo Switch 2 exclusives like The Duskbloods underscores hardware transition strategies. High-profile cross-media extensions, including Cyberpunk's Night City Stories TV project, cement AAA gaming's reliance on transmedia universes.",
+              "bullets": [
+                "FromSoftware's PvPvE title locks down March 2027 exclusively for Switch 2.",
+                "Remakes and long-awaited sequels like Injustice 3 anchor publisher pipelines."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next & Sources",
+              "title": "Milestones and Upcoming Launch Windows",
+              "body": "Track upcoming release milestones, starting with The Duskbloods on March 18, 2027, followed by Spyro: A Realm Beyond on April 2, 2027, and Injustice 3 in April 2027.",
+              "bullets": [
+                "Monitor developer updates on Cloud Chamber's BioShock Memento Mori production.",
+                "Watch for gameplay deep-dives on Armored Core Prisoner's Vigil."
+              ]
+            }
+          ],
+          "explainers": {
+            "gta6": {
+              "term": "Grand Theft Auto 6",
+              "category": "PC Gaming & Industry",
+              "definition": "Rockstar Games' multi-billion-dollar open-world crime thriller set in Vice City.",
+              "why_it_matters": "Its record-breaking sweep at The Game Awards 2026 establishes a new benchmark for critical and commercial dominance in modern game development."
+            },
+            "conjunction_of_spheres": {
+              "term": "conjunction of spheres",
+              "category": "Lore & SFF",
+              "definition": "A cosmic cataclysm in The Witcher universe where separate dimensions and worlds collide.",
+              "why_it_matters": "A second great conjunction signals massive structural shifts in world lore, introducing unprecedented monsters, realms, and narrative stakes for upcoming titles."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
+              "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+              "published_at": null
+            },
+            {
+              "outlet": "Eurogamer",
+              "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
+              "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
+              "published_at": null
+            },
+            {
+              "outlet": "Eurogamer",
+              "title": "The original BioShock is getting a remake, but you're going to have to wait until 2028 to dive back into Rapture",
+              "url": "https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer",
+              "published_at": null
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-network-n-editorial-layoffs-pcgamesn",
+          "kicker": "Industry Labor Challenges",
+          "headline": "PCGamesN Publisher Network N Cuts Majority of Editorial Staff Amid Traffic Slump",
           "reading_seconds": 45,
           "thread": null,
           "cards": [
             {
               "slot": "signal",
               "label": "The Signal",
-              "title": "GTA 6 Sweeps Eight Awards as Major Reveals Break Out",
-              "body": "Grand Theft Auto 6 dominated The Game Awards 2026, capturing eight of nine nominations including {{goty|Game of the Year}}. Meanwhile, a flurry of blockbusters and leaks defined the evening.",
+              "title": "Widespread Cuts at Network N",
+              "body": "Media publisher Network N is laying off the bulk of its editorial staff across consumer brands {{pcgamesn|PCGamesN}} and Pocket Tactics after declaring current operating models unsustainable.",
               "bullets": [
-                "GTA 6 won GOTY and Best Performance for Manni L. Perez.",
-                "FromSoftware dropped news for The Duskbloods and Armored Core Prisoner's Vigil.",
-                "Saber's KOTOR Remake leaked early via the Microsoft Store."
+                "Widespread layoffs follow prior staff reductions earlier in the year.",
+                "Downturns in web traffic and advertising revenues triggered the structural contraction."
               ]
             },
             {
               "slot": "context",
               "label": "Structural Context",
-              "title": "FromStudio Double-Downs and High-Profile Leaks",
-              "body": "The showcase highlighted massive industry shifts, balancing unprecedented platform sweeps with high-concept announcements. FromSoftware secured a March 18 date for {{pvpve|The Duskbloods}} exclusively on Switch 2 alongside a new Armored Core.",
+              "title": "The Collapse of Traditional Web Traffic",
+              "body": "Specialist games journalism faces severe headwinds as search engine algorithm changes and generative AI summaries erode organic referral traffic, crushing legacy programmatic {{ad_revenue|advertising revenue}} models.",
               "bullets": [
-                "Cloud Chamber showcased BioShock 4 alongside a 2028 original remake.",
-                "Lady Gaga was revealed as Orellia in CD Projekt Red's The Witcher 4.",
-                "Activision unveiled a modern take on The Simpsons: Hit & Run."
+                "Network N operated major enthusiast verticals relying heavily on high-volume search traffic.",
+                "Declining programmatic yields have forced independent publishers into existential cost-cutting."
               ]
             },
             {
               "slot": "ripples",
               "label": "Ripple Effects",
-              "title": "Platform Strategy and Remake Dominance",
-              "body": "The heavy reliance on legacy IPs and pre-announcement leaks highlights shifting publisher strategies across PC and console ecosystems, forcing studios to lean heavily on established multi-generational franchises.",
+              "title": "Erosion of Independent PC & CRPG Coverage",
+              "body": "The contraction of dedicated editorial teams threatens deep-dive previews, reviews, and coverage for the {{steam_ecosystem|Steam ecosystem}}, leaving smaller AA and indie developers with fewer direct avenues for discovery.",
               "bullets": [
-                "Switch 2 secure exclusive windows for major titles like FromSoftware's latest.",
-                "Persistent leaks via storefronts continue to disrupt traditional event marketing.",
-                "Remakes and sequels dominate capital allocation amid rising development costs."
+                "Enthusiast outlets shrinking accelerates reliance on publisher-controlled PR and influencer marketing.",
+                "Fewer independent critical voices remain covering PC gaming hardware and software releases."
               ]
             },
             {
               "slot": "watch_next",
               "label": "Watch Next",
-              "title": "Upcoming Milestones and Launch Windows",
-              "body": "Track upcoming 2027 release cadences and storefront pre-orders to gauge market reception for these massive franchise revivals.",
+              "title": "Publisher Restructuring & Traffic Pivots",
+              "body": "Monitor Network N's operational pivot away from traditional editorial scale, and watch for further restructuring announcements across independent digital publishing networks facing ongoing advertising compression.",
               "bullets": [
-                "The Duskbloods launch on March 18, 2027.",
-                "Spyro: A Realm Beyond arrives on April 2, 2027."
+                "Track traffic recovery strategies and potential shifts toward e-commerce or subscription models.",
+                "Observe broader industry labor stabilization across games media throughout 2026."
               ]
             }
           ],
           "explainers": {
-            "goty": {
-              "term": "Game of the Year",
-              "category": "Industry Accolade",
-              "definition": "The highest annual peer-voted recognition awarded to a premier video game release.",
-              "why_it_matters": "Drives massive long-tail sales spikes, studio prestige, and sustained corporate valuation."
+            "pcgamesn": {
+              "term": "PCGamesN",
+              "category": "Gaming Media",
+              "definition": "A prominent UK-based digital games journalism outlet covering PC hardware, releases, and guides.",
+              "why_it_matters": "Its restructuring highlights the acute viability pressures facing digital-native enthusiast publications."
             },
-            "pvpve": {
-              "term": "PvPvE",
-              "category": "Game Design",
-              "definition": "Multiplayer gameplay combining player-versus-player combat with environmental computer-controlled threats.",
-              "why_it_matters": "Creates complex tactical risk management and high-retention engagement loops for modern online titles."
+            "ad_revenue": {
+              "term": "advertising revenue",
+              "category": "Digital Economics",
+              "definition": "Income generated by websites through display ads and programmatic ad auctions based on user traffic impressions.",
+              "why_it_matters": "A downturn in programmatic yields directly threatens the financial foundations of independent media companies."
+            },
+            "steam_ecosystem": {
+              "term": "Steam ecosystem",
+              "category": "PC Gaming",
+              "definition": "Valve's dominant digital distribution platform and software marketplace for PC games.",
+              "why_it_matters": "Independent games media plays a vital curation role in helping titles stand out within the massive Steam catalog."
             }
           },
           "sources": [
             {
               "outlet": "GamesIndustry.biz",
-              "title": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
-              "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
-              "published_at": "2026-12-11T08:44:00Z"
-            },
-            {
-              "outlet": "Eurogamer",
-              "title": "Here's everything announced at The Game Awards 2026",
-              "url": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026",
-              "published_at": "2026-12-11T01:22:00Z"
-            },
-            {
-              "outlet": "Eurogamer",
-              "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
-              "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
-              "published_at": "2026-12-11T03:31:20Z"
-            },
-            {
-              "outlet": "Eurogamer",
-              "title": "FromSoftware's The Duskbloods finally gets a release date at The Game Awards 2026",
-              "url": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
-              "published_at": "2026-12-11T02:09:30Z"
+              "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
+              "url": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+              "published_at": "2026-12-11T14:14:00Z"
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-11T09:30:52.567741Z",
+  "updated_at": "2026-12-11T22:15:33.116973Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -67,6 +67,10 @@
         {
           "date": "2026-12-11",
           "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister after leading a diverse coalition to oust Benjamin Netanyahu."
+        },
+        {
+          "date": "2026-12-11",
+          "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister, leading a diverse coalition that ousted Benjamin Netanyahu and drawing swift international recognition."
         }
       ]
     },
@@ -79,6 +83,10 @@
         {
           "date": "2026-12-11",
           "summary": "US Attorney General Todd Blanche confirms FBI Director Kash Patel made an unannounced visit to Moscow, occurring simultaneously with Putin's defiant declarations on eastern Ukraine."
+        },
+        {
+          "date": "2026-12-11",
+          "summary": "Vladimir Putin declared eastern conquest inevitable during a marathon phone-in as fatal strikes and a Kyiv car bombing killed dozens, while US officials confirmed an unannounced visit by FBI Director Kash Patel to Moscow."
         }
       ]
     },
@@ -91,6 +99,10 @@
         {
           "date": "2026-12-11",
           "summary": "Trail of Bits discovered critical unpatched vulnerabilities in the high-performance orjson library, exposing millions of enterprise AI installations relying on packages like vLLM and DSPy."
+        },
+        {
+          "date": "2026-12-11",
+          "summary": "Unpatched critical vulnerabilities discovered in orjson by Trail of Bits leave millions of downstream enterprise AI installations exposed due to maintainer unresponsiveness."
         }
       ]
     },
@@ -163,6 +175,106 @@
         {
           "date": "2026-12-11",
           "summary": "GTA 6 swept The Game Awards 2026 with eight wins while major announcements revealed new FromSoftware titles, a KOTOR remake leak, and extensive franchise revivals."
+        },
+        {
+          "date": "2026-12-11",
+          "summary": "GTA 6 swept The Game Awards 2026 with eight wins while major announcements revealed FromSoftware's Armored Core Prisoner's Vigil, BioShock remakes, and Witcher 4 casting details."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-balkan-bilateral-friction-eu-enlargement-roa",
+      "thread_title": "Balkan Bilateral Friction & EU Enlargement Roadblocks",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "EU enlargement faces mounting institutional friction due to delayed budget showdowns, bilateral disputes between member states and candidates, and US blockages on OECD accession."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-broadcom-vmware-support-entitlement-restrict",
+      "thread_title": "Broadcom VMware Support Entitlement Restrictions",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "Broadcom requires entitlement-verified logins for VMware support access, intensifying enterprise software monetization and driving cloud risk assessments."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-relentless-535m-manchester-mixed-use-develop",
+      "thread_title": "Relentless \u00a3535m Manchester Mixed-Use Development",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "Relentless has submitted a \u00a3535m planning application to Manchester City Council for a mixed-use scheme featuring 46 and 35-storey towers."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-manchester-city-council-and-weis-group-dispu",
+      "thread_title": "Manchester City Council and Weis Group Dispute",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "Manchester City Council's solicitor rebuked Weis Group advisors over oppressive correspondence that is draining municipal resources."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-panama-cop31-petroleum-mafia-stance",
+      "thread_title": "Panama COP31 Petroleum Mafia Stance",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "Panamanian environment minister Juan Carlos Navarro condemned the petroleum mafia at COP31, highlighting ongoing sovereign tensions in global shipping decarbonization negotiations."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-ai-breakthroughs-in-mathematical-problem-sol",
+      "thread_title": "AI Breakthroughs in Mathematical Problem Solving",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "AI models have accelerated major mathematical proofs across topology and analysis, while enduring theoretical barriers remain."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-alma-wideband-sensitivity-upgrade-first-ligh",
+      "thread_title": "ALMA Wideband Sensitivity Upgrade First Light",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "The next-generation Band 6 Version 2 receiver for ALMA has achieved first light, marking a key milestone for the telescope's Wideband Sensitivity Upgrade."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-network-n-restructuring-and-editorial-layoff",
+      "thread_title": "Network N Restructuring and Editorial Layoffs",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-11",
+      "beats": [
+        {
+          "date": "2026-12-11",
+          "summary": "Network N, publisher of PCGamesN and Pocket Tactics, is laying off the majority of its editorial staff due to declining traffic and ad revenues."
         }
       ]
     }
