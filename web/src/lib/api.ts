@@ -1,3 +1,4 @@
+import { Capacitor } from '@capacitor/core';
 import {
   isValidDailyEdition,
   isValidEditionIndex,
@@ -8,13 +9,17 @@ import {
 const REMOTE_EDITIONS_BASE =
   'https://andreictinn.github.io/parallax/data/editions';
 const NATIVE_CACHE_PREFIX = 'parallax.native_cache.v1.';
+const NATIVE_EDITION_PREFIX = `${NATIVE_CACHE_PREFIX}edition.`;
+const FETCH_TIMEOUT_MS = 2500;
+const CACHE_RETENTION_DAYS = 14;
 
-function isNativeCapacitorRuntime(): boolean {
+export function isNativeCapacitorRuntime(): boolean {
   if (typeof window === 'undefined') return false;
-  const win = window as unknown as {
-    Capacitor?: { isNativePlatform?: () => boolean };
-  };
-  return Boolean(win.Capacitor?.isNativePlatform?.());
+  try {
+    return Capacitor.isNativePlatform();
+  } catch {
+    return false;
+  }
 }
 
 function readNativeCache<T>(
@@ -42,22 +47,73 @@ function writeNativeCache(key: string, value: unknown): void {
   }
 }
 
+export function pruneNativeEditionCache(referenceIsoDate: string): void {
+  if (typeof window === 'undefined') return;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(referenceIsoDate)) return;
+  const refMs = Date.parse(`${referenceIsoDate}T00:00:00Z`);
+  if (Number.isNaN(refMs)) return;
+
+  const maxAgeMs = CACHE_RETENTION_DAYS * 24 * 60 * 60 * 1000;
+  try {
+    const keysToRemove: string[] = [];
+    for (let i = 0; i < window.localStorage.length; i += 1) {
+      const key = window.localStorage.key(i);
+      if (!key || !key.startsWith(NATIVE_EDITION_PREFIX)) continue;
+      const dateStr = key.slice(NATIVE_EDITION_PREFIX.length);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) {
+        keysToRemove.push(key);
+        continue;
+      }
+      const entryMs = Date.parse(`${dateStr}T00:00:00Z`);
+      if (Number.isNaN(entryMs) || refMs - entryMs > maxAgeMs) {
+        keysToRemove.push(key);
+      }
+    }
+    for (const key of keysToRemove) {
+      window.localStorage.removeItem(key);
+    }
+  } catch {
+    // Ignore storage access errors
+  }
+}
+
 async function fetchJsonWithValidator<T>(
   url: string,
   validator: (data: unknown) => data is T,
   label: string,
+  timeoutMs?: number,
 ): Promise<T> {
-  const response = await fetch(url, {
-    headers: { Accept: 'application/json' },
-  });
-  if (!response.ok) {
-    throw new Error(`Unable to load ${label} (HTTP ${String(response.status)})`);
+  const controller =
+    timeoutMs !== undefined && typeof AbortController !== 'undefined'
+      ? new AbortController()
+      : null;
+  const timerId =
+    controller && timeoutMs !== undefined
+      ? globalThis.setTimeout(() => {
+          controller.abort();
+        }, timeoutMs)
+      : null;
+
+  try {
+    const response = await fetch(url, {
+      headers: { Accept: 'application/json' },
+      signal: controller?.signal,
+    });
+    if (!response.ok) {
+      throw new Error(
+        `Unable to load ${label} (HTTP ${String(response.status)})`,
+      );
+    }
+    const json: unknown = await response.json();
+    if (!validator(json)) {
+      throw new Error(`${label} failed schema v1.0 contract check.`);
+    }
+    return json;
+  } finally {
+    if (timerId !== null) {
+      globalThis.clearTimeout(timerId);
+    }
   }
-  const json: unknown = await response.json();
-  if (!validator(json)) {
-    throw new Error(`${label} failed schema v1.0 contract check.`);
-  }
-  return json;
 }
 
 export async function fetchEditionIndex(): Promise<EditionIndex> {
@@ -67,8 +123,13 @@ export async function fetchEditionIndex(): Promise<EditionIndex> {
         `${REMOTE_EDITIONS_BASE}/index.json`,
         isValidEditionIndex,
         'remote edition index',
+        FETCH_TIMEOUT_MS,
       );
       writeNativeCache('index', remote);
+      const refDate = remote.latest_date ?? remote.editions[0]?.date;
+      if (refDate) {
+        pruneNativeEditionCache(refDate);
+      }
       return remote;
     } catch {
       const cached = readNativeCache('index', isValidEditionIndex);
@@ -89,17 +150,20 @@ export async function fetchDailyEdition(date: string): Promise<DailyEdition> {
   }
 
   if (isNativeCapacitorRuntime()) {
+    const cached = readNativeCache(`edition.${date}`, isValidDailyEdition);
+    if (cached) return cached;
+
     try {
       const remote = await fetchJsonWithValidator(
         `${REMOTE_EDITIONS_BASE}/${date}.json`,
         isValidDailyEdition,
         `remote edition ${date}`,
+        FETCH_TIMEOUT_MS,
       );
       writeNativeCache(`edition.${date}`, remote);
       return remote;
     } catch {
-      const cached = readNativeCache(`edition.${date}`, isValidDailyEdition);
-      if (cached) return cached;
+      // Fall through to bundled APK assets
     }
   }
 

@@ -2,7 +2,7 @@
 
 ## 1. End-to-End Pipeline Dataflow
 
-Parallax intentionally separates **batch intelligence generation** (Python 3.12+ executed once daily at 05:30 UK) from **client presentation** (static offline-first Android WebAPK).
+Parallax intentionally separates **batch intelligence generation** (Python 3.12+ executed once daily at 05:30 UK) from **client presentation** (standalone offline-first Android APK via Capacitor).
 
 ```mermaid
 sequenceDiagram
@@ -12,7 +12,7 @@ sequenceDiagram
     participant Gemini as Gemini API (Constrained JSON)
     participant Gate as Poka-Yoke Validators
     participant Pages as GitHub Pages CDN
-    participant Phone as Android WebAPK
+    participant Phone as Standalone Android APK
 
     Cron->>RSS: Async HTTP fetch (per-feed timeout & isolation)
     RSS-->>Cron: Raw XML/Atom entries
@@ -37,7 +37,7 @@ sequenceDiagram
 ## 2. Contract-First Data Boundary (`schemas/edition.v1.json`)
 
 - **Single Source of Truth:** Pydantic v2 models in `pipeline/models.py` export [`schemas/edition.v1.json`](../schemas/edition.v1.json). CI fails if the committed JSON Schema diverges from the Python models.
-- **Schema Versioning:** Every payload carries `"schema_version": "1.0"`. If a future v2 schema introduces breaking changes, the PWA client inspects `schema_version` before rendering cached offline editions.
+- **Schema Versioning:** Every payload carries `"schema_version": "1.0"`. If a future v2 schema introduces breaking changes, the Android client inspects `schema_version` before rendering cached offline editions.
 
 ---
 
@@ -63,11 +63,11 @@ Probabilistic LLM outputs never touch `data/editions/` directly. Every generated
 
 ---
 
-## 5. Offline-First Android WebAPK Caching Architecture
+## 5. Offline-First Android APK Caching Architecture
 
-On Android, Chrome compiles compliant PWAs (`manifest.webmanifest` + Service Worker + maskable icons) into a native **WebAPK** installed in the system app launcher. Workbox applies three distinct caching tiers:
+The standalone Android APK (`web/android/`) bundles `web/dist` directly inside the `.apk` for 100% offline cold-boot and layers remote GitHub Pages updates on top:
 
-1. **App Shell (`index.html`, hashed `.js`/`.css`, local serif/sans font subsets, icons):** `CacheFirst`—instant 0ms cold boot in airplane mode; old caches purged automatically on Service Worker `activate`.
-2. **Edition Manifest (`data/editions/index.json`):** `NetworkFirst` with a **2.5-second network timeout** falling back to Cache—prevents blank loading spinners on patchy commuter rail connectivity.
-3. **Daily Edition Payloads (`data/editions/YYYY-MM-DD.json`):** `StaleWhileRevalidate` capped by `ExpirationPlugin` (`maxEntries: 14`, `maxAgeSeconds: 14 days`)—instant offline reading with automatic storage hygiene.
+1. **App Shell & Bundled Fallback (`web/dist`):** Packaged inside the Android APK assets—instant 0ms cold boot in airplane mode.
+2. **Edition Manifest (`data/editions/index.json`):** Remote HTTPS fetch with a **2.5-second `AbortController` timeout** falling back to cached `localStorage` (`parallax.native_cache.v1.index`) and bundled assets—preventing blank loading spinners on patchy commuter rail connectivity.
+3. **Daily Edition Payloads (`data/editions/YYYY-MM-DD.json`):** Cache-first reads in `localStorage` (`parallax.native_cache.v1.edition.*`) with automatic **14-day pruning**—instant offline reading with bounded storage.
 4. **Device Local State (`localStorage`):** Scoped under `parallax.state.v1` storing completed deck IDs (auto-pruned past 14 days) and `theme` (`"paper"` vs `"oled"`).

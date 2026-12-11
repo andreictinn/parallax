@@ -1,6 +1,6 @@
 # ADR-003: Offline-First Android Chrome WebAPK Over Native Store App
 
-- **Status:** Accepted
+- **Status:** Superseded by [ADR-005](005-capacitor-native-android-apk.md)
 - **Date:** 2026-12-02
 
 ## Context

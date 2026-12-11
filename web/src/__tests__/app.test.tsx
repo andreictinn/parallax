@@ -5,10 +5,27 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from '../App';
 
 const EDITIONS_DIR = path.resolve(__dirname, '../../../data/editions');
-const INDEX_JSON = fs.readFileSync(
-  path.join(EDITIONS_DIR, 'index.json'),
-  'utf-8',
-);
+const INDEX_JSON = JSON.stringify({
+  schema_version: '1.0',
+  updated_at: '2026-12-08T05:30:00Z',
+  latest_date: '2026-12-08',
+  editions: [
+    {
+      date: '2026-12-08',
+      summary:
+        'Black Sea maritime deterrence shifts, enterprise AI agent FinOps guardrails, and North West rail devolution.',
+      deck_count: 9,
+      core_count: 3,
+    },
+    {
+      date: '2026-12-07',
+      summary:
+        'EU defence industrial procurement rules, sovereign cloud compliance, and European grid storage economics.',
+      deck_count: 6,
+      core_count: 2,
+    },
+  ],
+});
 const EDITION_DEC_08 = fs.readFileSync(
   path.join(EDITIONS_DIR, '2026-12-08.json'),
   'utf-8',

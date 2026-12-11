@@ -1,7 +1,7 @@
 # Parallax.
 
 > **Seeing structural depth beyond flat headlines.**  
-> An offline-first Android microlearning intelligence briefing (Chrome WebAPK) powered by a deterministic, zero-cost (`$0.00/month`) daily AI synthesis pipeline.
+> An offline-first standalone Android microlearning intelligence briefing (Capacitor APK) powered by a deterministic, zero-cost (`$0.00/month`) daily AI synthesis pipeline.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-9E2A2B.svg)](LICENSE)
 [![Schema: v1.0](https://img.shields.io/badge/Contract-JSON_Schema_v1.0-211D19.svg)](schemas/edition.v1.json)
@@ -17,7 +17,7 @@ Most news products fail in one of two ways: **infinite-scroll headline feeds** t
 - **Finite Morning Ritual (~3 mins):** One **Push** track (*Core: Geopolitics & IR*) capped at 3 essential stories, paired with 5 optional **Pull** tabs (*Enterprise AI & Cloud*, *UK, North West & Money*, *Macro, Energy & Climate*, *Frontier Science 101*, and *PC Gaming, Film & Sci-Fi*).
 - **4-Card Swipeable Decks:** Every story is distilled from multiple primary sources into four structured cards: *The Signal* → *Structural Context* → *Tailored Ripple Effects* → *Watch Next & Grounded Sources*.
 - **0ms Pre-Baked Microlearning:** Inline dotted terms open instant offline **Tap-to-Explain** bottom sheets, while ongoing sagas link to a rolling **`"Previously on..."` Story Ledger**—all pre-computed at 05:30 UK time with zero live server latency.
-- **Warm Editorial Craft:** *Warm Paper & Burgundy Ink* (`#FAF6F0` / `#9E2A2B`) by day; *Espresso OLED* (`#12100E`) by night, installed natively on Android via Chrome WebAPK.
+- **Warm Editorial Craft:** *Warm Paper & Burgundy Ink* (`#FAF6F0` / `#9E2A2B`) by day; *Espresso OLED* (`#12100E`) by night, packaged as a standalone Android APK via Capacitor.
 
 ---
 
@@ -44,8 +44,8 @@ flowchart LR
         S3["data/story_ledger.json"]
     end
 
-    subgraph Client["Android Chrome WebAPK (GitHub Pages)"]
-        W1["Workbox Offline Cache"]
+    subgraph Client["Standalone Android APK (Capacitor)"]
+        W1["Offline Cache + Bundled Assets"]
         W2["4-Card Editorial Reader"]
     end
 
@@ -73,14 +73,14 @@ flowchart LR
 | Document | Purpose |
 | :--- | :--- |
 | [**Product Specification & Case Study**](docs/product-spec.md) | Problem framing, Lean push/pull information architecture, user flows, AI trade-offs, and `$0.00/mo` unit economics. |
-| [**System & Security Architecture**](docs/architecture.md) | Pipeline internals, schema contract, deterministic gates, OWASP threat model, and Workbox WebAPK caching strategy. |
+| [**System & Security Architecture**](docs/architecture.md) | Pipeline internals, schema contract, deterministic gates, OWASP threat model, and offline Android caching strategy. |
 | [**Operations Runbook**](docs/operations.md) | Day-2 guide for tuning RSS feeds, updating the editorial persona, running offline golden evals, and rotating secrets. |
-| [**Architecture Decision Records (`docs/adr/`)**](docs/adr/) | Immutable rationale behind static JSON state ([ADR-001](docs/adr/001-static-json-over-database.md)), direct SDK over LangChain ([ADR-002](docs/adr/002-direct-genai-sdk-over-frameworks.md)), Android WebAPK ([ADR-003](docs/adr/003-offline-first-android-webapk.md)), and two-stage synthesis ([ADR-004](docs/adr/004-two-stage-grounded-synthesis-and-gates.md)). |
+| [**Architecture Decision Records (`docs/adr/`)**](docs/adr/) | Immutable rationale behind static JSON state ([ADR-001](docs/adr/001-static-json-over-database.md)), direct SDK over LangChain ([ADR-002](docs/adr/002-direct-genai-sdk-over-frameworks.md)), two-stage synthesis ([ADR-004](docs/adr/004-two-stage-grounded-synthesis-and-gates.md)), and standalone Android APK ([ADR-005](docs/adr/005-capacitor-native-android-apk.md)). |
 | [**`AGENTS.md`**](AGENTS.md) | Machine-readable repository boundaries, CLI commands, and architectural invariants for AI-assisted engineering. |
 
 ---
 
-## Local Quickstart (Android WebAPK Preview)
+## Local Quickstart (Android App & Dev Preview)
 
 ```powershell
 # Install frontend dependencies
@@ -90,7 +90,7 @@ npm --prefix web ci
 npm --prefix web run check
 npm --prefix web test
 
-# Start local dev server or production PWA preview
+# Start local dev server or build & sync Android APK
 npm --prefix web run dev
 ```
 
@@ -99,9 +99,9 @@ npm --prefix web run dev
 ## Delivery Roadmap
 
 - [x] **Milestone 0 — Foundation, Contracts & Portfolio Governance:** JSON Schema v1, declarative `config/`, ADRs, security boundaries, and full product/engineering documentation.
-- [x] **Milestone 1 — Offline-First Android WebAPK (`web/`):** Warm Paper / Espresso OLED PWA, 6-track funnel, 4-card swipe deck, instant `Tap-to-Explain` bottom sheets, `"Previously on..."` drawer, and 7-day edition switcher.
+- [x] **Milestone 1 — Offline-First Android Frontend (`web/`):** Warm Paper / Espresso OLED themes, 6-track funnel, 4-card swipe deck, instant `Tap-to-Explain` bottom sheets, `"Previously on..."` drawer, and 7-day edition switcher.
 - [x] **Milestone 2 — Resilient Ingestion & Grounded AI Pipeline (`pipeline/` & `evals/`):** Async RSS fetcher/sanitizer, Story Ledger deduplication, Gemini constrained structured outputs, Poka-Yoke validators, and offline golden eval runner.
-- [x] **Milestone 3 — CI/CD, 05:30 UK Cron & GitHub Pages Go-Live (`.github/workflows/`):** Automated lint/type/test CI, scheduled morning edition workflow with Markdown Job Summaries, and live Android installation at **[andreictinn.github.io/parallax](https://andreictinn.github.io/parallax/)**.
+- [x] **Milestone 3 — CI/CD, 05:30 UK Cron & Standalone Android APK (`web/android/`):** Automated lint/type/test/Gradle CI, scheduled morning edition workflow with GitHub Pages JSON CDN (`andreictinn.github.io/parallax`), and standalone Capacitor Android APK (`com.andreictinn.parallax`).
 
 ---
 

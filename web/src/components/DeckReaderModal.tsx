@@ -1,4 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Browser } from '@capacitor/browser';
+import { Haptics, ImpactStyle, NotificationType } from '@capacitor/haptics';
+import { isNativeCapacitorRuntime } from '../lib/api';
 import { sanitizeExternalUrl } from '../lib/url';
 import type { InlineExplainer, StoryDeck, StoryThread } from '../types/edition';
 import { RichTextWithExplainers } from './RichTextWithExplainers';
@@ -25,7 +28,16 @@ export function DeckReaderModal({
   onClose,
 }: DeckReaderModalProps) {
   const [cardIndex, setCardIndex] = useState(0);
+  const [dragX, setDragX] = useState(0);
+  const [isSwiping, setIsSwiping] = useState(false);
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
+  const swipeAxisLockedRef = useRef<'x' | 'y' | null>(null);
+  const mainScrollRef = useRef<HTMLElement | null>(null);
+
+  const triggerCardHaptic = useCallback(() => {
+    if (!isNativeCapacitorRuntime()) return;
+    void Haptics.impact({ style: ImpactStyle.Light }).catch(() => {});
+  }, []);
 
   const totalCards = deck.cards.length;
   const activeCard = deck.cards[cardIndex] ?? deck.cards[0];
@@ -36,18 +48,32 @@ export function DeckReaderModal({
   }, [deck.id]);
 
   useEffect(() => {
+    if (mainScrollRef.current) {
+      mainScrollRef.current.scrollTop = 0;
+    }
+  }, [cardIndex, deck.id]);
+
+  useEffect(() => {
     if (cardIndex === totalCards - 1 && !isCompleted) {
       onCompleteDeck(deck.id);
     }
   }, [cardIndex, deck.id, isCompleted, onCompleteDeck, totalCards]);
 
   const goPrev = useCallback(() => {
-    setCardIndex((idx) => Math.max(0, idx - 1));
-  }, []);
+    setCardIndex((idx) => {
+      if (idx === 0) return idx;
+      triggerCardHaptic();
+      return idx - 1;
+    });
+  }, [triggerCardHaptic]);
 
   const goNext = useCallback(() => {
-    setCardIndex((idx) => Math.min(totalCards - 1, idx + 1));
-  }, [totalCards]);
+    setCardIndex((idx) => {
+      if (idx >= totalCards - 1) return idx;
+      triggerCardHaptic();
+      return idx + 1;
+    });
+  }, [totalCards, triggerCardHaptic]);
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -69,11 +95,39 @@ export function DeckReaderModal({
     const firstTouch = event.touches[0];
     if (!firstTouch) return;
     touchStartRef.current = { x: firstTouch.clientX, y: firstTouch.clientY };
+    swipeAxisLockedRef.current = null;
+    setIsSwiping(true);
+  };
+
+  const handleTouchMove = (event: React.TouchEvent<HTMLDivElement>) => {
+    const start = touchStartRef.current;
+    const currentTouch = event.touches[0];
+    if (!start || !currentTouch) return;
+
+    const deltaX = currentTouch.clientX - start.x;
+    const deltaY = currentTouch.clientY - start.y;
+
+    if (!swipeAxisLockedRef.current) {
+      if (Math.abs(deltaX) < 8 && Math.abs(deltaY) < 8) return;
+      swipeAxisLockedRef.current =
+        Math.abs(deltaX) > Math.abs(deltaY) ? 'x' : 'y';
+    }
+
+    if (swipeAxisLockedRef.current !== 'x') return;
+
+    const atStartEdge = cardIndex === 0 && deltaX > 0;
+    const atEndEdge = cardIndex === totalCards - 1 && deltaX < 0;
+    const dampedX = atStartEdge || atEndEdge ? deltaX * 0.25 : deltaX * 0.7;
+    setDragX(Math.max(-140, Math.min(140, dampedX)));
   };
 
   const handleTouchEnd = (event: React.TouchEvent<HTMLDivElement>) => {
     const start = touchStartRef.current;
     touchStartRef.current = null;
+    swipeAxisLockedRef.current = null;
+    setIsSwiping(false);
+    setDragX(0);
+
     const endTouch = event.changedTouches[0];
     if (!start || !endTouch) return;
 
@@ -81,7 +135,10 @@ export function DeckReaderModal({
     const deltaY = endTouch.clientY - start.y;
 
     // Ignore predominantly vertical scroll gestures
-    if (Math.abs(deltaX) < SWIPE_THRESHOLD_PX || Math.abs(deltaY) > Math.abs(deltaX)) {
+    if (
+      Math.abs(deltaX) < SWIPE_THRESHOLD_PX ||
+      Math.abs(deltaY) > Math.abs(deltaX)
+    ) {
       return;
     }
 
@@ -100,12 +157,12 @@ export function DeckReaderModal({
       aria-label={deck.headline}
     >
       {/* Top Reader Chrome */}
-      <header className="max-w-xl w-full mx-auto px-4 pt-3 pb-2">
-        <div className="flex items-center justify-between gap-2 mb-3">
+      <header className="max-w-xl w-full mx-auto px-4 pb-1 safe-top">
+        <div className="flex items-center justify-between gap-2 mb-1">
           <button
             type="button"
             onClick={onClose}
-            className="text-xs font-medium px-3 py-1.5 rounded-lg bg-chip text-ink hover:opacity-85 transition-opacity cursor-pointer"
+            className="min-h-[44px] text-xs font-medium px-3.5 py-2 rounded-lg bg-chip text-ink hover:opacity-85 transition-opacity cursor-pointer"
           >
             ← Briefs
           </button>
@@ -119,7 +176,7 @@ export function DeckReaderModal({
                     onOpenThread(deck.thread, deck.headline, editionDate);
                   }
                 }}
-                className="text-[11px] font-medium px-2.5 py-1 rounded-full bg-accent-soft text-accent hover:opacity-85 cursor-pointer"
+                className="min-h-[44px] text-[11px] font-medium px-3 py-2 rounded-full bg-accent-soft text-accent hover:opacity-85 cursor-pointer"
               >
                 ↺ Previously on
               </button>
@@ -130,7 +187,7 @@ export function DeckReaderModal({
           </div>
         </div>
 
-        {/* 4-Segment Progress Bar */}
+        {/* 4-Segment Progress Bar (44dp+ vertical hit area) */}
         <div
           className="grid grid-cols-4 gap-1.5"
           role="tablist"
@@ -144,20 +201,29 @@ export function DeckReaderModal({
               aria-selected={idx === cardIndex}
               aria-label={`Card ${String(idx + 1)}: ${card.label}`}
               onClick={() => {
-                setCardIndex(idx);
+                if (idx !== cardIndex) {
+                  triggerCardHaptic();
+                  setCardIndex(idx);
+                }
               }}
-              className={`h-1.5 rounded-full transition-colors cursor-pointer ${
-                idx <= cardIndex ? 'bg-accent' : 'bg-line'
-              }`}
-            />
+              className="py-3 flex items-center cursor-pointer"
+            >
+              <span
+                className={`h-1.5 w-full rounded-full transition-colors ${
+                  idx <= cardIndex ? 'bg-accent' : 'bg-line'
+                }`}
+              />
+            </button>
           ))}
         </div>
       </header>
 
       {/* Main Swipeable Card Surface */}
       <main
-        className="flex-1 max-w-xl w-full mx-auto px-4 py-3 flex flex-col overflow-y-auto"
+        ref={mainScrollRef}
+        className="flex-1 max-w-xl w-full mx-auto px-4 py-2 flex flex-col overflow-y-auto overflow-x-hidden"
         onTouchStart={handleTouchStart}
+        onTouchMove={handleTouchMove}
         onTouchEnd={handleTouchEnd}
       >
         <div className="text-[11px] font-semibold uppercase tracking-wider text-muted mb-1">
@@ -167,7 +233,14 @@ export function DeckReaderModal({
           {deck.headline}
         </h2>
 
-        <article className="flex-1 bg-card border border-line rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col justify-between">
+        <article
+          className={`flex-1 bg-card border border-line rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col justify-between ${
+            isSwiping ? '' : 'transition-transform duration-200 ease-out'
+          }`}
+          style={{
+            transform: dragX !== 0 ? `translateX(${String(dragX)}px)` : undefined,
+          }}
+        >
           <div>
             <div className="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-accent-soft text-accent mb-3">
               {activeCard.label}
@@ -221,6 +294,12 @@ export function DeckReaderModal({
                             href={safeUrl}
                             target="_blank"
                             rel="noopener noreferrer"
+                            onClick={(e) => {
+                              if (isNativeCapacitorRuntime()) {
+                                e.preventDefault();
+                                void Browser.open({ url: safeUrl });
+                              }
+                            }}
                             className="group flex items-start justify-between gap-2 p-2.5 rounded-xl bg-paper border border-line hover:border-accent transition-colors"
                           >
                             <div>
@@ -272,7 +351,7 @@ export function DeckReaderModal({
             type="button"
             onClick={goPrev}
             disabled={cardIndex === 0}
-            className="px-4 py-3 rounded-xl border border-line bg-card text-sm font-medium text-ink disabled:opacity-35 cursor-pointer disabled:cursor-not-allowed"
+            className="min-h-[48px] px-4 py-3 rounded-xl border border-line bg-card text-sm font-medium text-ink disabled:opacity-35 cursor-pointer disabled:cursor-not-allowed"
           >
             ← Prev
           </button>
@@ -281,7 +360,7 @@ export function DeckReaderModal({
             <button
               type="button"
               onClick={goNext}
-              className="flex-1 py-3 px-5 rounded-xl bg-accent text-white text-sm font-semibold hover:opacity-95 transition-opacity cursor-pointer"
+              className="min-h-[48px] flex-1 py-3 px-5 rounded-xl bg-accent text-white text-sm font-semibold hover:opacity-95 transition-opacity cursor-pointer"
             >
               Next Card ({cardIndex + 2}/{totalCards}) →
             </button>
@@ -289,10 +368,15 @@ export function DeckReaderModal({
             <button
               type="button"
               onClick={() => {
+                if (isNativeCapacitorRuntime()) {
+                  void Haptics.notification({
+                    type: NotificationType.Success,
+                  }).catch(() => {});
+                }
                 onCompleteDeck(deck.id);
                 onClose();
               }}
-              className="flex-1 py-3 px-5 rounded-xl bg-accent text-white text-sm font-semibold hover:opacity-95 transition-opacity cursor-pointer"
+              className="min-h-[48px] flex-1 py-3 px-5 rounded-xl bg-accent text-white text-sm font-semibold hover:opacity-95 transition-opacity cursor-pointer"
             >
               ✓ Brief Complete · Done
             </button>

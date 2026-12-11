@@ -5,6 +5,16 @@ All notable changes to **Parallax** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-11
+
+### Changed
+- **Standalone Android APK Focus (De-scoped WebAPK/PWA):**
+  - Removed `vite-plugin-pwa`, Workbox Service Worker caching, and `PwaUpdateBanner.tsx`; superseded [ADR-003](docs/adr/003-offline-first-android-webapk.md) with [ADR-005](docs/adr/005-capacitor-native-android-apk.md).
+  - Added `@capacitor/app`, `@capacitor/browser`, `@capacitor/status-bar`, and `@capacitor/haptics` for native Android back-button overlay dismissal, Chrome Custom Tabs for Card 4 sources, dynamic status-bar contrast (`paper` vs `oled`), and reader haptics.
+  - Added `.safe-top` (`env(safe-area-inset-top)`) edge-to-edge inset handling, `2500ms` `AbortController` fetch timeouts with cache-first daily edition reads and 14-day native cache pruning, and foreground resume edition sync.
+  - Built shared swipe-to-dismiss `BottomSheet` with scroll locking and focus restoration, axis-locked reader swipe drag-follow with scroll reset, and 44–48dp mobile touch targets.
+  - Aligned `web/package.json` and `web/android/app/build.gradle` (`versionCode 2`, `versionName "1.2.0"`), polished Android 12+ `Theme.SplashScreen` attributes, and added `android-ci` (`cap sync android` + `./gradlew testDebugUnitTest assembleDebug`) to `.github/workflows/ci.yml`.
+
 ## [1.1.0] - 2026-12-11
 
 ### Added

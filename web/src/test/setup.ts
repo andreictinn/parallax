@@ -1,5 +1,4 @@
 import '@testing-library/jest-dom/vitest';
-import { vi } from 'vitest';
 
 // Node 25/26 defines a global `localStorage` getter returning `undefined`
 // without `--localstorage-file`, shadowing jsdom's Storage implementation.
@@ -37,11 +36,3 @@ if (typeof window !== 'undefined' && typeof window.localStorage === 'undefined')
     writable: true,
   });
 }
-
-vi.mock('virtual:pwa-register/react', () => ({
-  useRegisterSW: () => ({
-    needRefresh: [false, vi.fn()],
-    offlineReady: [false, vi.fn()],
-    updateServiceWorker: vi.fn(),
-  }),
-}));

@@ -1,4 +1,4 @@
-name: Deploy Android WebAPK (GitHub Pages)
+name: Deploy Editions CDN (GitHub Pages)
 
 on:
   push:
@@ -45,7 +45,7 @@ jobs:
       - name: Install frontend dependencies
         run: npm --prefix web ci
 
-      - name: Build production PWA
+      - name: Build static editions bundle
         run: npm --prefix web run build
 
       - name: Upload Pages artifact

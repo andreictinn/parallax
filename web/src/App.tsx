@@ -1,9 +1,12 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { App as CapApp } from '@capacitor/app';
+import { StatusBar, Style } from '@capacitor/status-bar';
 import {
   fetchDailyEdition,
   fetchEditionIndex,
   formatEditionDateLong,
   formatEditionDateShort,
+  isNativeCapacitorRuntime,
 } from './lib/api';
 import {
   loadLocalState,
@@ -22,7 +25,6 @@ import type {
 import { DeckReaderModal } from './components/DeckReaderModal';
 import { EditionSwitcherSheet } from './components/EditionSwitcherSheet';
 import { ExplainerSheet } from './components/ExplainerSheet';
-import { PwaUpdateBanner } from './components/PwaUpdateBanner';
 import { ThreadSheet } from './components/ThreadSheet';
 
 const SHORT_TRACK_LABELS: Record<TrackId, string> = {
@@ -64,16 +66,22 @@ export function App() {
     null,
   );
   const [isSwitcherOpen, setIsSwitcherOpen] = useState<boolean>(false);
+  const [isRefreshingIndex, setIsRefreshingIndex] = useState<boolean>(false);
+  const lastIndexFetchMsRef = useRef<number>(0);
 
-  // Sync theme attribute + Android WebAPK status-bar meta theme-color
+  // Sync theme attribute + Android native status bar
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', localState.theme);
     const metaTheme = document.getElementById('meta-theme-color');
+    const themeColor = localState.theme === 'oled' ? '#12100E' : '#FAF6F0';
     if (metaTheme) {
-      metaTheme.setAttribute(
-        'content',
-        localState.theme === 'oled' ? '#12100E' : '#FAF6F0',
-      );
+      metaTheme.setAttribute('content', themeColor);
+    }
+    if (isNativeCapacitorRuntime()) {
+      void StatusBar.setStyle({
+        style: localState.theme === 'oled' ? Style.Dark : Style.Light,
+      }).catch(() => {});
+      void StatusBar.setBackgroundColor({ color: themeColor }).catch(() => {});
     }
     saveLocalState(localState);
   }, [localState]);
@@ -94,9 +102,13 @@ export function App() {
     };
   }, []);
 
-  // Android edge-swipe Back gesture friendly overlay dismissal
+  // Android hardware/gesture Back button overlay dismissal stack
   useEffect(() => {
-    const handlePopState = () => {
+    if (!isNativeCapacitorRuntime()) return;
+    let listenerHandle: { remove: () => Promise<void> } | null = null;
+    let disposed = false;
+
+    void CapApp.addListener('backButton', () => {
       if (activeExplainer) {
         setActiveExplainer(null);
       } else if (activeThread) {
@@ -105,16 +117,26 @@ export function App() {
         setIsSwitcherOpen(false);
       } else if (activeDeck) {
         setActiveDeck(null);
+      } else {
+        void CapApp.exitApp();
       }
-    };
-    window.addEventListener('popstate', handlePopState);
+    }).then((handle) => {
+      if (disposed) {
+        void handle.remove();
+      } else {
+        listenerHandle = handle;
+      }
+    });
+
     return () => {
-      window.removeEventListener('popstate', handlePopState);
+      disposed = true;
+      if (listenerHandle) {
+        void listenerHandle.remove();
+      }
     };
   }, [activeDeck, activeExplainer, activeThread, isSwitcherOpen]);
 
-  const openDeckWithHistory = useCallback((deck: StoryDeck) => {
-    window.history.pushState({ parallaxOverlay: 'deck' }, '');
+  const openDeck = useCallback((deck: StoryDeck) => {
     setActiveDeck(deck);
   }, []);
 
@@ -127,6 +149,7 @@ export function App() {
       try {
         const idx = await fetchEditionIndex();
         if (cancelled) return;
+        lastIndexFetchMsRef.current = Date.now();
         setEditionIndex(idx);
 
         const initialDate = idx.latest_date ?? idx.editions[0]?.date ?? '';
@@ -153,6 +176,44 @@ export function App() {
       cancelled = true;
     };
   }, []);
+
+  // Foreground resume sync for 05:30 UK daily editions
+  useEffect(() => {
+    if (!isNativeCapacitorRuntime()) return;
+    const REFRESH_INTERVAL_MS = 15 * 60 * 1000;
+    let listenerHandle: { remove: () => Promise<void> } | null = null;
+    let disposed = false;
+
+    void CapApp.addListener('appStateChange', ({ isActive }) => {
+      if (!isActive) return;
+      if (Date.now() - lastIndexFetchMsRef.current < REFRESH_INTERVAL_MS) {
+        return;
+      }
+      void fetchEditionIndex()
+        .then((idx) => {
+          lastIndexFetchMsRef.current = Date.now();
+          setEditionIndex(idx);
+          const nextLatest = idx.latest_date ?? idx.editions[0]?.date;
+          if (nextLatest && nextLatest > activeDate) {
+            setActiveDate(nextLatest);
+          }
+        })
+        .catch(() => {});
+    }).then((handle) => {
+      if (disposed) {
+        void handle.remove();
+      } else {
+        listenerHandle = handle;
+      }
+    });
+
+    return () => {
+      disposed = true;
+      if (listenerHandle) {
+        void listenerHandle.remove();
+      }
+    };
+  }, [activeDate]);
 
   // Load selected daily edition payload
   useEffect(() => {
@@ -191,6 +252,24 @@ export function App() {
       return { ...prev, theme: nextTheme };
     });
   }, []);
+
+  const handleRefreshIndex = useCallback(() => {
+    if (isRefreshingIndex) return;
+    setIsRefreshingIndex(true);
+    void fetchEditionIndex()
+      .then((idx) => {
+        lastIndexFetchMsRef.current = Date.now();
+        setEditionIndex(idx);
+        const nextLatest = idx.latest_date ?? idx.editions[0]?.date;
+        if (nextLatest && nextLatest > activeDate) {
+          setActiveDate(nextLatest);
+        }
+      })
+      .catch(() => {})
+      .finally(() => {
+        setIsRefreshingIndex(false);
+      });
+  }, [activeDate, isRefreshingIndex]);
 
   const markDeckCompleted = useCallback(
     (deckId: string) => {
@@ -236,8 +315,8 @@ export function App() {
   return (
     <div className="min-h-screen bg-paper text-ink font-sans flex flex-col">
       {/* Sticky Top Masthead */}
-      <header className="sticky top-0 z-20 bg-paper/95 backdrop-blur border-b border-line">
-        <div className="max-w-xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+      <header className="sticky top-0 z-20 bg-paper/95 backdrop-blur border-b border-line safe-top">
+        <div className="max-w-xl mx-auto px-4 pb-3 flex items-center justify-between gap-2">
           <div className="flex items-baseline gap-2">
             <h1 className="font-serif text-2xl font-bold tracking-tight text-ink">
               Parallax<span className="text-accent">.</span>
@@ -256,7 +335,7 @@ export function App() {
                 onClick={() => {
                   setIsSwitcherOpen(true);
                 }}
-                className="text-xs font-medium px-3 py-1.5 rounded-lg border border-line bg-card text-ink hover:border-accent transition-colors cursor-pointer"
+                className="min-h-[44px] text-xs font-medium px-3 py-2 rounded-lg border border-line bg-card text-ink hover:border-accent transition-colors cursor-pointer"
                 aria-label="Switch daily edition"
               >
                 {activeDate ? formatEditionDateShort(activeDate) : 'Editions'} ▾
@@ -266,7 +345,7 @@ export function App() {
             <button
               type="button"
               onClick={toggleTheme}
-              className="w-8 h-8 rounded-lg border border-line bg-card text-ink flex items-center justify-center hover:border-accent transition-colors cursor-pointer"
+              className="w-11 h-11 rounded-lg border border-line bg-card text-ink flex items-center justify-center hover:border-accent transition-colors cursor-pointer"
               aria-label={
                 localState.theme === 'paper'
                   ? 'Switch to Espresso OLED night mode'
@@ -302,7 +381,7 @@ export function App() {
                   onClick={() => {
                     setActiveTrackId(track.id);
                   }}
-                  className={`shrink-0 text-xs font-medium px-3 py-1.5 rounded-full border transition-colors flex items-center gap-1.5 cursor-pointer ${
+                  className={`shrink-0 min-h-[40px] text-xs font-medium px-3.5 py-2 rounded-full border transition-colors flex items-center gap-1.5 cursor-pointer ${
                     isSelected
                       ? 'bg-accent border-accent text-white'
                       : 'bg-card border-line text-ink hover:bg-chip'
@@ -432,12 +511,12 @@ export function App() {
                     <article
                       key={deck.id}
                       onClick={() => {
-                        openDeckWithHistory(deck);
+                        openDeck(deck);
                       }}
                       onKeyDown={(e) => {
                         if (e.key === 'Enter' || e.key === ' ') {
                           e.preventDefault();
-                          openDeckWithHistory(deck);
+                          openDeck(deck);
                         }
                       }}
                       tabIndex={0}
@@ -557,6 +636,8 @@ export function App() {
           editions={editionIndex.editions}
           activeDate={activeDate}
           latestDate={editionIndex.latest_date}
+          isRefreshing={isRefreshingIndex}
+          onRefresh={handleRefreshIndex}
           onSelectDate={(date) => {
             setActiveDate(date);
             setActiveDeck(null);
@@ -566,8 +647,6 @@ export function App() {
           }}
         />
       )}
-
-      <PwaUpdateBanner />
     </div>
   );
 }

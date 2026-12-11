@@ -52,7 +52,7 @@ Information workers face a structural failure in modern news consumption:
 | Product Decision | Chosen Approach | Rejected Alternative | Rationale |
 | :--- | :--- | :--- | :--- |
 | **Interaction Model** | **100% Pre-Baked Inline Explainers** | Live per-story LLM chat box | Eliminates runtime server infrastructure, API key exposure, spinner latency, and offline failures while covering 90% of reader curiosity. |
-| **Mobile Delivery** | **Android Chrome WebAPK (PWA)** | Native Kotlin / Play Store build | Compiles into a true Android launcher package with offline Service Worker caching at `$0` distribution cost. |
+| **Mobile Delivery** | **Standalone Android APK (Capacitor)** | Native Kotlin / Play Store build | Compiles `web/dist` into a true Android `.apk` (`com.andreictinn.parallax`) with native Back/status-bar/haptics and 05:30 UK JSON updates from GitHub Pages at `$0` cost. |
 | **Personalization Scope** | **Shared Curated Feed (≤5 Readers)** | Per-user accounts & custom feeds | Removes auth, user databases, and N× LLM synthesis multiplication—keeping daily compute deterministic and free. |
 
 ### `$0.00/Month` Unit Economics Breakdown

@@ -1,13 +1,13 @@
 # AGENTS.md — Operational Contract for Parallax
 
-**Parallax** is an offline-first Android microlearning news briefing PWA (Chrome WebAPK) paired with a zero-cost (`$0.00/mo`) daily batch AI synthesis pipeline running on GitHub Actions and GitHub Pages.
+**Parallax** is an offline-first standalone Android microlearning news briefing app (Capacitor APK) paired with a zero-cost (`$0.00/mo`) daily batch AI synthesis pipeline running on GitHub Actions and serving static JSON editions via GitHub Pages.
 
 ## 1. Repository Boundaries
 - `schemas/edition.v1.json` — **Single Source of Truth** data contract between `pipeline/` and `web/`.
 - `config/` — Human-edited declarative configuration (`sources.yaml`, `editorial_profile.md`, `prompts/*.md`).
 - `pipeline/` — Python 3.12+ batch ingestion, deduplication, Gemini structured synthesis, and deterministic validators.
 - `evals/` — Frozen RSS fixtures and offline evaluation runner for testing prompt/model changes.
-- `web/` — Vite + React 19 + Strict TypeScript + Tailwind CSS + Workbox (`vite-plugin-pwa`) static frontend.
+- `web/` — Vite + React 19 + Strict TypeScript + Tailwind CSS + Capacitor Android (`web/android/`) frontend.
 - `data/` — Rolling 7-day static edition payloads (`editions/YYYY-MM-DD.json`, `editions/index.json`) and `story_ledger.json`.
 - `docs/` — Product specification, system architecture, operations runbook, and Architecture Decision Records (`docs/adr/`).
 

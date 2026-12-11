@@ -1,4 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest';
+import { pruneNativeEditionCache } from '../lib/api';
 import {
   loadLocalState,
   pruneCompletedDecks,
@@ -103,5 +104,29 @@ describe('Local Device Storage (parallax.state.v1)', () => {
     const state = loadLocalState('2026-12-08');
     expect(state.version).toBe(1);
     expect(state.completedDecks).toEqual({});
+  });
+
+  it('prunes cached native editions older than 14 days', () => {
+    window.localStorage.setItem(
+      'parallax.native_cache.v1.edition.2026-11-15',
+      '{}',
+    );
+    window.localStorage.setItem(
+      'parallax.native_cache.v1.edition.2026-12-08',
+      '{}',
+    );
+    window.localStorage.setItem('parallax.native_cache.v1.index', '{}');
+
+    pruneNativeEditionCache('2026-12-11');
+
+    expect(
+      window.localStorage.getItem('parallax.native_cache.v1.edition.2026-11-15'),
+    ).toBeNull();
+    expect(
+      window.localStorage.getItem('parallax.native_cache.v1.edition.2026-12-08'),
+    ).toBe('{}');
+    expect(
+      window.localStorage.getItem('parallax.native_cache.v1.index'),
+    ).toBe('{}');
   });
 });

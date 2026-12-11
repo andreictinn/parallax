@@ -21,7 +21,7 @@
     "noUncheckedIndexedAccess": true,
     "esModuleInterop": true,
     "resolveJsonModule": true,
-    "types": ["vite-plugin-pwa/client", "vitest/globals", "node"]
+    "types": ["vitest/globals", "node"]
   },
   "include": ["src"]
 }

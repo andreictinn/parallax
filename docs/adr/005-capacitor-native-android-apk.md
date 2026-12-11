@@ -4,11 +4,11 @@
 - **Date:** 2026-12-11
 
 ## Context
-While Chrome WebAPK provides zero-install distribution, a standalone native Android `.apk` (`com.andreictinn.parallax`) installed directly via `adb` offers an authentic Android application package without browser dependency, while still needing daily 05:30 UK updates without reinstalling the `.apk`.
+Parallax targets a standalone native Android `.apk` (`com.andreictinn.parallax`) installed directly via `adb` for an authentic Android application package without browser or WebAPK dependency, while still receiving daily 05:30 UK updates without reinstalling the `.apk`.
 
 ## Decision
-Wrap `web/dist` using **Capacitor** (`@capacitor/core`, `@capacitor/android`) into a native Android APK (`web/android/`). Inside the native Android runtime, `web/src/lib/api.ts` fetches fresh daily editions over HTTPS from GitHub Pages (`https://andreictinn.github.io/parallax/data/editions/`), caches them locally for offline reading, and falls back to bundled APK assets when offline.
+Wrap `web/dist` using **Capacitor** (`@capacitor/core`, `@capacitor/android`, `@capacitor/app`, `@capacitor/browser`, `@capacitor/status-bar`, `@capacitor/haptics`) as a **standalone Android-only APK** (`web/android/`), de-scoping the `vite-plugin-pwa` / Workbox WebAPK layer (superseding ADR-003). Inside the Android runtime, `web/src/lib/api.ts` renders cached/bundled editions immediately and refreshes daily editions over HTTPS from GitHub Pages (`https://andreictinn.github.io/parallax/data/editions/`).
 
 ## Consequences
-- **Positive:** True standalone Android `.apk` installed directly on Pixel hardware over USB; 100% offline cold-boot; automatic daily briefing updates from GitHub Pages with zero `.apk` reinstalls; GitHub Pages web deployment remains unaffected.
-- **Negative / Trade-offs:** Adds Capacitor dependencies to `web/package.json` and requires Android SDK + JDK 21 for local `.apk` compilation.
+- **Positive:** Single standalone Android `.apk` installed directly on Pixel hardware over USB; 100% offline cold-boot; instant cache-first startup with background daily updates from GitHub Pages; native hardware Back button, Chrome Custom Tabs, status bar theming, and haptics; no Service Worker / WebAPK dual-runtime complexity.
+- **Negative / Trade-offs:** Adds Capacitor core + official plugins to `web/package.json` and requires Android SDK + JDK 21 for local `.apk` compilation.
