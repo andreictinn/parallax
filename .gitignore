@@ -25,6 +25,16 @@ web/dist/
 web/dev-dist/
 *.tsbuildinfo
 
+# Capacitor Native Android Build Artifacts
+web/android/.gradle/
+web/android/.idea/
+web/android/build/
+web/android/app/build/
+web/android/capacitor-cordova-android-plugins/
+web/android/local.properties
+*.apk
+*.aab
+
 # OS & Editor
 .DS_Store
 Thumbs.db

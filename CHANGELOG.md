@@ -5,6 +5,14 @@ All notable changes to **Parallax** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-11
+
+### Added
+- **Native Android APK (`com.andreictinn.parallax`):**
+  - Packaged `web/dist` with Capacitor (`@capacitor/core`, `@capacitor/cli`, `@capacitor/android`) and custom Parallax launcher icons (`web/android/`).
+  - Updated `web/src/lib/api.ts` so the native Android APK syncs fresh daily editions from GitHub Pages when online and falls back seamlessly to local cache / bundled offline editions.
+  - Recorded [ADR-005](docs/adr/005-capacitor-native-android-apk.md).
+
 ## [1.0.0] - 2026-12-09
 
 ### Added

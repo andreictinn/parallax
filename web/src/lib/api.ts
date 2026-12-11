@@ -5,35 +5,109 @@ import {
   type EditionIndex,
 } from '../types/edition';
 
-export async function fetchEditionIndex(): Promise<EditionIndex> {
-  const response = await fetch('./data/editions/index.json', {
+const REMOTE_EDITIONS_BASE =
+  'https://andreictinn.github.io/parallax/data/editions';
+const NATIVE_CACHE_PREFIX = 'parallax.native_cache.v1.';
+
+function isNativeCapacitorRuntime(): boolean {
+  if (typeof window === 'undefined') return false;
+  const win = window as unknown as {
+    Capacitor?: { isNativePlatform?: () => boolean };
+  };
+  return Boolean(win.Capacitor?.isNativePlatform?.());
+}
+
+function readNativeCache<T>(
+  key: string,
+  validator: (data: unknown) => data is T,
+): T | null {
+  try {
+    const raw = window.localStorage.getItem(`${NATIVE_CACHE_PREFIX}${key}`);
+    if (!raw) return null;
+    const parsed: unknown = JSON.parse(raw);
+    return validator(parsed) ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeNativeCache(key: string, value: unknown): void {
+  try {
+    window.localStorage.setItem(
+      `${NATIVE_CACHE_PREFIX}${key}`,
+      JSON.stringify(value),
+    );
+  } catch {
+    // Ignore storage quota errors gracefully
+  }
+}
+
+async function fetchJsonWithValidator<T>(
+  url: string,
+  validator: (data: unknown) => data is T,
+  label: string,
+): Promise<T> {
+  const response = await fetch(url, {
     headers: { Accept: 'application/json' },
   });
   if (!response.ok) {
-    throw new Error(`Unable to load edition index (HTTP ${String(response.status)})`);
+    throw new Error(`Unable to load ${label} (HTTP ${String(response.status)})`);
   }
   const json: unknown = await response.json();
-  if (!isValidEditionIndex(json)) {
-    throw new Error('Edition index failed schema v1.0 contract check.');
+  if (!validator(json)) {
+    throw new Error(`${label} failed schema v1.0 contract check.`);
   }
   return json;
+}
+
+export async function fetchEditionIndex(): Promise<EditionIndex> {
+  if (isNativeCapacitorRuntime()) {
+    try {
+      const remote = await fetchJsonWithValidator(
+        `${REMOTE_EDITIONS_BASE}/index.json`,
+        isValidEditionIndex,
+        'remote edition index',
+      );
+      writeNativeCache('index', remote);
+      return remote;
+    } catch {
+      const cached = readNativeCache('index', isValidEditionIndex);
+      if (cached) return cached;
+    }
+  }
+
+  return fetchJsonWithValidator(
+    './data/editions/index.json',
+    isValidEditionIndex,
+    'edition index',
+  );
 }
 
 export async function fetchDailyEdition(date: string): Promise<DailyEdition> {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) {
     throw new Error(`Invalid edition date format: ${date}`);
   }
-  const response = await fetch(`./data/editions/${date}.json`, {
-    headers: { Accept: 'application/json' },
-  });
-  if (!response.ok) {
-    throw new Error(`Unable to load edition ${date} (HTTP ${String(response.status)})`);
+
+  if (isNativeCapacitorRuntime()) {
+    try {
+      const remote = await fetchJsonWithValidator(
+        `${REMOTE_EDITIONS_BASE}/${date}.json`,
+        isValidDailyEdition,
+        `remote edition ${date}`,
+      );
+      writeNativeCache(`edition.${date}`, remote);
+      return remote;
+    } catch {
+      const cached = readNativeCache(`edition.${date}`, isValidDailyEdition);
+      if (cached) return cached;
+    }
   }
-  const json: unknown = await response.json();
-  if (!isValidDailyEdition(json)) {
-    throw new Error(`Edition ${date} failed schema v1.0 contract check.`);
-  }
-  return json;
+
+  return fetchJsonWithValidator(
+    `./data/editions/${date}.json`,
+    isValidDailyEdition,
+    `edition ${date}`,
+  );
 }
 
 const SHORT_FORMATTER = new Intl.DateTimeFormat('en-GB', {
