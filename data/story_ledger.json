@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-11T22:15:33.116973Z",
+  "updated_at": "2026-12-12T20:57:34.451415Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -78,7 +78,7 @@
       "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
       "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "beats": [
         {
           "date": "2026-12-11",
@@ -87,6 +87,10 @@
         {
           "date": "2026-12-11",
           "summary": "Vladimir Putin declared eastern conquest inevitable during a marathon phone-in as fatal strikes and a Kyiv car bombing killed dozens, while US officials confirmed an unannounced visit by FBI Director Kash Patel to Moscow."
+        },
+        {
+          "date": "2026-12-12",
+          "summary": "Ukraine and Russia signal openness to Trump-backed holiday ceasefires and prisoner swaps amid severe ongoing strikes and senior military casualties."
         }
       ]
     },
@@ -170,7 +174,7 @@
       "thread_id": "thr-the-game-awards-2026-revelations",
       "thread_title": "The Game Awards 2026 Revelations",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "beats": [
         {
           "date": "2026-12-11",
@@ -179,6 +183,10 @@
         {
           "date": "2026-12-11",
           "summary": "GTA 6 swept The Game Awards 2026 with eight wins while major announcements revealed FromSoftware's Armored Core Prisoner's Vigil, BioShock remakes, and Witcher 4 casting details."
+        },
+        {
+          "date": "2026-12-12",
+          "summary": "GTA 6 cemented its historic dominance by securing eight wins at The Game Awards 2026, including Game of the Year, Best Narrative, and Best Performance."
         }
       ]
     },
@@ -198,11 +206,15 @@
       "thread_id": "thr-broadcom-vmware-support-entitlement-restrict",
       "thread_title": "Broadcom VMware Support Entitlement Restrictions",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "beats": [
         {
           "date": "2026-12-11",
           "summary": "Broadcom requires entitlement-verified logins for VMware support access, intensifying enterprise software monetization and driving cloud risk assessments."
+        },
+        {
+          "date": "2026-12-12",
+          "summary": "Broadcom enforces entitlement-verified logins for VMware support articles, escalating enterprise software monetization and driving cloud risk assessments."
         }
       ]
     },
@@ -222,11 +234,15 @@
       "thread_id": "thr-manchester-city-council-and-weis-group-dispu",
       "thread_title": "Manchester City Council and Weis Group Dispute",
       "track_id": "uk-northwest-money",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "beats": [
         {
           "date": "2026-12-11",
           "summary": "Manchester City Council's solicitor rebuked Weis Group advisors over oppressive correspondence that is draining municipal resources."
+        },
+        {
+          "date": "2026-12-12",
+          "summary": "Manchester City Council's solicitor issued a stinging rebuke to Weis Group advisors over oppressive correspondence that is draining municipal resources."
         }
       ]
     },
@@ -246,11 +262,15 @@
       "thread_id": "thr-ai-breakthroughs-in-mathematical-problem-sol",
       "thread_title": "AI Breakthroughs in Mathematical Problem Solving",
       "track_id": "frontier-science",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "beats": [
         {
           "date": "2026-12-11",
           "summary": "AI models have accelerated major mathematical proofs across topology and analysis, while enduring theoretical barriers remain."
+        },
+        {
+          "date": "2026-12-12",
+          "summary": "AI models achieved a new milestone by resolving open questions in topology, number theory, and analysis, accelerating formal verification."
         }
       ]
     },
@@ -258,10 +278,14 @@
       "thread_id": "thr-alma-wideband-sensitivity-upgrade-first-ligh",
       "thread_title": "ALMA Wideband Sensitivity Upgrade First Light",
       "track_id": "frontier-science",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "beats": [
         {
           "date": "2026-12-11",
+          "summary": "The next-generation Band 6 Version 2 receiver for ALMA has achieved first light, marking a key milestone for the telescope's Wideband Sensitivity Upgrade."
+        },
+        {
+          "date": "2026-12-12",
           "summary": "The next-generation Band 6 Version 2 receiver for ALMA has achieved first light, marking a key milestone for the telescope's Wideband Sensitivity Upgrade."
         }
       ]
@@ -275,6 +299,66 @@
         {
           "date": "2026-12-11",
           "summary": "Network N, publisher of PCGamesN and Pocket Tactics, is laying off the majority of its editorial staff due to declining traffic and ad revenues."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
+      "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-12",
+      "beats": [
+        {
+          "date": "2026-12-12",
+          "summary": "A series of massive explosions at an explosives plant in Bari\u010d, Serbia, killed 11 people and injured over 1,700, prompting three days of national mourning."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-india-canada-diplomatic-and-trade-rapprochem",
+      "thread_title": "India-Canada Diplomatic and Trade Rapprochement",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-12",
+      "beats": [
+        {
+          "date": "2026-12-12",
+          "summary": "Indian Prime Minister Narendra Modi's official visit to Canada initiates a strategic bilateral reset to prioritize trade over lingering tensions from the 2023 security dispute."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-openai-gpt-6-3-astra-frontier-model-release-",
+      "thread_title": "OpenAI GPT-6.3 Astra Frontier Model Release and Economics",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-12",
+      "beats": [
+        {
+          "date": "2026-12-12",
+          "summary": "OpenAI released GPT-6.3 Astra, featuring top-tier benchmark scores, a 25% API speed boost, and significantly lower output token costs per task."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-eccles-1-300-home-masterplan-call-in-defeate",
+      "thread_title": "Eccles 1,300-Home Masterplan Call-In Defeated",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-12",
+      "beats": [
+        {
+          "date": "2026-12-12",
+          "summary": "Reform UK councillors' bid to call in the 1,300-home Eccles masterplan for additional full council scrutiny in Greater Manchester failed after being outvoted."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-exodus-and-the-post-bioware-rpg-landscape",
+      "thread_title": "Exodus and the Post-BioWare RPG Landscape",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-12",
+      "beats": [
+        {
+          "date": "2026-12-12",
+          "summary": "Former BioWare developers behind Exodus acknowledge that BioWare's closure and Mass Effect 5's cancellation create an opportunity for their sci-fi RPG."
         }
       ]
     }

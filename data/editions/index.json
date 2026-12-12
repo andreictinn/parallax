@@ -1,8 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-11T22:16:43.549285Z",
-  "latest_date": "2026-12-11",
+  "updated_at": "2026-12-12T20:58:33.618855Z",
+  "latest_date": "2026-12-12",
   "editions": [
+    {
+      "date": "2026-12-12",
+      "summary": "Catastrophic Explosions Devastate Serbian Arms Plant in Bari\u010d; Broadcom Restricts VMware Support Access Behind Verified Entitlements; Manchester City Council Rebukes Weis Group Advisors Over Oppressive Correspondence",
+      "deck_count": 11,
+      "core_count": 3
+    },
     {
       "date": "2026-12-11",
       "summary": "Gadi Eisenkot Assumes Office as Israel's New Prime Minister; Unpatched orjson Vulnerabilities Threaten Millions of Enterprise AI Installations; Relentless submits \u00a3535m Manchester mixed-use plan for council approval",
