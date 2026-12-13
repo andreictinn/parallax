@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-12T20:57:34.451415Z",
+  "updated_at": "2026-12-13T20:12:42.027870Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -174,7 +174,7 @@
       "thread_id": "thr-the-game-awards-2026-revelations",
       "thread_title": "The Game Awards 2026 Revelations",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "beats": [
         {
           "date": "2026-12-11",
@@ -187,6 +187,10 @@
         {
           "date": "2026-12-12",
           "summary": "GTA 6 cemented its historic dominance by securing eight wins at The Game Awards 2026, including Game of the Year, Best Narrative, and Best Performance."
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "The Witcher 4 secured over one million wishlists in under 24 hours following its trailer reveal featuring Lady Gaga at The Game Awards."
         }
       ]
     },
@@ -306,11 +310,15 @@
       "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
       "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "beats": [
         {
           "date": "2026-12-12",
           "summary": "A series of massive explosions at an explosives plant in Bari\u010d, Serbia, killed 11 people and injured over 1,700, prompting three days of national mourning."
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "The death toll from the Bari\u010d explosives factory blasts rose to 13 as national mourning continued and authorities investigated potential sabotage amid ongoing evacuation risks."
         }
       ]
     },
@@ -318,11 +326,15 @@
       "thread_id": "thr-india-canada-diplomatic-and-trade-rapprochem",
       "thread_title": "India-Canada Diplomatic and Trade Rapprochement",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "beats": [
         {
           "date": "2026-12-12",
           "summary": "Indian Prime Minister Narendra Modi's official visit to Canada initiates a strategic bilateral reset to prioritize trade over lingering tensions from the 2023 security dispute."
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "Canada and India conclude negotiations on a major trade deal to cut bilateral tariffs, formalizing a strategic diplomatic reset following Prime Minister Narendra Modi's visit."
         }
       ]
     },
@@ -354,11 +366,63 @@
       "thread_id": "thr-exodus-and-the-post-bioware-rpg-landscape",
       "thread_title": "Exodus and the Post-BioWare RPG Landscape",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "beats": [
         {
           "date": "2026-12-12",
           "summary": "Former BioWare developers behind Exodus acknowledge that BioWare's closure and Mass Effect 5's cancellation create an opportunity for their sci-fi RPG."
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "Former BioWare developers behind Exodus view the studio's closure as an opportunity to fill the void left in the sci-fi RPG market."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-hayi-covert-network-active-in-europe-linked-",
+      "thread_title": "HAYI Covert Network Active in Europe Linked to Iran",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-13",
+      "beats": [
+        {
+          "date": "2026-12-13",
+          "summary": "Security agencies link the HAYI terror group to a European campaign of arson, bombings, and knifings with suspected ties to Iran."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-datasette-at-protocol-authentication-ecosyst",
+      "thread_title": "Datasette AT Protocol Authentication Ecosystem",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-13",
+      "beats": [
+        {
+          "date": "2026-12-13",
+          "summary": "Simon Willison released datasette-auth-atproto 0.1, introducing zero-configuration authentication for Datasette using Bluesky and the AT Protocol."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-multi-year-marine-heat-wave-forecasting-for-",
+      "thread_title": "Multi-Year Marine Heat Wave Forecasting for Coral Reefs",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-13",
+      "beats": [
+        {
+          "date": "2026-12-13",
+          "summary": "Scientists have published a Nature Communications study proving that coral-threatening marine heat waves can now be predicted years in advance."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-bright-optical-knots-via-caustic-light-field",
+      "thread_title": "Bright Optical Knots via Caustic Light Fields",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-13",
+      "beats": [
+        {
+          "date": "2026-12-13",
+          "summary": "Physicists have successfully generated bright optical knots using caustic light structures, moving past previous limitations that restricted knots to dim or dark intensity loops."
         }
       ]
     }
