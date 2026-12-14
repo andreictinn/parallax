@@ -1,0 +1,1104 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-14",
+  "generated_at": "2026-12-14T23:09:00.011245Z",
+  "edition_summary": "Death Toll Hits 14 in Serbian Munitions Blast as Sabotage Probes Spread; Startups Monetize Doctor AI Clones for Pharma Market Research; Kier Completes \u00a321m Third Platform at Salford Crescent",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-14-serbian-munitions-factory-blasts-death-toll-rises",
+          "kicker": "Regional Defense Security",
+          "headline": "Death Toll Hits 14 in Serbian Munitions Blast as Sabotage Probes Spread",
+          "reading_seconds": 48,
+          "thread": {
+            "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
+            "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
+            "prior_beats": [
+              {
+                "date": "2026-12-12",
+                "summary": "A series of massive explosions at an explosives plant in Bari\u010d, Serbia, killed 11 people and injured over 1,700, prompting three days of national mourning."
+              },
+              {
+                "date": "2026-12-13",
+                "summary": "The death toll from the Bari\u010d explosives factory blasts rose to 13 as national mourning continued and authorities investigated potential sabotage amid ongoing evacuation risks."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Bari\u010d Blast Scale and Toll",
+              "body": "The death toll from the catastrophic explosions at the {{prva_iskra|Prva Iskra}} munitions facility in Bari\u010d, Serbia, has risen to 14, with nearly 1,800 injured and thousands displaced.",
+              "bullets": [
+                "BBC Verify satellite imagery reveals over 2,000 structures damaged or destroyed.",
+                "Authorities have declared three days of national mourning amid ongoing sporadic detonations."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Unclear Triggers and Sabotage Probes",
+              "body": "While investigators work through hazardous recovery zones, officials point to multiple potential vectors ranging from human error and mechanical failure to state-sponsored {{sabotage|sabotage}}.",
+              "bullets": [
+                "Serbia's caretaker defense minister has explicitly refused to rule out malicious interference.",
+                "Information vacuums have triggered widespread public speculation and anxiety across the region."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Cross-Border Vulnerabilities",
+              "body": "The disaster has immediate security ramifications across Eastern and Southeastern Europe, placing aging defense infrastructure under intense scrutiny.",
+              "bullets": [
+                "Employees at facilities like Romania's F\u0103g\u0103ra\u0219 Powder Factory are questioning domestic plant security.",
+                "Defense ministries across the region face urgent pressures to audit explosive manufacturing plants for sabotage vulnerabilities."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators to Follow",
+              "body": "Monitor official findings from Serbian criminal prosecutors regarding the root cause of the Bari\u010d detonations and subsequent regional defense plant audits.",
+              "bullets": [
+                "Results of forensic site analysis once sporadic secondary explosion risks subside.",
+                "Policy adjustments in regional defense manufacturing security across the Balkans and Central Europe."
+              ]
+            }
+          ],
+          "explainers": {
+            "prva_iskra": {
+              "term": "Prva Iskra",
+              "category": "Defense Infrastructure",
+              "definition": "A key Serbian state-owned munitions and explosives manufacturing plant located in Bari\u010d near Belgrade.",
+              "why_it_matters": "Its catastrophic destruction has disrupted regional supply chains and triggered intensive international security investigations."
+            },
+            "sabotage": {
+              "term": "sabotage",
+              "category": "Geopolitical Security",
+              "definition": "The deliberate subversion or destruction of critical industrial or military infrastructure by hostile actors.",
+              "why_it_matters": "If confirmed, malicious sabotage in a vital defense hub would mark a severe escalation in covert security threats across Europe."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+              "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-14T17:55:28Z"
+            },
+            {
+              "outlet": "Balkan Insight",
+              "title": "Death Toll From Serbian Factory Explosions Rises to 14",
+              "url": "https://balkaninsight.com/2026/12/14/death-toll-from-serbian-factory-explosions-rises-to-14/bi/",
+              "published_at": "2026-12-14T09:19:18Z"
+            },
+            {
+              "outlet": "Romania Insider",
+              "title": "Romanian arms factory security under scrutiny after explosions at Serbian ammunition plant",
+              "url": "https://www.romania-insider.com/romanian-arms-factory-security-under-scrutiny-explosions-serbian",
+              "published_at": "2026-12-14T09:50:33Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-eisenkot-government-consolidation-and-regional-diplomacy",
+          "kicker": "Middle East Realignment",
+          "headline": "Eisenkot Cabinet Approves 7 October Inquiry and Advances Regional Ties",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
+            "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister after leading a diverse coalition to oust Benjamin Netanyahu."
+              },
+              {
+                "date": "2026-12-11",
+                "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister, leading a diverse coalition that ousted Benjamin Netanyahu and drawing swift international recognition."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Inquiry Approved & US Visit Scheduled",
+              "body": "Prime Minister {{gadi_eisenkot|Gadi Eisenkot}}'s new Israeli cabinet approved an official state inquiry into the {{oct_7_inquiry|7 October 2023 attack}} authorities' failures. Simultaneously, preparations are underway for his upcoming meeting with Donald Trump in Florida.",
+              "bullets": [
+                "First formal state investigation into intelligence and security failures.",
+                "High-stakes initial diplomatic engagement set in Florida next week."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "New Leadership and Diplomatic Openings",
+              "body": "The political shift has instantly unlocked regional diplomatic channels. Morocco's King Mohammed VI appointed a new ambassador to Israel, highlighting hopes that Eisenkot\u2014who holds Moroccan Jewish roots\u2014can mend ties across the Arab world.",
+              "bullets": [
+                "Morocco appoints its first ambassador under the new administration.",
+                "Coalition transition opens pathways for revived regional alignment."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Transatlantic Alignment and Alliance Cohesion",
+              "body": "From an {{international_relations|International Relations}} perspective, the dual push for internal accountability and immediate US engagement signals an effort to solidify alliance credibility, reassuring Western partners while navigating complex regional diplomacy.",
+              "bullets": [
+                "Strengthens Western alliance posture and transatlantic security coordination.",
+                "Encourages cautious optimism across existing normalization frameworks."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Milestones Ahead",
+              "body": "Monitor the outcome of the upcoming Florida summit with Donald Trump and the formal structuring of the 7 October inquiry panel for early indications of domestic stability and foreign policy direction.",
+              "bullets": [
+                "Next week's leadership summit in Florida with Donald Trump.",
+                "Appointment and mandate finalisation for the state inquiry commission."
+              ]
+            }
+          ],
+          "explainers": {
+            "gadi_eisenkot": {
+              "term": "Gadi Eisenkot",
+              "category": "Geopolitics",
+              "definition": "Former military chief and current Prime Minister of Israel leading a diverse coalition government.",
+              "why_it_matters": "His premiership marks a major political realignment and shift in Israel's domestic accountability and foreign policy."
+            },
+            "oct_7_inquiry": {
+              "term": "7 October 2023 Attack Inquiry",
+              "category": "Governance",
+              "definition": "The first official state-backed investigation into the security and intelligence failures that enabled the Hamas-led attacks.",
+              "why_it_matters": "Addresses systemic accountability at the highest levels of government and military command."
+            },
+            "international_relations": {
+              "term": "International Relations",
+              "category": "Diplomacy",
+              "definition": "The study of interactions between sovereign states, alliances, and global security architectures.",
+              "why_it_matters": "Frames how leadership transitions impact multilateral stability, deterrence, and diplomatic partnerships."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+              "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-14T16:03:02Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+              "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-14T22:17:46Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Trump to host new Israeli PM in Florida next week",
+              "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-14T05:17:58Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-putin-g20-video-address-holiday-ceasefire",
+          "kicker": "Geopolitics & IR",
+          "headline": "Putin Rejects G20 War Labels as Russia Confirms Holiday Ceasefires",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
+            "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "US Attorney General Todd Blanche confirms FBI Director Kash Patel made an unannounced visit to Moscow, occurring simultaneously with Putin's defiant declarations on eastern Ukraine."
+              },
+              {
+                "date": "2026-12-11",
+                "summary": "Vladimir Putin declared eastern conquest inevitable during a marathon phone-in as fatal strikes and a Kyiv car bombing killed dozens, while US officials confirmed an unannounced visit by FBI Director Kash Patel to Moscow."
+              },
+              {
+                "date": "2026-12-12",
+                "summary": "Ukraine and Russia signal openness to Trump-backed holiday ceasefires and prisoner swaps amid severe ongoing strikes and senior military casualties."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "G20 Address & Holiday Respite",
+              "body": "Addressing the {{g20|G20 Summit}} via video link, Vladimir Putin rejected characterizations of the conflict as an invasion while blasting Western sanctions, as Moscow confirmed plans for Christmas and New Year ceasefires in Ukraine.",
+              "bullets": [
+                "Putin addressed world leaders via video link from Moscow.",
+                "Moscow confirmed a total of six days of holiday respite.",
+                "Western leaders strongly pushed back against the rhetoric."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Diplomatic Friction & Respite",
+              "body": "The dual developments pair high-level diplomatic confrontation with short-term tactical pauses. While international leaders like the UK's Prime Minister demanded an immediate end to hostilities, the proposed December and January ceasefires offer brief relief.",
+              "bullets": [
+                "Six total days of proposed pause across two winter holidays.",
+                "Direct friction between Western officials and Russian leadership."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Allied Posture & Compliance",
+              "body": "For European security planners and {{uk_policy|UK defense leadership}}, tactical holiday pauses serve primarily as stress tests for front-line command structures and intelligence reliability rather than indicators of lasting peace.",
+              "bullets": [
+                "Tests front-line adherence to temporary de-escalation frameworks.",
+                "Maintains transatlantic pressure on sanctions enforcement."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Ceasefire Observance",
+              "body": "Monitor whether front-line forces strictly observe the announced Christmas and New Year pauses, and track allied responses to ongoing diplomatic messaging.",
+              "bullets": [
+                "Verification of holiday ceasefire compliance on the ground.",
+                "Further Western diplomatic statements regarding G20 engagements."
+              ]
+            }
+          ],
+          "explainers": {
+            "g20": {
+              "term": "G20 Summit",
+              "category": "International Relations",
+              "definition": "An international forum for the governments and central bank governors from major industrialized and emerging economies.",
+              "why_it_matters": "Serves as a premier global stage for leaders to debate economic stability, trade, and pressing geopolitical crises."
+            },
+            "uk_policy": {
+              "term": "UK defense leadership",
+              "category": "Geopolitics",
+              "definition": "The ministerial and military leadership responsible for British national security and foreign policy stances.",
+              "why_it_matters": "Shapes the UK's diplomatic and strategic alignment with European allies regarding Eastern European security."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+              "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-14T19:35:45Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+              "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-14T16:23:19Z"
+            },
+            {
+              "outlet": "BBC Europe",
+              "title": "Burnham says he will call out Putin if he joins G20 via video",
+              "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-14T09:15:49Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-14-startups-monetize-doctor-ai-clones",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Startups Monetize Doctor AI Clones for Pharma Market Research",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Doctor AI Clones Enter Pharma Market Research",
+              "body": "Startups are paying medical professionals $500 an hour to build {{ai_clone|AI clones}} for drug companies. These digital twins replace costly human interviews to test prescribing rationales.",
+              "bullets": [
+                "Pharma companies spend billions annually on physician insights.",
+                "New Jersey nephrologist Brian Michel tested the model.",
+                "Startups scale interviews through automated synthetic agents."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Rewriting the Healthcare Consultant Playbook",
+              "body": "Traditional market research relies on manual scheduling, high-fee human panels, and lengthy compliance reviews. By capturing clinical expertise via {{llm|large language models}}, startups slash turnaround times from weeks to minutes.",
+              "bullets": [
+                "Traditional physician expert networks carry steep hourly consulting tariffs.",
+                "Automated replication captures niche clinical reasoning patterns instantly."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Implications for Enterprise AI Governance",
+              "body": "Enterprise AI product leaders must evaluate the governance risks of agentic digital twins. Relying on synthesized professional personas introduces data drift and liability questions regarding clinical representation.",
+              "bullets": [
+                "Procurement teams face new vetting frameworks for synthetic stakeholder data.",
+                "Consultancy margins shift as automated insights undercut human advisory panels."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Adoption Milestones & Regulatory Scrutiny",
+              "body": "Monitor upcoming enterprise compliance frameworks addressing synthetic professional identities, alongside pharma enterprise software budget allocations for automated market research tools throughout 2027.",
+              "bullets": [
+                "Track enterprise vendor adoption rates among top-tier pharmaceutical firms.",
+                "Watch for potential medical ethics challenges regarding professional proxy consent."
+              ]
+            }
+          ],
+          "explainers": {
+            "ai_clone": {
+              "term": "AI clones",
+              "category": "Enterprise AI",
+              "definition": "Computational replicas trained on domain expert interviews to mimic human reasoning, speech patterns, and decision-making logic.",
+              "why_it_matters": "Enables companies to scale expert consultations infinitely without scheduling constraints or premium hourly fees."
+            },
+            "llm": {
+              "term": "large language models",
+              "category": "Artificial Intelligence",
+              "definition": "Advanced neural networks trained on vast text corpora to understand, summarize, and generate human-like text responses.",
+              "why_it_matters": "Forms the foundational inference engine powering specialized conversational agents and synthetic expert workflows."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "MIT Technology Review AI",
+              "title": "The AI clone economy",
+              "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+              "published_at": "2026-12-14T18:07:49Z"
+            },
+            {
+              "outlet": "MIT Technology Review AI",
+              "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+              "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+              "published_at": "2026-12-14T10:00:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-wasm-sandboxing-agentic-toolchains",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Why AI Code Generation is Reigniting WebAssembly Sandboxes",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "WASM Math Changes for AI Agents",
+              "body": "AI toolchains are absorbing traditional foreign function interface friction, making {{wasm|WebAssembly}} a primary execution target for secure, lightweight agent execution without requiring massive platform engineering teams.",
+              "bullets": [
+                "Eliminates traditional FFI and binding friction.",
+                "Crucial for sandboxing untrusted agent-generated code."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Overcoming the Platform Team Barrier",
+              "body": "Historically, compiling and integrating heterogeneous codebases into WASM demanded dedicated enterprise platform teams. Today, automated code synthesis bridges that gap, lowering adoption barriers for edge compute and plugin architectures.",
+              "bullets": [
+                "Shifts target math from niche optimization to default agent sandbox.",
+                "Empowers smaller product teams to leverage portable bytecode."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Enterprise Cloud and Agent Governance",
+              "body": "For Enterprise AI and Cloud consultants, this shift alters how multi-tenant agentic workflows are secured. Replacing heavy containerization with micro-sandboxes improves cold-start latency and aligns with modern {{finops|Cloud FinOps}} optimization goals.",
+              "bullets": [
+                "Reduces compute overhead for untrusted plugin execution.",
+                "Simplifies compliance boundaries across distributed cloud architectures."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next & Sources",
+              "title": "Key Indicators and References",
+              "body": "Monitor upcoming enterprise runtime releases from major cloud platforms and container registries integrating native WASM agent runtimes.",
+              "bullets": [
+                "Watch for enterprise framework support targeting isolated WASM runtimes.",
+                "Track adoption metrics in edge computing and multi-tenant agent deployments."
+              ]
+            }
+          ],
+          "explainers": {
+            "wasm": {
+              "term": "WebAssembly",
+              "category": "Cloud Infrastructure",
+              "definition": "A binary instruction format designed for safe, portable, and near-native execution across diverse operating systems and hardware.",
+              "why_it_matters": "It provides ultra-fast startup times and strict isolation, making it ideal for executing untrusted AI-generated code securely."
+            },
+            "finops": {
+              "term": "Cloud FinOps",
+              "category": "Cloud Economics",
+              "definition": "An operational framework that brings financial accountability to the variable spend model of cloud computing.",
+              "why_it_matters": "Efficient sandboxing via WASM lowers compute and memory overhead, directly improving resource utilization and lowering cloud operational expenses."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "Quoting Sarah Drasner",
+              "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+              "published_at": "2026-12-14T23:01:10Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-14-kier-salford-crescent-platform",
+          "kicker": "Regional Infrastructure",
+          "headline": "Kier Completes \u00a321m Third Platform at Salford Crescent",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Salford Crescent Expansion Finished",
+              "body": "Contractor {{kier_group|Kier}} has finalized a \u00a321m third platform project at Salford Crescent station for {{network_rail|Network Rail}}, designed to relieve major regional rail bottlenecks.",
+              "bullets": [
+                "Project aimed at cutting severe commuter delays.",
+                "Targeted at the congested existing island platform."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Unclogging North West Chokepoints",
+              "body": "Salford Crescent acts as a critical hub connecting routes across Greater Manchester. Chronic congestion historically caused cascading delays throughout the Northern {{rail_franchise|rail network}}.",
+              "bullets": [
+                "Enables faster throughput for passing services.",
+                "Delivered by Network Rail to modernize regional transit capacity."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Greater Manchester Transit Impact",
+              "body": "Reliable transit infrastructure directly underpins local economic productivity and commercial property values across Salford and Manchester city centre corridors.",
+              "bullets": [
+                "Improves labor market mobility for North West commuters.",
+                "Bolsters confidence in regional capital project delivery."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Operational Milestones",
+              "body": "Track upcoming timetable revisions from train operating companies to measure whether reduced congestion translates into improved punctuality scores.",
+              "bullets": [
+                "Monitor passenger satisfaction metrics on regional routes.",
+                "Look for subsequent Network Rail bottleneck upgrade announcements."
+              ]
+            }
+          ],
+          "explainers": {
+            "kier_group": {
+              "term": "Kier",
+              "category": "Infrastructure",
+              "definition": "A major UK-based construction and civil engineering contractor specializing in large public infrastructure projects.",
+              "why_it_matters": "Kier delivers high-profile public sector assets, making its project timelines a key indicator for UK regional construction output."
+            },
+            "network_rail": {
+              "term": "Network Rail",
+              "category": "Transport",
+              "definition": "The owner and infrastructure manager of most of the railway network in England, Scotland, and Wales.",
+              "why_it_matters": "As a public body, its capital allocation dictates regional capacity improvements and bottleneck remediation."
+            },
+            "rail_franchise": {
+              "term": "rail network",
+              "category": "Transport",
+              "definition": "The interconnected system of passenger and freight railway tracks, signaling, and stations.",
+              "why_it_matters": "Network bottlenecks cascade across the entire system, dampening regional economic productivity."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Place North West",
+              "title": "Kier completes \u00a321m third platform at Salford Crescent",
+              "url": "https://www.placenorthwest.co.uk/kier-completes-21m-third-platform-at-salford-crescent/",
+              "published_at": "2026-12-14T14:52:12Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-ocado-symmetry-park-knowsley-lease",
+          "kicker": "North West Real Estate",
+          "headline": "Ocado Secures 273,000 sq ft Logistics Hub in Knowsley",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A 20-Year Commitment in Merseyside",
+              "body": "Online grocer Ocado has committed to a {{long_term_lease|20-year lease}} for a massive 273,000 sq ft logistics facility at Tritax Big Box Developments' Symmetry Park Merseyside in Knowsley.",
+              "bullets": [
+                "Facilities span 273,000 sq ft of prime commercial space",
+                "Developer: Tritax Big Box Developments"
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Scaling Regional Fulfillment Infrastructure",
+              "body": "The deal anchors Ocado's distribution footprint in the North West, leveraging high-spec industrial parks designed for modern automated order processing and last-mile delivery efficiency.",
+              "bullets": [
+                "Located at Symmetry Park Merseyside",
+                "Strengthens Northern supply chain resilience"
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Regional Employment and Commercial Demand",
+              "body": "This major letting underpins robust institutional demand for North West logistics real estate, driving local construction supply chains and creating high-volume operational employment opportunities across Knowsley.",
+              "bullets": [
+                "Boosts Greater Manchester and Merseyside commercial property liquidity",
+                "Creates direct operational and logistics employment"
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Fit-Out Milestones and Regional Absorption",
+              "body": "Track upcoming construction milestones on site and subsequent industrial yield reports across Merseyside to measure occupier demand for prime logistics space.",
+              "bullets": [
+                "Monitor fit-out commencement dates",
+                "Watch regional industrial property take-up metrics"
+              ]
+            }
+          ],
+          "explainers": {
+            "long_term_lease": {
+              "term": "20-year lease",
+              "category": "Commercial Real Estate",
+              "definition": "A legally binding rental contract committing a tenant to a commercial property for two decades.",
+              "why_it_matters": "Provides developers with secure, long-term rental income streams while locking in strategic operating infrastructure for the corporate tenant."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Place North West",
+              "title": "Ocado signs for 273,000 sq ft in Knowsley",
+              "url": "https://www.placenorthwest.co.uk/ocado-signs-for-273000-sq-ft-in-knowsley/",
+              "published_at": "2026-12-14T07:35:53Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-14-china-coal-to-chemicals-emissions-drop",
+          "kicker": "Macro, Energy & Climate",
+          "headline": "China's unexpected {{coal_chemicals|coal-to-chemicals}} downturn drives third-quarter CO2 emissions drop",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "An Unforeseen Industrial Slump",
+              "body": "China's accelerating {{co2_emissions|CO2 emissions}} reduction in the third quarter of 2026 was unexpectedly driven by a sharp downturn in the domestic {{coal_chemicals|coal-to-chemicals}} sector rather than general economic stagnation.",
+              "bullets": [
+                "Drop in emissions accelerated visibly in Q3 2026.",
+                "Chemical sector contraction emerged as the primary surprise driver."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Industrial Feedstocks and Energy Intensity",
+              "body": "The {{coal_chemicals|coal-to-chemicals}} industry converts solid coal into gaseous and liquid chemical feedstocks. This process is exceptionally {{energy_intensity|energy-intensive}} and carbon-heavy, making it a critical leverage point for national emissions when industrial margins shift.",
+              "bullets": [
+                "Processes substitute traditional oil and gas with domestic coal.",
+                "High thermal and chemical conversion losses drive massive carbon footprints."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Global Commodity and Infrastructure Impacts",
+              "body": "For global energy markets, reduced domestic Chinese feedstock processing alters thermal coal demand curves and shifts international chemical pricing dynamics, directly impacting industrial capex and hard infrastructure planning across competing export hubs.",
+              "bullets": [
+                "Weaken domestic thermal coal consumption inside major industrial corridors.",
+                "Forces global chemical producers to re-evaluate long-term cost models."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Indicators & Milestones",
+              "body": "Monitor upcoming quarterly Chinese industrial output data and official energy balance sheets to determine if this chemical sector contraction represents a permanent structural shift or a temporary cyclical trough.",
+              "bullets": [
+                "Track upcoming National Bureau of Statistics industrial profit releases.",
+                "Observe subsequent quarterly updates from Carbon Brief."
+              ]
+            }
+          ],
+          "explainers": {
+            "coal_chemicals": {
+              "term": "coal-to-chemicals",
+              "category": "Industrial Policy",
+              "definition": "The industrial process of converting solid coal into chemical products, synthetic natural gas, or liquid fuels.",
+              "why_it_matters": "It represents one of the most carbon-intensive and energy-hungry sectors in heavy industrial economies."
+            },
+            "co2_emissions": {
+              "term": "CO2 emissions",
+              "category": "Climate Science",
+              "definition": "The release of carbon dioxide gas into the atmosphere resulting from the combustion of fossil fuels and industrial chemical reactions.",
+              "why_it_matters": "Tracking quarterly fluctuations helps analysts gauge the immediate efficacy of national decarbonization pathways."
+            },
+            "energy_intensity": {
+              "term": "energy-intensive",
+              "category": "Hard Infrastructure",
+              "definition": "Describing industrial operations that require exceptionally high inputs of electricity, heat, or fossil fuels per unit of output.",
+              "why_it_matters": "Energy-intensive sectors are the primary targets for structural efficiency gains and regulatory emissions caps."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Carbon Brief",
+              "title": "Analysis: How a surprise downturn in \u2018coal-to-chemicals\u2019 helped cut China\u2019s CO2",
+              "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+              "published_at": "2026-12-14T01:01:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-14-openai-maths-claims-stun-researchers",
+          "kicker": "Frontier Science 101",
+          "headline": "OpenAI's Math Breakthroughs Stun Researchers",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-ai-breakthroughs-in-mathematical-problem-sol",
+            "thread_title": "AI Breakthroughs in Mathematical Problem Solving",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "AI models have accelerated major mathematical proofs across topology and analysis, while enduring theoretical barriers remain."
+              },
+              {
+                "date": "2026-12-12",
+                "summary": "AI models achieved a new milestone by resolving open questions in topology, number theory, and analysis, accelerating formal verification."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "OpenAI Math Claims Stun Mathematicians",
+              "body": "OpenAI's latest papers claim unprecedented solutions to famous problems in {{number_theory|number theory}} by leveraging deep connections to computer science, leaving academic researchers stunned.",
+              "bullets": [
+                "Nature reported the breakthrough claims in December 2026.",
+                "Models bridged computer science and abstract math in ways researchers call 'alien genius'."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "A Four-Year Takeover of Mathematical Logic",
+              "body": "Artificial intelligence models have rapidly evolved from basic reasoning assistants into systems capable of independently navigating complex {{formal_verification|formal verification}} frameworks and abstract proofs within a span of four years.",
+              "bullets": [
+                "AI systems now tackle open questions previously locked behind decades of human inquiry.",
+                "Integration with automated theorem provers bridges heuristic generation with rigorous checking."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Implications Beyond Pure Mathematics",
+              "body": "As algorithms master abstract structures, enterprise and scientific domains face paradigm shifts in how automated reasoning accelerates complex discovery across physics, cryptography, and engineering.",
+              "bullets": [
+                "Transforms foundational research across hard sciences and cryptography.",
+                "Raises questions about peer review bottlenecks and human verification limits."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Verification Milestones and Peer Review",
+              "body": "Watch for independent mathematical consortia to formally audit and verify the validity of these machine-generated proofs in peer-reviewed literature throughout 2027.",
+              "bullets": [
+                "Independent verification by university math departments.",
+                "Adoption rates of automated theorem provers in academic curricula."
+              ]
+            }
+          ],
+          "explainers": {
+            "number_theory": {
+              "term": "Number Theory",
+              "category": "Mathematics",
+              "definition": "A branch of pure mathematics devoted primarily to the study of the integers and integer-valued functions.",
+              "why_it_matters": "It underpins modern cryptography and forms the bedrock of many fundamental theoretical puzzles."
+            },
+            "formal_verification": {
+              "term": "Formal Verification",
+              "category": "Computer Science",
+              "definition": "The act of proving or disproving the correctness of intended algorithms or mathematical systems using formal mathematical methods.",
+              "why_it_matters": "It guarantees absolute mathematical correctness rather than relying solely on empirical testing."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Nature News",
+              "title": "\u2018Alien genius\u2019: OpenAI\u2019s latest maths claims stun researchers",
+              "url": "https://www.nature.com/articles/d41586-026-04079-8",
+              "published_at": "2026-12-14T00:00:00Z"
+            },
+            {
+              "outlet": "Nature News",
+              "title": "Is mathematics solved? How AI took over a field in four years",
+              "url": "https://www.nature.com/articles/d41586-026-04090-z",
+              "published_at": "2026-12-14T00:00:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-bepicolombo-mercury-y-blind-testing",
+          "kicker": "Frontier Science 101",
+          "headline": "How 'Mercury Y' Secret Dust Put BepiColombo's Instruments to the Test",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-bepicolombo-mercury-orbital-arrival",
+            "thread_title": "BepiColombo Mercury Orbital Arrival",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "The ESA and JAXA BepiColombo mission successfully separated into two orbiters at Mercury on 9 December 2026, marking the first time a dual-spacecraft mission has arrived at the planet."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Testing 155 Million Kilometers Away",
+              "body": "Before reaching orbit, ESA utilized a specially synthesized analogue material known as {{mercury_y|Mercury Y}} to rigorously evaluate analytical equipment across global laboratories.",
+              "bullets": [
+                "Created in Germany and mailed securely to international science teams.",
+                "Designed to blindly test instrument accuracy ahead of deep-space operations."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Simulating Hermean Regolith on Earth",
+              "body": "Analyzing raw planetary material requires extreme precision. Because true Hermean regolith cannot be physically sampled prior to arrival, researchers rely on synthetic chemical analogues.",
+              "bullets": [
+                "Blind testing prevents confirmation bias in laboratory spectral analysis.",
+                "Ensures data sent back from 155 million km away is correctly interpreted."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Calibrating Interplanetary Instrumentation",
+              "body": "Rigorous {{blind_testing|blind testing}} protocols directly impact planetary science payload design, minimizing false positives when detecting volatile elements in harsh radiation environments.",
+              "bullets": [
+                "Strengthens cross-laboratory analytical standards for future ESA and JAXA missions.",
+                "Enhances confidence in spectrometer readings returned by orbiting spacecraft."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "First Calibration Datasets",
+              "body": "Watch for initial peer-reviewed papers detailing the instrument calibration logs and early compositional findings from the dual orbiters.",
+              "bullets": [
+                "Monitor upcoming ESA mission updates for initial scientific data releases.",
+                "Track how laboratory analogue results compare against live orbital telemetry."
+              ]
+            }
+          ],
+          "explainers": {
+            "mercury_y": {
+              "term": "Mercury Y",
+              "category": "Planetary Science",
+              "definition": "A custom-synthesized dust analogue created in Germany to mimic the chemical and physical properties of Mercury's surface.",
+              "why_it_matters": "Allows scientists to validate spectrometer and instrument accuracy on Earth before interpreting data received from deep space."
+            },
+            "blind_testing": {
+              "term": "blind testing",
+              "category": "Experimental Methodology",
+              "definition": "An experimental approach where researchers analyze samples without knowing their exact composition beforehand.",
+              "why_it_matters": "Eliminates cognitive bias, ensuring that scientific instruments and methodologies yield genuinely objective identifications."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "ESA Top News",
+              "title": "How did a secret dust help blindly test BepiColombo\u2019s instruments?",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
+              "published_at": "2026-12-14T14:00:00Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-14-witcher-4-lady-gaga-wishlists",
+          "kicker": "PC Gaming & RPGs",
+          "headline": "The Witcher 4 Racks Up One Million Wishlists Following Lady Gaga Reveal",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-the-game-awards-2026-revelations",
+            "thread_title": "The Game Awards 2026 Revelations",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "GTA 6 swept The Game Awards 2026 with eight wins while major announcements revealed new FromSoftware titles, a KOTOR remake leak, and extensive franchise revivals."
+              },
+              {
+                "date": "2026-12-11",
+                "summary": "GTA 6 swept The Game Awards 2026 with eight wins while major announcements revealed FromSoftware's Armored Core Prisoner's Vigil, BioShock remakes, and Witcher 4 casting details."
+              },
+              {
+                "date": "2026-12-12",
+                "summary": "GTA 6 cemented its historic dominance by securing eight wins at The Game Awards 2026, including Game of the Year, Best Narrative, and Best Performance."
+              },
+              {
+                "date": "2026-12-13",
+                "summary": "The Witcher 4 secured over one million wishlists in under 24 hours following its trailer reveal featuring Lady Gaga at The Game Awards."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "One Million Wishlists in 24 Hours",
+              "body": "{{cd_projekt_red|CD Projekt Red}} crossed one million wishlists in under 24 hours following its trailer reveal at {{the_game_awards|The Game Awards 2026}}, anchored by global pop star Lady Gaga joining the dark fantasy {{rpg|Role-Playing Game}}.",
+              "bullets": [
+                "Trailer debuted at The Game Awards, revealing Lady Gaga as central villain Aurelia Vanderhoff.",
+                "Developer confirmed Gaga is already familiar with the dark fantasy series."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Larger-Than-Life Character Design",
+              "body": "Studio executives defended the high-profile casting against comparisons to traditional Hollywood tie-ins, emphasizing that celebrity talent is selected strictly to service larger-than-life characters rather than serving as hollow marketing stunts.",
+              "bullets": [
+                "CD Projekt maintains that high-profile talent must fit the narrative weight of the dark fantasy world.",
+                "Developer remains tight-lipped on whether the Oscar-nominated actor and musician will contribute original vocal tracks."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Setting New Precedents for AAA Talent Integration",
+              "body": "The massive initial wishlist velocity signals strong consumer appetite for high-concept cross-media casting in prestige single-player titles, raising the execution bar for upcoming AAA productions.",
+              "bullets": [
+                "Validates mainstream crossover strategies within complex PC and console RPG ecosystems.",
+                "Heightens anticipation for subsequent deep-dive gameplay showcases and platform release windows."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Upcoming Milestones & Trackers",
+              "body": "Monitor official developer updates regarding core gameplay mechanics, platform optimization details, and further narrative reveals to track production momentum.",
+              "bullets": [
+                "CD Projekt developer diaries detailing the integration of high-profile talent.",
+                "Further storefront wishlist milestones leading up to official release schedules."
+              ]
+            }
+          ],
+          "explainers": {
+            "cd_projekt_red": {
+              "term": "CD Projekt Red",
+              "category": "Industry",
+              "definition": "A prominent Polish video game development studio known for critically acclaimed fantasy and sci-fi franchises.",
+              "why_it_matters": "They set major benchmarks for open-world RPG storytelling and high-budget production standards."
+            },
+            "the_game_awards": {
+              "term": "The Game Awards 2026",
+              "category": "Industry Event",
+              "definition": "An annual international awards ceremony honoring achievement in the video game industry.",
+              "why_it_matters": "Serves as the primary global stage for major AAA trailer premieres and announcements."
+            },
+            "rpg": {
+              "term": "Role-Playing Game",
+              "category": "Gaming",
+              "definition": "A genre where players assume the roles of characters in a fictional setting, emphasizing character progression and narrative choices.",
+              "why_it_matters": "Forms the foundational structural framework for complex player-driven storytelling in titles like The Witcher."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+              "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+              "published_at": "2026-12-13T11:29:50Z"
+            },
+            {
+              "outlet": "Rock Paper Shotgun",
+              "title": "\"We're not saying our games are Hollywood games\": Witcher 4 devs CD Projekt say their celeb casting tends to be about doing \"larger-than-life\" characters justice",
+              "url": "https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
+              "published_at": "2026-12-14T17:45:30Z"
+            },
+            {
+              "outlet": "Eurogamer",
+              "title": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
+              "url": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+              "published_at": "2026-12-14T20:45:50Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-eve-online-fenris-creations-data-breach",
+          "kicker": "Security Incident",
+          "headline": "EVE Online Developer Fenris Creations Hit With Data Breach",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Account Details Exposed",
+              "body": "{{fenris_creations|Fenris Creations}}, the developer behind {{eve_online|EVE Online}}, has confirmed a major {{data_breach|data breach}} compromising player account credentials and personal information.",
+              "bullets": [
+                "Exposed data includes email addresses, usernames, and character names across most affected accounts.",
+                "A subset of accounts suffered leaks of real full names and dates of birth, increasing risk."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Third-Party Access Vector",
+              "body": "The studio disclosed that an unauthorized third party managed to infiltrate internal systems, gaining direct access to player databases spanning both EVE Online and the {{eve_vanguard|EVE Vanguard}} spin-off module.",
+              "bullets": [
+                "Developers are urging all capsuleers to immediately update passwords and enable robust account security.",
+                "Studio security teams are auditing perimeter defenses to trace the initial intrusion path."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Phishing & Steam Ecosystem Risk",
+              "body": "With thousands of persistent character names and verified email addresses circulating, players face an immediate wave of targeted {{phishing_attacks|phishing campaigns}} designed to harvest session tokens and credentials.",
+              "bullets": [
+                "PC gaming communities on Steam and dedicated forums must tighten third-party app authorizations.",
+                "High-value in-game asset holders become prime targets for social engineering attempts."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Mitigation & Audit Milestones",
+              "body": "Monitor official studio advisories regarding mandatory credential resets, multi-factor rollout progress, and upcoming forensic disclosures regarding the exact scope of the breach.",
+              "bullets": [
+                "Track developer patch notes and security updates for EVE Online and EVE Vanguard.",
+                "Watch for regulatory notifications across relevant data protection authorities."
+              ]
+            }
+          ],
+          "explainers": {
+            "fenris_creations": {
+              "term": "Fenris Creations",
+              "category": "Studio Operations",
+              "definition": "The development studio responsible for maintaining and expanding the EVE Online science fiction universe.",
+              "why_it_matters": "Studio security postures directly determine whether player assets and personal identifiers remain protected from malicious syndicates."
+            },
+            "eve_online": {
+              "term": "EVE Online",
+              "category": "PC Gaming Ecosystem",
+              "definition": "A long-running, player-driven massively multiplayer online space strategy game known for massive sandbox economies.",
+              "why_it_matters": "High-stakes player economies make account security paramount due to the real-world value of virtual assets."
+            },
+            "data_breach": {
+              "term": "Data Breach",
+              "category": "Cybersecurity",
+              "definition": "A security incident in which sensitive, protected, or confidential data is copied, transmitted, viewed, stolen, or used by an unauthorized individual.",
+              "why_it_matters": "Leaked credentials often lead to credential-stuffing attacks across other platforms used by gamers."
+            },
+            "eve_vanguard": {
+              "term": "EVE Vanguard",
+              "category": "PC Gaming Ecosystem",
+              "definition": "A tactical first-person shooter module tied directly into the broader persistent EVE universe ecosystem.",
+              "why_it_matters": "Cross-platform integration expands the potential attack surface for players sharing unified login credentials."
+            },
+            "phishing_attacks": {
+              "term": "Phishing Campaigns",
+              "category": "Cybersecurity",
+              "definition": "Fraudulent communications designed to trick individuals into revealing sensitive information or clicking malicious links.",
+              "why_it_matters": "Gamers with exposed email addresses and usernames are prime targets for bespoke social engineering."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Rock Paper Shotgun",
+              "title": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing",
+              "url": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
+              "published_at": "2026-12-14T10:33:00Z"
+            },
+            {
+              "outlet": "Eurogamer",
+              "title": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+              "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+              "published_at": "2026-12-13T13:32:00Z"
+            },
+            {
+              "outlet": "GamesIndustry.biz",
+              "title": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
+              "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
+              "published_at": "2026-12-14T09:13:50Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

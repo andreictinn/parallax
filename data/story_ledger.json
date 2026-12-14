@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13T20:12:42.027870Z",
+  "updated_at": "2026-12-14T23:07:34.249410Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -62,7 +62,7 @@
       "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
       "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-14",
       "beats": [
         {
           "date": "2026-12-11",
@@ -71,6 +71,10 @@
         {
           "date": "2026-12-11",
           "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister, leading a diverse coalition that ousted Benjamin Netanyahu and drawing swift international recognition."
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "Prime Minister Gadi Eisenkot's new Israeli cabinet approved an inquiry into the 7 October attacks, welcomed Morocco's new ambassador, and prepared for an upcoming US visit."
         }
       ]
     },
@@ -78,7 +82,7 @@
       "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
       "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-14",
       "beats": [
         {
           "date": "2026-12-11",
@@ -91,6 +95,10 @@
         {
           "date": "2026-12-12",
           "summary": "Ukraine and Russia signal openness to Trump-backed holiday ceasefires and prisoner swaps amid severe ongoing strikes and senior military casualties."
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "Vladimir Putin addressed the G20 via video rejecting invasion labels while Russia confirmed holiday ceasefires, prompting sharp pushback from Western leaders."
         }
       ]
     },
@@ -150,11 +158,15 @@
       "thread_id": "thr-bepicolombo-mercury-orbital-arrival",
       "thread_title": "BepiColombo Mercury Orbital Arrival",
       "track_id": "frontier-science",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-14",
       "beats": [
         {
           "date": "2026-12-11",
           "summary": "The ESA and JAXA BepiColombo mission successfully separated into two orbiters at Mercury on 9 December 2026, marking the first time a dual-spacecraft mission has arrived at the planet."
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "ESA utilized a specially synthesized secret dust called Mercury Y to blindly test BepiColombo analytical instruments and ensure accurate data interpretation from deep space."
         }
       ]
     },
@@ -174,7 +186,7 @@
       "thread_id": "thr-the-game-awards-2026-revelations",
       "thread_title": "The Game Awards 2026 Revelations",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "beats": [
         {
           "date": "2026-12-11",
@@ -191,6 +203,10 @@
         {
           "date": "2026-12-13",
           "summary": "The Witcher 4 secured over one million wishlists in under 24 hours following its trailer reveal featuring Lady Gaga at The Game Awards."
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "The Witcher 4 surpassed one million wishlists within 24 hours of its trailer reveal featuring Lady Gaga, with CD Projekt Red explaining their approach to high-profile character casting."
         }
       ]
     },
@@ -266,7 +282,7 @@
       "thread_id": "thr-ai-breakthroughs-in-mathematical-problem-sol",
       "thread_title": "AI Breakthroughs in Mathematical Problem Solving",
       "track_id": "frontier-science",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-14",
       "beats": [
         {
           "date": "2026-12-11",
@@ -275,6 +291,10 @@
         {
           "date": "2026-12-12",
           "summary": "AI models achieved a new milestone by resolving open questions in topology, number theory, and analysis, accelerating formal verification."
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "OpenAI's latest papers claim to solve famous problems in number theory, continuing the rapid acceleration of AI-driven mathematical proofs."
         }
       ]
     },
@@ -310,7 +330,7 @@
       "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
       "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "beats": [
         {
           "date": "2026-12-12",
@@ -319,6 +339,10 @@
         {
           "date": "2026-12-13",
           "summary": "The death toll from the Bari\u010d explosives factory blasts rose to 13 as national mourning continued and authorities investigated potential sabotage amid ongoing evacuation risks."
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "The death toll from the Bari\u010d munitions plant explosions in Serbia rises to 14, prompting satellite damage assessments and wider regional security scrutiny over potential sabotage."
         }
       ]
     },
@@ -423,6 +447,78 @@
         {
           "date": "2026-12-13",
           "summary": "Physicists have successfully generated bright optical knots using caustic light structures, moving past previous limitations that restricted knots to dim or dark intensity loops."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-pharma-market-research-using-doctor-ai-clone",
+      "thread_title": "Pharma Market Research Using Doctor AI Clones",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-14",
+      "beats": [
+        {
+          "date": "2026-12-14",
+          "summary": "Startups are monetizing paid AI clones of medical professionals to conduct rapid, cost-effective market research for pharmaceutical companies."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-webassembly-sandboxing-for-agentic-workflows",
+      "thread_title": "WebAssembly Sandboxing for Agentic Workflows",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-14",
+      "beats": [
+        {
+          "date": "2026-12-14",
+          "summary": "AI code generation is driving a structural shift toward portable WebAssembly sandboxes for secure and efficient agent execution."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-salford-crescent-21m-platform-completion",
+      "thread_title": "Salford Crescent \u00a321m Platform Completion",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-14",
+      "beats": [
+        {
+          "date": "2026-12-14",
+          "summary": "Kier has completed a \u00a321m third platform at Salford Crescent station for Network Rail to eliminate passenger congestion bottlenecks."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-ocado-knowsley-symmetry-park-lease",
+      "thread_title": "Ocado Knowsley Symmetry Park Lease",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-14",
+      "beats": [
+        {
+          "date": "2026-12-14",
+          "summary": "Ocado signed a 20-year lease for a 273,000 sq ft logistics hub at Symmetry Park Merseyside in Knowsley."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-china-coal-to-chemicals-emissions-downturn",
+      "thread_title": "China Coal-to-Chemicals Emissions Downturn",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-14",
+      "beats": [
+        {
+          "date": "2026-12-14",
+          "summary": "A surprise downturn in China's energy-intensive coal-to-chemicals sector accelerated a notable drop in third-quarter CO2 emissions."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-thr-eve-online-data-breach",
+      "thread_title": "thr-eve-online-data-breach",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-14",
+      "beats": [
+        {
+          "date": "2026-12-14",
+          "summary": "Developer Fenris Creations confirmed a data breach exposing player account credentials, email addresses, and character names across EVE Online and EVE Vanguard."
         }
       ]
     }
