@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T23:07:34.249410Z",
+  "updated_at": "2026-12-16T01:27:01.404696Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -62,7 +62,7 @@
       "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
       "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "beats": [
         {
           "date": "2026-12-11",
@@ -75,6 +75,10 @@
         {
           "date": "2026-12-14",
           "summary": "Prime Minister Gadi Eisenkot's new Israeli cabinet approved an inquiry into the 7 October attacks, welcomed Morocco's new ambassador, and prepared for an upcoming US visit."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "Israel and EU foreign chiefs met to repair strained diplomatic relations as Prime Minister Gadi Eisenkot's new administration reshapes regional engagement."
         }
       ]
     },
@@ -82,7 +86,7 @@
       "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
       "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "beats": [
         {
           "date": "2026-12-11",
@@ -99,6 +103,10 @@
         {
           "date": "2026-12-14",
           "summary": "Vladimir Putin addressed the G20 via video rejecting invasion labels while Russia confirmed holiday ceasefires, prompting sharp pushback from Western leaders."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "Russia and Ukraine execute the largest prisoner exchange of the war involving around 1,000 detainees in Belarus, following prior talks in Abu Dhabi."
         }
       ]
     },
@@ -186,7 +194,7 @@
       "thread_id": "thr-the-game-awards-2026-revelations",
       "thread_title": "The Game Awards 2026 Revelations",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "beats": [
         {
           "date": "2026-12-11",
@@ -207,6 +215,10 @@
         {
           "date": "2026-12-14",
           "summary": "The Witcher 4 surpassed one million wishlists within 24 hours of its trailer reveal featuring Lady Gaga, with CD Projekt Red explaining their approach to high-profile character casting."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "CD Projekt Red detailed Ciri taking over as the playable protagonist in The Witcher 4 while explaining the rationale behind casting Lady Gaga for a major role."
         }
       ]
     },
@@ -330,7 +342,7 @@
       "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
       "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "beats": [
         {
           "date": "2026-12-12",
@@ -343,6 +355,10 @@
         {
           "date": "2026-12-14",
           "summary": "The death toll from the Bari\u010d munitions plant explosions in Serbia rises to 14, prompting satellite damage assessments and wider regional security scrutiny over potential sabotage."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "Investigations reveal Serbian authorities knowingly permitted explosive overloads at the Bari\u010d plant for over a year before its fatal blast, compounding vulnerabilities amid an ongoing political transition."
         }
       ]
     },
@@ -466,11 +482,15 @@
       "thread_id": "thr-webassembly-sandboxing-for-agentic-workflows",
       "thread_title": "WebAssembly Sandboxing for Agentic Workflows",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "beats": [
         {
           "date": "2026-12-14",
           "summary": "AI code generation is driving a structural shift toward portable WebAssembly sandboxes for secure and efficient agent execution."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "Simon Willison released sandbox plugins integrating Fly.io Sprites 2.0 to provide secure, isolated code execution environments for AI agent workflows."
         }
       ]
     },
@@ -519,6 +539,66 @@
         {
           "date": "2026-12-14",
           "summary": "Developer Fenris Creations confirmed a data breach exposing player account credentials, email addresses, and character names across EVE Online and EVE Vanguard."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-weightmans-liverpool-hq-walker-house-fit-out",
+      "thread_title": "Weightmans Liverpool HQ Walker House Fit-Out",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-16",
+      "beats": [
+        {
+          "date": "2026-12-16",
+          "summary": "Weightmans has advanced plans for its 50,000 sq ft Liverpool headquarters at Walker House under a 15-year lease."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-broadland-trafford-park-centrepoint-five-acq",
+      "thread_title": "Broadland Trafford Park Centrepoint Five Acquisition",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-16",
+      "beats": [
+        {
+          "date": "2026-12-16",
+          "summary": "Broadland acquired the 179,000 sq ft Centrepoint Five logistics asset in Trafford Park, Greater Manchester, occupied by GXO Logistics for \u00a317 million."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-china-corsia-aviation-emissions-participatio",
+      "thread_title": "China CORSIA Aviation Emissions Participation",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-16",
+      "beats": [
+        {
+          "date": "2026-12-16",
+          "summary": "China announces participation in the global CORSIA aviation emissions offsetting framework for the 2027-2029 period."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-giant-virus-lowest-mutation-rate-discovery",
+      "thread_title": "Giant Virus Lowest Mutation Rate Discovery",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-16",
+      "beats": [
+        {
+          "date": "2026-12-16",
+          "summary": "Researchers at Virginia Tech and Arizona State University have discovered that the giant mimivirus exhibits the lowest mutation rate ever measured in a virus."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-final-fantasy-vii-revelation-pc-and-console-",
+      "thread_title": "Final Fantasy VII Revelation PC and Console Storage Requirements",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-16",
+      "beats": [
+        {
+          "date": "2026-12-16",
+          "summary": "Final Fantasy VII Revelation's confirmed 250GB storage requirement highlights growing hardware and cost constraints for PC gamers."
         }
       ]
     }
