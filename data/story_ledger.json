@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T01:27:01.404696Z",
+  "updated_at": "2026-12-16T16:13:53.698600Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -107,6 +107,10 @@
         {
           "date": "2026-12-16",
           "summary": "Russia and Ukraine execute the largest prisoner exchange of the war involving around 1,000 detainees in Belarus, following prior talks in Abu Dhabi."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "Ukraine and Russia execute the largest prisoner exchange of the war in Belarus involving over 2,000 detainees, facilitated with attendance from US envoys Kushner and Witkoff."
         }
       ]
     },
@@ -254,11 +258,15 @@
       "thread_id": "thr-relentless-535m-manchester-mixed-use-develop",
       "thread_title": "Relentless \u00a3535m Manchester Mixed-Use Development",
       "track_id": "uk-northwest-money",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-16",
       "beats": [
         {
           "date": "2026-12-11",
           "summary": "Relentless has submitted a \u00a3535m planning application to Manchester City Council for a mixed-use scheme featuring 46 and 35-storey towers."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "Relentless Developments is advancing talks to acquire the high-profile Kendals regeneration scheme in Manchester directly from Investec."
         }
       ]
     },
@@ -294,7 +302,7 @@
       "thread_id": "thr-ai-breakthroughs-in-mathematical-problem-sol",
       "thread_title": "AI Breakthroughs in Mathematical Problem Solving",
       "track_id": "frontier-science",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "beats": [
         {
           "date": "2026-12-11",
@@ -307,6 +315,10 @@
         {
           "date": "2026-12-14",
           "summary": "OpenAI's latest papers claim to solve famous problems in number theory, continuing the rapid acceleration of AI-driven mathematical proofs."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "OpenAI announced an AI model successfully proved the Beal conjecture, marking another million-dollar mathematical breakthrough in the ongoing series of automated proofs."
         }
       ]
     },
@@ -359,6 +371,10 @@
         {
           "date": "2026-12-16",
           "summary": "Investigations reveal Serbian authorities knowingly permitted explosive overloads at the Bari\u010d plant for over a year before its fatal blast, compounding vulnerabilities amid an ongoing political transition."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "Investigations reveal Serbian authorities knowingly permitted explosive overloads at the Bari\u010d munitions plant for over a year amid a political transition."
         }
       ]
     },
@@ -491,6 +507,10 @@
         {
           "date": "2026-12-16",
           "summary": "Simon Willison released sandbox plugins integrating Fly.io Sprites 2.0 to provide secure, isolated code execution environments for AI agent workflows."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "Simon Willison introduced datasette-agent-sandbox and the Fly.io Sprites 2.0 integration plugin for secure AI agent code execution."
         }
       ]
     },
@@ -575,6 +595,10 @@
         {
           "date": "2026-12-16",
           "summary": "China announces participation in the global CORSIA aviation emissions offsetting framework for the 2027-2029 period."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "China formally enters the global CORSIA framework to offset international flight emissions for the 2027-2029 period."
         }
       ]
     },
@@ -599,6 +623,58 @@
         {
           "date": "2026-12-16",
           "summary": "Final Fantasy VII Revelation's confirmed 250GB storage requirement highlights growing hardware and cost constraints for PC gamers."
+        },
+        {
+          "date": "2026-12-16",
+          "summary": "Final Fantasy VII Revelation confirms a massive 250GB or more SSD requirement ahead of its April 2027 launch, intensifying hardware and storage cost pressures for players."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-g20-transatlantic-rifts-and-posture-on-ukrai",
+      "thread_title": "G20 Transatlantic Rifts and Posture on Ukraine",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-16",
+      "beats": [
+        {
+          "date": "2026-12-16",
+          "summary": "The G20 summit concluded in Florida with stark transatlantic disagreements over Ukraine as Donald Trump claimed Vladimir Putin wants a deal while Volodymyr Zelensky does not."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-one-marsden-street-manchester-acquisition",
+      "thread_title": "One Marsden Street Manchester Acquisition",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-16",
+      "beats": [
+        {
+          "date": "2026-12-16",
+          "summary": "An Irish family office has acquired Manchester's 68,000 sq ft One Marsden Street office block from Aberdeen for approximately \u00a321 million."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-crystal-based-nuclear-clock-30-hour-operatio",
+      "thread_title": "Crystal-Based Nuclear Clock 30-Hour Operation",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-16",
+      "beats": [
+        {
+          "date": "2026-12-16",
+          "summary": "Physicists have successfully demonstrated sustained 30-hour operation of a crystal-based nuclear clock, marking a major milestone for fundamental physics and ultra-precise timekeeping."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-thr-saudi-pif-ea-savvy-merger",
+      "thread_title": "thr-saudi-pif-ea-savvy-merger",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-16",
+      "beats": [
+        {
+          "date": "2026-12-16",
+          "summary": "Saudi Arabia's Public Investment Fund has announced the merger of Electronic Arts into Savvy Entertainment alongside its existing gaming and esports holdings."
         }
       ]
     }
