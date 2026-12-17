@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T16:13:53.698600Z",
+  "updated_at": "2026-12-17T11:50:50.213441Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
       "thread_title": "Black Sea Maritime Security & NATO Eastern Flank",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-17",
       "beats": [
         {
           "date": "2026-11-24",
@@ -19,6 +19,10 @@
         {
           "date": "2026-12-08",
           "summary": "Littoral allies agreed shared coastal sensor fusion protocols linking Constan\u021ba naval command into NATO maritime domain awareness."
+        },
+        {
+          "date": "2026-12-17",
+          "summary": "Romania reinforced the Port of Constan\u021ba with infrared surveillance, underwater drone detectors, jammers, and artillery to counter regional maritime threats."
         }
       ]
     },
@@ -354,7 +358,7 @@
       "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
       "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "beats": [
         {
           "date": "2026-12-12",
@@ -375,6 +379,10 @@
         {
           "date": "2026-12-16",
           "summary": "Investigations reveal Serbian authorities knowingly permitted explosive overloads at the Bari\u010d munitions plant for over a year amid a political transition."
+        },
+        {
+          "date": "2026-12-17",
+          "summary": "Romania deployed 42 emergency response specialists to Serbia to evaluate chemical contamination risks following the fatal Prva Iskra explosives plant disaster in Bari\u010d."
         }
       ]
     },
@@ -498,7 +506,7 @@
       "thread_id": "thr-webassembly-sandboxing-for-agentic-workflows",
       "thread_title": "WebAssembly Sandboxing for Agentic Workflows",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "beats": [
         {
           "date": "2026-12-14",
@@ -511,6 +519,10 @@
         {
           "date": "2026-12-16",
           "summary": "Simon Willison introduced datasette-agent-sandbox and the Fly.io Sprites 2.0 integration plugin for secure AI agent code execution."
+        },
+        {
+          "date": "2026-12-17",
+          "summary": "Simon Willison integrated Fly.io Sprites 2.0 into Datasette Agent to provide secure sandboxed code execution for data cleanup and enrichment workflows."
         }
       ]
     },
@@ -634,11 +646,15 @@
       "thread_id": "thr-g20-transatlantic-rifts-and-posture-on-ukrai",
       "thread_title": "G20 Transatlantic Rifts and Posture on Ukraine",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "beats": [
         {
           "date": "2026-12-16",
           "summary": "The G20 summit concluded in Florida with stark transatlantic disagreements over Ukraine as Donald Trump claimed Vladimir Putin wants a deal while Volodymyr Zelensky does not."
+        },
+        {
+          "date": "2026-12-17",
+          "summary": "President Zelensky rejected US G20 claims that Ukraine opposes peace as nonsense amid deepening transatlantic rifts and ongoing prisoner exchanges."
         }
       ]
     },
@@ -670,11 +686,99 @@
       "thread_id": "thr-thr-saudi-pif-ea-savvy-merger",
       "thread_title": "thr-saudi-pif-ea-savvy-merger",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "beats": [
         {
           "date": "2026-12-16",
           "summary": "Saudi Arabia's Public Investment Fund has announced the merger of Electronic Arts into Savvy Entertainment alongside its existing gaming and esports holdings."
+        },
+        {
+          "date": "2026-12-17",
+          "summary": "The Saudi Public Investment Fund formally consolidated Electronic Arts into the rebranded Savvy Entertainment alongside Scopely and ESL FaceIt Group."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-cloudflare-internet-traffic-analysis-autonom",
+      "thread_title": "Cloudflare Internet Traffic Analysis: Autonomous Bots Outnumber Humans",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-17",
+      "beats": [
+        {
+          "date": "2026-12-17",
+          "summary": "Cloudflare data confirms automated bots outnumber human internet users for the first time, driven by AI scraping and enterprise automation."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-trafford-centre-sale-advisor-appointment",
+      "thread_title": "Trafford Centre Sale Advisor Appointment",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-17",
+      "beats": [
+        {
+          "date": "2026-12-17",
+          "summary": "CPP Investments has appointed Eastdil Secured and Savills to manage the sale of Greater Manchester's Trafford Centre."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-burnham-10-year-plan-and-20bn-housing-revolu",
+      "thread_title": "Burnham 10-Year Plan and \u00a320bn Housing Revolution",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-17",
+      "beats": [
+        {
+          "date": "2026-12-17",
+          "summary": "Andy Burnham unveiled a 10-year strategy featuring a \u00a320bn council housing push funded by cuts to carbon capture alongside tougher rules for landlords."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-global-coral-reef-catastrophic-bleaching-for",
+      "thread_title": "Global Coral Reef Catastrophic Bleaching Forecast",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-17",
+      "beats": [
+        {
+          "date": "2026-12-17",
+          "summary": "Carbon Brief forecasts catastrophic mass coral bleaching across global reefs over the next six months due to relentless climate-driven ocean warming."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-superconductivity-reaches-270k-in-pressurize",
+      "thread_title": "Superconductivity Reaches 270K in Pressurized Hydrides",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-17",
+      "beats": [
+        {
+          "date": "2026-12-17",
+          "summary": "Multiple independent research groups publish findings in Nature demonstrating record-high superconducting critical temperatures near 270 K in pressurized hydrogen-rich La-Sc-H compounds."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-natural-peptide-rejuvenates-blood-stem-cells",
+      "thread_title": "Natural Peptide Rejuvenates Blood Stem Cells and Regulates Appetite",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-17",
+      "beats": [
+        {
+          "date": "2026-12-17",
+          "summary": "Researchers report that a natural nerve-derived peptide successfully restores youthful function in aged blood stem cells while reducing body fat and food intake without GLP-1 side effects."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-blackbird-interactive-unionization",
+      "thread_title": "Blackbird Interactive Unionization",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-17",
+      "beats": [
+        {
+          "date": "2026-12-17",
+          "summary": "Over 160 developers at Hardspace: Shipbreaker developer Blackbird Interactive have unionized with CWA Canada to protect worker-friendly practices."
         }
       ]
     }
