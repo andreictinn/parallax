@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T11:50:50.213441Z",
+  "updated_at": "2026-12-18T11:31:28.625706Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
       "thread_title": "Black Sea Maritime Security & NATO Eastern Flank",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "beats": [
         {
           "date": "2026-11-24",
@@ -23,6 +23,10 @@
         {
           "date": "2026-12-17",
           "summary": "Romania reinforced the Port of Constan\u021ba with infrared surveillance, underwater drone detectors, jammers, and artillery to counter regional maritime threats."
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "Romanian intelligence and defense ministries confirmed that recent sabotage plots targeting military and energy sites were coordinated from Russia, prompting reinforced military security and anti-drone defenses at the Port of Constan\u021ba."
         }
       ]
     },
@@ -506,7 +510,7 @@
       "thread_id": "thr-webassembly-sandboxing-for-agentic-workflows",
       "thread_title": "WebAssembly Sandboxing for Agentic Workflows",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "beats": [
         {
           "date": "2026-12-14",
@@ -523,6 +527,10 @@
         {
           "date": "2026-12-17",
           "summary": "Simon Willison integrated Fly.io Sprites 2.0 into Datasette Agent to provide secure sandboxed code execution for data cleanup and enrichment workflows."
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "Simon Willison released re2-pyodide and datasette-enrichments-re2 to bring secure Google re2 regular expression transformations to WebAssembly-sandboxed AI agent workflows."
         }
       ]
     },
@@ -762,11 +770,15 @@
       "thread_id": "thr-natural-peptide-rejuvenates-blood-stem-cells",
       "thread_title": "Natural Peptide Rejuvenates Blood Stem Cells and Regulates Appetite",
       "track_id": "frontier-science",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "beats": [
         {
           "date": "2026-12-17",
           "summary": "Researchers report that a natural nerve-derived peptide successfully restores youthful function in aged blood stem cells while reducing body fat and food intake without GLP-1 side effects."
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "Preclinical studies show a natural nerve-derived peptide successfully reduces body fat and suppresses appetite in mice without inducing nausea-like side effects seen in GLP-1 drugs."
         }
       ]
     },
@@ -779,6 +791,78 @@
         {
           "date": "2026-12-17",
           "summary": "Over 160 developers at Hardspace: Shipbreaker developer Blackbird Interactive have unionized with CWA Canada to protect worker-friendly practices."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-us-congress-overrides-presidential-veto-on-e",
+      "thread_title": "US Congress Overrides Presidential Veto on Epstein Transparency Act",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-18",
+      "beats": [
+        {
+          "date": "2026-12-18",
+          "summary": "US Congress successfully overrode President Trump's veto of the Epstein files bill in a rare bipartisan legislative rebuke."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-merck-co-aws-composable-clinical-data-layer-",
+      "thread_title": "Merck & Co. AWS Composable Clinical Data Layer Architecture",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-18",
+      "beats": [
+        {
+          "date": "2026-12-18",
+          "summary": "Merck and AWS Professional Services developed a composable serverless clinical data layer that separates processing from workflows to streamline regulatory submissions."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-salim-patel-vehicle-poundland-rescue-acquisi",
+      "thread_title": "Salim Patel Vehicle Poundland Rescue Acquisition",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-18",
+      "beats": [
+        {
+          "date": "2026-12-18",
+          "summary": "An investment vehicle led by Blackburn property group co-founder Salim Patel acquired discount retailer Poundland out of administration, saving 10,500 jobs across the UK."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-uk-10-year-climate-and-energy-strategy",
+      "thread_title": "UK 10-Year Climate and Energy Strategy",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-18",
+      "beats": [
+        {
+          "date": "2026-12-18",
+          "summary": "UK Prime Minister Andy Burnham unveiled a 10-year national plan linking climate and energy policy directly to national security."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-direct-air-capture-co2-converted-into-mechan",
+      "thread_title": "Direct Air Capture CO2 Converted Into Mechanically Responsive Plastics",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-18",
+      "beats": [
+        {
+          "date": "2026-12-18",
+          "summary": "Researchers in Japan have successfully synthesized an impact-resistant plastic directly from dilute ambient carbon dioxide at room temperature."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-paradox-interactive-generative-ai-policy-man",
+      "thread_title": "Paradox Interactive Generative AI Policy Mandate",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-18",
+      "beats": [
+        {
+          "date": "2026-12-18",
+          "summary": "Paradox Interactive shifted corporate strategy by implementing a new policy that mandates generative AI use across its workforce."
         }
       ]
     }
