@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18T11:31:28.625706Z",
+  "updated_at": "2026-12-19T10:56:00.862845Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -310,7 +310,7 @@
       "thread_id": "thr-ai-breakthroughs-in-mathematical-problem-sol",
       "thread_title": "AI Breakthroughs in Mathematical Problem Solving",
       "track_id": "frontier-science",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-19",
       "beats": [
         {
           "date": "2026-12-11",
@@ -327,6 +327,10 @@
         {
           "date": "2026-12-16",
           "summary": "OpenAI announced an AI model successfully proved the Beal conjecture, marking another million-dollar mathematical breakthrough in the ongoing series of automated proofs."
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "Anthropic and OpenAI models successfully proposed proofs for Valiant's 47-year-old mathematical conjecture, advancing automated reasoning in frontier science."
         }
       ]
     },
@@ -510,7 +514,7 @@
       "thread_id": "thr-webassembly-sandboxing-for-agentic-workflows",
       "thread_title": "WebAssembly Sandboxing for Agentic Workflows",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "beats": [
         {
           "date": "2026-12-14",
@@ -531,6 +535,10 @@
         {
           "date": "2026-12-18",
           "summary": "Simon Willison released re2-pyodide and datasette-enrichments-re2 to bring secure Google re2 regular expression transformations to WebAssembly-sandboxed AI agent workflows."
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "Simon Willison released ijson-pyodide 3.6.0.post1 as a stop-gap WebAssembly wheel for streaming JSON parsing in browser-based Datasette Lite environments."
         }
       ]
     },
@@ -798,11 +806,15 @@
       "thread_id": "thr-us-congress-overrides-presidential-veto-on-e",
       "thread_title": "US Congress Overrides Presidential Veto on Epstein Transparency Act",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "beats": [
         {
           "date": "2026-12-18",
           "summary": "US Congress successfully overrode President Trump's veto of the Epstein files bill in a rare bipartisan legislative rebuke."
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "Following the historic congressional override of the presidential veto on the Epstein Files Transparency Act, legal experts warn of looming administration court battles and an increasingly adversarial legislative branch."
         }
       ]
     },
@@ -858,11 +870,123 @@
       "thread_id": "thr-paradox-interactive-generative-ai-policy-man",
       "thread_title": "Paradox Interactive Generative AI Policy Mandate",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "beats": [
         {
           "date": "2026-12-18",
           "summary": "Paradox Interactive shifted corporate strategy by implementing a new policy that mandates generative AI use across its workforce."
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "Paradox Interactive formalized its generative AI strategy by making tool usage a mandatory company direction rather than a personal employee choice."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-japan-defense-spending-and-regional-friction",
+      "thread_title": "Japan Defense Spending and Regional Friction with China over Taiwan",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-19",
+      "beats": [
+        {
+          "date": "2026-12-19",
+          "summary": "Japan approved a major defense spending boost naming China its greatest strategic challenge, amplifying regional tensions surrounding Taiwan."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-german-state-backing-for-constitutional-ban-",
+      "thread_title": "German State Backing for Constitutional Ban on Far-Right AfD",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-19",
+      "beats": [
+        {
+          "date": "2026-12-19",
+          "summary": "Twelve of sixteen German regional states have backed a commission to examine the constitutional feasibility of banning the far-right Alternative for Germany party."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-datasette-open-data-portal-import-and-search",
+      "thread_title": "Datasette Open Data Portal Import and Search Plugins",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-19",
+      "beats": [
+        {
+          "date": "2026-12-19",
+          "summary": "Simon Willison released two new plugins, datasette-import-from-url and datasette-open-data-search, to streamline searching and importing government open data into Datasette."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-mayfield-second-office-the-poulton-consent",
+      "thread_title": "Mayfield Second Office 'The Poulton' Consent",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-19",
+      "beats": [
+        {
+          "date": "2026-12-19",
+          "summary": "Manchester City Council granted planning consent for The Poulton, a 104,000 sq ft office development at the Mayfield regeneration zone ahead of a 2027 construction start."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-hurstwood-royals-wythenshawe-acquisition",
+      "thread_title": "Hurstwood Royals Wythenshawe Acquisition",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-19",
+      "beats": [
+        {
+          "date": "2026-12-19",
+          "summary": "Hurstwood Holdings completed its \u00a322m 2026 spending spree by acquiring the 53,000 sq ft Royals building in Wythenshawe from Regional REIT after tracking the asset for over 20 years."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-uk-forest-finance-pledge-shortfall",
+      "thread_title": "UK Forest Finance Pledge Shortfall",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-19",
+      "beats": [
+        {
+          "date": "2026-12-19",
+          "summary": "Investigation reveals the UK missed its international forest protection funding target by \u00a3170m, contradicting previous claims of exceeding the pledge."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-drc-2035-climate-pledge-and-forest-impact",
+      "thread_title": "DRC 2035 Climate Pledge and Forest Impact",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-19",
+      "beats": [
+        {
+          "date": "2026-12-19",
+          "summary": "The DRC pledged a 21% reduction in greenhouse gas emissions by 2035 under its updated climate plan, placing intense focus on preserving the Congo Basin forest sink."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-jwst-identifies-pristine-galaxy-hebe-with-pr",
+      "thread_title": "JWST Identifies Pristine Galaxy Hebe With Primordial Stars",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-19",
+      "beats": [
+        {
+          "date": "2026-12-19",
+          "summary": "JWST observations reveal galaxy Hebe at 440 million years post-Big Bang, containing pristine primordial stars lacking heavy elements."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-rand-miller-retirement-from-cyan-worlds",
+      "thread_title": "Rand Miller Retirement from Cyan Worlds",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-19",
+      "beats": [
+        {
+          "date": "2026-12-19",
+          "summary": "Original Myst co-creator Rand Miller is retiring from Cyan Worlds after forty years, with Hannah Gamiel and Eric A. Anderson taking over executive and creative leadership in January 2027."
         }
       ]
     }
