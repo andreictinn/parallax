@@ -1,0 +1,838 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-20",
+  "generated_at": "2026-12-20T11:01:00.938487Z",
+  "edition_summary": "Eisenkot Vows No Surrender as Netanyahu-Backed Protests Shake Tel Aviv; The Code-versus-Text Divide That Explains the Enterprise AI Polarization; NASA's Nancy Grace Roman Space Telescope Delivers First Calibration Images",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-20-israel-eisenkot-netanyahu-protests",
+          "kicker": "Core Geopolitics",
+          "headline": "Eisenkot Vows No Surrender as Netanyahu-Backed Protests Shake Tel Aviv",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
+            "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister after leading a diverse coalition to oust Benjamin Netanyahu."
+              },
+              {
+                "date": "2026-12-11",
+                "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister, leading a diverse coalition that ousted Benjamin Netanyahu and drawing swift international recognition."
+              },
+              {
+                "date": "2026-12-14",
+                "summary": "Prime Minister Gadi Eisenkot's new Israeli cabinet approved an inquiry into the 7 October attacks, welcomed Morocco's new ambassador, and prepared for an upcoming US visit."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "Israel and EU foreign chiefs met to repair strained diplomatic relations as Prime Minister Gadi Eisenkot's new administration reshapes regional engagement."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Violent Demonstrations Erupt",
+              "body": "Israeli Prime Minister {{gadi_eisenkot|Gadi Eisenkot}} declared his government 'will not surrender' after thousands of demonstrators flooded Tel Aviv streets in protests called by ousted leader {{benjamin_netanyahu|Benjamin Netanyahu}} to topple the administration.",
+              "bullets": [
+                "Thousands of protesters rallied in Tel Aviv following direct calls from Netanyahu.",
+                "Demonstrations turned violent, testing the stability of the newly formed {{israeli_coalition|governing coalition}}."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "A High-Stakes Power Struggle",
+              "body": "The street mobilization represents a direct escalation in domestic political warfare following Netanyahu's ouster. Eisenkot's diverse coalition, which assumed office promising institutional repair and a departure from prior leadership, now faces immediate populist pressure from its predecessor.",
+              "bullets": [
+                "Netanyahu seeks to rally his base to bring down the newly elected administration.",
+                "The clashes highlight deep societal polarization over Israel's executive leadership."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Geopolitical & Alliance Fallout",
+              "body": "Domestic unrest directly challenges Israel's ability to maintain coherent diplomatic momentum with European and transatlantic partners. As Eisenkot attempts to stabilize foreign ties, prolonged internal turbulence risks signaling vulnerability to regional adversaries and straining alliance cohesion.",
+              "bullets": [
+                "Heightened security challenges for European and UK diplomatic outreach.",
+                "Compromised executive bandwidth as the cabinet fights domestic insurrection."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators to Monitor",
+              "body": "Track upcoming coalition cohesion votes in the Knesset and whether opposition-led street demonstrations escalate into sustained general strikes or sustained disruption of municipal infrastructure.",
+              "bullets": [
+                "Knesset stability and legislative durability under protest pressure.",
+                "Potential deployment of emergency security measures in Tel Aviv."
+              ]
+            }
+          ],
+          "explainers": {
+            "gadi_eisenkot": {
+              "term": "Gadi Eisenkot",
+              "category": "Political Leadership",
+              "definition": "Former military chief who assumed office as Israel's prime minister after leading a diverse coalition to oust Benjamin Netanyahu.",
+              "why_it_matters": "His administration represents a major structural shift in Israeli governance, foreign policy, and domestic reform."
+            },
+            "benjamin_netanyahu": {
+              "term": "Benjamin Netanyahu",
+              "category": "Political Leadership",
+              "definition": "Long-serving former Israeli prime minister recently ousted from power by a broad coalition.",
+              "why_it_matters": "His call for mass protests demonstrates ongoing populist influence and a concerted strategy to unseat the current government."
+            },
+            "israeli_coalition": {
+              "term": "Governing Coalition",
+              "category": "Political Mechanics",
+              "definition": "A multi-party parliamentary alliance required to form a majority government in Israel's Knesset.",
+              "why_it_matters": "Broad coalitions are inherently fragile, making them uniquely vulnerable to populist street pressure and internal defections."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-20T09:24:29Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+              "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-20T00:16:54Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-romania-accuses-russia-cargo-ships",
+          "kicker": "Black Sea Maritime Security",
+          "headline": "Romania Accuses Russia of Attacking Cargo Ships in Territorial Waters",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-black-sea-corridor",
+            "thread_title": "Black Sea Maritime Security & NATO Eastern Flank",
+            "prior_beats": [
+              {
+                "date": "2026-11-24",
+                "summary": "Romania, Bulgaria, and T\u00fcrkiye expanded joint MCM Black Sea mine-clearing patrols covering grain and energy transit lanes."
+              },
+              {
+                "date": "2026-12-02",
+                "summary": "Allied air policing rotations at Mihail Kog\u0103lniceanu Air Base added persistent maritime radar surveillance packages."
+              },
+              {
+                "date": "2026-12-08",
+                "summary": "Littoral allies agreed shared coastal sensor fusion protocols linking Constan\u021ba naval command into NATO maritime domain awareness."
+              },
+              {
+                "date": "2026-12-17",
+                "summary": "Romania reinforced the Port of Constan\u021ba with infrared surveillance, underwater drone detectors, jammers, and artillery to counter regional maritime threats."
+              },
+              {
+                "date": "2026-12-18",
+                "summary": "Romanian intelligence and defense ministries confirmed that recent sabotage plots targeting military and energy sites were coordinated from Russia, prompting reinforced military security and anti-drone defenses at the Port of Constan\u021ba."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Direct Strikes inside NATO Waters",
+              "body": "Romania has formally accused {{russia|Russian forces}} of attacking three cargo ships inside a NATO member state's sovereign territorial waters.",
+              "bullets": [
+                "Escalation marks a direct kinetic breach of alliance waters.",
+                "Triggers heightened concern across European capitals."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Expanding Maritime Sabotage",
+              "body": "The strikes follow persistent sabotage plots targeting regional energy and military nodes, reflecting a deliberate campaign to disrupt allied {{black_sea|Black Sea logistics}}.",
+              "bullets": [
+                "Complements prior infrastructure attacks traced to Moscow.",
+                "Tests alliance resolve and freedom of navigation."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Alliance Deterrence and Flank Defense",
+              "body": "The direct naval provocation intensifies pressure on NATO's eastern flank to invoke enhanced collective defense measures and harden littoral sensor grids.",
+              "bullets": [
+                "Accelerates intelligence sharing and coastal radar fusion.",
+                "Raises insurance premiums and shipping risk across regional lanes."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Monitoring Allied Response",
+              "body": "Watch for formal diplomatic measures, emergency NATO consultations under Article 4, and tightened naval escorts across the western Black Sea.",
+              "bullets": [
+                "Track upcoming ministerial statements from Bucharest.",
+                "Monitor maritime insurance updates for grain transit lanes."
+              ]
+            }
+          ],
+          "explainers": {
+            "russia": {
+              "term": "Russian forces",
+              "category": "Geopolitics",
+              "definition": "State military and intelligence apparatus directing regional hybrid and kinetic operations.",
+              "why_it_matters": "Direct kinetic actions against NATO member state territory test alliance deterrence thresholds."
+            },
+            "black_sea": {
+              "term": "Black Sea logistics",
+              "category": "Maritime Security",
+              "definition": "Critical maritime shipping routes used for grain exports and energy transit between Eastern Europe and global markets.",
+              "why_it_matters": "Securing these lanes is vital for European food security and regional economic stability."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-19T17:22:40Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-serbia-seeks-international-probe-prva-iskra-blasts",
+          "kicker": "Geopolitics & Defense",
+          "headline": "Serbia Seeks International Investigation Into Prva Iskra Plant Blasts Amid Sabotage Claims",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
+            "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
+            "prior_beats": [
+              {
+                "date": "2026-12-12",
+                "summary": "A series of massive explosions at an explosives plant in Bari\u010d, Serbia, killed 11 people and injured over 1,700, prompting three days of national mourning."
+              },
+              {
+                "date": "2026-12-13",
+                "summary": "The death toll from the Bari\u010d explosives factory blasts rose to 13 as national mourning continued and authorities investigated potential sabotage amid ongoing evacuation risks."
+              },
+              {
+                "date": "2026-12-14",
+                "summary": "The death toll from the Bari\u010d munitions plant explosions in Serbia rises to 14, prompting satellite damage assessments and wider regional security scrutiny over potential sabotage."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "Investigations reveal Serbian authorities knowingly permitted explosive overloads at the Bari\u010d plant for over a year before its fatal blast, compounding vulnerabilities amid an ongoing political transition."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "Investigations reveal Serbian authorities knowingly permitted explosive overloads at the Bari\u010d munitions plant for over a year amid a political transition."
+              },
+              {
+                "date": "2026-12-17",
+                "summary": "Romania deployed 42 emergency response specialists to Serbia to evaluate chemical contamination risks following the fatal Prva Iskra explosives plant disaster in Bari\u010d."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "International Probe Requested",
+              "body": "Serbia has formally requested international assistance to investigate the catastrophic {{prva_iskra|Prva Iskra}} factory explosion in Bari\u010d that killed 16 people.",
+              "bullets": [
+                "Authorities are keeping all options open as to the cause.",
+                "US intelligence officials have privately pointed toward potential {{russian_sabotage|Russian sabotage}}."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "High-Stakes Munitions Supply",
+              "body": "The disaster at the state-linked munitions and explosives facility highlights severe vulnerabilities within Balkan defense manufacturing pipelines.",
+              "bullets": [
+                "Regional supply chains face acute pressure amid ongoing European rearmament efforts.",
+                "Internal investigations previously cited long-term safety overloads."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Regional Security & Alliance Cohesion",
+              "body": "Inviting external investigators signals Belgrade's delicate balancing act between Western security partners and traditional alliances.",
+              "bullets": [
+                "Heightens cross-border threat monitoring across Central and Eastern Europe.",
+                "Accelerates demands for critical infrastructure hardening and counter-sabotage protocols."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators Ahead",
+              "body": "Monitor formal findings from international forensic teams and subsequent diplomatic disclosures regarding foreign actor involvement.",
+              "bullets": [
+                "Watch for bilateral defense security audits across the Western Balkans."
+              ]
+            }
+          ],
+          "explainers": {
+            "prva_iskra": {
+              "term": "Prva Iskra",
+              "category": "Defense Infrastructure",
+              "definition": "A key Serbian munitions and explosives manufacturing plant located in Bari\u010d.",
+              "why_it_matters": "Its catastrophic explosion disrupted regional explosive supply lines and triggered international security probes."
+            },
+            "russian_sabotage": {
+              "term": "Russian Sabotage",
+              "category": "Intelligence & Security",
+              "definition": "Clandestine operations attributed to foreign state actors targeting critical defense supply chains.",
+              "why_it_matters": "Allegations of foreign involvement elevate regional tensions and prompt tighter security across European defense assets."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Serbia seeks international help to investigate factory explosion",
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-20T02:00:53Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-20-code-versus-text-ai-divide",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "The Code-versus-Text Divide That Explains the Enterprise AI Polarization",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A Stark Perception Gap Between Coders and Humanists",
+              "body": "Maciej Ceg\u0142owski's AI summit notes highlight a profound schism in how professionals evaluate {{llm|Large Language Models}}: practitioners building with {{coding_assistants|AI coding assistants}} view the technology as transformative, whereas humanities scholars dismiss it as overhyped text generation.",
+              "bullets": [
+                "Coders and data wranglers report massive productivity shifts.",
+                "Humanities participants view models primarily as copyright infringers."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Deterministic Feedback Versus Ambiguous Prose",
+              "body": "The divergence stems from the nature of the medium. Code provides immediate, deterministic feedback\u2014it either executes or throws errors\u2014allowing engineers to rapidly tame stochastic outputs. Text and prose lack strict evaluation metrics, leaving observers to judge models purely on stylistic essays.",
+              "bullets": [
+                "Software engineering imposes rigorous error boundaries.",
+                "Writing lacks built-in correctness checks, amplifying frustration."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Implications for Enterprise AI Governance",
+              "body": "For {{ai_product_owners|AI Product Owners}} and cloud consultants, this divide dictates internal friction. Non-technical leadership evaluating tools via generic chat interfaces often underfunds engineering tooling, missing how specialized developer agents drive actual enterprise ROI.",
+              "bullets": [
+                "Boardroom skepticism frequently misaligns with engineering gains.",
+                "Cloud adoption must prove hard financial return over casual chat use."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Metrics and Milestones to Track",
+              "body": "Monitor whether enterprise procurement shifts from broad conversational licenses to targeted developer environments, and watch how organizations establish empirical benchmarks for agentic productivity.",
+              "bullets": [
+                "Shift from open-ended chat deployments to specialized agent workflows.",
+                "Adoption of rigorous internal metrics for software delivery velocity."
+              ]
+            }
+          ],
+          "explainers": {
+            "llm": {
+              "term": "Large Language Models",
+              "category": "Enterprise AI",
+              "definition": "Advanced machine learning architectures trained on vast corpora of text to predict and generate human-like language.",
+              "why_it_matters": "They form the foundational intelligence layer powering both enterprise coding agents and consumer chat interfaces."
+            },
+            "coding_assistants": {
+              "term": "AI coding assistants",
+              "category": "Software Engineering",
+              "definition": "Specialized generative AI tools integrated into development environments to autocomplete, refactor, and generate source code.",
+              "why_it_matters": "They provide quantifiable productivity gains that drive engineering teams to view AI as indispensable infrastructure."
+            },
+            "ai_product_owners": {
+              "term": "AI Product Owners",
+              "category": "Enterprise Leadership",
+              "definition": "Professionals responsible for defining the strategy, roadmap, and business value of artificial intelligence products within an enterprise.",
+              "why_it_matters": "They must bridge the perception gap between technical engineering teams and skeptical business leadership."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "Quoting Maciej Ceg\u0142owski",
+              "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+              "published_at": "2026-12-19T21:53:24Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-datasette-baked-data-architecture",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Inside datasette.io: The Baked-Data Pattern, MacWhisper, and Claude Code",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Architectural Anatomy of Datasette.io",
+              "body": "Simon Willison's technical breakdown reveals how datasette.io and its advent calendar leverage the {{baked_data|Baked Data architectural pattern}}, MacWhisper, and Claude Code to power production workflows.",
+              "bullets": [
+                "Built entirely on top of Datasette and SQLite.",
+                "Integrates automated video transcript processing pipelines."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "The Baked Data Pattern & AI Tooling",
+              "body": "The architecture pairs static asset deployment with embedded SQLite databases, eliminating live database queries at runtime for maximum reliability.",
+              "bullets": [
+                "{{macwhisper|MacWhisper}} handles local audio transcription workflows.",
+                "{{claude_code|Claude Code}} automates artifact generation and repository updates."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Implications for Enterprise AI & Cloud",
+              "body": "For enterprise AI product owners, this pattern demonstrates how serverless static hosting can run high-performance data apps without complex backend infrastructure or runaway cloud spend.",
+              "bullets": [
+                "Drastically reduces hosting overhead and security surface area.",
+                "Accelerates developer velocity for internal knowledge portals."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Repository Milestones & Ecosystem Growth",
+              "body": "Monitor the simonw/datasette.io repository on GitHub for further iterations on automated agentic publishing workflows.",
+              "bullets": [
+                "Track upcoming releases and community plugins in the Datasette ecosystem."
+              ]
+            }
+          ],
+          "explainers": {
+            "baked_data": {
+              "term": "Baked Data architectural pattern",
+              "category": "Cloud Architecture",
+              "definition": "A pattern where queryable SQLite databases are pre-built (baked) and deployed directly as static files.",
+              "why_it_matters": "Eliminates database server maintenance, reduces costs, and scales infinitely on simple CDNs."
+            },
+            "macwhisper": {
+              "term": "MacWhisper",
+              "category": "AI Tooling",
+              "definition": "A macOS application leveraging OpenAI's Whisper speech-to-text model locally on Apple Silicon.",
+              "why_it_matters": "Enables fast, private, and offline transcription for rich media content pipelines."
+            },
+            "claude_code": {
+              "term": "Claude Code",
+              "category": "Agentic Engineering",
+              "definition": "A command-line coding assistant powered by Anthropic's Claude models.",
+              "why_it_matters": "Accelerates developer workflows by executing multi-file edits, git operations, and repo maintenance."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+              "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+              "published_at": "2026-12-19T23:56:01Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-20-roman-space-telescope-first-images",
+          "kicker": "Frontier Science 101",
+          "headline": "NASA's Nancy Grace Roman Space Telescope Delivers First Calibration Images",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "First Light for NASA's Flagship Observatory",
+              "body": "NASA has released the initial calibration and science images from the {{roman_telescope|Nancy Grace Roman Space Telescope}}, demonstrating exceptional operational readiness.",
+              "bullets": [
+                "Cornell researchers highlight the observatory's early productivity.",
+                "Images validate optical alignment and core instrument performance."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Mapping the Cosmos with Wide-Field Infrared",
+              "body": "Designed to solve mysteries in cosmic acceleration and dark matter, the observatory features a monumental field of view that surveys vast swaths of the universe exponentially faster than older instruments.",
+              "bullets": [
+                "Engineered for deep-space infrared astronomy and exoplanet discovery.",
+                "Carries a heritage mirror matching Hubble's diameter with vastly wider coverage."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Unlocking Cosmic Structure and Exoplanets",
+              "body": "For astrophysical researchers and data consultants handling massive astronomical datasets, the steady stream of high-resolution telemetry will accelerate discoveries across cosmology and planetary science.",
+              "bullets": [
+                "Expands the pipeline for massive space-based survey data analysis.",
+                "Provides unprecedented statistical samples of distant star systems."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones Ahead",
+              "body": "Track upcoming NASA data releases and peer-reviewed papers detailing the observatory's formal scientific survey schedules and early exoplanet microlensing discoveries.",
+              "bullets": [
+                "Monitor upcoming instrument calibration updates from mission control.",
+                "Watch for initial census reports on wide-field survey targets."
+              ]
+            }
+          ],
+          "explainers": {
+            "roman_telescope": {
+              "term": "Nancy Grace Roman Space Telescope",
+              "category": "Astronomy",
+              "definition": "A next-generation NASA space observatory designed to study dark energy, exoplanets, and infrared astrophysics with a wide-field view.",
+              "why_it_matters": "Its massive field of view allows it to survey the sky 100 times faster than the Hubble Space Telescope, enabling statistical studies of the cosmos."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "First images from Roman telescope foretell bright future",
+              "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+              "published_at": "2026-12-19T20:00:02Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-layered-semiconductor-exciton-magnetic-shift",
+          "kicker": "Frontier Science",
+          "headline": "Modest Magnetic Fields Shift Exciton Energies in Layered Semiconductors",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Record Exciton Shift at Two Tesla",
+              "body": "Physicists from the University of Warsaw, alongside international partners, have demonstrated that a modest {{two_tesla_field|2-tesla magnetic field}} can dramatically shift {{exciton|exciton energies}} in a layered magnetic semiconductor.",
+              "bullets": [
+                "Published in Nature Communications by an international research collective.",
+                "Involves experimental collaboration spanning Warsaw, Wroc\u0142aw, M\u00fcnster, Prague, and Grenoble."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Coupling Light and Magnetism in 2D",
+              "body": "Excitons act as bound pairs of electrons and holes. In these specific {{layered_semiconductor|layered semiconductors}}, the magnetic field couples unusually strongly to the quasiparticles without requiring massive lab-scale electromagnets.",
+              "bullets": [
+                "Lower magnetic field thresholds make experimental manipulation significantly easier.",
+                "Highlights unique quantum mechanical interactions in anisotropic crystal lattices."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Next-Gen Optoelectronics and Spintronics",
+              "body": "Controlling optical properties via compact magnetic fields opens doors for novel {{spintronics|spintronic devices}} and ultra-sensitive magnetic sensors integrated directly into semiconductor architectures.",
+              "bullets": [
+                "Provides foundational material platforms for advanced optoelectronic switching.",
+                "Bridges fundamental solid-state physics with scalable semiconductor engineering."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Scaling Room-Temperature Control",
+              "body": "Watch for follow-up studies attempting to replicate these massive energy shifts at room temperature and testing integration into operational photonic circuits.",
+              "bullets": [
+                "Monitor subsequent publications from the Warsaw and Grenoble research groups.",
+                "Track device prototypes testing room-temperature stability."
+              ]
+            }
+          ],
+          "explainers": {
+            "two_tesla_field": {
+              "term": "2-tesla magnetic field",
+              "category": "Physics",
+              "definition": "A magnetic field strength roughly 40,000 times stronger than Earth's magnetic field, easily achievable with standard laboratory equipment.",
+              "why_it_matters": "Achieving quantum shifts at 2 tesla avoids the need for expensive, massive high-field magnet facilities."
+            },
+            "exciton": {
+              "term": "Exciton",
+              "category": "Solid-State Physics",
+              "definition": "A bound state of an electron and an electron hole that are attracted to each other by the electrostatic force.",
+              "why_it_matters": "Excitons dictate how light interacts with semiconductors, serving as the basis for LEDs, lasers, and solar cells."
+            },
+            "layered_semiconductor": {
+              "term": "Layered Semiconductor",
+              "category": "Materials Science",
+              "definition": "Materials structured in atomic two-dimensional planes held together loosely by van der Waals forces.",
+              "why_it_matters": "Their unique layered geometry allows researchers to isolate single-atom planes with extraordinary electronic properties."
+            },
+            "spintronics": {
+              "term": "Spintronics",
+              "category": "Electronics",
+              "definition": "Technology that exploits the intrinsic spin of electrons alongside their fundamental electrical charge.",
+              "why_it_matters": "Spintronic devices promise faster data processing and non-volatile memory architectures far beyond conventional silicon."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+              "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+              "published_at": "2026-12-19T19:00:01Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-20-valve-restricts-steam-next-fest-clones",
+          "kicker": "Steam Ecosystem Policy",
+          "headline": "Valve Prohibits Third-Party Next Fest Clones Amid Backlog Pressures",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Valve Blocks Independent Next Fest Imitations",
+              "body": "Valve has formally prohibited developers from establishing independent, {{steam_next_fest|Next Fest}}-style demo festivals on its storefront, citing severe review queues and overwhelming submission backlogs.",
+              "bullets": [
+                "Valve recently cancelled the February edition of its flagship demo showcase due to platform congestion.",
+                "Storefronts are increasingly overwhelmed by a massive influx of low-effort titles and {{gen_ai|generative AI}} asset floods."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Curation Bottlenecks and Storefront Flooding",
+              "body": "Originally designed to help players discover promising indie titles, {{steam|Steam}} showcases have suffered diminished visibility as raw submission volumes surged beyond human moderation capacity.",
+              "bullets": [
+                "Unregulated independent copycat events risked compounding platform sorting fatigue for players.",
+                "Valve's intervention seeks to protect core curation standards rather than delegate discovery to fragmented third parties."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Impact on Indie Discovery and AA Strategy",
+              "body": "For {{pc_gaming|PC gaming}} studios, losing unofficial festival formats forces developers to rely on traditional creator outreach, algorithmic visibility, and direct community building rather than centralized promotional windowing.",
+              "bullets": [
+                "Indie developers must rethink launch calendars without guaranteed festival traffic boosts.",
+                "AA studios face stricter curation guardrails as platform gatekeepers tighten controls against automated content influxes."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next & Sources",
+              "title": "Next Milestones for Storefront Policy",
+              "body": "Monitor upcoming Valve platform updates and developer communication channels to see how official showcase formats are restructured later this year.",
+              "bullets": [
+                "Track potential revisions to Steam's automated screening tools and intake rules.",
+                "Observe whether independent studios migrate marketing efforts to alternate digital storefronts."
+              ]
+            }
+          ],
+          "explainers": {
+            "steam_next_fest": {
+              "term": "Next Fest",
+              "category": "Platform Curation",
+              "definition": "A periodic multi-day digital event hosted on Steam allowing players to play hundreds of upcoming game demos.",
+              "why_it_matters": "It serves as one of the most powerful organic discovery and wishlist-generation tools for independent game developers."
+            },
+            "gen_ai": {
+              "term": "generative AI",
+              "category": "Technology",
+              "definition": "Artificial intelligence technologies capable of generating text, images, code, or media assets rapidly from prompts.",
+              "why_it_matters": "Its widespread adoption has drastically accelerated low-effort software output, overwhelming digital store moderation queues."
+            },
+            "steam": {
+              "term": "Steam",
+              "category": "Digital Distribution",
+              "definition": "The dominant digital PC gaming distribution and storefront platform operated by Valve.",
+              "why_it_matters": "Its policies dictate discovery economics, revenue splits, and promotional standards for the vast majority of PC developers."
+            },
+            "pc_gaming": {
+              "term": "PC gaming",
+              "category": "Industry Ecosystem",
+              "definition": "The market and community surrounding personal computer video games and hardware platforms.",
+              "why_it_matters": "Platform policy shifts directly impact indie studio financial viability, release scheduling, and digital publishing strategies."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Rock Paper Shotgun",
+              "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+              "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+              "published_at": "2026-12-19T16:52:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-xbox-skydance-halo-warcraft-adaptations",
+          "kicker": "Transmedia Expansion",
+          "headline": "Xbox and Skydance Partner for Halo Movie and Warcraft Series",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A Major Franchise Adaptation Push",
+              "body": "Xbox has expanded its partnership with {{skydance|Skydance Media}} to produce a feature film adaptation of {{halo|Halo}} and a television series based on {{warcraft|Warcraft}}.",
+              "bullets": [
+                "First-ever cinematic feature film for the Halo franchise.",
+                "Warcraft adapted into episodic television by Fallout producers."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Extending a Proven Studio Pipeline",
+              "body": "The deal builds upon an established collaborative relationship between the two entities, which previously delivered successful {{minecraft|Minecraft}} films and laid groundwork for upcoming projects.",
+              "bullets": [
+                "Deepens studio ties following previous box office successes.",
+                "Includes upcoming theatrical slates such as the 2028 {{call_of_duty|Call of Duty}} movie."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Implications for the PC and SFF Ecosystem",
+              "body": "As major gaming publishers increasingly treat intellectual property as transmedia fuel, high-budget adaptations set new benchmarks for how complex lore and {{crpg|strategy and role-playing universes}} translate to screens.",
+              "bullets": [
+                "Elevates production standards for streaming SFF and game-to-screen pipelines.",
+                "Drives renewed cross-platform engagement back into classic PC and console ecosystems."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones and Production Timelines",
+              "body": "Track upcoming casting announcements, showrunner attachments, and preliminary production schedules leading up to the slated theatrical releases.",
+              "bullets": [
+                "Monitor early concept art and teaser rollouts for the Halo film.",
+                "Watch for network distribution partner announcements for the Warcraft television series."
+              ]
+            }
+          ],
+          "explainers": {
+            "skydance": {
+              "term": "Skydance Media",
+              "category": "Studio Production",
+              "definition": "A diversified media company that develops, produces, and finances feature films, television, and interactive games.",
+              "why_it_matters": "Acts as a primary bridge for major tech and gaming conglomerates seeking premium Hollywood-grade production pipelines."
+            },
+            "halo": {
+              "term": "Halo",
+              "category": "Sci-Fi Franchise",
+              "definition": "A military science fiction media franchise created by Bungie and managed by Xbox Game Studios subsidiary 343 Industries.",
+              "why_it_matters": "One of Xbox's most recognizable intellectual properties, historically defining console shooter ecosystems."
+            },
+            "warcraft": {
+              "term": "Warcraft",
+              "category": "Fantasy Franchise",
+              "definition": "A high fantasy media franchise created by Blizzard Entertainment encompassing real-time strategy games and the massive multiplayer online role-playing game World of Warcraft.",
+              "why_it_matters": "Commands one of the deepest lore libraries in PC gaming history, making it a prime candidate for serialized television."
+            },
+            "minecraft": {
+              "term": "Minecraft",
+              "category": "Sandbox Gaming",
+              "definition": "A block-building sandbox game acquired by Microsoft, which has expanded successfully into multi-platform theatrical film releases.",
+              "why_it_matters": "Serves as the proof-of-concept for Xbox's aggressive push into mainstream box office adaptations."
+            },
+            "call_of_duty": {
+              "term": "Call of Duty",
+              "category": "Action Franchise",
+              "definition": "A premier military first-person shooter franchise published by Activision, now part of Microsoft's gaming division.",
+              "why_it_matters": "Its scheduled 2028 feature film highlights the multi-year scope of the Xbox-Skydance partnership pipeline."
+            },
+            "crpg": {
+              "term": "Strategy & Role-Playing Universes",
+              "category": "Gaming Genres",
+              "definition": "Complex gaming genres defined by deep tactical rules, extensive world-building, and intricate narrative campaigns.",
+              "why_it_matters": "Requires careful translation by studios to maintain narrative fidelity when moving from interactive play to passive cinematic media."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+              "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+              "published_at": "2026-12-19T13:02:40Z"
+            },
+            {
+              "outlet": "GamesIndustry.biz",
+              "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+              "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+              "published_at": "2026-12-19T12:23:20Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

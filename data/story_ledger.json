@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-19T10:56:00.862845Z",
+  "updated_at": "2026-12-20T11:00:08.390522Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
       "thread_title": "Black Sea Maritime Security & NATO Eastern Flank",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-20",
       "beats": [
         {
           "date": "2026-11-24",
@@ -27,6 +27,10 @@
         {
           "date": "2026-12-18",
           "summary": "Romanian intelligence and defense ministries confirmed that recent sabotage plots targeting military and energy sites were coordinated from Russia, prompting reinforced military security and anti-drone defenses at the Port of Constan\u021ba."
+        },
+        {
+          "date": "2026-12-20",
+          "summary": "Romania accused Russia of attacking three cargo ships within its territorial waters, marking a major escalation in Black Sea maritime security."
         }
       ]
     },
@@ -70,7 +74,7 @@
       "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
       "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-20",
       "beats": [
         {
           "date": "2026-12-11",
@@ -87,6 +91,10 @@
         {
           "date": "2026-12-16",
           "summary": "Israel and EU foreign chiefs met to repair strained diplomatic relations as Prime Minister Gadi Eisenkot's new administration reshapes regional engagement."
+        },
+        {
+          "date": "2026-12-20",
+          "summary": "Prime Minister Gadi Eisenkot vowed his government would not surrender after thousands protested in Tel Aviv following calls from ousted leader Benjamin Netanyahu."
         }
       ]
     },
@@ -366,7 +374,7 @@
       "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
       "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-20",
       "beats": [
         {
           "date": "2026-12-12",
@@ -391,6 +399,10 @@
         {
           "date": "2026-12-17",
           "summary": "Romania deployed 42 emergency response specialists to Serbia to evaluate chemical contamination risks following the fatal Prva Iskra explosives plant disaster in Bari\u010d."
+        },
+        {
+          "date": "2026-12-20",
+          "summary": "Serbia formally requests international assistance to investigate the Prva Iskra factory explosion, while US officials point toward potential Russian sabotage."
         }
       ]
     },
@@ -987,6 +999,78 @@
         {
           "date": "2026-12-19",
           "summary": "Original Myst co-creator Rand Miller is retiring from Cyan Worlds after forty years, with Hannah Gamiel and Eric A. Anderson taking over executive and creative leadership in January 2027."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-maciej-ceg-owski-ai-summit-notes-code-text-d",
+      "thread_title": "Maciej Ceg\u0142owski AI Summit Notes Code-Text Divide",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-20",
+      "beats": [
+        {
+          "date": "2026-12-20",
+          "summary": "Maciej Ceg\u0142owski's AI summit notes reveal a sharp divide between technical practitioners who see AI coding tools as transformative and humanities scholars who dismiss LLMs as overhyped text generators."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-datasette-io-architecture-built-on-baked-dat",
+      "thread_title": "Datasette.io Architecture Built on Baked Data and Claude Code",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-20",
+      "beats": [
+        {
+          "date": "2026-12-20",
+          "summary": "datasette.io showcases the baked-data architectural pattern paired with MacWhisper and Claude Code for automated video transcript workflows."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-nancy-grace-roman-space-telescope-first-ligh",
+      "thread_title": "Nancy Grace Roman Space Telescope First Light Images",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-20",
+      "beats": [
+        {
+          "date": "2026-12-20",
+          "summary": "NASA's Nancy Grace Roman Space Telescope released its first calibration and science images, demonstrating exceptional early operational performance and setting the stage for wide-field cosmic surveys."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-exciton-energy-shifts-in-layered-semiconduct",
+      "thread_title": "Exciton Energy Shifts in Layered Semiconductors Under Moderate Magnetic Fields",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-20",
+      "beats": [
+        {
+          "date": "2026-12-20",
+          "summary": "Researchers in Warsaw and partner institutions demonstrated a record magnetic field shift of exciton energies in a layered semiconductor at just two tesla."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-valve-restricts-third-party-steam-next-fest-",
+      "thread_title": "Valve Restricts Third-Party Steam Next Fest Events",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-20",
+      "beats": [
+        {
+          "date": "2026-12-20",
+          "summary": "Valve bans third-party Steam Next Fest style events on its storefront due to severe submission backlogs and curation pressures."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-xbox-and-skydance-transmedia-expansion-halo-",
+      "thread_title": "Xbox and Skydance Transmedia Expansion (Halo & Warcraft)",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-20",
+      "beats": [
+        {
+          "date": "2026-12-20",
+          "summary": "Xbox has expanded its partnership with Skydance to produce a Halo feature film and a Warcraft television series, building on previous collaborative projects."
         }
       ]
     }
