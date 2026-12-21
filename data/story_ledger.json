@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T11:00:08.390522Z",
+  "updated_at": "2026-12-21T13:25:28.128448Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
       "thread_title": "Black Sea Maritime Security & NATO Eastern Flank",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-21",
       "beats": [
         {
           "date": "2026-11-24",
@@ -31,6 +31,10 @@
         {
           "date": "2026-12-20",
           "summary": "Romania accused Russia of attacking three cargo ships within its territorial waters, marking a major escalation in Black Sea maritime security."
+        },
+        {
+          "date": "2026-12-21",
+          "summary": "Romanian F-16s shot down an intruding drone over the Black Sea after three commercial vessels were struck near Sulina, prompting high-level defense talks with the Netherlands."
         }
       ]
     },
@@ -374,7 +378,7 @@
       "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
       "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-21",
       "beats": [
         {
           "date": "2026-12-12",
@@ -403,6 +407,10 @@
         {
           "date": "2026-12-20",
           "summary": "Serbia formally requests international assistance to investigate the Prva Iskra factory explosion, while US officials point toward potential Russian sabotage."
+        },
+        {
+          "date": "2026-12-21",
+          "summary": "Eurojust investigators are deploying to Serbia to assist local authorities in investigating the fatal Bari\u010d munitions plant disaster for potential cross-border sabotage."
         }
       ]
     },
@@ -1071,6 +1079,102 @@
         {
           "date": "2026-12-20",
           "summary": "Xbox has expanded its partnership with Skydance to produce a Halo feature film and a Warcraft television series, building on previous collaborative projects."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-crimean-bridge-strikes-and-supply-line-disru",
+      "thread_title": "Crimean Bridge Strikes and Supply Line Disruption",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-21",
+      "beats": [
+        {
+          "date": "2026-12-21",
+          "summary": "Fresh Ukrainian strikes on the Crimean Bridge have fully halted rail transport and severed critical supply links between Russia and occupied Crimea."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-datasette-lite-web-component-and-browser-sql",
+      "thread_title": "Datasette Lite Web Component and Browser SQLite Integration",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-21",
+      "beats": [
+        {
+          "date": "2026-12-21",
+          "summary": "Simon Willison released a Datasette Lite npm package and Web Component, enabling easy embedding of browser-based SQLite and Python data apps."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-tameside-ashton-moss-site-acquisition",
+      "thread_title": "Tameside Ashton Moss Site Acquisition",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-21",
+      "beats": [
+        {
+          "date": "2026-12-21",
+          "summary": "Tameside Council acquired an 11.24-acre site from Arqiva to launch phase one of a 300,000 sq ft advanced manufacturing hub at Ashton Moss."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-gmi-horizon-manchester-business-park-build-c",
+      "thread_title": "GMI Horizon Manchester Business Park Build Contract",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-21",
+      "beats": [
+        {
+          "date": "2026-12-21",
+          "summary": "Ask Real Estate appoints GMI Construction to deliver the \u00a334m Horizon logistics cluster at Manchester Business Park."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-titan-icy-clouds-organic-molecule-synthesis",
+      "thread_title": "Titan Icy Clouds Organic Molecule Synthesis",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-21",
+      "beats": [
+        {
+          "date": "2026-12-21",
+          "summary": "University of Hawai\u02bbi researchers discovered that ice particles in Titan's clouds can synthesize complex organic molecules, offering new insights into planetary prebiotic chemistry."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-machine-learning-uncovers-puerto-rico-tecton",
+      "thread_title": "Machine Learning Uncovers Puerto Rico Tectonic Tear",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-21",
+      "beats": [
+        {
+          "date": "2026-12-21",
+          "summary": "An SMU-led study utilized machine learning to double earthquake detection north of Puerto Rico, uncovering a deep seismic gap indicative of a tectonic plate tear."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-splitgate-developer-shifts-to-budget-priced-",
+      "thread_title": "Splitgate Developer Shifts to Budget-Priced Indies",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-21",
+      "beats": [
+        {
+          "date": "2026-12-21",
+          "summary": "Splitgate developer 1047 Games abandons live-service multiplayer to pivot toward budget-priced indie games and eliminate server costs."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-steam-2026-playtime-concentration-in-backcat",
+      "thread_title": "Steam 2026 Playtime Concentration in Backcatalogs",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-21",
+      "beats": [
+        {
+          "date": "2026-12-21",
+          "summary": "Steam Replay data for 2026 reveals that only 10 percent of platform playtime went to new releases, highlighting severe discoverability hurdles for new PC games."
         }
       ]
     }

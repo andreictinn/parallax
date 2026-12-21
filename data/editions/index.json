@@ -1,8 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T11:01:00.938487Z",
-  "latest_date": "2026-12-20",
+  "updated_at": "2026-12-21T13:27:46.480655Z",
+  "latest_date": "2026-12-21",
   "editions": [
+    {
+      "date": "2026-12-21",
+      "summary": "Fresh Ukrainian Strikes on Crimean Bridge Sever Russian Rail Links; Simon Willison Releases Datasette Lite Web Component for Browser-Based SQLite; Tameside Acquires Land to Unlock 300,000 sq ft Ashton Moss Advanced Manufacturing Hub",
+      "deck_count": 10,
+      "core_count": 3
+    },
     {
       "date": "2026-12-20",
       "summary": "Eisenkot Vows No Surrender as Netanyahu-Backed Protests Shake Tel Aviv; The Code-versus-Text Divide That Explains the Enterprise AI Polarization; NASA's Nancy Grace Roman Space Telescope Delivers First Calibration Images",
@@ -37,12 +43,6 @@
       "date": "2026-12-14",
       "summary": "Death Toll Hits 14 in Serbian Munitions Blast as Sabotage Probes Spread; Startups Monetize Doctor AI Clones for Pharma Market Research; Kier Completes \u00a321m Third Platform at Salford Crescent",
       "deck_count": 12,
-      "core_count": 3
-    },
-    {
-      "date": "2026-12-13",
-      "summary": "Serbia Factory Blast Death Toll Reaches 13 Amid Ongoing Sabotage Probe; Datasette-Auth-Atproto 0.1 Brings Zero-Config Authentication via Bluesky's AT Protocol; Predicting Coral-Bleaching Marine Heat Waves Years Ahead",
-      "deck_count": 8,
       "core_count": 3
     }
   ]
