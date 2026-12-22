@@ -1,8 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T13:27:46.480655Z",
-  "latest_date": "2026-12-21",
+  "updated_at": "2026-12-22T12:56:14.587553Z",
+  "latest_date": "2026-12-22",
   "editions": [
+    {
+      "date": "2026-12-22",
+      "summary": "Crimean Bridge Rail Suspension Severely Disrupts Russian Supply Lines; Anthropic Drops Claude 5.6 With Record Benchmark Scores and Strict Pretraining Ban; Clarion and Manchester Ink 400-Home Gorton Accord",
+      "deck_count": 10,
+      "core_count": 3
+    },
     {
       "date": "2026-12-21",
       "summary": "Fresh Ukrainian Strikes on Crimean Bridge Sever Russian Rail Links; Simon Willison Releases Datasette Lite Web Component for Browser-Based SQLite; Tameside Acquires Land to Unlock 300,000 sq ft Ashton Moss Advanced Manufacturing Hub",
@@ -37,12 +43,6 @@
       "date": "2026-12-16",
       "summary": "Historic Prisoner Exchange in Belarus Involves Over 2,000 Detainees; Fly.io Sprites 2.0 Powers New Datasette Agent Sandboxing Plugins; Relentless Nears Acquisition of Manchester's Kendals Scheme from Investec",
       "deck_count": 11,
-      "core_count": 3
-    },
-    {
-      "date": "2026-12-14",
-      "summary": "Death Toll Hits 14 in Serbian Munitions Blast as Sabotage Probes Spread; Startups Monetize Doctor AI Clones for Pharma Market Research; Kier Completes \u00a321m Third Platform at Salford Crescent",
-      "deck_count": 12,
       "core_count": 3
     }
   ]

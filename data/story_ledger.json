@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T13:25:28.128448Z",
+  "updated_at": "2026-12-22T12:53:52.491724Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -78,7 +78,7 @@
       "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
       "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-22",
       "beats": [
         {
           "date": "2026-12-11",
@@ -99,6 +99,10 @@
         {
           "date": "2026-12-20",
           "summary": "Prime Minister Gadi Eisenkot vowed his government would not surrender after thousands protested in Tel Aviv following calls from ousted leader Benjamin Netanyahu."
+        },
+        {
+          "date": "2026-12-22",
+          "summary": "Israeli Prime Minister Gadi Eisenkot traveled to Florida for his first official meeting with US President Donald Trump, with regional security and Iran high on the agenda."
         }
       ]
     },
@@ -378,7 +382,7 @@
       "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
       "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "beats": [
         {
           "date": "2026-12-12",
@@ -411,6 +415,10 @@
         {
           "date": "2026-12-21",
           "summary": "Eurojust investigators are deploying to Serbia to assist local authorities in investigating the fatal Bari\u010d munitions plant disaster for potential cross-border sabotage."
+        },
+        {
+          "date": "2026-12-22",
+          "summary": "Eurojust investigators are deploying to Serbia to assist local authorities in investigating the fatal Bari\u0107 munitions plant disaster for potential cross-border sabotage."
         }
       ]
     },
@@ -1086,11 +1094,15 @@
       "thread_id": "thr-crimean-bridge-strikes-and-supply-line-disru",
       "thread_title": "Crimean Bridge Strikes and Supply Line Disruption",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "beats": [
         {
           "date": "2026-12-21",
           "summary": "Fresh Ukrainian strikes on the Crimean Bridge have fully halted rail transport and severed critical supply links between Russia and occupied Crimea."
+        },
+        {
+          "date": "2026-12-22",
+          "summary": "Fresh Ukrainian strikes on the Crimean Bridge have fully halted rail transport, deepening supply line disruptions between Russia and occupied Crimea."
         }
       ]
     },
@@ -1098,11 +1110,15 @@
       "thread_id": "thr-datasette-lite-web-component-and-browser-sql",
       "thread_title": "Datasette Lite Web Component and Browser SQLite Integration",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "beats": [
         {
           "date": "2026-12-21",
           "summary": "Simon Willison released a Datasette Lite npm package and Web Component, enabling easy embedding of browser-based SQLite and Python data apps."
+        },
+        {
+          "date": "2026-12-22",
+          "summary": "Simon Willison released datasette-files, enabling native file storage management across BLOB tables, local filesystems, and S3 object storage for browser and server deployments."
         }
       ]
     },
@@ -1175,6 +1191,78 @@
         {
           "date": "2026-12-21",
           "summary": "Steam Replay data for 2026 reveals that only 10 percent of platform playtime went to new releases, highlighting severe discoverability hurdles for new PC games."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-anthropic-claude-5-6-frontier-models-and-pre",
+      "thread_title": "Anthropic Claude 5.6 Frontier Models and Pretraining Research Safeguards",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-22",
+      "beats": [
+        {
+          "date": "2026-12-22",
+          "summary": "Anthropic released Claude 5.6 Sonnet and Opus with record-breaking benchmark scores and lower costs, alongside strict new guardrails blocking models from assisting in LLM pretraining research."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-clarion-and-manchester-400-home-gorton-accor",
+      "thread_title": "Clarion and Manchester 400-Home Gorton Accord",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-22",
+      "beats": [
+        {
+          "date": "2026-12-22",
+          "summary": "Clarion Housing Association and Manchester City Council signed an accord to deliver 400 homes across 15 publicly owned sites in Gorton over the next decade."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-disproof-of-flagship-computational-complexit",
+      "thread_title": "Disproof of Flagship Computational Complexity Hypothesis",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-22",
+      "beats": [
+        {
+          "date": "2026-12-22",
+          "summary": "A major theoretical result disproved a flagship computational hypothesis tied to the P versus NP problem, forcing computer scientists to rethink core assumptions about hardness."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-early-universe-time-machine-theoretical-mode",
+      "thread_title": "Early Universe Time Machine Theoretical Model",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-22",
+      "beats": [
+        {
+          "date": "2026-12-22",
+          "summary": "A new theoretical model by University of Guadalajara physicist Jaime Mendoza Hern\u00e1ndez suggests the early universe may have briefly created natural time machines."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-matrix-corporation-warns-of-legal-action-aga",
+      "thread_title": "Matrix Corporation Warns of Legal Action Against Unauthorized Steam Alundra Remaster",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-22",
+      "beats": [
+        {
+          "date": "2026-12-22",
+          "summary": "Matrix Corporation and Sony are pursuing legal action against an unauthorized Steam recompilation port of the classic PS1 RPG Alundra."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-taika-waititi-to-direct-dungeon-crawler-carl",
+      "thread_title": "Taika Waititi to Direct Dungeon Crawler Carl Feature Film Adaptation",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-22",
+      "beats": [
+        {
+          "date": "2026-12-22",
+          "summary": "Taika Waititi is attached to direct a feature film adaptation of the LitRPG novel Dungeon Crawler Carl, separate from a planned Peacock TV series."
         }
       ]
     }

@@ -1,0 +1,876 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-22",
+  "generated_at": "2026-12-22T12:56:14.587553Z",
+  "edition_summary": "Crimean Bridge Rail Suspension Severely Disrupts Russian Supply Lines; Anthropic Drops Claude 5.6 With Record Benchmark Scores and Strict Pretraining Ban; Clarion and Manchester Ink 400-Home Gorton Accord",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-22-crimean-bridge-rail-suspension",
+          "kicker": "Geopolitics & IR",
+          "headline": "Crimean Bridge Rail Suspension Severely Disrupts Russian Supply Lines",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-crimean-bridge-strikes-and-supply-line-disru",
+            "thread_title": "Crimean Bridge Strikes and Supply Line Disruption",
+            "prior_beats": [
+              {
+                "date": "2026-12-21",
+                "summary": "Fresh Ukrainian strikes on the Crimean Bridge have fully halted rail transport and severed critical supply links between Russia and occupied Crimea."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Rail Traffic Halted Across Crimean Bridge",
+              "body": "Fresh Ukrainian strikes on {{putin_bridge|Putin's Crimean Bridge}} have fully suspended rail transport, severing critical {{logistics_hub|military supply links}} between the Russian mainland and occupied Crimea.",
+              "bullets": [
+                "Services halted indefinitely as engineers inspect structural damage.",
+                "Crucial artery for southern military deployment disabled."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Asymmetric Pressure on Logistics",
+              "body": "The bridge represents both a vital logistical lifeline and a potent political symbol for Moscow. Repeated targeting exploits vulnerabilities in {{extended_lines|extended supply lines}}, forcing Russian forces to rely on slower maritime and land alternatives across the Sea of Azov littoral.",
+              "bullets": [
+                "Bypasses traditional ground supply routes through contested southern oblasts.",
+                "Forces heavy reliance on vulnerable ferry and road networks."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Straining Southern Theater Readiness",
+              "body": "For European security planners and NATO analysts, sustained interdiction of {{putin_bridge|Crimean transit routes}} degrades Russian operational tempo in the southern sector. This forces Moscow to divert air defense assets to protect remaining chokepoints, altering the regional {{military_balance|strategic balance}} across the Black Sea littoral.",
+              "bullets": [
+                "Increases friction for Russian force rotations and ammunition delivery.",
+                "Reinforces allied confidence in long-range asymmetric strike strategies."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Indicators to Monitor",
+              "body": "Track structural repair timelines reported by satellite imagery and subsequent updates regarding the resumption of heavy freight rail services across the strait.",
+              "bullets": [
+                "Duration of official rail suspension orders.",
+                "Shifts in secondary trucking volumes across alternative land corridors."
+              ]
+            }
+          ],
+          "explainers": {
+            "putin_bridge": {
+              "term": "Putin's Crimean Bridge",
+              "category": "Infrastructure",
+              "definition": "A major road and rail bridge built by Russia connecting the Taman Peninsula to the Crimean Peninsula.",
+              "why_it_matters": "Serves as the primary physical and psychological link for Russian military logistics and civilian transit to occupied Crimea."
+            },
+            "logistics_hub": {
+              "term": "military supply links",
+              "category": "Defense",
+              "definition": "Network of transport routes used to move personnel, ammunition, and fuel to frontline combat units.",
+              "why_it_matters": "Disrupting these corridors directly limits the combat effectiveness and sustainability of deployed military forces."
+            },
+            "extended_lines": {
+              "term": "extended supply lines",
+              "category": "Strategy",
+              "definition": "Geographically long and exposed communication and transport pathways connecting a military force to its industrial base.",
+              "why_it_matters": "Longer lines are inherently harder to defend and more vulnerable to targeted interdiction."
+            },
+            "military_balance": {
+              "term": "strategic balance",
+              "category": "Geopolitics",
+              "definition": "The relative distribution of power and military capabilities between opposing alliances or states.",
+              "why_it_matters": "Logistical disruptions shift operational advantages between opposing forces without requiring direct frontline engagements."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC Europe",
+              "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-21T09:41:29Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-eisenkot-trump-florida-meeting",
+          "kicker": "Diplomatic Realignment",
+          "headline": "Prime Minister Gadi Eisenkot Travels to Florida for First Meeting with Donald Trump",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
+            "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister after leading a diverse coalition to oust Benjamin Netanyahu."
+              },
+              {
+                "date": "2026-12-11",
+                "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister, leading a diverse coalition that ousted Benjamin Netanyahu and drawing swift international recognition."
+              },
+              {
+                "date": "2026-12-14",
+                "summary": "Prime Minister Gadi Eisenkot's new Israeli cabinet approved an inquiry into the 7 October attacks, welcomed Morocco's new ambassador, and prepared for an upcoming US visit."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "Israel and EU foreign chiefs met to repair strained diplomatic relations as Prime Minister Gadi Eisenkot's new administration reshapes regional engagement."
+              },
+              {
+                "date": "2026-12-20",
+                "summary": "Prime Minister Gadi Eisenkot vowed his government would not surrender after thousands protested in Tel Aviv following calls from ousted leader Benjamin Netanyahu."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A Pivotal Transatlantic Engagement",
+              "body": "Israeli Prime Minister Gadi Eisenkot has flown to Florida for his first official meeting with US President Donald Trump, establishing the tone for bilateral relations under his new administration.",
+              "bullets": [
+                "Trip focuses heavily on regional security and Iran.",
+                "Marks Eisenkot's debut direct diplomatic engagement with Trump."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Setting Strategic Alignment",
+              "body": "Following the coalition shift that brought {{gadi_eisenkot|Gadi Eisenkot}} to power, this initial face-to-face summit is vital for coordinating long-term deterrence strategies and securing Washington's backing for the new cabinet's regional agenda.",
+              "bullets": [
+                "Eisenkot assumed leadership after unseating Benjamin Netanyahu.",
+                "Immediate priority is cementing US-Israeli strategic cohesion."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Geopolitical Posture and Regional Signaling",
+              "body": "The Florida talks signal to regional adversaries like Iran that the new Israeli leadership maintains unbroken strategic depth with Washington, directly shaping alliance durability and defense posture across the Middle East.",
+              "bullets": [
+                "Reinforces allied deterrence architecture against Tehran.",
+                "Signals continuity in core defense support despite domestic changes."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators Ahead",
+              "body": "Monitor joint readouts following the Florida meeting for shifts in US-Israeli policy coordination on Iran and any announcements regarding bilateral defense procurement.",
+              "bullets": [
+                "Watch for post-meeting diplomatic communiques.",
+                "Track subsequent US-Israeli intelligence and security alignments."
+              ]
+            }
+          ],
+          "explainers": {
+            "gadi_eisenkot": {
+              "term": "Gadi Eisenkot",
+              "category": "Geopolitics",
+              "definition": "The former military chief who assumed office as Israel's prime minister after leading a diverse coalition to oust Benjamin Netanyahu.",
+              "why_it_matters": "His administration represents a major political realignment in Israel and a fresh diplomatic approach to traditional allies."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+              "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-22T12:11:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-eurojust-investigates-serbian-munitions-plant-explosion",
+          "kicker": "Geopolitics & Defense",
+          "headline": "Eurojust Deploys to Serbia to Probe Fatal Munitions Plant Disaster",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-serbian-explosives-factory-blasts-regional-d",
+            "thread_title": "Serbian Explosives Factory Blasts & Regional Defense Supply Impacts",
+            "prior_beats": [
+              {
+                "date": "2026-12-12",
+                "summary": "A series of massive explosions at an explosives plant in Bari\u010d, Serbia, killed 11 people and injured over 1,700, prompting three days of national mourning."
+              },
+              {
+                "date": "2026-12-13",
+                "summary": "The death toll from the Bari\u010d explosives factory blasts rose to 13 as national mourning continued and authorities investigated potential sabotage amid ongoing evacuation risks."
+              },
+              {
+                "date": "2026-12-14",
+                "summary": "The death toll from the Bari\u010d munitions plant explosions in Serbia rises to 14, prompting satellite damage assessments and wider regional security scrutiny over potential sabotage."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "Investigations reveal Serbian authorities knowingly permitted explosive overloads at the Bari\u010d plant for over a year before its fatal blast, compounding vulnerabilities amid an ongoing political transition."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "Investigations reveal Serbian authorities knowingly permitted explosive overloads at the Bari\u010d munitions plant for over a year amid a political transition."
+              },
+              {
+                "date": "2026-12-17",
+                "summary": "Romania deployed 42 emergency response specialists to Serbia to evaluate chemical contamination risks following the fatal Prva Iskra explosives plant disaster in Bari\u010d."
+              },
+              {
+                "date": "2026-12-20",
+                "summary": "Serbia formally requests international assistance to investigate the Prva Iskra factory explosion, while US officials point toward potential Russian sabotage."
+              },
+              {
+                "date": "2026-12-21",
+                "summary": "Eurojust investigators are deploying to Serbia to assist local authorities in investigating the fatal Bari\u010d munitions plant disaster for potential cross-border sabotage."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Cross-Border Investigation",
+              "body": "A {{eurojust|Eurojust}} investigative team is deploying to Serbia to assist local prosecutors in probing the catastrophic {{baric_disaster|Bari\u0107 munitions plant explosion}} for potential cross-border sabotage.",
+              "bullets": [
+                "Teams will compare local evidence against suspected drone attacks across Europe.",
+                "Inquiry follows intense regional scrutiny over defense supply vulnerabilities."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Sabotage and Supply Risks",
+              "body": "The fatal blast at the Prva Iskra facility follows revelations of prolonged explosive overloads. As regional defense supply chains face severe strain, international judicial cooperation has become vital to determine state-sponsored interference.",
+              "bullets": [
+                "Local authorities previously permitted safety overloads for over a year.",
+                "International agencies are stepping in amid complex geopolitical transitions."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Transatlantic & Regional Security",
+              "body": "The involvement of {{eurojust|Eurojust}} highlights deepening security alignment in the Western Balkans. For European defense planners, safeguarding critical munitions manufacturing capacity is paramount amid escalating hybrid warfare threats.",
+              "bullets": [
+                "Bolsters multilateral deterrence against infrastructure sabotage.",
+                "Increases transparency and oversight for regional defense procurement."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones Ahead",
+              "body": "Monitor upcoming {{eurojust|Eurojust}} forensic findings and joint prosecutorial reports for conclusive attribution regarding potential sabotage vectors at the Bari\u0107 site.",
+              "bullets": [
+                "Watch for official joint statements from Serbian prosecutors and EU investigators.",
+                "Track secondary policy shifts regarding Western Balkan critical asset protection."
+              ]
+            }
+          ],
+          "explainers": {
+            "eurojust": {
+              "term": "Eurojust",
+              "category": "International Justice",
+              "definition": "The European Union Agency for Criminal Justice Cooperation, which supports judicial coordination between national authorities in serious cross-border crime cases.",
+              "why_it_matters": "Enables seamless multi-jurisdictional evidence sharing and joint investigative strategies for complex sabotage and security incidents."
+            },
+            "baric_disaster": {
+              "term": "Bari\u0107 munitions plant explosion",
+              "category": "Defense Infrastructure",
+              "definition": "A catastrophic series of explosions at the Prva Iskra explosives factory in Bari\u0107, Serbia, resulting in significant casualties and regional contamination concerns.",
+              "why_it_matters": "Exposes severe vulnerabilities in critical munitions manufacturing and triggers intense international scrutiny over potential foul play."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "European investigators to help Serbia establish cause of deadly explosion",
+              "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-21T13:08:30Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-22-anthropic-claude-5-6-pretraining-restrictions",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Anthropic Drops Claude 5.6 With Record Benchmark Scores and Strict Pretraining Ban",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Claude 5.6 Tops Benchmarks at Half the Cost",
+              "body": "Anthropic has released {{claude_opus_5_6|Claude Opus 5.6}} and Claude Sonnet 5.6, with Opus taking the #1 spot on the Artificial Analysis Intelligence Index.",
+              "bullets": [
+                "Opus 5.6 scores 65 on the Intelligence Index, beating previous top-scorers while cutting cost per task by over half.",
+                "Even at low effort settings, Opus 5.6 (score 59) outperforms the maximum setting of Opus 5.5 (score 55)."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Pretraining Restrictions and Capability Leaps",
+              "body": "The capability upgrades are paired with strict new policy guardrails prohibiting models from assisting in {{llm_pretraining|LLM pretraining}} research.",
+              "bullets": [
+                "Anthropic aims to prevent models from discovering compute multipliers that could accelerate autonomous intelligence growth.",
+                "Co-founder Sam McCandlish cited risks of runaway intelligence explosions, automated cyberattacks, and bioweapon proliferation."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Governance Friction for Enterprise AI Builders",
+              "body": "For {{ai_product_owners|AI Product Owners}} and cloud architects, Anthropic's restrictions signal tighter compliance boundaries on model utility.",
+              "bullets": [
+                "Enterprises must audit internal agent workflows to ensure models are not inadvertently applied to foundational model development tasks.",
+                "Subscribers benefit from a temporary 2x usage limit boost and free reset during the holiday rollout."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Enforcement and Competitor Alignment",
+              "body": "Track how enterprise developer platforms enforce pretraining blocks and whether rival labs adopt similar model capability restrictions.",
+              "bullets": [
+                "Monitor upcoming API policy updates regarding recursive agent self-improvement checks.",
+                "Observe enterprise adoption rates of Claude 5.6 across high-volume production cloud pipelines."
+              ]
+            }
+          ],
+          "explainers": {
+            "claude_opus_5_6": {
+              "term": "Claude Opus 5.6",
+              "category": "Enterprise AI",
+              "definition": "Anthropic's flagship generative AI model achieving top scores on industry intelligence benchmarks.",
+              "why_it_matters": "Sets a new price-performance standard for enterprise intelligence tasks while introducing stringent usage guardrails."
+            },
+            "llm_pretraining": {
+              "term": "LLM pretraining",
+              "category": "Machine Learning",
+              "definition": "The foundational phase where a neural network learns general language patterns from massive raw text datasets.",
+              "why_it_matters": "Restricting models from assisting here is designed to prevent unguided recursive self-improvement and safety bypasses."
+            },
+            "ai_product_owners": {
+              "term": "AI Product Owners",
+              "category": "Enterprise Governance",
+              "definition": "Professionals responsible for defining enterprise AI feature roadmaps, compliance, and safe integration.",
+              "why_it_matters": "Must navigate evolving vendor policy guardrails to ensure production applications remain fully compliant."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "Quoting Artificial Analysis",
+              "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+              "published_at": "2026-12-21T23:59:32Z"
+            },
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+              "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+              "published_at": "2026-12-21T23:47:39Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-datasette-files-object-blob-storage",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Simon Willison Unveils Datasette Files for Native Object and BLOB Storage Management",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-datasette-lite-web-component-and-browser-sql",
+            "thread_title": "Datasette Lite Web Component and Browser SQLite Integration",
+            "prior_beats": [
+              {
+                "date": "2026-12-21",
+                "summary": "Simon Willison released a Datasette Lite npm package and Web Component, enabling easy embedding of browser-based SQLite and Python data apps."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Datasette Files Plugin Launch",
+              "body": "Simon Willison released {{datasette_files|datasette-files}} for Day 21 of Datasette Advent, introducing robust file management directly into {{datasette|Datasette}} environments.",
+              "bullets": [
+                "Store binary objects in database BLOB tables, local filesystems, or S3 object storage.",
+                "Attach binary artifacts directly to existing database rows or bulk-import via file batches.",
+                "Preview functionality instantly in browser workflows using Datasette Lite."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Bridging Structured Data and Binary Assets",
+              "body": "Traditional relational databases excel at scalar metadata but struggle with unstructured binary objects. The new plugin bridges this gap by decoupling storage layers through flexible backends like {{s3_storage|datasette-files-s3}}.",
+              "bullets": [
+                "Unifies row-level relational mapping with external object storage providers.",
+                "Eliminates friction when managing accompanying documents, media, or datasets alongside relational tables."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Impact on Enterprise Data Workflows",
+              "body": "For AI Product Owners and cloud consultants, this abstraction simplifies lightweight document indexing, RAG artifact staging, and local-first data exploration without heavy infrastructure overhead.",
+              "bullets": [
+                "Accelerates rapid prototyping of internal data tools and audit logs.",
+                "Streamlines client-side exploration of unstructured BLOB data inside enterprise data platforms."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Ecosystem Adoption & Milestones",
+              "body": "Monitor community plugin developments and adoption rates across cloud-native SQLite deployments to gauge production readiness.",
+              "bullets": [
+                "Track upcoming extensions to additional object storage providers beyond S3.",
+                "Observe enterprise adoption patterns for lightweight browser-based auditing tools."
+              ]
+            }
+          ],
+          "explainers": {
+            "datasette_files": {
+              "term": "datasette-files",
+              "category": "Enterprise Software",
+              "definition": "A plugin for Datasette that adds file storage and management capabilities.",
+              "why_it_matters": "Enables seamless handling of unstructured files alongside traditional structured relational rows."
+            },
+            "datasette": {
+              "term": "Datasette",
+              "category": "Data Tooling",
+              "definition": "An open-source tool for exploring and publishing data as an interactive web application.",
+              "why_it_matters": "Widely used by developers and analysts to turn SQLite databases into accessible web APIs and dashboards."
+            },
+            "s3_storage": {
+              "term": "datasette-files-s3",
+              "category": "Cloud Infrastructure",
+              "definition": "An S3 backend storage plugin extension for datasette-files.",
+              "why_it_matters": "Allows cloud-native storage integration, keeping large binary payloads off local disk storage."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "Datasette Files (Datasette Advent Day 21)",
+              "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+              "published_at": "2026-12-21T20:27:51Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-22-clarion-manchester-gorton-accord-400-homes",
+          "kicker": "North West Real Estate & Devolution",
+          "headline": "Clarion and Manchester Ink 400-Home Gorton Accord",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A Decade-Long Urban Partnership",
+              "body": "Clarion Housing Association and {{manchester_city_council|Manchester City Council}} have formalised a landmark agreement to redevelop 15 publicly owned sites across Gorton over the next ten years.",
+              "bullets": [
+                "Delivers 400 new homes to the regional market.",
+                "Leverages public land assets to accelerate local construction."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Unlocking Regional Land Assets",
+              "body": "The accord bridges housing association capital capacity with local authority land stewardship, bypassing standard protracted procurement bottlenecks.",
+              "bullets": [
+                "Targets 15 fragmented public sites for coordinated masterplanning.",
+                "Reflects a wider Greater Manchester push for targeted residential densification."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Local Supply Chain & Consulting Demand",
+              "body": "For North West consultants, contractors, and regional AI planning tools, this ten-year pipeline secures predictable local government capital expenditure.",
+              "bullets": [
+                "Boosts local SME subcontractor opportunities across Greater Manchester.",
+                "Provides steady workflow amid broader UK construction sector volatility."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Site-Specific Planning Milestones",
+              "body": "Monitor upcoming planning applications for the initial tranche of the 15 Gorton sites to gauge construction timelines and tenure mixes.",
+              "bullets": [
+                "Watch for initial contractor appointments in early project phases.",
+                "Track local planning committee approvals over the coming quarters."
+              ]
+            }
+          ],
+          "explainers": {
+            "manchester_city_council": {
+              "term": "Manchester City Council",
+              "category": "Local Government",
+              "definition": "The local governing authority for the city of Manchester, responsible for local public services, planning, and municipal land assets.",
+              "why_it_matters": "Acts as the primary landowner and public partner, enabling large-scale strategic regeneration through asset pooling."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Place North West",
+              "title": "Clarion and Manchester ink 400-home Gorton accord",
+              "url": "https://www.placenorthwest.co.uk/clarion-and-manchester-ink-400-home-gorton-accord/",
+              "published_at": "2026-12-21T14:09:20Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-22-disproof-computational-hypothesis-complexity",
+          "kicker": "Frontier Science 101",
+          "headline": "Disproof of Flagship Computational Hypothesis Shakes Complexity Theory",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A Flagship Complexity Hypothesis Falls",
+              "body": "Computer scientists are reeling after a major theoretical result disproved a flagship computational hypothesis closely tied to the famous {{p_vs_np|P versus NP problem}}.",
+              "bullets": [
+                "The proof shatters decades of assumptions regarding computational hardness.",
+                "It directly challenges foundational models in theoretical computer science."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Challenging Computational Limits",
+              "body": "For decades, researchers relied on this flagship hypothesis to map out the boundaries of feasible computation and algorithm design.",
+              "bullets": [
+                "Complexity theory maps which problems can be solved efficiently versus those that require unfeasible time.",
+                "Dismantling this pillar forces a fundamental reassessment of how hard computational tasks truly are."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Reassessing Algorithmic Foundations",
+              "body": "The unexpected disproof ripples across cryptographic protocols, optimization research, and advanced software verification frameworks.",
+              "bullets": [
+                "Theorists must now rebuild security models that previously rested on assumed hardness boundaries.",
+                "Enterprise tech stacks relying on heavy combinatorial optimization may face new theoretical constraints."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones and Further Proofs",
+              "body": "Watch for upcoming peer-reviewed papers dissecting the proof's mechanics and follow-up complexity workshops attempting to map the post-hypothesis landscape.",
+              "bullets": [
+                "Look for shifts in academic funding and conference focus toward revised hardness thresholds.",
+                "Monitor whether subsequent papers uncover vulnerabilities in downstream cryptographic assumptions."
+              ]
+            }
+          ],
+          "explainers": {
+            "p_vs_np": {
+              "term": "P versus NP problem",
+              "category": "Computer Science",
+              "definition": "A major unsolved millennium problem asking whether every problem whose solution can be quickly verified can also be quickly solved.",
+              "why_it_matters": "It defines the absolute limits of efficient computation, influencing everything from cybersecurity to logistical optimization."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Quanta Magazine",
+              "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+              "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+              "published_at": "2026-12-21T16:25:56Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-early-universe-time-machines-model",
+          "kicker": "Cosmology Breakthrough",
+          "headline": "Early Universe May Have Briefly Forged Natural Time Machines",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Natural Temporal Loops",
+              "body": "A novel {{theoretical_model|theoretical model}} developed by University of Guadalajara physicist Jaime Mendoza Hern\u00e1ndez shows that the early cosmos could have briefly generated natural {{time_machines|time machines}}.",
+              "bullets": [
+                "Investigates extreme primordial conditions for temporal distortion.",
+                "Bridges science fiction concepts with rigorous theoretical physics."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Primordial Physics",
+              "body": "While macroscopic time travel remains unproven, extreme densities and gravitational fields in the nascent universe created environments where spacetime geometry could warp profoundly.",
+              "bullets": [
+                "Built on complex mathematical frameworks of general relativity.",
+                "Explores transient states before cosmic inflation smoothed spacetime."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Cosmological Implications",
+              "body": "This research shifts how physicists model {{spacetime|spacetime}} topology during the Big Bang, offering fresh avenues to test gravity at quantum scales.",
+              "bullets": [
+                "Informs future attempts to unify quantum mechanics with general relativity.",
+                "Refines theoretical boundaries for cosmic anomaly detection."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Upcoming Milestones",
+              "body": "Watch for peer-reviewed expansions of Hern\u00e1ndez's equations and potential numerical simulations testing the stability of these primordial loops.",
+              "bullets": [
+                "Look for follow-up papers in gravitational physics journals.",
+                "Monitor computational cosmology models for primordial spacetime tests."
+              ]
+            }
+          ],
+          "explainers": {
+            "theoretical_model": {
+              "term": "Theoretical Model",
+              "category": "Physics",
+              "definition": "A mathematical framework designed to explain and predict physical phenomena under specific assumptions.",
+              "why_it_matters": "Models allow physicists to test extreme scenarios, like the early universe, that cannot be directly observed."
+            },
+            "time_machines": {
+              "term": "Time Machines",
+              "category": "Cosmology",
+              "definition": "Hypothetical devices or spacetime configurations that permit travel backward or forward in time.",
+              "why_it_matters": "Studying them helps physicists probe the absolute limits and rules governing general relativity."
+            },
+            "spacetime": {
+              "term": "Spacetime",
+              "category": "Physics",
+              "definition": "The four-dimensional continuum combining the three dimensions of space with the single dimension of time.",
+              "why_it_matters": "Understanding spacetime geometry is essential for explaining gravity, black holes, and the origin of the universe."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "The early universe may have created its own time machines, according to a new theoretical model",
+              "url": "https://phys.org/news/2026-12-early-universe-machines-theoretical.html",
+              "published_at": "2026-12-21T21:40:04Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-22-alundra-steam-unauthorized-port-legal-action",
+          "kicker": "PC Gaming & Intellectual Property",
+          "headline": "Matrix Corporation and Sony Target Unauthorized Steam Recompilation of PS1 Classic Alundra",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Unauthorized Alundra Port Triggers Legal Warning",
+              "body": "Original developers {{matrix_corporation|Matrix Corporation}} and publisher Sony are investigating an unauthorized {{source_recompilation|source port recompilation}} of the classic PS1 action-RPG {{alundra|Alundra}} that recently appeared on {{steam|Steam}} without developer consent.",
+              "bullets": [
+                "Matrix Corporation confirmed zero involvement in the release.",
+                "Japanese developers promised 'firm action' following investigation."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "The Rising Complexities of Modern Reverse Engineering",
+              "body": "Fan-driven recompilation projects have grown increasingly sophisticated, converting legacy assembly code into native PC binaries. However, commercializing these unlicensed builds on storefronts crosses a distinct legal threshold, provoking rapid enforcement from IP holders.",
+              "bullets": [
+                "Bypasses standard licensing and quality assurance checks.",
+                "Draws immediate scrutiny under international copyright frameworks."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Implications for the PC Indie and Retro Remaster Ecosystem",
+              "body": "As automated detection and storefront ingestion struggle with third-party ports, rights holders are establishing stricter enforcement precedents. This incident highlights ongoing friction between preservationist reverse-engineering communities and commercial intellectual property protection.",
+              "bullets": [
+                "Heightened publisher vigilance across digital distribution platforms.",
+                "Potential chilling effects on gray-market fan preservation projects."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Upcoming Enforcement Milestones",
+              "body": "Monitor official statements from Matrix Corporation and Sony regarding storefront takedowns, alongside potential platform-level policy updates from Valve concerning legacy recompilations.",
+              "bullets": [
+                "Formal storefront delisting notices on Steam.",
+                "Further legal disclosures regarding developer damages or injunctions."
+              ]
+            }
+          ],
+          "explainers": {
+            "matrix_corporation": {
+              "term": "Matrix Corporation",
+              "category": "Industry",
+              "definition": "A Japanese video game development studio recognized for creating classic titles including the original Alundra.",
+              "why_it_matters": "Retains intellectual property rights and creative authority over its legacy software portfolio."
+            },
+            "source_recompilation": {
+              "term": "Source Port Recompilation",
+              "category": "Technology",
+              "definition": "The process of reverse-engineering compiled game binaries back into editable source code or native modern architecture.",
+              "why_it_matters": "Enables older console games to run natively on modern PC operating systems without emulation overhead."
+            },
+            "alundra": {
+              "term": "Alundra",
+              "category": "Gaming",
+              "definition": "A critically acclaimed 1997 action-role-playing game developed by Matrix Corporation and originally published by Sony.",
+              "why_it_matters": "Regarded as a classic pillar of the PlayStation 1 library with enduring cult status."
+            },
+            "steam": {
+              "term": "Steam",
+              "category": "Platform",
+              "definition": "The dominant digital distribution platform for PC gaming operated by Valve Corporation.",
+              "why_it_matters": "Serves as the primary marketplace where unauthorized commercial releases frequently surface."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Rock Paper Shotgun",
+              "title": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
+              "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+              "published_at": "2026-12-22T10:35:20Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-taika-waititi-dungeon-crawler-carl-movie",
+          "kicker": "SFF Adaptation",
+          "headline": "Taika Waititi to Direct Feature Film Adaptation of Dungeon Crawler Carl",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A Cinematic {{litrpg|LitRPG}} Descent",
+              "body": "Director Taika Waititi is officially attached to helm a feature film adaptation of Matt Dinniman's viral {{litrpg|LitRPG}} novel series, operating entirely independently from an in-development Peacock television series.",
+              "bullets": [
+                "Reports indicate the film will pursue a more direct adaptation of the source novels.",
+                "The project brings high-concept indie SFF to mainstream cinema production."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "From Self-Published SFF to Major Screen",
+              "body": "Dungeon Crawler Carl began as a serialized web novel before exploding across the indie {{sff|Speculative Fiction}} community with massive audiobook success. Its unique blend of absurd black comedy, survival mechanics, and apocalyptic stakes has made it a crown jewel of modern progression fantasy.",
+              "bullets": [
+                "Features a distinct dual-track adaptation strategy across film and TV.",
+                "Elevates modern web-native publishing onto major studio slates."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Validating Web-Native Intellectual Property",
+              "body": "For the wider {{sff|Speculative Fiction}} and indie publishing ecosystem, Hollywood's pursuit of platform-native hits signals a shift away from traditional slush piles toward heavily engaged online fandoms with built-in metrics.",
+              "bullets": [
+                "Proves commercial viability for self-published genre fiction in major studios.",
+                "Establishes a precedent for multi-format adaptations spanning streaming and theatrical."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Production Milestones & Casting",
+              "body": "Monitor upcoming announcements regarding studio backing, formal screenplay development timelines, and how the film's production schedule interacts with the separate Peacock television adaptation.",
+              "bullets": [
+                "Key Indicator: Official studio distribution deals and lead casting choices.",
+                "Key Indicator: Production updates regarding the parallel Peacock series."
+              ]
+            }
+          ],
+          "explainers": {
+            "litrpg": {
+              "term": "LitRPG",
+              "category": "Publishing Genre",
+              "definition": "A literary genre combining traditional fiction elements with RPG mechanics like stats, leveling, and inventory systems.",
+              "why_it_matters": "It creates highly gamified narratives that resonate deeply with gaming communities and digital-first readers."
+            },
+            "sff": {
+              "term": "Speculative Fiction",
+              "category": "Literary Genre",
+              "definition": "An umbrella term encompassing science fiction, fantasy, horror, and alternate history.",
+              "why_it_matters": "It houses imaginative fiction that explores counterfactual societies, futuristic technology, and magical systems."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Reactor Magazine (SFF)",
+              "title": "Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series",
+              "url": "https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie/",
+              "published_at": "2026-12-21T19:51:07Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
