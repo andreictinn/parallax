@@ -59,8 +59,8 @@ tracks:
       - name: "Simon Willison Weblog"
         url: "https://simonwillison.net/atom/everything/"
         tier: 1
-      - name: "The Register AI & Cloud"
-        url: "https://www.theregister.com/software/ai_ml/headlines.atom"
+      - name: "The Register"
+        url: "https://www.theregister.com/headlines.atom"
         tier: 1
 
   - id: "uk-northwest-money"
@@ -71,8 +71,8 @@ tracks:
       - name: "Bank of England News"
         url: "https://www.bankofengland.co.uk/rss/news"
         tier: 1
-      - name: "Institute for Fiscal Studies"
-        url: "https://ifs.org.uk/rss.xml"
+      - name: "The Guardian Economics"
+        url: "https://www.theguardian.com/business/economics/rss"
         tier: 1
       - name: "Resolution Foundation"
         url: "https://www.resolutionfoundation.org/feed/"
@@ -92,17 +92,20 @@ tracks:
     layer: "pull"
     daily_cap: 2
     feeds:
-      - name: "Bruegel"
-        url: "https://www.bruegel.org/rss.xml"
+      - name: "FT Global Economy"
+        url: "https://www.ft.com/global-economy?format=rss"
         tier: 1
       - name: "ECB Press Releases"
         url: "https://www.ecb.europa.eu/rss/press.html"
         tier: 1
       - name: "Carbon Brief"
-        url: "https://www.carbonbrief.org/feed/"
+        url: "https://www.carbonbrief.org/feed"
         tier: 1
-      - name: "Ember Energy"
-        url: "https://ember-energy.org/feed/"
+      - name: "Canary Media"
+        url: "https://www.canarymedia.com/rss.rss"
+        tier: 1
+      - name: "The Guardian Energy"
+        url: "https://www.theguardian.com/environment/energy/rss"
         tier: 1
 
   - id: "frontier-science"
@@ -111,7 +114,7 @@ tracks:
     daily_cap: 2
     feeds:
       - name: "Quanta Magazine"
-        url: "https://api.quantamagazine.org/feed/"
+        url: "https://www.quantamagazine.org/feed/"
         tier: 1
       - name: "Nature News"
         url: "https://www.nature.com/nature.rss"
@@ -120,7 +123,7 @@ tracks:
         url: "https://phys.org/rss-feed/breaking/"
         tier: 1
       - name: "ESA Top News"
-        url: "https://www.esa.int/rssfeed/Our_Activities/Space_Science"
+        url: "https://www.esa.int/rss/science.rss"
         tier: 2
 
   - id: "pc-film-sff"
@@ -137,8 +140,8 @@ tracks:
       - name: "GamesIndustry.biz"
         url: "https://www.gamesindustry.biz/feed"
         tier: 1
-      - name: "IndieWire Film"
-        url: "https://www.indiewire.com/c/film/feed/"
+      - name: "IndieWire"
+        url: "https://www.indiewire.com/feed/"
         tier: 1
       - name: "Reactor Magazine (SFF)"
         url: "https://reactormag.com/feed/"

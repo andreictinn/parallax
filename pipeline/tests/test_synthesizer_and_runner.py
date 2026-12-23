@@ -161,3 +161,32 @@ def test_update_edition_index_prunes_beyond_archive_window(tmp_path: Path) -> No
     assert [e.date for e in updated.editions] == ["2026-12-03", "2026-12-02"]
     assert not (tmp_path / "2026-12-01.json").exists()
     assert (tmp_path / "2026-12-02.json").exists()
+
+
+def test_synthesizer_skips_unavailable_fallback_model_gracefully(monkeypatch: object) -> None:
+    from google.genai import errors as genai_errors
+
+    config = load_pipeline_config()
+    synth = GeminiSynthesizer(
+        api_key="test-key",
+        config=config,
+        model="gemini-2.5-flash",
+        fallback_model="gemini-2.5-pro",
+        max_api_retries=1,
+    )
+
+    err_503 = genai_errors.ServerError(503, {"error": {"message": "Unavailable"}})
+    err_429 = genai_errors.ClientError(429, {"error": {"message": "Quota exhausted"}})
+    mock_call = MagicMock(side_effect=[err_503, err_429])
+    monkeypatch.setattr(synth._client.models, "generate_content", mock_call)  # type: ignore[attr-defined]
+
+    try:
+        synth._generate_structured(
+            system_instruction="sys",
+            contents="user",
+            schema_cls=SynthesizedDeckOutput,
+        )
+        raise AssertionError("Expected RuntimeError after primary 503 and fallback 429")
+    except RuntimeError as exc:
+        assert "429" in str(exc) or "Quota" in str(exc)
+    assert mock_call.call_count == 2

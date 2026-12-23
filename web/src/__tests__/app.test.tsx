@@ -4,7 +4,7 @@ import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from '../App';
 
-const EDITIONS_DIR = path.resolve(__dirname, '../../../data/editions');
+const FIXTURES_DIR = path.resolve(__dirname, './fixtures');
 const INDEX_JSON = JSON.stringify({
   schema_version: '1.0',
   updated_at: '2026-12-08T05:30:00Z',
@@ -27,11 +27,11 @@ const INDEX_JSON = JSON.stringify({
   ],
 });
 const EDITION_DEC_08 = fs.readFileSync(
-  path.join(EDITIONS_DIR, '2026-12-08.json'),
+  path.join(FIXTURES_DIR, '2026-12-08.json'),
   'utf-8',
 );
 const EDITION_DEC_07 = fs.readFileSync(
-  path.join(EDITIONS_DIR, '2026-12-07.json'),
+  path.join(FIXTURES_DIR, '2026-12-07.json'),
   'utf-8',
 );
 

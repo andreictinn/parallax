@@ -81,7 +81,7 @@ class GeminiSynthesizer:
         *,
         model: str = DEFAULT_MODEL,
         fallback_model: str = FALLBACK_MODEL,
-        max_api_retries: int = 4,
+        max_api_retries: int = 5,
     ) -> None:
         self._client = genai.Client(api_key=api_key)
         self._config = config
@@ -125,15 +125,22 @@ class GeminiSynthesizer:
                     raise ValueError("Gemini returned empty structured response.")
                 except genai_errors.APIError as exc:
                     last_exc = exc
-                    if exc.code == 404 and active_model != self._model:
+                    if exc.code in {403, 404} and active_model != self._model:
                         logger.warning(
-                            "Fallback model %s unavailable (404); skipping.",
+                            "Fallback model %s unavailable (%s); skipping.",
                             active_model,
+                            exc.code,
                         )
                         break
                     if exc.code in {429, 500, 503}:
+                        if exc.code == 429 and active_model != self._model:
+                            logger.warning(
+                                "Fallback model %s quota exhausted (429); skipping.",
+                                active_model,
+                            )
+                            break
                         if attempt < self._max_api_retries - 1:
-                            delay = min(16.0, (2 ** (attempt + 1)) + random.uniform(0.3, 1.0))
+                            delay = min(20.0, (2 ** (attempt + 1)) + random.uniform(0.3, 1.0))
                             logger.warning(
                                 "Gemini transient error (%s on %s), retrying in %.1fs…",
                                 exc.code,

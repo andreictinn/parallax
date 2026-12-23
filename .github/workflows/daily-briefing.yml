@@ -61,8 +61,11 @@ jobs:
             echo "No data changes to commit."
             exit 0
           fi
-          TODAY=$(date -u +%Y-%m-%d)
-          git commit -m "chore(data): publish daily briefing ${TODAY}"
+          EDITION_DATE=$(python3 -c "import json; print(json.load(open('data/editions/index.json'))['latest_date'])" 2>/dev/null || date -u +%Y-%m-%d)
+          if [ -n "${{ inputs.date }}" ]; then
+            EDITION_DATE="${{ inputs.date }}"
+          fi
+          git commit -m "chore(data): publish daily briefing ${EDITION_DATE}"
           git push
 
       - name: Close open alert issue on recovery

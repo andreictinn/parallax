@@ -187,15 +187,53 @@ async def run_pipeline(
 
     for track_cfg, (items, health) in zip(config.sources.tracks, ingest_results, strict=True):
         all_health.extend(health)
+        healthy_feeds = sum(1 for h in health if h.ok)
+        logger.info(
+            "Track '%s': %d candidate items ingested (%d/%d feeds healthy).",
+            track_cfg.id,
+            len(items),
+            healthy_feeds,
+            len(health),
+        )
         item_by_id: dict[str, FeedItem] = {item.item_id: item for item in items}
+        item_by_url: dict[str, FeedItem] = {item.url: item for item in items}
 
-        clusters = synthesizer.triage_track(track_cfg, items, ledger)
+        try:
+            clusters = synthesizer.triage_track(track_cfg, items, ledger)
+        except Exception as exc:
+            logger.warning(
+                "Skipping track '%s' after Stage 1 triage failure: %s",
+                track_cfg.id,
+                exc,
+            )
+            clusters = []
+
+        logger.info(
+            "Track '%s': Stage 1 selected %d cluster(s).",
+            track_cfg.id,
+            len(clusters),
+        )
         decks: list[StoryDeck] = []
 
         for cluster in clusters:
             if remaining_budget <= 0 or len(decks) >= track_cfg.daily_cap:
                 break
-            cluster_items = [item_by_id[iid] for iid in cluster.item_ids if iid in item_by_id]
+            cluster_items: list[FeedItem] = []
+            seen_cluster_ids: set[str] = set()
+            for raw_ref in cluster.item_ids:
+                matched = item_by_id.get(raw_ref) or item_by_url.get(raw_ref)
+                if matched is not None and matched.item_id not in seen_cluster_ids:
+                    seen_cluster_ids.add(matched.item_id)
+                    cluster_items.append(matched)
+
+            if not cluster_items:
+                logger.warning(
+                    "Skipping cluster '%s' in track '%s': 0 matched items for refs %s.",
+                    cluster.cluster_title,
+                    track_cfg.id,
+                    cluster.item_ids,
+                )
+                continue
             try:
                 synthesized = synthesizer.synthesize_cluster(
                     edition_date=target_date,
