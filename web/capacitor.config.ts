@@ -8,6 +8,12 @@ const config: CapacitorConfig = {
     allowMixedContent: false,
     backgroundColor: '#FAF6F0',
   },
+  plugins: {
+    SystemBars: {
+      insetsHandling: 'css',
+      initialViewportFitValueHint: 'cover',
+    },
+  },
 };
 
 export default config;

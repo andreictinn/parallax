@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { App as CapApp } from '@capacitor/app';
-import { StatusBar, Style } from '@capacitor/status-bar';
+import { SystemBars, SystemBarsStyle } from '@capacitor/core';
 import {
   fetchDailyEdition,
   fetchEditionIndex,
@@ -11,9 +11,13 @@ import {
 import {
   loadLocalState,
   saveLocalState,
+  type AccentTheme,
   type ParallaxLocalState,
-  type ThemeMode,
+  type SurfaceTheme,
+  type TextSize,
 } from './lib/storage';
+import { getSurfaceMeta } from './lib/theme';
+import { stripInlineTokens } from './lib/tokens';
 import type {
   DailyEdition,
   EditionIndex,
@@ -25,15 +29,16 @@ import type {
 import { DeckReaderModal } from './components/DeckReaderModal';
 import { EditionSwitcherSheet } from './components/EditionSwitcherSheet';
 import { ExplainerSheet } from './components/ExplainerSheet';
+import { SettingsSheet } from './components/SettingsSheet';
 import { ThreadSheet } from './components/ThreadSheet';
 
-const SHORT_TRACK_LABELS: Record<TrackId, string> = {
-  'core-geopolitics': 'Core: Geopolitics',
+const DOCK_TRACK_LABELS: Record<TrackId, string> = {
+  'core-geopolitics': 'Core · IR',
   'enterprise-ai': 'Enterprise AI',
-  'uk-northwest-money': 'UK & North West',
+  'uk-northwest-money': 'UK & Money',
   'macro-energy-climate': 'Macro & Energy',
   'frontier-science': 'Science 101',
-  'pc-film-sff': 'PC, Film & SFF',
+  'pc-film-sff': 'PC & Sci-Fi',
 };
 
 interface ActiveThreadState {
@@ -43,14 +48,15 @@ interface ActiveThreadState {
 }
 
 export function App() {
-  const [localState, setLocalState] = useState<ParallaxLocalState>(() =>
-    loadLocalState(),
+  const [localState, setLocalState] = useState<Required<ParallaxLocalState>>(
+    () => loadLocalState(),
   );
   const [editionIndex, setEditionIndex] = useState<EditionIndex | null>(null);
   const [activeDate, setActiveDate] = useState<string>('');
   const [edition, setEdition] = useState<DailyEdition | null>(null);
-  const [activeTrackId, setActiveTrackId] =
-    useState<TrackId>('core-geopolitics');
+  const [activeTrackId, setActiveTrackId] = useState<TrackId>(
+    () => localState.defaultTrack,
+  );
 
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
@@ -66,25 +72,40 @@ export function App() {
     null,
   );
   const [isSwitcherOpen, setIsSwitcherOpen] = useState<boolean>(false);
+  const [isSettingsOpen, setIsSettingsOpen] = useState<boolean>(false);
   const [isRefreshingIndex, setIsRefreshingIndex] = useState<boolean>(false);
   const lastIndexFetchMsRef = useRef<number>(0);
 
-  // Sync theme attribute + Android native status bar
+  const surfaceMeta = useMemo(
+    () => getSurfaceMeta(localState.theme),
+    [localState.theme],
+  );
+
+  // Sync reading surface + accent + text size + Android native system bars
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', localState.theme);
+    const root = document.documentElement;
+    root.setAttribute('data-theme', localState.theme);
+    root.setAttribute('data-accent', localState.accent);
+    root.setAttribute('data-text-size', localState.textSize);
+    root.setAttribute(
+      'data-color-scheme',
+      surfaceMeta.isDark ? 'dark' : 'light',
+    );
+
     const metaTheme = document.getElementById('meta-theme-color');
-    const themeColor = localState.theme === 'oled' ? '#12100E' : '#FAF6F0';
     if (metaTheme) {
-      metaTheme.setAttribute('content', themeColor);
+      metaTheme.setAttribute('content', surfaceMeta.bgHex);
     }
+
     if (isNativeCapacitorRuntime()) {
-      void StatusBar.setStyle({
-        style: localState.theme === 'oled' ? Style.Dark : Style.Light,
+      void SystemBars.setStyle({
+        style: surfaceMeta.isDark
+          ? SystemBarsStyle.Dark
+          : SystemBarsStyle.Light,
       }).catch(() => {});
-      void StatusBar.setBackgroundColor({ color: themeColor }).catch(() => {});
     }
     saveLocalState(localState);
-  }, [localState]);
+  }, [localState, surfaceMeta]);
 
   // Network status indicator for offline rail commutes
   useEffect(() => {
@@ -113,6 +134,8 @@ export function App() {
         setActiveExplainer(null);
       } else if (activeThread) {
         setActiveThread(null);
+      } else if (isSettingsOpen) {
+        setIsSettingsOpen(false);
       } else if (isSwitcherOpen) {
         setIsSwitcherOpen(false);
       } else if (activeDeck) {
@@ -134,7 +157,13 @@ export function App() {
         void listenerHandle.remove();
       }
     };
-  }, [activeDeck, activeExplainer, activeThread, isSwitcherOpen]);
+  }, [
+    activeDeck,
+    activeExplainer,
+    activeThread,
+    isSettingsOpen,
+    isSwitcherOpen,
+  ]);
 
   const openDeck = useCallback((deck: StoryDeck) => {
     setActiveDeck(deck);
@@ -159,9 +188,11 @@ export function App() {
         }
         setActiveDate(initialDate);
         setLocalState((prev) => ({
-          ...prev,
           ...loadLocalState(initialDate),
           theme: prev.theme,
+          accent: prev.accent,
+          textSize: prev.textSize,
+          defaultTrack: prev.defaultTrack,
         }));
       } catch (err) {
         if (cancelled) return;
@@ -250,11 +281,37 @@ export function App() {
     };
   }, [activeDate]);
 
-  const toggleTheme = useCallback(() => {
+  const setSurface = useCallback((nextSurface: SurfaceTheme) => {
+    setLocalState((prev) => ({ ...prev, theme: nextSurface }));
+  }, []);
+
+  const setAccent = useCallback((nextAccent: AccentTheme) => {
+    setLocalState((prev) => ({ ...prev, accent: nextAccent }));
+  }, []);
+
+  const setTextSize = useCallback((nextSize: TextSize) => {
+    setLocalState((prev) => ({ ...prev, textSize: nextSize }));
+  }, []);
+
+  const setDefaultTrack = useCallback((nextTrack: TrackId) => {
+    setLocalState((prev) => ({ ...prev, defaultTrack: nextTrack }));
+  }, []);
+
+  const resetTodayProgress = useCallback(() => {
+    if (!activeDate) return;
     setLocalState((prev) => {
-      const nextTheme: ThemeMode = prev.theme === 'paper' ? 'oled' : 'paper';
-      return { ...prev, theme: nextTheme };
+      const nextCompleted: Record<string, string> = {};
+      for (const [deckId, dateStr] of Object.entries(prev.completedDecks)) {
+        if (dateStr !== activeDate && !deckId.startsWith(`${activeDate}-`)) {
+          nextCompleted[deckId] = dateStr;
+        }
+      }
+      return { ...prev, completedDecks: nextCompleted };
     });
+  }, [activeDate]);
+
+  const resetAllProgress = useCallback(() => {
+    setLocalState((prev) => ({ ...prev, completedDecks: {} }));
   }, []);
 
   const handleRefreshIndex = useCallback(() => {
@@ -316,102 +373,101 @@ export function App() {
     [activeTrackId, edition],
   );
 
+  const totalCompletedCount = useMemo(
+    () => Object.keys(localState.completedDecks).length,
+    [localState.completedDecks],
+  );
+
   return (
     <div className="min-h-screen bg-paper text-ink font-sans flex flex-col">
-      {/* Sticky Top Masthead */}
-      <header className="sticky top-0 z-20 bg-paper/95 backdrop-blur border-b border-line safe-top">
-        <div className="max-w-xl mx-auto px-4 pb-3 flex items-center justify-between gap-2">
-          <div className="flex items-baseline gap-2">
-            <h1 className="font-serif text-2xl font-bold tracking-tight text-ink">
-              Parallax<span className="text-accent">.</span>
-            </h1>
-            {isOffline && (
-              <span className="text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded bg-chip text-muted">
-                Offline
-              </span>
-            )}
-          </div>
+      {/* Solid Sticky Top Masthead */}
+      <header className="sticky top-0 z-20 bg-paper border-b border-line safe-top">
+        <div className="max-w-xl mx-auto px-4 pb-3 flex items-center justify-between gap-3">
+          <div className="min-w-0">
+            <div className="flex items-center gap-2">
+              <h1 className="font-serif text-2xl font-bold tracking-tight text-ink leading-none">
+                Parallax<span className="text-accent">.</span>
+              </h1>
+              {isOffline && (
+                <span className="text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded bg-chip text-muted">
+                  Offline
+                </span>
+              )}
+            </div>
 
-          <div className="flex items-center gap-2">
             {editionIndex && editionIndex.editions.length > 0 && (
               <button
                 type="button"
                 onClick={() => {
                   setIsSwitcherOpen(true);
                 }}
-                className="min-h-[44px] text-xs font-medium px-3 py-2 rounded-lg border border-line bg-card text-ink hover:border-accent transition-colors cursor-pointer"
+                className="mt-1 inline-flex items-center gap-1 text-xs font-medium text-muted hover:text-accent transition-colors cursor-pointer"
                 aria-label="Switch daily edition"
               >
-                {activeDate ? formatEditionDateShort(activeDate) : 'Editions'} ▾
+                <span>
+                  {activeDate
+                    ? formatEditionDateLong(activeDate)
+                    : formatEditionDateShort(
+                        editionIndex.editions[0]?.date ?? '',
+                      )}
+                </span>
+                <span aria-hidden="true">▾</span>
+              </button>
+            )}
+          </div>
+
+          <div className="flex items-center gap-2 shrink-0">
+            {edition && coreStats.total > 0 && (
+              <button
+                type="button"
+                onClick={() => {
+                  setActiveTrackId('core-geopolitics');
+                }}
+                className={`min-h-[42px] px-3 py-1.5 rounded-xl border text-xs font-semibold transition-colors cursor-pointer ${
+                  coreStats.isAllDone
+                    ? 'border-success bg-chip text-success'
+                    : 'border-line bg-card text-ink hover:border-accent'
+                }`}
+                aria-label={`Core briefing progress: ${String(coreStats.completed)} of ${String(coreStats.total)} Core Read`}
+              >
+                {coreStats.isAllDone
+                  ? '✓ Core Done'
+                  : `${String(coreStats.completed)} of ${String(coreStats.total)} Core Read`}
               </button>
             )}
 
             <button
               type="button"
-              onClick={toggleTheme}
-              className="w-11 h-11 rounded-lg border border-line bg-card text-ink flex items-center justify-center hover:border-accent transition-colors cursor-pointer"
-              aria-label={
-                localState.theme === 'paper'
-                  ? 'Switch to Espresso OLED night mode'
-                  : 'Switch to Warm Paper day mode'
-              }
-              title={
-                localState.theme === 'paper'
-                  ? 'Espresso OLED Night'
-                  : 'Warm Paper Day'
-              }
+              onClick={() => {
+                setIsSettingsOpen(true);
+              }}
+              className="w-[42px] h-[42px] rounded-xl border border-line bg-card text-ink flex items-center justify-center hover:border-accent transition-colors cursor-pointer"
+              aria-label="Open settings"
+              title="Settings"
             >
-              {localState.theme === 'paper' ? '☾' : '☀'}
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="3" />
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+              </svg>
             </button>
           </div>
         </div>
-
-        {/* 6-Track Horizontal Funnel */}
-        {edition && (
-          <nav
-            aria-label="Intelligence tracks"
-            className="max-w-xl mx-auto px-4 pb-2.5 flex items-center gap-2 overflow-x-auto no-scrollbar"
-          >
-            {edition.tracks.map((track) => {
-              const isSelected = track.id === activeTrack?.id;
-              const readInTrack = track.decks.filter((d) =>
-                Boolean(localState.completedDecks[d.id]),
-              ).length;
-
-              return (
-                <button
-                  key={track.id}
-                  type="button"
-                  onClick={() => {
-                    setActiveTrackId(track.id);
-                  }}
-                  className={`shrink-0 min-h-[40px] text-xs font-medium px-3.5 py-2 rounded-full border transition-colors flex items-center gap-1.5 cursor-pointer ${
-                    isSelected
-                      ? 'bg-accent border-accent text-white'
-                      : 'bg-card border-line text-ink hover:bg-chip'
-                  }`}
-                >
-                  <span>{SHORT_TRACK_LABELS[track.id]}</span>
-                  <span
-                    className={`text-[10px] tabular-nums px-1.5 py-0.2 rounded-full ${
-                      isSelected
-                        ? 'bg-white/20 text-white'
-                        : 'bg-chip text-muted'
-                    }`}
-                  >
-                    {readInTrack}/{track.decks.length}
-                  </span>
-                </button>
-              );
-            })}
-          </nav>
-        )}
       </header>
 
-      {/* Main Content */}
-      <main className="flex-1 max-w-xl w-full mx-auto px-4 py-4 safe-bottom">
+      {/* Spacious Editorial Reading Canvas */}
+      <main className="flex-1 max-w-xl w-full mx-auto px-4 pt-5 pb-6 flex flex-col">
         {loading && (
-          <div className="py-16 text-center text-sm text-muted">
+          <div className="my-auto py-16 text-center text-sm text-muted">
             Loading briefing…
           </div>
         )}
@@ -419,7 +475,7 @@ export function App() {
         {!loading && error && (
           <div
             role="alert"
-            className="rounded-2xl border border-accent bg-card p-5 text-sm text-ink"
+            className="my-auto rounded-2xl border border-accent bg-card p-5 text-sm text-ink"
           >
             <div className="font-serif font-bold text-base mb-1">
               Briefing Unavailable
@@ -429,7 +485,7 @@ export function App() {
         )}
 
         {!loading && !error && !edition && (
-          <div className="rounded-2xl border border-line bg-card p-6 text-center">
+          <div className="my-auto rounded-2xl border border-line bg-card p-6 text-center">
             <h2 className="font-serif text-lg font-bold mb-1">
               No Editions Published Yet
             </h2>
@@ -441,80 +497,76 @@ export function App() {
 
         {!loading && !error && edition && activeTrack && (
           <>
-            {/* Edition Orientation & Core Progress Banner */}
-            <section className="mb-5 bg-card border border-line rounded-2xl p-4">
-              <div className="flex items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-wider text-muted mb-1">
-                <span>{formatEditionDateLong(edition.edition_date)}</span>
-                <span>
-                  {coreStats.completed} of {coreStats.total} Core Read
+            {/* Calm Track Heading */}
+            <div className="mb-4">
+              <div className="flex items-center justify-between gap-2 mb-1">
+                <span className="text-xs font-semibold text-accent">
+                  {activeTrack.layer === 'push'
+                    ? 'Daily Core Briefing'
+                    : 'Topic Pull Briefing'}
+                </span>
+                <span className="text-xs text-muted">
+                  {activeTrack.decks.length === 0
+                    ? 'Quiet day'
+                    : `${String(activeTrack.decks.length)} ${
+                        activeTrack.decks.length === 1 ? 'story' : 'stories'
+                      }`}
                 </span>
               </div>
-              <p className="text-sm text-ink leading-relaxed mb-3">
-                {edition.edition_summary}
-              </p>
 
-              {/* Progress bar */}
-              <div className="w-full h-1.5 bg-chip rounded-full overflow-hidden">
-                <div
-                  className="h-full bg-accent transition-all duration-300"
-                  style={{
-                    width:
-                      coreStats.total > 0
-                        ? `${String(Math.round((coreStats.completed / coreStats.total) * 100))}%`
-                        : '0%',
-                  }}
-                />
-              </div>
+              <h2 className="font-serif text-2xl font-bold text-ink tracking-tight">
+                {activeTrack.title}
+              </h2>
 
-              {coreStats.isAllDone && (
-                <div className="mt-3 pt-2.5 border-t border-line flex items-center justify-between text-xs">
-                  <span className="font-medium text-success">
-                    ✓ Core Briefing Complete — You’re oriented for the day.
-                  </span>
-                  <span className="text-muted">Pull tabs optional</span>
+              {activeTrack.id === 'core-geopolitics' && coreStats.total > 0 && (
+                <div className="mt-3">
+                  <div className="w-full h-1 bg-chip rounded-full overflow-hidden">
+                    <div
+                      className="h-full bg-accent-solid transition-all duration-300"
+                      style={{
+                        width: `${String(
+                          Math.round(
+                            (coreStats.completed / coreStats.total) * 100,
+                          ),
+                        )}%`,
+                      }}
+                    />
+                  </div>
+                  {coreStats.isAllDone && (
+                    <p className="mt-2 text-xs font-medium text-success">
+                      ✓ Core briefing complete — explore optional tracks below
+                      whenever useful.
+                    </p>
+                  )}
                 </div>
               )}
-            </section>
-
-            {/* Active Track Header */}
-            <div className="flex items-center justify-between mb-3 px-0.5">
-              <div>
-                <span className="text-[10px] font-bold uppercase tracking-widest text-accent">
-                  {activeTrack.layer === 'push'
-                    ? 'Layer 1 · Daily Core Push'
-                    : 'Layer 2 · Intentional Pull'}
-                </span>
-                <h2 className="font-serif text-xl font-bold text-ink">
-                  {activeTrack.title}
-                </h2>
-              </div>
-              <span className="text-xs text-muted">
-                {activeTrack.decks.length}{' '}
-                {activeTrack.decks.length === 1 ? 'deck' : 'decks'}
-              </span>
             </div>
 
-            {/* Track Story List (Flow A) */}
+            {/* Track Story Cards */}
             {activeTrack.decks.length === 0 ? (
-              <div className="rounded-2xl border border-line bg-card p-6 text-center">
-                <div className="font-serif font-bold text-base text-ink mb-1">
+              <div className="my-auto rounded-2xl border border-line bg-card p-7 text-center">
+                <div className="font-serif font-bold text-lg text-ink mb-1.5">
                   Quiet Signal Day
                 </div>
-                <p className="text-xs text-muted leading-relaxed">
-                  No developments cleared today’s editorial threshold in this
-                  track. Switch tracks or check an earlier edition.
+                <p className="text-sm text-muted leading-relaxed max-w-sm mx-auto">
+                  No developments cleared today’s editorial threshold in{' '}
+                  <span className="font-medium text-ink">
+                    {activeTrack.title}
+                  </span>
+                  . Pick another track from the dock below.
                 </p>
               </div>
             ) : (
-              <div className="space-y-3">
-                {activeTrack.decks.map((deck) => {
+              <div className="space-y-3.5">
+                {activeTrack.decks.map((deck, index) => {
                   const isRead = Boolean(localState.completedDecks[deck.id]);
-                  const termCount = Object.keys(deck.explainers).length;
+                  const leadPreview = stripInlineTokens(deck.cards[0].body);
+                  const indexLabel = String(index + 1).padStart(2, '0');
 
                   return (
                     <article
                       key={deck.id}
-                      className={`group rounded-2xl border p-4 sm:p-5 transition-shadow ${
+                      className={`group rounded-2xl border p-5 transition-all ${
                         isRead
                           ? 'bg-paper border-line opacity-80 hover:opacity-100'
                           : 'bg-card border-line hover:border-accent shadow-sm'
@@ -528,67 +580,52 @@ export function App() {
                         aria-label={`Open 4-card brief: ${deck.headline}`}
                         className="w-full text-left cursor-pointer"
                       >
-                        <div className="flex items-center justify-between gap-2 mb-1.5">
-                          <span className="text-[11px] font-semibold uppercase tracking-wider text-accent">
-                            {deck.kicker}
+                        <div className="flex items-center justify-between gap-2 mb-2">
+                          <span className="text-xs font-semibold uppercase tracking-wider text-accent">
+                            {indexLabel} · {deck.kicker}
                           </span>
-                          <div className="flex items-center gap-2 text-xs">
-                            <span className="text-muted">
-                              ~{deck.reading_seconds}s · 4 cards
+                          {isRead && (
+                            <span
+                              className="text-xs font-semibold text-success shrink-0"
+                              aria-label="Completed"
+                            >
+                              ✓ Read
                             </span>
-                            {isRead && (
-                              <span
-                                className="font-semibold text-success"
-                                aria-label="Completed"
-                              >
-                                ✓ Read
-                              </span>
-                            )}
-                          </div>
+                          )}
                         </div>
 
-                        <h3 className="font-serif text-lg font-bold text-ink leading-snug group-hover:text-accent mb-2.5">
+                        <h3 className="font-serif story-headline font-bold text-ink leading-snug group-hover:text-accent transition-colors">
                           {deck.headline}
                         </h3>
+
+                        {leadPreview && (
+                          <p className="mt-2 story-preview text-muted leading-relaxed line-clamp-2">
+                            {leadPreview}
+                          </p>
+                        )}
                       </button>
 
-                      <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-line text-xs text-muted">
-                        <div className="flex flex-wrap items-center gap-2">
-                          {deck.thread && (
-                            <button
-                              type="button"
-                              onClick={() => {
-                                if (deck.thread) {
-                                  setActiveThread({
-                                    thread: deck.thread,
-                                    headline: deck.headline,
-                                    date: edition.edition_date,
-                                  });
-                                }
-                              }}
-                              className="min-h-[44px] inline-flex items-center text-xs font-medium px-3 py-2 rounded-full bg-chip text-ink hover:bg-accent-soft hover:text-accent cursor-pointer"
-                            >
+                      {deck.thread && (
+                        <div className="mt-3.5 pt-3 border-t border-line flex items-center">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              if (deck.thread) {
+                                setActiveThread({
+                                  thread: deck.thread,
+                                  headline: deck.headline,
+                                  date: edition.edition_date,
+                                });
+                              }
+                            }}
+                            className="min-h-[38px] inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-full bg-chip text-ink hover:bg-accent-soft hover:text-accent transition-colors cursor-pointer"
+                          >
+                            <span>
                               ↺ Previously on ({deck.thread.prior_beats.length})
-                            </button>
-                          )}
-                          {termCount > 0 && (
-                            <span className="text-[11px] px-2.5 py-1 rounded-full bg-chip">
-                              {termCount}{' '}
-                              {termCount === 1 ? 'explainer' : 'explainers'}
                             </span>
-                          )}
+                          </button>
                         </div>
-
-                        <button
-                          type="button"
-                          onClick={() => {
-                            openDeck(deck);
-                          }}
-                          className="min-h-[44px] inline-flex items-center px-2 font-medium text-accent hover:underline cursor-pointer"
-                        >
-                          Read deck →
-                        </button>
-                      </div>
+                      )}
                     </article>
                   );
                 })}
@@ -597,6 +634,64 @@ export function App() {
           </>
         )}
       </main>
+
+      {/* Solid Bottom 6-Track Thumb Dock */}
+      {edition && (
+        <nav
+          aria-label="Intelligence tracks"
+          className="sticky bottom-0 z-20 bg-paper border-t border-line pt-2 safe-bottom"
+        >
+          <div className="max-w-xl mx-auto px-3 grid grid-cols-3 gap-1.5">
+            {edition.tracks.map((track) => {
+              const isSelected = track.id === activeTrack?.id;
+              const totalInTrack = track.decks.length;
+              const readInTrack = track.decks.filter((d) =>
+                Boolean(localState.completedDecks[d.id]),
+              ).length;
+              const isTrackComplete =
+                totalInTrack > 0 && readInTrack === totalInTrack;
+              const isQuiet = totalInTrack === 0;
+
+              return (
+                <button
+                  key={track.id}
+                  type="button"
+                  onClick={() => {
+                    setActiveTrackId(track.id);
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }}
+                  className={`min-h-[44px] px-2.5 py-2 rounded-xl border text-xs font-medium transition-all flex items-center justify-between gap-1.5 cursor-pointer ${
+                    isSelected
+                      ? 'bg-accent-solid border-accent-solid text-accent-ink shadow-sm font-semibold'
+                      : isQuiet
+                        ? 'bg-paper border-line text-muted opacity-65 hover:opacity-100'
+                        : 'bg-card border-line text-ink hover:border-accent'
+                  }`}
+                >
+                  <span className="truncate">{DOCK_TRACK_LABELS[track.id]}</span>
+                  {isTrackComplete ? (
+                    <span
+                      className={`text-[11px] font-bold shrink-0 ${
+                        isSelected ? 'text-accent-ink' : 'text-success'
+                      }`}
+                      aria-label="All read"
+                    >
+                      ✓
+                    </span>
+                  ) : totalInTrack > 0 ? (
+                    <span
+                      className={`w-2 h-2 rounded-full shrink-0 ${
+                        isSelected ? 'bg-accent-ink' : 'bg-accent'
+                      }`}
+                      aria-label={`${String(totalInTrack - readInTrack)} unread`}
+                    />
+                  ) : null}
+                </button>
+              );
+            })}
+          </div>
+        </nav>
+      )}
 
       {/* Distraction-Free 4-Card Swipe Reader */}
       {activeDeck && edition && (
@@ -632,6 +727,30 @@ export function App() {
         currentDate={activeThread?.date}
         onClose={() => {
           setActiveThread(null);
+        }}
+      />
+
+      {/* Grouped Settings Sheet */}
+      <SettingsSheet
+        isOpen={isSettingsOpen}
+        surface={localState.theme}
+        accent={localState.accent}
+        textSize={localState.textSize}
+        defaultTrack={localState.defaultTrack}
+        activeDate={activeDate}
+        coreCompleted={coreStats.completed}
+        coreTotal={coreStats.total}
+        totalCompleted={totalCompletedCount}
+        isRefreshing={isRefreshingIndex}
+        onSelectSurface={setSurface}
+        onSelectAccent={setAccent}
+        onSelectTextSize={setTextSize}
+        onSelectDefaultTrack={setDefaultTrack}
+        onRefresh={handleRefreshIndex}
+        onResetTodayProgress={resetTodayProgress}
+        onResetAllProgress={resetAllProgress}
+        onClose={() => {
+          setIsSettingsOpen(false);
         }}
       />
 

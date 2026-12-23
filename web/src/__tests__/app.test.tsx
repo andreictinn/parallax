@@ -106,7 +106,7 @@ describe('Parallax Android Editorial UI (Flow A)', () => {
     expect(await screen.findByText(/1 of 3 Core Read/i)).toBeInTheDocument();
   });
 
-  it('opens Previously On timeline, switches 7-day editions, and toggles OLED theme', async () => {
+  it('opens Previously On timeline, customises surface & accent colours, switches tracks, and switches 7-day editions', async () => {
     render(<App />);
 
     await screen.findByText(/Romania and Littoral Allies Link Coastal Radar/i);
@@ -127,14 +127,33 @@ describe('Parallax Android Editorial UI (Flow A)', () => {
       screen.getByRole('button', { name: /Close story timeline/i }),
     );
 
-    // Toggle theme to Espresso OLED
-    const themeBtn = screen.getByRole('button', {
-      name: /Switch to Espresso OLED night mode/i,
-    });
-    fireEvent.click(themeBtn);
+    // Open Settings sheet and mix-and-match Pure OLED + Navy accent + Large text
+    fireEvent.click(
+      screen.getByRole('button', {
+        name: /Open settings/i,
+      }),
+    );
+    fireEvent.click(screen.getByRole('radio', { name: /Pure OLED/i }));
+    fireEvent.click(screen.getByRole('radio', { name: /Navy/i }));
+    fireEvent.click(screen.getByRole('radio', { name: /^Large$/i }));
     expect(document.documentElement.getAttribute('data-theme')).toBe('oled');
+    expect(document.documentElement.getAttribute('data-accent')).toBe('navy');
+    expect(document.documentElement.getAttribute('data-text-size')).toBe(
+      'large',
+    );
+    expect(document.documentElement.getAttribute('data-color-scheme')).toBe(
+      'dark',
+    );
+    fireEvent.click(screen.getByRole('button', { name: /^Done$/i }));
 
-    // Switch edition to 7 Dec via 7-day edition switcher
+    // Switch intelligence track via bottom thumb dock
+    fireEvent.click(screen.getByRole('button', { name: /Enterprise AI/i }));
+    expect(
+      await screen.findByText('Enterprise AI & Cloud'),
+    ).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Core · IR/i }));
+
+    // Switch edition to 7 Dec via 7-day edition switcher in masthead
     fireEvent.click(
       screen.getByRole('button', { name: /Switch daily edition/i }),
     );

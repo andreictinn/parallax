@@ -2,33 +2,197 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ==========================================================================
+   Reading Surfaces (5 Mix-and-Match Backgrounds)
+   ========================================================================== */
+
 :root,
 [data-theme='paper'] {
   --bg-page: #faf6f0;
   --bg-card: #fffdf9;
-  --bg-chip: #f2ece1;
+  --bg-chip: #efe9dd;
   --text-primary: #1c1917;
-  --text-muted: #6b635b;
-  --border-subtle: #e6dfd3;
-  --accent-primary: #9e2a2b;
-  --accent-soft: rgba(158, 42, 43, 0.09);
+  --text-muted: #655d55;
+  --border-subtle: #e4ddd0;
   --status-success: #2d6a4f;
   --backdrop-overlay: rgba(28, 25, 23, 0.48);
   color-scheme: light;
 }
 
-[data-theme='oled'] {
-  --bg-page: #12100e;
-  --bg-card: #1e1a17;
-  --bg-chip: #28231f;
-  --text-primary: #f5efe6;
-  --text-muted: #a69c91;
-  --border-subtle: #312b26;
-  --accent-primary: #e07a7b;
-  --accent-soft: rgba(224, 122, 123, 0.14);
+[data-theme='white'] {
+  --bg-page: #f5f7fa;
+  --bg-card: #ffffff;
+  --bg-chip: #eaeef4;
+  --text-primary: #111827;
+  --text-muted: #556070;
+  --border-subtle: #dde2ea;
+  --status-success: #1f6f50;
+  --backdrop-overlay: rgba(17, 24, 39, 0.46);
+  color-scheme: light;
+}
+
+[data-theme='sepia'] {
+  --bg-page: #f2e8d5;
+  --bg-card: #faf2e3;
+  --bg-chip: #e6d8be;
+  --text-primary: #261e15;
+  --text-muted: #685948;
+  --border-subtle: #d7c6a9;
+  --status-success: #2b6749;
+  --backdrop-overlay: rgba(38, 30, 21, 0.5);
+  color-scheme: light;
+}
+
+[data-theme='slate'] {
+  --bg-page: #13171f;
+  --bg-card: #1c222d;
+  --bg-chip: #262e3d;
+  --text-primary: #edf1f7;
+  --text-muted: #9aa5b6;
+  --border-subtle: #2d3748;
   --status-success: #52b788;
-  --backdrop-overlay: rgba(0, 0, 0, 0.72);
+  --backdrop-overlay: rgba(6, 9, 14, 0.68);
   color-scheme: dark;
+}
+
+[data-theme='oled'] {
+  --bg-page: #09090b;
+  --bg-card: #141312;
+  --bg-chip: #211f1d;
+  --text-primary: #f5f0e8;
+  --text-muted: #a39b90;
+  --border-subtle: #2b2724;
+  --status-success: #52b788;
+  --backdrop-overlay: rgba(0, 0, 0, 0.78);
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   Editorial Accent Colours (6 Adaptive Light / Dark Pairs)
+   ========================================================================== */
+
+:root,
+[data-accent='burgundy'] {
+  --accent-primary: #9e2a2b;
+  --accent-soft: rgba(158, 42, 43, 0.1);
+  --accent-solid: #9e2a2b;
+  --accent-on-solid: #ffffff;
+}
+
+[data-color-scheme='dark'][data-accent='burgundy'],
+[data-theme='slate'][data-accent='burgundy'],
+[data-theme='oled'][data-accent='burgundy'],
+[data-theme='slate']:not([data-accent]),
+[data-theme='oled']:not([data-accent]) {
+  --accent-primary: #e57a7b;
+  --accent-soft: rgba(229, 122, 123, 0.15);
+  --accent-solid: #b83739;
+  --accent-on-solid: #ffffff;
+}
+
+[data-accent='navy'] {
+  --accent-primary: #1d4e89;
+  --accent-soft: rgba(29, 78, 137, 0.1);
+  --accent-solid: #1d4e89;
+  --accent-on-solid: #ffffff;
+}
+
+[data-color-scheme='dark'][data-accent='navy'],
+[data-theme='slate'][data-accent='navy'],
+[data-theme='oled'][data-accent='navy'] {
+  --accent-primary: #7cc0ff;
+  --accent-soft: rgba(124, 192, 255, 0.15);
+  --accent-solid: #2358a8;
+  --accent-on-solid: #ffffff;
+}
+
+[data-accent='forest'] {
+  --accent-primary: #1f6348;
+  --accent-soft: rgba(31, 99, 72, 0.1);
+  --accent-solid: #1f6348;
+  --accent-on-solid: #ffffff;
+}
+
+[data-color-scheme='dark'][data-accent='forest'],
+[data-theme='slate'][data-accent='forest'],
+[data-theme='oled'][data-accent='forest'] {
+  --accent-primary: #6ee7b7;
+  --accent-soft: rgba(110, 231, 183, 0.14);
+  --accent-solid: #1f7553;
+  --accent-on-solid: #ffffff;
+}
+
+[data-accent='amber'] {
+  --accent-primary: #9a4e08;
+  --accent-soft: rgba(154, 78, 8, 0.11);
+  --accent-solid: #9a4e08;
+  --accent-on-solid: #ffffff;
+}
+
+[data-color-scheme='dark'][data-accent='amber'],
+[data-theme='slate'][data-accent='amber'],
+[data-theme='oled'][data-accent='amber'] {
+  --accent-primary: #fbbf60;
+  --accent-soft: rgba(251, 191, 96, 0.15);
+  --accent-solid: #ae540a;
+  --accent-on-solid: #ffffff;
+}
+
+[data-accent='teal'] {
+  --accent-primary: #0f626a;
+  --accent-soft: rgba(15, 98, 106, 0.1);
+  --accent-solid: #0f626a;
+  --accent-on-solid: #ffffff;
+}
+
+[data-color-scheme='dark'][data-accent='teal'],
+[data-theme='slate'][data-accent='teal'],
+[data-theme='oled'][data-accent='teal'] {
+  --accent-primary: #5eead4;
+  --accent-soft: rgba(94, 234, 212, 0.14);
+  --accent-solid: #0f766e;
+  --accent-on-solid: #ffffff;
+}
+
+[data-accent='plum'] {
+  --accent-primary: #6d2e7f;
+  --accent-soft: rgba(109, 46, 127, 0.1);
+  --accent-solid: #6d2e7f;
+  --accent-on-solid: #ffffff;
+}
+
+[data-color-scheme='dark'][data-accent='plum'],
+[data-theme='slate'][data-accent='plum'],
+[data-theme='oled'][data-accent='plum'] {
+  --accent-primary: #d896ff;
+  --accent-soft: rgba(216, 150, 255, 0.15);
+  --accent-solid: #793690;
+  --accent-on-solid: #ffffff;
+}
+
+:root,
+[data-text-size='standard'] {
+  --card-headline-size: 1.1875rem;
+  --card-preview-size: 0.875rem;
+  --reader-title-size: 1.375rem;
+  --reader-body-size: 1rem;
+  --reader-bullet-size: 0.9375rem;
+}
+
+[data-text-size='large'] {
+  --card-headline-size: 1.3125rem;
+  --card-preview-size: 0.9375rem;
+  --reader-title-size: 1.5rem;
+  --reader-body-size: 1.125rem;
+  --reader-bullet-size: 1.03125rem;
+}
+
+[data-text-size='xl'] {
+  --card-headline-size: 1.4375rem;
+  --card-preview-size: 1rem;
+  --reader-title-size: 1.625rem;
+  --reader-body-size: 1.25rem;
+  --reader-bullet-size: 1.125rem;
 }
 
 html,
@@ -48,12 +212,43 @@ body {
   scrollbar-width: none;
 }
 
+/* Additive safe-area clearance so top/bottom bars never collide with system UI */
 .safe-top {
-  padding-top: max(0.75rem, env(safe-area-inset-top));
+  padding-top: calc(
+    max(
+      var(--safe-area-inset-top, 0px),
+      env(safe-area-inset-top, 0px)
+    ) + 0.75rem
+  );
 }
 
 .safe-bottom {
-  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  padding-bottom: calc(
+    max(
+      var(--safe-area-inset-bottom, 0px),
+      env(safe-area-inset-bottom, 0px)
+    ) + 0.75rem
+  );
+}
+
+.story-headline {
+  font-size: var(--card-headline-size);
+}
+
+.story-preview {
+  font-size: var(--card-preview-size);
+}
+
+.reader-title {
+  font-size: var(--reader-title-size);
+}
+
+.reader-body {
+  font-size: var(--reader-body-size);
+}
+
+.reader-bullet {
+  font-size: var(--reader-bullet-size);
 }
 
 .explainer-pill {

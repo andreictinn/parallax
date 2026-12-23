@@ -87,7 +87,10 @@ describe('Local Device Storage (parallax.state.v1)', () => {
 
     saveLocalState({
       version: 1,
-      theme: 'oled',
+      theme: 'slate',
+      accent: 'forest',
+      textSize: 'large',
+      defaultTrack: 'enterprise-ai',
       completedDecks: {
         'old-deck': '2026-11-15',
         'recent-deck': '2026-12-08',
@@ -95,8 +98,28 @@ describe('Local Device Storage (parallax.state.v1)', () => {
     });
 
     const loaded = loadLocalState('2026-12-08');
-    expect(loaded.theme).toBe('oled');
+    expect(loaded.theme).toBe('slate');
+    expect(loaded.accent).toBe('forest');
+    expect(loaded.textSize).toBe('large');
+    expect(loaded.defaultTrack).toBe('enterprise-ai');
     expect(loaded.completedDecks).toEqual({ 'recent-deck': '2026-12-08' });
+  });
+
+  it('defaults accent, textSize, and defaultTrack when loading legacy v1 state', () => {
+    window.localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({
+        version: 1,
+        theme: 'oled',
+        completedDecks: { 'recent-deck': '2026-12-08' },
+      }),
+    );
+
+    const loaded = loadLocalState('2026-12-08');
+    expect(loaded.theme).toBe('oled');
+    expect(loaded.accent).toBe('burgundy');
+    expect(loaded.textSize).toBe('standard');
+    expect(loaded.defaultTrack).toBe('core-geopolitics');
   });
 
   it('recovers safely when localStorage contains corrupted JSON', () => {

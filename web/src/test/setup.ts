@@ -1,5 +1,9 @@
 import '@testing-library/jest-dom/vitest';
 
+if (typeof window !== 'undefined') {
+  window.scrollTo = () => {};
+}
+
 // Node 25/26 defines a global `localStorage` getter returning `undefined`
 // without `--localstorage-file`, shadowing jsdom's Storage implementation.
 if (typeof window !== 'undefined' && typeof window.localStorage === 'undefined') {

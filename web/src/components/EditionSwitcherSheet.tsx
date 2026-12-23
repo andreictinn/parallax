@@ -89,7 +89,7 @@ export function EditionSwitcherSheet({
                     {formatEditionDateShort(entry.date)}
                   </span>
                   {isLatest && (
-                    <span className="text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded bg-accent text-white">
+                    <span className="text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded bg-accent-solid text-accent-ink">
                       Latest
                     </span>
                   )}

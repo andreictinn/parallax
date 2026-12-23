@@ -47,6 +47,54 @@ function writeNativeCache(key: string, value: unknown): void {
   }
 }
 
+export interface NativeCacheStats {
+  editionCount: number;
+  approxKb: number;
+}
+
+export function getNativeCacheStats(): NativeCacheStats {
+  if (typeof window === 'undefined') {
+    return { editionCount: 0, approxKb: 0 };
+  }
+  let editionCount = 0;
+  let totalChars = 0;
+  try {
+    for (let i = 0; i < window.localStorage.length; i += 1) {
+      const key = window.localStorage.key(i);
+      if (!key || !key.startsWith(NATIVE_CACHE_PREFIX)) continue;
+      if (key.startsWith(NATIVE_EDITION_PREFIX)) {
+        editionCount += 1;
+      }
+      const val = window.localStorage.getItem(key);
+      if (val) totalChars += val.length + key.length;
+    }
+  } catch {
+    return { editionCount: 0, approxKb: 0 };
+  }
+  return {
+    editionCount,
+    approxKb: Math.round((totalChars * 2) / 1024),
+  };
+}
+
+export function clearNativeEditionCache(): void {
+  if (typeof window === 'undefined') return;
+  try {
+    const keysToRemove: string[] = [];
+    for (let i = 0; i < window.localStorage.length; i += 1) {
+      const key = window.localStorage.key(i);
+      if (key && key.startsWith(NATIVE_CACHE_PREFIX)) {
+        keysToRemove.push(key);
+      }
+    }
+    for (const key of keysToRemove) {
+      window.localStorage.removeItem(key);
+    }
+  } catch {
+    // Ignore storage access errors
+  }
+}
+
 export function pruneNativeEditionCache(referenceIsoDate: string): void {
   if (typeof window === 'undefined') return;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(referenceIsoDate)) return;

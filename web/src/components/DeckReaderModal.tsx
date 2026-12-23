@@ -1,9 +1,15 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Browser } from '@capacitor/browser';
 import { Haptics, ImpactStyle, NotificationType } from '@capacitor/haptics';
 import { isNativeCapacitorRuntime } from '../lib/api';
+import { parseInlineTokens } from '../lib/tokens';
 import { sanitizeExternalUrl } from '../lib/url';
-import type { InlineExplainer, StoryDeck, StoryThread } from '../types/edition';
+import type {
+  CardSlot,
+  InlineExplainer,
+  StoryDeck,
+  StoryThread,
+} from '../types/edition';
 import { RichTextWithExplainers } from './RichTextWithExplainers';
 
 interface DeckReaderModalProps {
@@ -17,6 +23,13 @@ interface DeckReaderModalProps {
 }
 
 const SWIPE_THRESHOLD_PX = 45;
+
+const SLOT_SHORT_LABELS: Record<CardSlot, string> = {
+  signal: 'Signal',
+  context: 'Context',
+  ripples: 'Ripples',
+  watch_next: 'Watch',
+};
 
 export function DeckReaderModal({
   deck,
@@ -41,7 +54,25 @@ export function DeckReaderModal({
 
   const totalCards = deck.cards.length;
   const activeCard = deck.cards[cardIndex] ?? deck.cards[0];
-  const explainerCount = Object.keys(deck.explainers).length;
+
+  // Extract unique explainers referenced on the currently active card
+  const activeCardExplainers = useMemo(() => {
+    const seen = new Set<string>();
+    const items: Array<{ termId: string; explainer: InlineExplainer }> = [];
+
+    for (const text of [activeCard.body, ...activeCard.bullets]) {
+      for (const segment of parseInlineTokens(text)) {
+        if (segment.type === 'explainer' && !seen.has(segment.termId)) {
+          const explainer = deck.explainers[segment.termId];
+          if (explainer) {
+            seen.add(segment.termId);
+            items.push({ termId: segment.termId, explainer });
+          }
+        }
+      }
+    }
+    return items;
+  }, [activeCard, deck.explainers]);
 
   useEffect(() => {
     setCardIndex(0);
@@ -134,7 +165,6 @@ export function DeckReaderModal({
     const deltaX = endTouch.clientX - start.x;
     const deltaY = endTouch.clientY - start.y;
 
-    // Ignore predominantly vertical scroll gestures
     if (
       Math.abs(deltaX) < SWIPE_THRESHOLD_PX ||
       Math.abs(deltaY) > Math.abs(deltaX)
@@ -156,13 +186,13 @@ export function DeckReaderModal({
       aria-modal="true"
       aria-label={deck.headline}
     >
-      {/* Top Reader Chrome */}
-      <header className="max-w-xl w-full mx-auto px-4 pb-1 safe-top">
+      {/* Compact Top Reader Chrome */}
+      <header className="max-w-xl w-full mx-auto px-4 pb-1.5 safe-top border-b border-line bg-paper">
         <div className="flex items-center justify-between gap-2 mb-1">
           <button
             type="button"
             onClick={onClose}
-            className="min-h-[44px] text-xs font-medium px-3.5 py-2 rounded-lg bg-chip text-ink hover:opacity-85 transition-opacity cursor-pointer"
+            className="min-h-[42px] text-xs font-medium px-3.5 py-2 rounded-xl bg-chip text-ink hover:opacity-85 transition-opacity cursor-pointer"
           >
             ← Briefs
           </button>
@@ -176,65 +206,84 @@ export function DeckReaderModal({
                     onOpenThread(deck.thread, deck.headline, editionDate);
                   }
                 }}
-                className="min-h-[44px] text-[11px] font-medium px-3 py-2 rounded-full bg-accent-soft text-accent hover:opacity-85 cursor-pointer"
+                className="min-h-[42px] text-xs font-medium px-3 py-2 rounded-full bg-accent-soft text-accent hover:opacity-85 cursor-pointer"
               >
                 ↺ Previously on
               </button>
             )}
-            <span className="text-xs font-semibold tabular-nums text-muted">
-              {cardIndex + 1} / {totalCards}
+            <span className="text-xs font-semibold tabular-nums text-muted px-1">
+              {String(cardIndex + 1)} / {String(totalCards)}
             </span>
           </div>
         </div>
 
-        {/* 4-Segment Progress Bar (44dp+ vertical hit area) */}
+        {/* 4-Step Labeled Progress Tabs */}
         <div
           className="grid grid-cols-4 gap-1.5"
           role="tablist"
           aria-label="Story cards"
         >
-          {deck.cards.map((card, idx) => (
-            <button
-              key={card.slot}
-              type="button"
-              role="tab"
-              aria-selected={idx === cardIndex}
-              aria-label={`Card ${String(idx + 1)}: ${card.label}`}
-              onClick={() => {
-                if (idx !== cardIndex) {
-                  triggerCardHaptic();
-                  setCardIndex(idx);
-                }
-              }}
-              className="min-h-[44px] py-3 flex items-center cursor-pointer"
-            >
-              <span
-                className={`h-1.5 w-full rounded-full transition-colors ${
-                  idx <= cardIndex ? 'bg-accent' : 'bg-line'
-                }`}
-              />
-            </button>
-          ))}
+          {deck.cards.map((card, idx) => {
+            const isCurrent = idx === cardIndex;
+            const isReached = idx <= cardIndex;
+            return (
+              <button
+                key={card.slot}
+                type="button"
+                role="tab"
+                aria-selected={isCurrent}
+                aria-label={`Card ${String(idx + 1)}: ${card.label}`}
+                onClick={() => {
+                  if (idx !== cardIndex) {
+                    triggerCardHaptic();
+                    setCardIndex(idx);
+                  }
+                }}
+                className="min-h-[40px] py-1.5 flex flex-col gap-1 cursor-pointer text-left"
+              >
+                <span
+                  className={`h-1.5 w-full rounded-full transition-colors ${
+                    isReached ? 'bg-accent-solid' : 'bg-line'
+                  }`}
+                />
+                <span
+                  className={`text-[10px] font-medium truncate ${
+                    isCurrent ? 'text-accent font-semibold' : 'text-muted'
+                  }`}
+                >
+                  {SLOT_SHORT_LABELS[card.slot]}
+                </span>
+              </button>
+            );
+          })}
         </div>
       </header>
 
       {/* Main Swipeable Card Surface */}
       <main
         ref={mainScrollRef}
-        className="flex-1 max-w-xl w-full mx-auto px-4 py-2 flex flex-col overflow-y-auto overflow-x-hidden"
+        className="flex-1 max-w-xl w-full mx-auto px-4 py-3.5 flex flex-col overflow-y-auto overflow-x-hidden"
         onTouchStart={handleTouchStart}
         onTouchMove={handleTouchMove}
         onTouchEnd={handleTouchEnd}
       >
-        <div className="text-[11px] font-semibold uppercase tracking-wider text-muted mb-1">
-          {deck.kicker}
-        </div>
-        <h2 className="font-serif text-base sm:text-lg font-bold text-ink leading-snug mb-3">
-          {deck.headline}
-        </h2>
+        {cardIndex === 0 ? (
+          <div className="mb-3.5">
+            <div className="text-xs font-semibold uppercase tracking-wider text-accent mb-1">
+              {deck.kicker}
+            </div>
+            <h2 className="font-serif text-lg sm:text-xl font-bold text-ink leading-snug">
+              {deck.headline}
+            </h2>
+          </div>
+        ) : (
+          <div className="text-xs text-muted truncate mb-2.5">
+            {deck.kicker} · {deck.headline}
+          </div>
+        )}
 
         <article
-          className={`flex-1 bg-card border border-line rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col justify-between ${
+          className={`flex-1 bg-card border border-line rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col justify-between gap-6 ${
             isSwiping ? '' : 'transition-transform duration-200 ease-out'
           }`}
           style={{
@@ -242,15 +291,15 @@ export function DeckReaderModal({
           }}
         >
           <div>
-            <div className="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-accent-soft text-accent mb-3">
+            <div className="inline-block text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-accent-soft text-accent mb-3.5">
               {activeCard.label}
             </div>
 
-            <h3 className="font-serif text-xl sm:text-2xl font-bold text-ink leading-snug mb-3.5">
+            <h3 className="font-serif reader-title font-bold text-ink leading-snug mb-4">
               {activeCard.title}
             </h3>
 
-            <p className="text-[15px] sm:text-base text-ink leading-relaxed mb-4">
+            <p className="reader-body text-ink leading-[1.7] mb-5">
               <RichTextWithExplainers
                 text={activeCard.body}
                 explainers={deck.explainers}
@@ -259,13 +308,13 @@ export function DeckReaderModal({
             </p>
 
             {activeCard.bullets.length > 0 && (
-              <ul className="space-y-2.5 border-t border-line pt-3.5">
+              <ul className="space-y-3 border-t border-line pt-4">
                 {activeCard.bullets.map((bullet, bIdx) => (
                   <li
                     key={bIdx}
-                    className="flex items-start gap-2.5 text-sm text-ink leading-relaxed"
+                    className="flex items-start gap-2.5 reader-bullet text-ink leading-relaxed"
                   >
-                    <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-accent shrink-0" />
+                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-accent shrink-0" />
                     <span>
                       <RichTextWithExplainers
                         text={bullet}
@@ -281,8 +330,8 @@ export function DeckReaderModal({
             {/* Card 4: Verified Grounded Sources */}
             {activeCard.slot === 'watch_next' && deck.sources.length > 0 && (
               <div className="mt-5 pt-4 border-t border-line">
-                <div className="text-[11px] font-semibold uppercase tracking-wider text-muted mb-2">
-                  Grounded Sources ({deck.sources.length})
+                <div className="text-xs font-semibold uppercase tracking-wider text-muted mb-2.5">
+                  Grounded Sources ({String(deck.sources.length)})
                 </div>
                 <ul className="space-y-2">
                   {deck.sources.map((src, sIdx) => {
@@ -300,7 +349,7 @@ export function DeckReaderModal({
                                 void Browser.open({ url: safeUrl });
                               }
                             }}
-                            className="group flex items-start justify-between gap-2 p-2.5 rounded-xl bg-paper border border-line hover:border-accent transition-colors"
+                            className="group flex items-start justify-between gap-2 p-3 rounded-xl bg-paper border border-line hover:border-accent transition-colors"
                           >
                             <div>
                               <span className="font-semibold text-accent">
@@ -318,7 +367,7 @@ export function DeckReaderModal({
                             </span>
                           </a>
                         ) : (
-                          <div className="p-2.5 rounded-xl bg-paper border border-line">
+                          <div className="p-3 rounded-xl bg-paper border border-line">
                             <span className="font-semibold text-muted">
                               {src.outlet}
                             </span>
@@ -335,17 +384,34 @@ export function DeckReaderModal({
             )}
           </div>
 
-          {explainerCount > 0 && (
-            <div className="mt-5 pt-3 border-t border-line flex items-center justify-between text-[11px] text-muted">
-              <span>Tap dotted terms for instant offline explainers</span>
-              <span>Swipe ← / →</span>
+          {/* Lower Card Zone: Thumb-Reachable Concept Quick-Chips */}
+          {activeCardExplainers.length > 0 && (
+            <div className="pt-3.5 border-t border-line">
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-muted mb-2">
+                Concepts on this card · Tap to explain
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {activeCardExplainers.map(({ termId, explainer }) => (
+                  <button
+                    key={termId}
+                    type="button"
+                    onClick={() => {
+                      onSelectExplainer(termId, explainer);
+                    }}
+                    aria-label={`Definition: ${explainer.term}`}
+                    className="min-h-[36px] px-3 py-1.5 rounded-full bg-accent-soft text-accent text-xs font-medium hover:opacity-85 transition-opacity cursor-pointer"
+                  >
+                    ✦ {explainer.term}
+                  </button>
+                ))}
+              </div>
             </div>
           )}
         </article>
       </main>
 
       {/* Bottom Thumb Navigation Bar */}
-      <footer className="max-w-xl w-full mx-auto px-4 pt-2 safe-bottom">
+      <footer className="max-w-xl w-full mx-auto px-4 pt-2 border-t border-line bg-paper safe-bottom">
         <div className="flex items-center justify-between gap-3">
           <button
             type="button"
@@ -360,9 +426,9 @@ export function DeckReaderModal({
             <button
               type="button"
               onClick={goNext}
-              className="min-h-[48px] flex-1 py-3 px-5 rounded-xl bg-accent text-white text-sm font-semibold hover:opacity-95 transition-opacity cursor-pointer"
+              className="min-h-[48px] flex-1 py-3 px-5 rounded-xl bg-accent-solid text-accent-ink text-sm font-semibold hover:opacity-95 transition-opacity cursor-pointer"
             >
-              Next Card ({cardIndex + 2}/{totalCards}) →
+              Next Card ({String(cardIndex + 2)}/{String(totalCards)}) →
             </button>
           ) : (
             <button
@@ -376,7 +442,7 @@ export function DeckReaderModal({
                 onCompleteDeck(deck.id);
                 onClose();
               }}
-              className="min-h-[48px] flex-1 py-3 px-5 rounded-xl bg-accent text-white text-sm font-semibold hover:opacity-95 transition-opacity cursor-pointer"
+              className="min-h-[48px] flex-1 py-3 px-5 rounded-xl bg-accent-solid text-accent-ink text-sm font-semibold hover:opacity-95 transition-opacity cursor-pointer"
             >
               ✓ Brief Complete · Done
             </button>

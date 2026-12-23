@@ -1,15 +1,29 @@
 /**
  * Versioned Local Device Storage (`parallax.state.v1`).
  *
- * Tracks completed story deck IDs and visual theme preference locally on Android
- * with automatic 14-day pruning so `localStorage` remains tiny and resilient.
+ * Tracks completed story deck IDs, reading surface, editorial accent colour,
+ * text size, and default landing track locally on Android with automatic
+ * 14-day pruning so `localStorage` stays tiny.
  */
 
-export type ThemeMode = 'paper' | 'oled';
+import type { TrackId } from '../types/edition';
+import {
+  isAccentTheme,
+  isSurfaceTheme,
+  type AccentTheme,
+  type SurfaceTheme,
+} from './theme';
+
+export type ThemeMode = SurfaceTheme;
+export type TextSize = 'standard' | 'large' | 'xl';
+export type { AccentTheme, SurfaceTheme };
 
 export interface ParallaxLocalState {
   version: 1;
-  theme: ThemeMode;
+  theme: SurfaceTheme;
+  accent?: AccentTheme;
+  textSize?: TextSize;
+  defaultTrack?: TrackId;
   /** Map of deckId -> YYYY-MM-DD completion date */
   completedDecks: Record<string, string>;
 }
@@ -17,7 +31,25 @@ export interface ParallaxLocalState {
 export const STORAGE_KEY = 'parallax.state.v1';
 const RETENTION_DAYS = 14;
 
-function defaultState(): ParallaxLocalState {
+const VALID_TEXT_SIZES = new Set<string>(['standard', 'large', 'xl']);
+const VALID_TRACK_IDS = new Set<string>([
+  'core-geopolitics',
+  'enterprise-ai',
+  'uk-northwest-money',
+  'macro-energy-climate',
+  'frontier-science',
+  'pc-film-sff',
+]);
+
+function isTextSize(value: unknown): value is TextSize {
+  return typeof value === 'string' && VALID_TEXT_SIZES.has(value);
+}
+
+function isTrackId(value: unknown): value is TrackId {
+  return typeof value === 'string' && VALID_TRACK_IDS.has(value);
+}
+
+function defaultState(): Required<ParallaxLocalState> {
   const prefersDark =
     typeof window !== 'undefined' &&
     typeof window.matchMedia === 'function' &&
@@ -26,6 +58,9 @@ function defaultState(): ParallaxLocalState {
   return {
     version: 1,
     theme: prefersDark ? 'oled' : 'paper',
+    accent: 'burgundy',
+    textSize: 'standard',
+    defaultTrack: 'core-geopolitics',
     completedDecks: {},
   };
 }
@@ -55,7 +90,9 @@ export function pruneCompletedDecks(
   return next;
 }
 
-export function loadLocalState(referenceIsoDate?: string): ParallaxLocalState {
+export function loadLocalState(
+  referenceIsoDate?: string,
+): Required<ParallaxLocalState> {
   const fallback = defaultState();
   if (typeof window === 'undefined') return fallback;
 
@@ -73,10 +110,18 @@ export function loadLocalState(referenceIsoDate?: string): ParallaxLocalState {
     }
 
     const record = parsed as Record<string, unknown>;
-    const theme: ThemeMode =
-      record['theme'] === 'oled' || record['theme'] === 'paper'
-        ? record['theme']
-        : fallback.theme;
+    const theme: SurfaceTheme = isSurfaceTheme(record['theme'])
+      ? record['theme']
+      : fallback.theme;
+    const accent: AccentTheme = isAccentTheme(record['accent'])
+      ? record['accent']
+      : fallback.accent;
+    const textSize: TextSize = isTextSize(record['textSize'])
+      ? record['textSize']
+      : fallback.textSize;
+    const defaultTrack: TrackId = isTrackId(record['defaultTrack'])
+      ? record['defaultTrack']
+      : fallback.defaultTrack;
 
     const rawCompleted = record['completedDecks'];
     const completedDecks: Record<string, string> = {};
@@ -91,6 +136,9 @@ export function loadLocalState(referenceIsoDate?: string): ParallaxLocalState {
     return {
       version: 1,
       theme,
+      accent,
+      textSize,
+      defaultTrack,
       completedDecks: referenceIsoDate
         ? pruneCompletedDecks(completedDecks, referenceIsoDate)
         : completedDecks,
@@ -103,7 +151,15 @@ export function loadLocalState(referenceIsoDate?: string): ParallaxLocalState {
 export function saveLocalState(state: ParallaxLocalState): void {
   if (typeof window === 'undefined') return;
   try {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    const normalized: Required<ParallaxLocalState> = {
+      version: 1,
+      theme: state.theme,
+      accent: state.accent ?? 'burgundy',
+      textSize: state.textSize ?? 'standard',
+      defaultTrack: state.defaultTrack ?? 'core-geopolitics',
+      completedDecks: state.completedDecks,
+    };
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(normalized));
   } catch {
     // Ignore storage quota / restricted webview errors gracefully
   }

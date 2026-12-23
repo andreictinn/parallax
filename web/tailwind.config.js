@@ -23,6 +23,8 @@ export default {
         line: 'var(--border-subtle)',
         accent: 'var(--accent-primary)',
         'accent-soft': 'var(--accent-soft)',
+        'accent-solid': 'var(--accent-solid)',
+        'accent-ink': 'var(--accent-on-solid)',
         success: 'var(--status-success)',
       },
     },
