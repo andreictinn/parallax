@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T12:53:52.491724Z",
+  "updated_at": "2026-12-23T18:51:53.653537Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -62,7 +62,7 @@
       "thread_id": "thr-enterprise-agent-finops",
       "thread_title": "Enterprise AI Agent Governance & Token Economics",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-23",
       "beats": [
         {
           "date": "2026-11-30",
@@ -71,6 +71,10 @@
         {
           "date": "2026-12-08",
           "summary": "Hyperscalers rolled out hard circuit-breaker budgets and deterministic audit logs for multi-step enterprise workflows."
+        },
+        {
+          "date": "2026-12-23",
+          "summary": "QyrusAI leveraged Amazon Bedrock AgentCore and AWS Device Farm to achieve a 79% reduction in mobile testing costs."
         }
       ]
     },
@@ -78,7 +82,7 @@
       "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
       "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "beats": [
         {
           "date": "2026-12-11",
@@ -99,6 +103,10 @@
         {
           "date": "2026-12-22",
           "summary": "Israeli Prime Minister Gadi Eisenkot traveled to Florida for his first official meeting with US President Donald Trump, with regional security and Iran high on the agenda."
+        },
+        {
+          "date": "2026-12-23",
+          "summary": "Israeli Prime Minister Gadi Eisenkot held his first official meeting with US President Donald Trump in Florida, where discussions focused on Iran and regional security without immediate plans for military escalation."
         }
       ]
     },
@@ -862,7 +870,7 @@
       "thread_id": "thr-paradox-interactive-generative-ai-policy-man",
       "thread_title": "Paradox Interactive Generative AI Policy Mandate",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-23",
       "beats": [
         {
           "date": "2026-12-18",
@@ -871,6 +879,10 @@
         {
           "date": "2026-12-19",
           "summary": "Paradox Interactive formalized its generative AI strategy by making tool usage a mandatory company direction rather than a personal employee choice."
+        },
+        {
+          "date": "2026-12-23",
+          "summary": "The Elder Kings 2 modding team split from Crusader Kings 3 compatibility updates in protest of Paradox Interactive's generative AI mandate."
         }
       ]
     },
@@ -1227,6 +1239,78 @@
         {
           "date": "2026-12-22",
           "summary": "Taika Waititi is attached to direct a feature film adaptation of the LitRPG novel Dungeon Crawler Carl, separate from a planned Peacock TV series."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-russian-missile-strikes-and-civilian-infrast",
+      "thread_title": "Russian Missile Strikes and Civilian Infrastructure Destruction in Ukraine",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-23",
+      "beats": [
+        {
+          "date": "2026-12-23",
+          "summary": "Sustained Russian missile strikes across Kyiv and Zaporizhzhia killed 14 civilians and crippled local power grids ahead of the holidays."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-serbia-s-political-transition-and-student-mo",
+      "thread_title": "Serbia's Political Transition and Student Movement Government Formation",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-23",
+      "beats": [
+        {
+          "date": "2026-12-23",
+          "summary": "Serbia's Student List movement nominated former central bank governor Dejan \u0160o\u0161ki\u0107 for prime minister, two months after ousting Aleksandar Vu\u010di\u0107."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-boris-cherny-claude-code-software-engineerin",
+      "thread_title": "Boris Cherny Claude Code Software Engineering Singularity",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-23",
+      "beats": [
+        {
+          "date": "2026-12-23",
+          "summary": "Boris Cherny reveals that Claude Code generates nearly 100% of code merged at Anthropic, signaling the arrival of fully autonomous software engineering."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-stockport-st-petersgate-189-flat-hq-transfor",
+      "thread_title": "Stockport St Petersgate 189-Flat HQ Transformation",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-23",
+      "beats": [
+        {
+          "date": "2026-12-23",
+          "summary": "Edward Meller lodges plans designed by Ollier Smurthwaite Architects to transform its Stockport St Petersgate headquarters into a 189-flat residential scheme."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-trafford-green-hydrogen-project-construction",
+      "thread_title": "Trafford Green Hydrogen Project Construction Commitment",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-23",
+      "beats": [
+        {
+          "date": "2026-12-23",
+          "summary": "Schroders Greencoat and Carlton Power's GHECO platform has committed to construct the Trafford Green Hydrogen Project to power Wienerberger's Denton brickworks."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-legend-of-zelda-live-action-feature-film-tra",
+      "thread_title": "Legend of Zelda Live-Action Feature Film Trailer and Plot Revelations",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-23",
+      "beats": [
+        {
+          "date": "2026-12-23",
+          "summary": "Nintendo revealed the first trailer and cast details for the live-action Legend of Zelda film during a Direct presentation featuring a tribute to Sam Neill."
         }
       ]
     }

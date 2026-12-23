@@ -1,0 +1,791 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-23",
+  "generated_at": "2026-12-23T18:53:43.563374Z",
+  "edition_summary": "Russian Air Raids Kill 14 and Cripple Kyiv Power Ahead of Holidays; Amazon Bedrock AgentCore Cuts Mobile Testing Costs by 79% at QyrusAI; Edward Meller Submits Plans for 189-Flat St Petersgate HQ Redevelopment",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-23-ukraine-strikes-winter-2026",
+          "kicker": "Geopolitical Update",
+          "headline": "Russian Air Raids Kill 14 and Cripple Kyiv Power Ahead of Holidays",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Deadly Strikes Hit Ukrainian Cities",
+              "body": "Sustained {{russian_strikes|Russian missile and drone attacks}} across Ukraine have killed at least 14 people, including a mother and her two daughters in Zaporizhzhia, while plunging thousands in Kyiv into darkness ahead of the holiday period.",
+              "bullets": [
+                "Strikes heavily damaged residential buildings and a local kindergarten in Kyiv.",
+                "Power supplies to thousands of civilians were abruptly cut off amid freezing conditions."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Targeting Energy Grids as a Weapon",
+              "body": "Moscow continues its systematic campaign against {{ukrainian_infrastructure|critical civilian infrastructure}}, designed to degrade morale and break regional resilience as winter temperatures drop, defying diplomatic calls for a holiday {{ceasefire|ceasefire agreement}}.",
+              "bullets": [
+                "Attacks deliberately coincide with seasonal drops in temperature to maximize humanitarian pressure.",
+                "Civilians bear the heaviest burden as residential zones and educational facilities absorb direct hits."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Strained Western Air Defense Commitments",
+              "body": "From an International Relations and European security perspective, these relentless winter barrages increase urgency for {{nato_allies|NATO allies}} to accelerate air defense munitions delivery and reinforce European contingency stockpiles against persistent cruise missile threats.",
+              "bullets": [
+                "Amplifies security pressures on Central and Eastern European partners monitoring regional airspace violations.",
+                "Underscores the fragility of urban utility networks requiring immediate Western engineering and financial backing."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators & Milestones",
+              "body": "Monitor upcoming emergency diplomatic declarations, emergency utility restoration rates across Kyiv and Zaporizhzhia, and any formal Western announcements regarding accelerated winter air defense packages.",
+              "bullets": [
+                "Track updates on municipal power grid stability and heating restoration timelines.",
+                "Observe potential multilateral diplomatic responses concerning proposed holiday truce terms."
+              ]
+            }
+          ],
+          "explainers": {
+            "russian_strikes": {
+              "term": "Russian missile and drone attacks",
+              "category": "Military Operations",
+              "definition": "Long-range precision strikes utilizing cruise missiles, ballistic missiles, and loitering munitions against urban and industrial targets.",
+              "why_it_matters": "Directly targets non-military infrastructure to disrupt civilian life and test regional air defense saturation limits."
+            },
+            "ukrainian_infrastructure": {
+              "term": "critical civilian infrastructure",
+              "category": "Hard Infrastructure",
+              "definition": "Essential physical networks including electrical power plants, substations, water treatment facilities, and public housing.",
+              "why_it_matters": "Systematic targeting aims to collapse basic survival systems, creating severe humanitarian crises during sub-zero winter weather."
+            },
+            "ceasefire": {
+              "term": "ceasefire agreement",
+              "category": "International Diplomacy",
+              "definition": "A temporary or permanent cessation of armed hostilities negotiated between warring state parties.",
+              "why_it_matters": "Proposed holiday pauses often expose strategic divergences between belligerents regarding terms, verification, and territorial control."
+            },
+            "nato_allies": {
+              "term": "NATO allies",
+              "category": "Alliance Security",
+              "definition": "Member states of the North Atlantic Treaty Organization bound by mutual defense and security cooperation commitments.",
+              "why_it_matters": "Their military aid pipelines and advanced surface-to-air missile systems remain vital for intercepting incoming aerial projectiles."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-23T18:43:15Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+              "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-23T14:08:12Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-eisenkot-trump-florida-meeting",
+          "kicker": "Diplomatic Realignment",
+          "headline": "Eisenkot and Trump Meet in Florida to Align on Iran and Regional Security",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-gadi-eisenkot-s-premiership-israeli-politica",
+            "thread_title": "Gadi Eisenkot's Premiership & Israeli Political Realignment",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister, leading a diverse coalition that ousted Benjamin Netanyahu and drawing swift international recognition."
+              },
+              {
+                "date": "2026-12-14",
+                "summary": "Prime Minister Gadi Eisenkot's new Israeli cabinet approved an inquiry into the 7 October attacks, welcomed Morocco's new ambassador, and prepared for an upcoming US visit."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "Israel and EU foreign chiefs met to repair strained diplomatic relations as Prime Minister Gadi Eisenkot's new administration reshapes regional engagement."
+              },
+              {
+                "date": "2026-12-20",
+                "summary": "Prime Minister Gadi Eisenkot vowed his government would not surrender after thousands protested in Tel Aviv following calls from ousted leader Benjamin Netanyahu."
+              },
+              {
+                "date": "2026-12-22",
+                "summary": "Israeli Prime Minister Gadi Eisenkot traveled to Florida for his first official meeting with US President Donald Trump, with regional security and Iran high on the agenda."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Eisenkot's First Florida Summit",
+              "body": "Israeli Prime Minister {{gadi_eisenkot|Gadi Eisenkot}} traveled to Florida for his inaugural official meeting with US President Donald Trump, establishing the bilateral tone for regional strategy.",
+              "bullets": [
+                "Eisenkot lauded Trump as Israel's 'best friend'.",
+                "Discussions centered squarely on Iran and Middle East stability."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "A New Coalition Setting Washington Ties",
+              "body": "Following his assumption of office atop a diverse Israeli coalition, Eisenkot's immediate transatlantic outreach was designed to solidify US {{alliance_cohesion|alliance cohesion}} and reassure Washington regarding Israel's strategic posture.",
+              "bullets": [
+                "The visit directly follows Eisenkot ousting long-serving leadership.",
+                "Both administrations sought to harmonize deterrence frameworks against Tehran."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Calculated De-escalation & Defense Posture",
+              "body": "President Trump stated there is no immediate plan for further military action inside Iran following the summit, signaling a temporary pause in active escalation cycles across the region.",
+              "bullets": [
+                "Alleviates immediate risk premiums across Middle Eastern shipping and energy chokepoints.",
+                "Reinforces transatlantic security coordination between Washington and Jerusalem."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Forward Indicators & Milestones",
+              "body": "Monitor upcoming intelligence sharing protocols and joint diplomatic communiqu\u00e9s regarding Iran's nuclear and regional proxies to confirm whether this summit translates into durable policy alignment.",
+              "bullets": [
+                "Watch for secondary diplomatic visits between Israeli cabinet officials and US counterparts.",
+                "Track implementation of the newly formed Israeli government's foreign policy agenda."
+              ]
+            }
+          ],
+          "explainers": {
+            "gadi_eisenkot": {
+              "term": "Gadi Eisenkot",
+              "category": "Geopolitics",
+              "definition": "Former military chief who assumed office as Israel's prime minister, leading a diverse governing coalition.",
+              "why_it_matters": "His premiership marks a significant political realignment in Israel, reshaping diplomatic engagement with the US and Europe."
+            },
+            "alliance_cohesion": {
+              "term": "Alliance Cohesion",
+              "category": "International Relations",
+              "definition": "The degree of trust, shared objectives, and operational synchronization between allied sovereign states.",
+              "why_it_matters": "Strong cohesion prevents strategic surprises and ensures unified deterrence postures against common regional adversaries."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-23T15:26:37Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+              "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-22T22:17:03Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-serbias-student-list-nominates-soskic",
+          "kicker": "Balkan Governance & Transition",
+          "headline": "Serbia\u2019s Student List Nominates Ex-Governor Dejan \u0160o\u0161ki\u0107 for Prime Minister",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A Technocratic Choice for Prime Minister",
+              "body": "Two months after ousting {{aleksandar_vucic|Aleksandar Vu\u010di\u0107}}, Serbia's victorious {{student_list|Student List}} movement has nominated former central bank governor Dejan \u0160o\u0161ki\u0107 to head the next government.",
+              "bullets": [
+                "\u0160o\u0161ki\u0107 is a respected economics professor and former National Bank of Serbia head.",
+                "He offers rare executive experience running a major state institution."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Bridging Activism and Statecraft",
+              "body": "The nomination reflects the student movement's strategic pivot from street mobilization to institutional statecraft. Having secured election wins, leaders needed a seasoned technocrat to reassure markets and stabilize governance.",
+              "bullets": [
+                "Avoids political infighting by selecting an independent economic reformer.",
+                "Brings institutional credibility to a fragile post-authoritarian transition."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Reassuring Western Creditors and EU Path",
+              "body": "\u0160o\u0161ki\u0107's appointment signals a predictable, market-friendly trajectory to Western capitals and international financial institutions, directly impacting regional stability and investor confidence across the Western Balkans.",
+              "bullets": [
+                "Lowers sovereign risk premiums and stabilizes domestic debt markets.",
+                "Revitalizes technocratic engagement with European integration benchmarks."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Government Formation and Cabinet Confirmation",
+              "body": "Track parliamentary coalition negotiations and the formal cabinet confirmation vote to see if \u0160o\u0161ki\u0107 can secure a working majority without compromising reform mandates.",
+              "bullets": [
+                "Monitor parliamentary vote timelines for the new administration.",
+                "Observe key ministerial appointments in finance and foreign affairs."
+              ]
+            }
+          ],
+          "explainers": {
+            "aleksandar_vucic": {
+              "term": "Aleksandar Vu\u010di\u0107",
+              "category": "Geopolitics",
+              "definition": "The former long-serving populist president of Serbia whose administration was unseated following widespread youth and civic protests.",
+              "why_it_matters": "His ousting marks a pivotal democratic opening in the Western Balkans after years of centralized executive rule."
+            },
+            "student_list": {
+              "term": "Student List",
+              "category": "Political Movement",
+              "definition": "An anti-corruption coalition of student activists and civic candidates that successfully contested and won seats in Serbia's recent elections.",
+              "why_it_matters": "They represent a fresh political force transitioning from street protests into formal legislative and executive power."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
+              "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-23T08:03:46Z"
+            },
+            {
+              "outlet": "Balkan Insight",
+              "title": "Serbia\u2019s Student List Nominates Ex-Central Bank Governor for PM",
+              "url": "https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/",
+              "published_at": "2026-12-23T09:58:39Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-23-amazon-bedrock-agentcore-qyrusai-mobile-testing",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Amazon Bedrock AgentCore Cuts Mobile Testing Costs by 79% at QyrusAI",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-enterprise-agent-finops",
+            "thread_title": "Enterprise AI Agent Governance & Token Economics",
+            "prior_beats": [
+              {
+                "date": "2026-11-30",
+                "summary": "Cloud providers introduced per-agent identity principals separating autonomous tool calls from human session tokens."
+              },
+              {
+                "date": "2026-12-08",
+                "summary": "Hyperscalers rolled out hard circuit-breaker budgets and deterministic audit logs for multi-step enterprise workflows."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "QyrusAI Cuts Mobile Testing Expenses",
+              "body": "QyrusAI deployed its AI Session architecture using {{bedrock_agentcore|Amazon Bedrock AgentCore}} and {{aws_device_farm|AWS Device Farm}}, achieving a verified 79% reduction in mobile testing overhead across real iOS and Android hardware.",
+              "bullets": [
+                "Natural-language objectives drive automated execution.",
+                "Real-device verification replaces emulators for core QA flows."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Architectural Efficiency via Managed Agents",
+              "body": "Traditional mobile QA requires maintaining massive physical device labs and manual test script maintenance. By leveraging managed cloud primitives, QyrusAI offloads infrastructure orchestration while enforcing strict deterministic audit trails.",
+              "bullets": [
+                "Agents translate plain text into executable test steps.",
+                "Cloud-native execution scales concurrency without local provisioning."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Implications for Cloud FinOps and Enterprise QA",
+              "body": "For {{cloud_finops|Cloud FinOps}} practitioners, agentic workload optimization transforms software delivery economics. Technology consultants migrating enterprise pipelines to AWS can now demonstrate quantifiable opex compression.",
+              "bullets": [
+                "Lower QA barriers accelerate enterprise CI/CD release cycles.",
+                "Predictable token and device billing replaces variable human labor costs."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators for 2027 Agent Adoption",
+              "body": "Monitor upcoming AWS re:Invent case studies and enterprise architecture blogs for broader adoption metrics on multi-step autonomous testing agents across regulated industries.",
+              "bullets": [
+                "Track enterprise migration rates from legacy test frameworks.",
+                "Watch for expanded deterministic guardrails in managed agent platforms."
+              ]
+            }
+          ],
+          "explainers": {
+            "bedrock_agentcore": {
+              "term": "Amazon Bedrock AgentCore",
+              "category": "Cloud Architecture",
+              "definition": "A managed service layer within AWS designed to orchestrate autonomous multi-step AI agents securely.",
+              "why_it_matters": "Enables enterprises to deploy reliable agentic workflows without building custom orchestration infrastructure from scratch."
+            },
+            "aws_device_farm": {
+              "term": "AWS Device Farm",
+              "category": "Cloud Testing",
+              "definition": "An app testing service that lets developers test Android, iOS, and web apps on real physical devices hosted in the cloud.",
+              "why_it_matters": "Ensures software quality against genuine hardware fragmentation without maintaining costly internal device labs."
+            },
+            "cloud_finops": {
+              "term": "Cloud FinOps",
+              "category": "Financial Operations",
+              "definition": "An operational framework that brings financial accountability to the variable spend model of cloud computing.",
+              "why_it_matters": "Helps engineering and finance teams maximize business value and cost efficiency from AI agent deployments."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "AWS Architecture Blog",
+              "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+              "url": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+              "published_at": "2026-12-22T21:07:23Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-anthropic-claude-code-singularity",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Anthropic's Claude Code Reaches Near-100% Autonomous Code Generation",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "From 5% to 100%: Autonomous Software Delivery",
+              "body": "Anthropic engineer Boris Cherny reveals that {{claude_code|Claude Code}} generates nearly 100% of the code merged at the company, up from a low single-digit percentage at its February 2025 launch.",
+              "bullets": [
+                "Human engineers report writing zero lines of code by hand for over a year.",
+                "Long-term product roadmapping has collapsed entirely due to rapid agent iteration cycles."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "The Collapse of Traditional Development Roadmaps",
+              "body": "As {{coding_agents|Autonomous coding agents}} accelerate execution, traditional multi-month planning cycles become obsolete. Anthropic's team shifted from six-month projections to continuous, weekly capability iterations.",
+              "bullets": [
+                "Initial 4-to-6 month roadmaps compressed into weeks, then days.",
+                "Engineering focus pivoted entirely from syntax writing to system architecture and intent verification."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Enterprise Architecture & IT Consulting Shifts",
+              "body": "For enterprise AI product owners and cloud consultants, this milestone signals an inevitable shift away from legacy developer headcount metrics toward {{human_in_the_loop|human-in-the-loop governance}} and high-level specification frameworks.",
+              "bullets": [
+                "IT service firms must retool consulting models from manual delivery to agent oversight.",
+                "Cloud platform vendors face pressure to integrate native, high-autonomy coding agents directly into enterprise developer environments."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Milestones & Enterprise Adoption Indicators",
+              "body": "Monitor upcoming enterprise software suite integrations and corporate adoption metrics to gauge how traditional firms handle the shift toward fully autonomous software engineering pipelines.",
+              "bullets": [
+                "Track enterprise SLA adjustments and security compliance frameworks for autonomous deployments.",
+                "Watch for broader industry replication of zero-human-code merge pipelines by mid-2027."
+              ]
+            }
+          ],
+          "explainers": {
+            "claude_code": {
+              "term": "Claude Code",
+              "category": "Enterprise AI",
+              "definition": "An AI-powered development tool built by Anthropic designed to execute software engineering tasks directly within local codebases.",
+              "why_it_matters": "Demonstrates the practical viability of transitioning from AI-assisted code completion to fully autonomous code generation at enterprise scale."
+            },
+            "coding_agents": {
+              "term": "Autonomous coding agents",
+              "category": "Software Engineering",
+              "definition": "AI systems capable of planning, writing, testing, and merging complex software codebases with minimal direct human intervention.",
+              "why_it_matters": "Redefines software development economics by shifting human labor from syntax writing to high-level product design and validation."
+            },
+            "human_in_the_loop": {
+              "term": "human-in-the-loop governance",
+              "category": "Enterprise Governance",
+              "definition": "A control framework where human operators review, validate, and authorize actions or outputs generated by autonomous AI systems.",
+              "why_it_matters": "Essential for maintaining security, compliance, and architectural integrity as AI agents take over primary code production."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "Quoting Boris Cherny",
+              "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+              "published_at": "2026-12-23T10:29:47Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-23-stockport-st-petersgate-hq-transformation",
+          "kicker": "Greater Manchester Real Estate",
+          "headline": "Edward Meller Submits Plans for 189-Flat St Petersgate HQ Redevelopment",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Stockport HQ Slated for 189 Flats",
+              "body": "Edward Meller has lodged formal plans to transform its St Petersgate office headquarters in Stockport into a major {{residential_regeneration|residential regeneration}} scheme comprising 189 new apartments.",
+              "bullets": [
+                "Designed by Manchester-based {{ollier_smurthwaite|Ollier Smurthwaite Architects}}.",
+                "Combines two new-build blocks with the retention of locally listed 63-81 St Petersgate."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Preserving Heritage While Driving Density",
+              "body": "The proposal addresses structural shifts in office utilization by pairing historic conservation with modern urban density. Retaining the locally listed St Petersgate fa\u00e7ade preserves municipal character while creating much-needed town center housing.",
+              "bullets": [
+                "Aligns with Stockport's broader push for urban core densification.",
+                "Leverages architectural expertise specialized in complex brownfield retrofits."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "North West Consulting and Construction Pipeline",
+              "body": "For regional real estate consultants and contractors across Greater Manchester, high-profile conversions like St Petersgate signal continued demand for mixed-use brownfield engineering despite macroeconomic headwinds.",
+              "bullets": [
+                "Bolsters local subcontracting opportunities across the North West.",
+                "Reinforces Stockport's attractiveness for transit-oriented private housing investment."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Planning Committee Review",
+              "body": "Monitor Stockport Council's planning portal for the formal committee review date and statutory consultee responses regarding heritage impact and local infrastructure contributions.",
+              "bullets": [
+                "Key Milestone: Upcoming Stockport planning committee determination."
+              ]
+            }
+          ],
+          "explainers": {
+            "residential_regeneration": {
+              "term": "Residential Regeneration",
+              "category": "Real Estate & Urban Policy",
+              "definition": "The economic and physical revitalization of urban areas through the conversion of commercial or underutilized properties into modern housing.",
+              "why_it_matters": "Crucial for revitalizing town centers and addressing housing shortages without expanding greenbelt footprints."
+            },
+            "ollier_smurthwaite": {
+              "term": "Ollier Smurthwaite Architects",
+              "category": "Architecture & Design",
+              "definition": "A prominent Manchester-based architectural practice known for contemporary urban housing and heritage-led regeneration projects.",
+              "why_it_matters": "Their design approach heavily influences the aesthetic and structural standard of North West urban developments."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Place North West",
+              "title": "Stockport estate agent lodges plans for 189-flat HQ transformation",
+              "url": "https://www.placenorthwest.co.uk/stockport-estate-agent-lodges-plans-for-189-flat-hq-transformation/",
+              "published_at": "2026-12-23T15:00:12Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-trafford-green-hydrogen-project",
+          "kicker": "North West Energy Infrastructure",
+          "headline": "Trafford Green Hydrogen Scheme Advances to Construction",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Trafford Green Hydrogen Clears Construction Hurdle",
+              "body": "The {{gheco|GHECO}} joint venture platform has committed to building the Trafford Green Hydrogen Project, marking a major North West infrastructure milestone.",
+              "bullets": [
+                "Aims to directly decarbonize Wienerberger's Denton brickworks.",
+                "Represents the second production facility taken into construction by partners Schroders Greencoat and Carlton Power."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Scaling Regional Industrial Decarbonization",
+              "body": "Following the Barrow development, this initiative demonstrates how joint venture capital is translating regional {{green_hydrogen|green hydrogen}} ambitions into active commercial deployment.",
+              "bullets": [
+                "Targets hard-to-abate heavy manufacturing sectors like brick production.",
+                "Leverages specialized institutional capital from Schroders Greencoat to accelerate regional clean energy assets."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Implications for North West Industrial Contracting",
+              "body": "For enterprise consultants and regional engineering firms across Greater Manchester, the shift signals expanding capital deployment in localized clean energy infrastructure.",
+              "bullets": [
+                "Creates specialized engineering, procurement, and construction demand in the North West.",
+                "Establishes a repeatable template for regional manufacturers seeking to transition gas-heavy thermal processes."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones and Regional Rollout",
+              "body": "Monitor upcoming construction milestones and supply chain procurement announcements as the Trafford facility moves toward operational readiness.",
+              "bullets": [
+                "Track further site development updates from Schroders Greencoat and Carlton Power.",
+                "Watch for subsequent industrial off-take agreements across Greater Manchester."
+              ]
+            }
+          ],
+          "explainers": {
+            "gheco": {
+              "term": "GHECO",
+              "category": "Clean Energy JV",
+              "definition": "A joint venture platform established by Schroders Greencoat and Carlton Power to develop green hydrogen production facilities in the UK.",
+              "why_it_matters": "Serves as a primary institutional vehicle deploying capital into regional hydrogen infrastructure."
+            },
+            "green_hydrogen": {
+              "term": "Green Hydrogen",
+              "category": "Energy Infrastructure",
+              "definition": "Hydrogen produced via the electrolysis of water using renewable electricity sources, emitting zero carbon during production.",
+              "why_it_matters": "Provides a clean chemical fuel alternative for heavy industrial processes that cannot be easily electrified."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Place North West",
+              "title": "JV platform GHECO commits to green hydrogen scheme",
+              "url": "https://www.placenorthwest.co.uk/jv-platform-gheco-commits-to-green-hydrogen-scheme/",
+              "published_at": "2026-12-23T09:51:02Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-23-elder-kings-2-modders-fork-paradox-gen-ai",
+          "kicker": "PC Gaming & Modding Community",
+          "headline": "Elder Kings 2 Modders Fork From Crusader Kings 3 Over Paradox Gen-AI Mandate",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-paradox-interactive-generative-ai-policy-man",
+            "thread_title": "Paradox Interactive Generative AI Policy Mandate",
+            "prior_beats": [
+              {
+                "date": "2026-12-18",
+                "summary": "Paradox Interactive shifted corporate strategy by implementing a new policy that mandates generative AI use across its workforce."
+              },
+              {
+                "date": "2026-12-19",
+                "summary": "Paradox Interactive formalized its generative AI strategy by making tool usage a mandatory company direction rather than a personal employee choice."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Elder Kings 2 Abandons Paradox Compatibility",
+              "body": "The development team behind {{elder_kings_2|Elder Kings 2}}, a leading total conversion mod for {{crusader_kings_3|Crusader Kings 3}}, has severed compatibility updates with the base game in direct protest of corporate generative artificial intelligence mandates.",
+              "bullets": [
+                "Modders announced they will stop building patches for new Paradox expansions.",
+                "Development continues independently, forking away from official DLC changes."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "A Clash Over Corporate AI Integration",
+              "body": "The split follows Paradox Interactive's formal policy shift mandating {{generative_ai|generative AI}} tools across its workforce. While developers treat the mod as a passion project, relying on proprietary grand strategy frameworks, creators drew a firm line against corporate AI adoption.",
+              "bullets": [
+                "Paradox's admission of AI usage triggered widespread community debate.",
+                "Total conversion mods require painstaking engineering to maintain base-game sync."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Cracks in the Steam Workshop Ecosystem",
+              "body": "This schism underscores the fragile dependency between major {{pc_gaming|PC strategy titles}} and their volunteer modding communities. As publishers push automated tooling, elite mod teams face ideological friction, threatening the longevity of sandbox ecosystems.",
+              "bullets": [
+                "Publishers risk alienating the volunteer talent that drives long-tail engagement.",
+                "Major total conversion projects may increasingly isolate themselves from official patches."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators & Milestones",
+              "body": "Track how other prominent total conversion mod teams respond to Paradox's ongoing content roadmap and whether alternative grand strategy platforms emerge to capture alienated volunteer developers.",
+              "bullets": [
+                "Upcoming standalone releases or version freezes from major modding syndicates.",
+                "Subsequent publisher clarifications regarding content creator revenue and AI policies."
+              ]
+            }
+          ],
+          "explainers": {
+            "elder_kings_2": {
+              "term": "Elder Kings 2",
+              "category": "PC Gaming",
+              "definition": "A massive total conversion mod that transplants Bethesda's Elder Scrolls universe into the mechanics of Paradox Interactive's medieval grand strategy engine.",
+              "why_it_matters": "It represents some of the most sophisticated volunteer engineering in the PC modding ecosystem, boasting hundreds of thousands of dedicated players."
+            },
+            "crusader_kings_3": {
+              "term": "Crusader Kings 3",
+              "category": "Strategy Gaming",
+              "definition": "A critically acclaimed medieval dynasty simulator and grand strategy game developed and published by Paradox Interactive.",
+              "why_it_matters": "Its robust system architecture makes it a prime foundation for complex historical and fantasy total conversion mods."
+            },
+            "generative_ai": {
+              "term": "Generative AI",
+              "category": "Enterprise Technology",
+              "definition": "Artificial intelligence algorithms capable of generating text, code, images, or audio based on large training datasets and user prompts.",
+              "why_it_matters": "Corporate mandates forcing its adoption across creative industries have sparked severe pushback from human artists, writers, and modders."
+            },
+            "pc_gaming": {
+              "term": "PC Strategy Titles",
+              "category": "Gaming Ecosystem",
+              "definition": "Complex simulation and strategy games primarily played on personal computers, historically sustained by open modding architecture.",
+              "why_it_matters": "Modding communities often provide years of continuous replay value and commercial longevity that far outstrip standard DLC cycles."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Rock Paper Shotgun",
+              "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
+              "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+              "published_at": "2026-12-22T15:43:30Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-zelda-movie-trailer-nintendo-direct",
+          "kicker": "PC Gaming, Film & Sci-Fi",
+          "headline": "Nintendo Unveils First Trailer and Star-Studded Cast for Live-Action Zelda Movie",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "First Footage Arrives",
+              "body": "Nintendo debuted the first proper trailer for its live-action {{zelda_film|The Legend of Zelda adaptation}} during a dedicated Direct, confirming major casting details and early plot hints.",
+              "bullets": [
+                "Shigeru Miyamoto opened the presentation with a touching tribute to late actor Sam Neill.",
+                "The footage provides the first visual proof of the production's scale and tone."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Hollywood IP Strategy",
+              "body": "Following the massive box office success of the Super Mario Bros. Movie, Nintendo is tightening creative control over its intellectual property by co-financing productions directly alongside major Hollywood studios.",
+              "bullets": [
+                "Miyamoto is serving as a hands-on producer to protect core franchise lore.",
+                "The casting blends established prestige talent with dedicated rising actors."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "The SFF Adaptation Bar",
+              "body": "For fantasy adaptation analysts, Nintendo's methodical pacing sets a new benchmark for translating beloved video game lore into live-action cinema without alienating core enthusiasts.",
+              "bullets": [
+                "Increases industry pressure on other publishers to retain strict IP oversight.",
+                "Raises audience expectations for high-concept fantasy world-building."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Milestones Ahead",
+              "body": "Monitor upcoming theatrical promotional windows, secondary teaser drops, and director interviews for deeper hints regarding timeline placement and narrative scope.",
+              "bullets": [
+                "Watch for subsequent Nintendo financial briefings detailing box office co-financing structures.",
+                "Track official release date announcements slated for late 2027."
+              ]
+            }
+          ],
+          "explainers": {
+            "zelda_film": {
+              "term": "The Legend of Zelda adaptation",
+              "category": "Film & Media",
+              "definition": "A live-action feature film adaptation of Nintendo's flagship fantasy franchise, co-produced by Shigeru Miyamoto and Avi Arad.",
+              "why_it_matters": "Represents Nintendo's strategic expansion from pure game development into multi-billion-dollar cinematic universes."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
+              "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
+              "published_at": "2026-12-22T14:37:40Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
