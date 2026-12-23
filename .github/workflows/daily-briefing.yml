@@ -2,8 +2,8 @@ name: Daily Briefing
 
 on:
   schedule:
-    # 05:30 UTC (05:30 UK GMT / 06:30 UK BST)
-    - cron: "30 5 * * *"
+    # 05:17 UTC (off-peak minute to reduce GitHub Actions cron queuing delay)
+    - cron: "17 5 * * *"
   workflow_dispatch:
     inputs:
       date:

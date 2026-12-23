@@ -130,6 +130,18 @@ def test_ledger_pruning_and_beat_recording() -> None:
     assert len(pruned.threads[0].beats) == 2
     assert pruned.threads[0].last_updated == "2026-12-08"
 
+    # Re-running the same edition date replaces the beat idempotently.
+    record_beat_in_ledger(
+        pruned,
+        edition_date="2026-12-08",
+        track_id="core-geopolitics",
+        beat_summary="Revised same-day beat",
+        matched_thread_id="thr-active",
+        new_thread_title=None,
+    )
+    assert len(pruned.threads[0].beats) == 2
+    assert pruned.threads[0].beats[-1].summary == "Revised same-day beat"
+
 
 def test_committed_editions_validate_against_pydantic_and_validators() -> None:
     editions_dir = Path(REPO_ROOT / "data" / "editions")
@@ -143,3 +155,6 @@ def test_committed_editions_validate_against_pydantic_and_validators() -> None:
     ledger_path = REPO_ROOT / "data" / "story_ledger.json"
     raw_ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
     assert raw_ledger["schema_version"] == "1.0"
+    for thread in raw_ledger["threads"]:
+        dates = [beat["date"] for beat in thread["beats"]]
+        assert len(dates) == len(set(dates)), f"Duplicate date beat in {thread['thread_id']}"

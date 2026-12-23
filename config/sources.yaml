@@ -24,7 +24,7 @@ tracks:
         url: "https://rss.dw.com/rdf/rss-en-world"
         tier: 1
       - name: "RUSI Commentary"
-        url: "https://www.rusi.org/rss.xml"
+        url: "https://www.rusi.org/rss/latest-commentary.xml"
         tier: 1
       - name: "War on the Rocks"
         url: "https://warontherocks.com/feed/"

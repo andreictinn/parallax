@@ -77,11 +77,13 @@ def record_beat_in_ledger(
     if matched_thread_id:
         for thread in ledger.threads:
             if thread.thread_id == matched_thread_id:
-                if not any(
-                    b.date == edition_date and b.summary == beat_summary for b in thread.beats
-                ):
-                    thread.beats.append(beat)
-                thread.last_updated = edition_date
+                for existing in thread.beats:
+                    if existing.date == edition_date:
+                        existing.summary = beat_summary
+                        thread.last_updated = max(thread.last_updated, edition_date)
+                        return
+                thread.beats.append(beat)
+                thread.last_updated = max(thread.last_updated, edition_date)
                 return
 
     if new_thread_title:

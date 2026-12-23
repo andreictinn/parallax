@@ -82,10 +82,6 @@
       "beats": [
         {
           "date": "2026-12-11",
-          "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister after leading a diverse coalition to oust Benjamin Netanyahu."
-        },
-        {
-          "date": "2026-12-11",
           "summary": "Former military chief Gadi Eisenkot assumed office as Israel's new prime minister, leading a diverse coalition that ousted Benjamin Netanyahu and drawing swift international recognition."
         },
         {
@@ -114,10 +110,6 @@
       "beats": [
         {
           "date": "2026-12-11",
-          "summary": "US Attorney General Todd Blanche confirms FBI Director Kash Patel made an unannounced visit to Moscow, occurring simultaneously with Putin's defiant declarations on eastern Ukraine."
-        },
-        {
-          "date": "2026-12-11",
           "summary": "Vladimir Putin declared eastern conquest inevitable during a marathon phone-in as fatal strikes and a Kyiv car bombing killed dozens, while US officials confirmed an unannounced visit by FBI Director Kash Patel to Moscow."
         },
         {
@@ -127,10 +119,6 @@
         {
           "date": "2026-12-14",
           "summary": "Vladimir Putin addressed the G20 via video rejecting invasion labels while Russia confirmed holiday ceasefires, prompting sharp pushback from Western leaders."
-        },
-        {
-          "date": "2026-12-16",
-          "summary": "Russia and Ukraine execute the largest prisoner exchange of the war involving around 1,000 detainees in Belarus, following prior talks in Abu Dhabi."
         },
         {
           "date": "2026-12-16",
@@ -144,10 +132,6 @@
       "track_id": "enterprise-ai",
       "last_updated": "2026-12-11",
       "beats": [
-        {
-          "date": "2026-12-11",
-          "summary": "Trail of Bits discovered critical unpatched vulnerabilities in the high-performance orjson library, exposing millions of enterprise AI installations relying on packages like vLLM and DSPy."
-        },
         {
           "date": "2026-12-11",
           "summary": "Unpatched critical vulnerabilities discovered in orjson by Trail of Bits leave millions of downstream enterprise AI installations exposed due to maintainer unresponsiveness."
@@ -224,10 +208,6 @@
       "track_id": "pc-film-sff",
       "last_updated": "2026-12-16",
       "beats": [
-        {
-          "date": "2026-12-11",
-          "summary": "GTA 6 swept The Game Awards 2026 with eight wins while major announcements revealed new FromSoftware titles, a KOTOR remake leak, and extensive franchise revivals."
-        },
         {
           "date": "2026-12-11",
           "summary": "GTA 6 swept The Game Awards 2026 with eight wins while major announcements revealed FromSoftware's Armored Core Prisoner's Vigil, BioShock remakes, and Witcher 4 casting details."
@@ -398,10 +378,6 @@
         },
         {
           "date": "2026-12-16",
-          "summary": "Investigations reveal Serbian authorities knowingly permitted explosive overloads at the Bari\u010d plant for over a year before its fatal blast, compounding vulnerabilities amid an ongoing political transition."
-        },
-        {
-          "date": "2026-12-16",
           "summary": "Investigations reveal Serbian authorities knowingly permitted explosive overloads at the Bari\u010d munitions plant for over a year amid a political transition."
         },
         {
@@ -550,10 +526,6 @@
         },
         {
           "date": "2026-12-16",
-          "summary": "Simon Willison released sandbox plugins integrating Fly.io Sprites 2.0 to provide secure, isolated code execution environments for AI agent workflows."
-        },
-        {
-          "date": "2026-12-16",
           "summary": "Simon Willison introduced datasette-agent-sandbox and the Fly.io Sprites 2.0 integration plugin for secure AI agent code execution."
         },
         {
@@ -650,10 +622,6 @@
       "beats": [
         {
           "date": "2026-12-16",
-          "summary": "China announces participation in the global CORSIA aviation emissions offsetting framework for the 2027-2029 period."
-        },
-        {
-          "date": "2026-12-16",
           "summary": "China formally enters the global CORSIA framework to offset international flight emissions for the 2027-2029 period."
         }
       ]
@@ -676,10 +644,6 @@
       "track_id": "pc-film-sff",
       "last_updated": "2026-12-16",
       "beats": [
-        {
-          "date": "2026-12-16",
-          "summary": "Final Fantasy VII Revelation's confirmed 250GB storage requirement highlights growing hardware and cost constraints for PC gamers."
-        },
         {
           "date": "2026-12-16",
           "summary": "Final Fantasy VII Revelation confirms a massive 250GB or more SSD requirement ahead of its April 2027 launch, intensifying hardware and storage cost pressures for players."

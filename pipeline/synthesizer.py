@@ -31,7 +31,7 @@ from pipeline.validators import validate_deck
 logger = logging.getLogger(__name__)
 
 DEFAULT_MODEL = "gemini-2.5-flash"
-FALLBACK_MODEL = "gemini-2.5-flash-lite"
+FALLBACK_MODEL = "gemini-2.5-pro"
 ModelT = TypeVar("ModelT", bound=BaseModel)
 
 
@@ -125,6 +125,12 @@ class GeminiSynthesizer:
                     raise ValueError("Gemini returned empty structured response.")
                 except genai_errors.APIError as exc:
                     last_exc = exc
+                    if exc.code == 404 and active_model != self._model:
+                        logger.warning(
+                            "Fallback model %s unavailable (404); skipping.",
+                            active_model,
+                        )
+                        break
                     if exc.code in {429, 500, 503}:
                         if attempt < self._max_api_retries - 1:
                             delay = min(16.0, (2 ** (attempt + 1)) + random.uniform(0.3, 1.0))
