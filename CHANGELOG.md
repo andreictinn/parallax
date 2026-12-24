@@ -5,6 +5,21 @@ All notable changes to **Parallax** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 2026-12-24
+
+### Changed
+- **Expanded Daily Briefing Volume & Feed Coverage (`config/sources.yaml`, `pipeline/config_loader.py`):**
+  - Widened `lookback_hours` from `36` to `72` and raised `max_total_decks` from `13` to `23` (`core-geopolitics: 5`, `enterprise-ai: 4`, `uk-northwest-money: 4`, `macro-energy-climate: 4`, `frontier-science: 3`, `pc-film-sff: 3`), raising the `max_total_decks` config ceiling from `20` to `30`.
+  - Added 9 live-verified RSS feeds across `enterprise-ai` (AWS Machine Learning Blog, Google Cloud Blog, OpenAI News), `uk-northwest-money` (The Guardian UK Business, FT UK, City A.M.), and `macro-energy-climate` (BBC Science & Environment, CleanTechnica, The Economist Finance).
+- **Sharper Editorial Prompts (`config/prompts/`):**
+  - Pinned exact card labels (`01 · Signal`, `02 · Context`, `03 · Ripples`, `04 · Watch Next`), raised the `Tap-to-Explain` bar to mechanisms/treaties/architectures (banning trivial terms), and added an outlet-diversity rule to Stage 1 triage.
+
+### Fixed
+- **Pipeline Reliability & Observability (`pipeline/`):**
+  - Caught Pydantic `ValidationError` (e.g., `string_too_long`) in `synthesize_cluster()` so initial schema failures trigger the single targeted auto-repair retry with exact field paths/types before dropping cleanly (`pipeline/synthesizer.py`).
+  - Added deterministic `select_triage_candidates()` (tier-1 priority, newest-first per outlet, round-robin, `max_total=40`, `max_per_outlet=10`) to bound Stage 1 context size and `503` exposure while preserving full URL provenance (`pipeline/ingest.py`, `pipeline/run_daily.py`).
+  - Added `TrackDiagnostics` and `### Track Skip Reasons` to GitHub Actions Job Summaries and 4 new unit tests (`pipeline/tests/`). Verified via live dry run (`20 / 23` decks, `43 / 43` feeds healthy, `0` drops, `1` auto-repair retry).
+
 ## [1.2.0] - 2026-12-11
 
 ### Changed
