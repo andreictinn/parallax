@@ -1,0 +1,1073 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-24",
+  "generated_at": "2026-12-24T12:34:19.058465Z",
+  "edition_summary": "Ukraine and Allies Push for Extended Truce as Holiday Ceasefire Holds; Partition-Aware Terraform and CDK Pipelines for the AWS European Sovereign Cloud; Edward Mellor Advances 189-Flat Stockport HQ Transformation",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-24-ukraine-allies-push-extended-truce",
+          "kicker": "Diplomatic Momentum",
+          "headline": "Ukraine and Allies Push for Extended Truce as Holiday Ceasefire Holds",
+          "reading_seconds": 48,
+          "thread": {
+            "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
+            "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "Vladimir Putin declared eastern conquest inevitable during a marathon phone-in as fatal strikes and a Kyiv car bombing killed dozens, while US officials confirmed an unannounced visit by FBI Director Kash Patel to Moscow."
+              },
+              {
+                "date": "2026-12-12",
+                "summary": "Ukraine and Russia signal openness to Trump-backed holiday ceasefires and prisoner swaps amid severe ongoing strikes and senior military casualties."
+              },
+              {
+                "date": "2026-12-14",
+                "summary": "Vladimir Putin addressed the G20 via video rejecting invasion labels while Russia confirmed holiday ceasefires, prompting sharp pushback from Western leaders."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "Ukraine and Russia execute the largest prisoner exchange of the war in Belarus involving over 2,000 detainees, facilitated with attendance from US envoys Kushner and Witkoff."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A 48-Hour Holiday Respite",
+              "body": "A {{christmas_ceasefire|two-day Christmas ceasefire}} between Ukraine and Russia has taken effect following intensive bombardment, bringing rare relief across the front lines.",
+              "bullets": [
+                "Kyiv and Western allies, including the UK and France, have proposed extending the truce for two weeks or longer.",
+                "The pause marks the first nationwide halt in combat since the spring."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Stacking Holiday Pauses",
+              "body": "Diplomatic pressure aims to stitch together multiple temporary holiday windows covering Christmas, New Year, and Orthodox Christmas into a sustained cessation of hostilities.",
+              "bullets": [
+                "Both combatants face severe logistical and manpower strains after years of high-intensity attrition.",
+                "Western capitals view the seasonal pause as an opportunity to test genuine appetite for formal settlement talks."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Transatlantic Alliance Dynamics",
+              "body": "For European capitals and the UK, coordinated calls for an extended {{extended_truce|two-week extension}} test alliance cohesion and diplomatic leverage with Washington.",
+              "bullets": [
+                "Sustained pauses require rigorous monitoring mechanisms to prevent tactical rearmament by either side.",
+                "Defense procurement planners evaluate how prolonged freezes alter 2027 military aid pipelines."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators Ahead",
+              "body": "Monitor official Kremlin responses to the proposed two-week extension and whether front-line commanders respect the duration of the initial 48-hour window.",
+              "bullets": [
+                "Watch for formal diplomatic statements from European foreign ministries regarding New Year monitoring.",
+                "Assess whether humanitarian corridors remain stable past the initial Christmas hours."
+              ]
+            }
+          ],
+          "explainers": {
+            "christmas_ceasefire": {
+              "term": "Two-Day Christmas Ceasefire",
+              "category": "Geopolitics",
+              "definition": "A temporary, short-duration halt in military operations agreed upon by belligerents to observe religious holidays.",
+              "why_it_matters": "Provides immediate humanitarian relief to civilian populations and tests mutual trust before attempting broader diplomatic settlements."
+            },
+            "extended_truce": {
+              "term": "Two-Week Extension",
+              "category": "Diplomacy",
+              "definition": "A proposed scaling of temporary holiday pauses into a more durable, multi-week cessation of hostilities.",
+              "why_it_matters": "Serves as a critical testing ground for whether short tactical freezes can evolve into structured ceasefire negotiations."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-24T12:14:10Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
+              "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-24T12:22:55Z"
+            },
+            {
+              "outlet": "BBC Europe",
+              "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+              "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-24T08:44:03Z"
+            },
+            {
+              "outlet": "Deutsche Welle World",
+              "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+              "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+              "published_at": "2026-12-23T13:17:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-serbia-student-list-nominates-dejan-soskic",
+          "kicker": "Serbian Transition",
+          "headline": "Student List Names Dejan \u0160o\u0161ki\u0107 as Prime Minister Nominee",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-serbia-s-political-transition-and-student-mo",
+            "thread_title": "Serbia's Political Transition and Student Movement Government Formation",
+            "prior_beats": [
+              {
+                "date": "2026-12-23",
+                "summary": "Serbia's Student List movement nominated former central bank governor Dejan \u0160o\u0161ki\u0107 for prime minister, two months after ousting Aleksandar Vu\u010di\u0107."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A Technocrat at the Helm",
+              "body": "Serbia's election-winning {{student_list|Student List}} movement formally nominated former central bank governor {{dejan_soskic|Dejan \u0160o\u0161ki\u0107}} for prime minister, two months after ousting Aleksandar Vu\u010di\u0107.",
+              "bullets": [
+                "\u0160o\u0161ki\u0107 brings rare institutional governance experience.",
+                "Nomination follows months of post-uprising coalition talks."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Institutional Legitimacy",
+              "body": "As a former National Bank governor and economics professor, \u0160o\u0161ki\u0107 provides technocratic stability for a fragile transitional state moving away from long-entrenched personalist rule.",
+              "bullets": [
+                "Movement prioritized administrative competence over career partisan politics.",
+                "Aims to reassure international creditors and European partners."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Balkan Alignment & Reforms",
+              "body": "For Western security planners and European capitals, a technocrat-led Belgrade signals a stabilizing anchor in the Western Balkans and renewed commitment to transparent governance.",
+              "bullets": [
+                "Strengthens institutional resilience against foreign economic coercion.",
+                "Revives stalled alignment tracks with EU regulatory frameworks."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Parliamentary Confirmation",
+              "body": "Track the upcoming parliamentary vote on \u0160o\u0161ki\u0107's cabinet formation and the structural appointments made to key economic ministries.",
+              "bullets": [
+                "Monitor coalition discipline within the Student List bloc.",
+                "Observe initial signals regarding central bank independence."
+              ]
+            }
+          ],
+          "explainers": {
+            "student_list": {
+              "term": "Student List",
+              "category": "Political Movement",
+              "definition": "A coalition of student activists and civic candidates who organized mass protests and won recent elections to oust long-serving leader Aleksandar Vu\u010di\u0107.",
+              "why_it_matters": "Represents a rare successful civilian-led democratic transition in the Western Balkans."
+            },
+            "dejan_soskic": {
+              "term": "Dejan \u0160o\u0161ki\u0107",
+              "category": "Leadership",
+              "definition": "Former governor of the National Bank of Serbia and economics professor nominated to head the transitional government.",
+              "why_it_matters": "Provides vital executive management experience to stabilize state institutions after political upheaval."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
+              "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-23T08:03:46Z"
+            },
+            {
+              "outlet": "Balkan Insight",
+              "title": "Serbia\u2019s Student List Nominates Ex-Central Bank Governor for PM",
+              "url": "https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/",
+              "published_at": "2026-12-23T09:58:39Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-spacex-starlink-ukraine-drone-restrictions",
+          "kicker": "Core Geopolitics",
+          "headline": "SpaceX Restricts Starlink Speeds in Ukraine Over Unauthorized Drone Warfare",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Satellite Speeds Curtailed",
+              "body": "SpaceX has confirmed it placed strict limits on {{starlink|Starlink}} satellite connection speeds across Ukraine, citing what the company termed extensive unauthorized military drone activity.",
+              "bullets": [
+                "SpaceX justified the network adjustments through a formal corporate statement.",
+                "The throttling directly impacts tactical communications and front-line operations."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Commercial Infrastructure in War",
+              "body": "Modern asymmetric conflicts rely heavily on dual-use commercial technologies like {{dual_use|dual-use infrastructure}}, creating severe friction between corporate liability, sovereign defence needs, and the unapproved scaling of autonomous systems.",
+              "bullets": [
+                "Satellite networks provide critical battlefield bandwidth for remote piloting.",
+                "Private operators face mounting pressure regarding weaponized network integration."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Strategic Vulnerability for Allied Forces",
+              "body": "This intervention underscores the acute sovereign risk of depending on commercial monopolies for battlefield connectivity, forcing European defense planners to accelerate resilient sovereign military satellite constellations.",
+              "bullets": [
+                "Exposes NATO and allied supply chain vulnerabilities to single-provider bottlenecks.",
+                "Drives urgent procurement demands for independent EU-backed secure communication networks."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Policy Frameworks and Alternative Networks",
+              "body": "Monitor upcoming regulatory announcements regarding state-contracted satellite safeguards and the accelerated deployment of alternative military-grade broadband architectures in Eastern Europe.",
+              "bullets": [
+                "Watch for formal European defense procurement adjustments on commercial tech.",
+                "Track bilateral negotiations between Ukraine and allied space agencies."
+              ]
+            }
+          ],
+          "explainers": {
+            "starlink": {
+              "term": "Starlink",
+              "category": "Technology",
+              "definition": "A satellite internet constellation operated by American aerospace manufacturer SpaceX, providing high-speed broadband globally.",
+              "why_it_matters": "It serves as the vital communications backbone for both civilian and military operations in contested war zones where terrestrial infrastructure is destroyed."
+            },
+            "dual_use": {
+              "term": "dual-use infrastructure",
+              "category": "Geopolitics",
+              "definition": "Commercial technologies, hardware, or networks that can be utilized for both peaceful commercial applications and military operations.",
+              "why_it_matters": "It blurs traditional lines of neutrality and corporate governance during armed conflict, creating complex legal and strategic dilemmas for private firms."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+              "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-24T12:04:53Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-24-aws-european-sovereign-cloud-iac",
+          "kicker": "Enterprise Cloud Architecture",
+          "headline": "Partition-Aware Terraform and CDK Pipelines for the AWS European Sovereign Cloud",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Unified Tooling for Sovereign AWS Regions",
+              "body": "AWS has released architectural patterns and the open-source tool {{esc_preflight|esc-preflight}} to enable unified {{infrastructure_as_code|Infrastructure as Code}} pipelines that deploy identical workloads across standard regions and the AWS European Sovereign Cloud.",
+              "bullets": [
+                "Maintains a single codebase for multiple partition types.",
+                "Scans Terraform plans and CDK assembly templates pre-deployment."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Navigating Partition Boundaries and Endpoints",
+              "body": "Standard commercial cloud partitions and sovereign partitions diverge significantly in naming conventions, endpoint suffixes, and service availability. Engineering teams must design partition-aware templates that dynamically adjust ARNs and policies rather than maintaining fragmented codebases.",
+              "bullets": [
+                "Partition-aware variables prevent hardcoded ARN failures.",
+                "Pre-flight linting catches unsupported service hooks early."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Enterprise Governance and FinOps Impact",
+              "body": "For Enterprise AI Product Owners and Cloud Consultants operating in heavily regulated European sectors, this tooling simplifies compliance auditing. It reduces multi-cloud fragmentation and allows consistent {{finops|Cloud FinOps}} governance across local sovereign boundaries without sacrificing automation velocity.",
+              "bullets": [
+                "Accelerates compliance sign-offs for public sector and banking.",
+                "Lowers maintenance overhead for multi-region platform teams."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Adoption Milestones and Tooling Updates",
+              "body": "Monitor upcoming enterprise migrations adopting esc-preflight in their CI/CD pipelines, and watch for expanded support for specialized sovereign AI accelerator endpoints.",
+              "bullets": [
+                "Track GitHub updates for the open-source esc-preflight utility.",
+                "Observe early enterprise case studies deploying cross-partition workloads."
+              ]
+            }
+          ],
+          "explainers": {
+            "esc_preflight": {
+              "term": "esc-preflight",
+              "category": "Enterprise Cloud Tooling",
+              "definition": "An open-source command-line interface that scans infrastructure templates, CDK assemblies, and Terraform plans specifically for sovereign cloud compatibility.",
+              "why_it_matters": "Catches partition errors and hardcoded commercial ARN assumptions before deployment pipelines execute."
+            },
+            "infrastructure_as_code": {
+              "term": "Infrastructure as Code",
+              "category": "DevOps Architecture",
+              "definition": "The managing and provisioning of computing infrastructure through machine-readable definition files rather than physical hardware configuration.",
+              "why_it_matters": "Enables automated, repeatable, and auditable cloud deployments across complex multi-region enterprise environments."
+            },
+            "finops": {
+              "term": "Cloud FinOps",
+              "category": "Financial Operations",
+              "definition": "An operational framework that brings financial accountability to the variable spend model of cloud computing.",
+              "why_it_matters": "Helps engineering and finance teams optimize resource allocation and architectural efficiency across sovereign cloud tiers."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "AWS Architecture Blog",
+              "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+              "url": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+              "published_at": "2026-12-23T21:49:43Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-24-stockport-st-petersgate-hq-transformation",
+          "kicker": "UK, North West & Money",
+          "headline": "Edward Mellor Advances 189-Flat Stockport HQ Transformation",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-stockport-st-petersgate-189-flat-hq-transfor",
+            "thread_title": "Stockport St Petersgate 189-Flat HQ Transformation",
+            "prior_beats": [
+              {
+                "date": "2026-12-23",
+                "summary": "Edward Meller lodges plans designed by Ollier Smurthwaite Architects to transform its Stockport St Petersgate headquarters into a 189-flat residential scheme."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Formal Lodging for St Petersgate Scheme",
+              "body": "Edward Mellor has formally lodged plans designed by {{ollier_smurthwaite|Ollier Smurthwaite Architects}} to convert its Stockport headquarters into a residential {{build_to_rent|Build-to-Rent}} scheme comprising 189 flats.",
+              "bullets": [
+                "Proposes two new-build elements alongside office restructuring.",
+                "Retains the historic locally listed facade at 63-81 St Petersgate."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Town Centre Urban Regeneration",
+              "body": "The project leverages brownfield urban {{permitted_development|regeneration incentives}} to repurpose redundant commercial space, reflecting wider Greater Manchester shifts away from central office footprints toward high-density residential living.",
+              "bullets": [
+                "Aligns with Stockport's ongoing town centre masterplan investments.",
+                "Combines contemporary new-build blocks with heritage preservation."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Local Contractor and Housing Impacts",
+              "body": "For regional real estate professionals and consultants, this planning milestone signals continued demand for architectural and construction services across Greater Manchester's secondary commercial hubs.",
+              "bullets": [
+                "Boosts local housing supply in accessible transport corridors.",
+                "Sets a precedent for commercial-to-residential conversions in Stockport."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Planning Committee Review Milestones",
+              "body": "Track Stockport Metropolitan Borough Council's planning committee schedule for formal consultation outcomes, Section 106 agreements, and projected construction start dates for the St Petersgate site.",
+              "bullets": [
+                "Monitor local authority planning portal for statutory consultee feedback."
+              ]
+            }
+          ],
+          "explainers": {
+            "ollier_smurthwaite": {
+              "term": "Ollier Smurthwaite Architects",
+              "category": "Architecture & Design",
+              "definition": "A Manchester-based architectural practice known for urban residential schemes and heritage integration.",
+              "why_it_matters": "Their design balances modern multi-occupancy requirements with Stockport's local architectural heritage."
+            },
+            "build_to_rent": {
+              "term": "Build-to-Rent",
+              "category": "Real Estate Economics",
+              "definition": "Multi-unit residential housing developments specifically designed and built for long-term private renting.",
+              "why_it_matters": "Provides institutional investors with predictable yields while easing urban rental supply constraints."
+            },
+            "permitted_development": {
+              "term": "Regeneration Incentives",
+              "category": "UK Planning Policy",
+              "definition": "Planning frameworks and local policies designed to streamline the conversion of underused commercial assets into homes.",
+              "why_it_matters": "Accelerates delivery timelines and reduces administrative friction for downtown urban renewal."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Place North West",
+              "title": "Stockport estate agent lodges plans for 189-flat HQ transformation",
+              "url": "https://www.placenorthwest.co.uk/stockport-estate-agent-lodges-plans-for-189-flat-hq-transformation/",
+              "published_at": "2026-12-23T15:00:12Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-trafford-green-hydrogen-construction-commitment",
+          "kicker": "North West Green Infrastructure",
+          "headline": "GHECO Commits to Trafford Green Hydrogen Project to Power Denton Brickworks",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-trafford-green-hydrogen-project-construction",
+            "thread_title": "Trafford Green Hydrogen Project Construction Commitment",
+            "prior_beats": [
+              {
+                "date": "2026-12-23",
+                "summary": "Schroders Greencoat and Carlton Power's GHECO platform has committed to construct the Trafford Green Hydrogen Project to power Wienerberger's Denton brickworks."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Trafford Green Hydrogen Advances",
+              "body": "Schroders Greencoat and Carlton Power's {{gheco|GHECO}} platform has formally committed to construct the {{trafford_project|Trafford Green Hydrogen Project}}, marking their second joint production facility to enter construction after Barrow.",
+              "bullets": [
+                "Aimed at decarbonizing Wienerberger\u2019s Denton brickworks.",
+                "Reinforces North West England's industrial hydrogen pipeline."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Scaling Regional Clean Energy",
+              "body": "Industrial decarbonization relies on replacing natural gas with localized zero-carbon vectors. The {{gheco|GHECO}} joint venture leverages institutional capital from Schroders Greencoat alongside Carlton Power's project development expertise to bridge the financing gap for early-stage UK hydrogen infrastructure.",
+              "bullets": [
+                "Directly targets hard-to-abate heavy manufacturing sectors.",
+                "Builds on previous deployment models established in Barrow."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Greater Manchester Industrial Pivot",
+              "body": "For the North West, this commitment validates local green manufacturing strategies. Supplying Wienerberger's Denton site demonstrates practical hydrogen integration for regional ceramic and construction material producers facing tighter UK carbon accountability frameworks.",
+              "bullets": [
+                "Supports Greater Manchester's localized net-zero industrial targets.",
+                "Boosts local green engineering and construction supply chain demand."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones and Monitoring",
+              "body": "Track upcoming civil engineering procurement announcements for the Trafford site and subsequent regulatory approvals for commercial offtake at the Denton brickworks.",
+              "bullets": [
+                "Monitor construction timeline updates from Schroders Greencoat.",
+                "Observe parallel UK green hydrogen subsidy allocations."
+              ]
+            }
+          ],
+          "explainers": {
+            "gheco": {
+              "term": "GHECO",
+              "category": "Energy Infrastructure",
+              "definition": "A joint venture platform established by Schroders Greencoat and Carlton Power.",
+              "why_it_matters": "Coordinates institutional capital and technical development to accelerate commercial-scale green hydrogen production across the UK."
+            },
+            "trafford_project": {
+              "term": "Trafford Green Hydrogen Project",
+              "category": "Clean Energy",
+              "definition": "A regional green hydrogen production facility located in Greater Manchester.",
+              "why_it_matters": "Provides dedicated zero-carbon fuel to heavy industrial users like Wienerberger\u2019s Denton brickworks to reduce fossil fuel reliance."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Place North West",
+              "title": "JV platform GHECO commits to green hydrogen scheme",
+              "url": "https://www.placenorthwest.co.uk/jv-platform-gheco-commits-to-green-hydrogen-scheme/",
+              "published_at": "2026-12-23T09:51:02Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-24-ocean-powered-ai-datacenters-environmental-trade-offs",
+          "kicker": "Macro, Energy & Climate",
+          "headline": "Ocean-Powered AI Datacenters: Offshore Infrastructure and Environmental Trade-Offs",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Taking Compute Offshore",
+              "body": "Faced with soaring energy demands and onshore {{grid_bottlenecks|grid bottlenecks}}, tech firms are proposing floating {{ai_datacenters|AI datacenters}} powered by marine energy and cooled directly by seawater.",
+              "bullets": [
+                "Land-based US facilities rely heavily on methane gas and vast freshwater resources.",
+                "Offshore prototypes aim to bypass terrestrial power constraints entirely."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Cooling and Power Pressures",
+              "body": "Terrestrial AI clusters strain municipal water grids and local power pricing due to intense cooling requirements. Moving operations to the ocean leverages natural thermodynamic sinks and marine kinetic energy.",
+              "bullets": [
+                "Seawater cooling eliminates the need for millions of gallons of freshwater.",
+                "Marine currents offer continuous generation potential, though transmission remains complex."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Ecosystem Risks & Regulatory Voids",
+              "body": "While offshore servers relieve pressure on land-based utility grids, marine biologists warn of acoustic and thermal disruption to marine life, operating under largely undefined federal maritime regulations.",
+              "bullets": [
+                "Unregulated offshore footprints threaten local whale migration corridors and sea bird habitats.",
+                "Energy infrastructure investors face prolonged permitting uncertainty in international waters."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones to Monitor",
+              "body": "Watch for initial maritime regulatory filings by offshore infrastructure startups and environmental impact assessments from federal coastal agencies throughout 2027.",
+              "bullets": [
+                "Track early pilot deployment announcements in coastal US jurisdictions.",
+                "Monitor utility tariff shifts for land-based datacenters absorbing stranded power costs."
+              ]
+            }
+          ],
+          "explainers": {
+            "grid_bottlenecks": {
+              "term": "grid bottlenecks",
+              "category": "Macro Infrastructure",
+              "definition": "Physical transmission and generation capacity limits that restrict the flow of electricity from power plants to high-demand consumption zones.",
+              "why_it_matters": "Power transmission delays directly throttle enterprise IT expansion and force technology companies to seek alternative off-grid energy sources."
+            },
+            "ai_datacenters": {
+              "term": "AI datacenters",
+              "category": "Enterprise Infrastructure",
+              "definition": "Specialized large-scale computing facilities housing high-density server racks optimized for training and running complex machine learning models.",
+              "why_it_matters": "Their exponential appetite for electricity and water is reshaping regional power markets and driving heavy corporate investments into novel energy solutions."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Guardian Energy",
+              "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+              "published_at": "2026-12-24T12:00:22Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-denmark-green-targets-economy",
+          "kicker": "Macro & Energy Policy",
+          "headline": "Denmark Proves Aggressive Climate Targets Coexist With Economic Growth",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Growth Amid Strict Decarbonization",
+              "body": "Denmark's pursuit of world-leading climate goals has not crippled its economy, defying warnings from industry critics. Growth minister Lars Aagaard highlighted near-record employment and low public debt while enforcing aggressive national emission caps.",
+              "bullets": [
+                "Enforcing a world-first {{livestock_levy|livestock emissions levy}}.",
+                "Maintaining near-record employment and robust {{public_debt|public debt}} metrics."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Balancing Fiscal Health and Climate Mandates",
+              "body": "Historically, industrial lobbies argued that aggressive decarbonization mandates destroy competitiveness. Denmark's strategy relies on early regulatory certainty, pushing domestic sectors to innovate rather than seek exemptions from strict EU-aligned climate directives.",
+              "bullets": [
+                "Former climate minister Lars Aagaard helped architect the framework.",
+                "Proves regulatory pressure can stimulate high-value green industrial adaptation."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Blueprint for European Industrial Policy",
+              "body": "For European energy markets and corporate strategists, Denmark provides a working counter-thesis to stagnation fears. Hard infrastructure investments and strict carbon pricing are increasingly viewed as structural resilience drivers rather than mere fiscal drags.",
+              "bullets": [
+                "Challenging traditional European narratives on green transition costs.",
+                "Informing upcoming EU agricultural and industrial carbon compliance frameworks."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Key Indicators and Milestones",
+              "body": "Monitor upcoming Danish macroeconomic quarters and the implementation timeline of the livestock emissions levy for long-term viability signals.",
+              "bullets": [
+                "Official compliance data for the world-first livestock emissions levy.",
+                "Danish central bank GDP and employment forecasts across upcoming quarters."
+              ]
+            }
+          ],
+          "explainers": {
+            "livestock_levy": {
+              "term": "Livestock emissions levy",
+              "category": "Climate Policy",
+              "definition": "A regulatory tax imposed on agricultural greenhouse gas emissions generated by livestock farming.",
+              "why_it_matters": "It forces carbon pricing onto historically protected farming sectors, setting a regulatory precedent for European agriculture."
+            },
+            "public_debt": {
+              "term": "Public debt",
+              "category": "Macroeconomics",
+              "definition": "The total amount of money owed by a central government to public and private creditors.",
+              "why_it_matters": "Low public debt preserves fiscal headroom for governments to subsidize capital-intensive green infrastructure transformations."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Guardian Energy",
+              "title": "Denmark\u2019s \u2018aggressive\u2019 green targets not holding back economy, says minister",
+              "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+              "published_at": "2026-12-24T06:00:54Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-24-conditional-proof-yang-mills-mass-gap-lean-ai",
+          "kicker": "Frontier Science 101",
+          "headline": "Conditional Proof of Yang\u2013Mills Mass Gap Verified via Lean and AI",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-ai-breakthroughs-in-mathematical-problem-sol",
+            "thread_title": "AI Breakthroughs in Mathematical Problem Solving",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "AI models have accelerated major mathematical proofs across topology and analysis, while enduring theoretical barriers remain."
+              },
+              {
+                "date": "2026-12-12",
+                "summary": "AI models achieved a new milestone by resolving open questions in topology, number theory, and analysis, accelerating formal verification."
+              },
+              {
+                "date": "2026-12-14",
+                "summary": "OpenAI's latest papers claim to solve famous problems in number theory, continuing the rapid acceleration of AI-driven mathematical proofs."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "OpenAI announced an AI model successfully proved the Beal conjecture, marking another million-dollar mathematical breakthrough in the ongoing series of automated proofs."
+              },
+              {
+                "date": "2026-12-19",
+                "summary": "Anthropic and OpenAI models successfully proposed proofs for Valiant's 47-year-old mathematical conjecture, advancing automated reasoning in frontier science."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "A Millennium Prize Problem Verified",
+              "body": "Researchers released a preprint offering a {{conditional_proof|conditional proof}} of the {{yang_mills_mass_gap|Yang\u2013Mills mass gap}}, one of seven Clay Millennium Prize Problems. Every numbered result is machine-verified using {{lean|Lean}}.",
+              "bullets": [
+                "Study posted on arXiv covering spectral convergence and continuum gap persistence.",
+                "Combines frontier AI tools with formal theorem provers to check complex topology."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Closing the Quantum Gap",
+              "body": "The Yang-Mills mass gap problem asks whether quantum Yang-Mills gauge theories can generate a non-zero mass for particles even when their classical counterparts are massless. Formal proof assistants like Lean eliminate human calculation errors.",
+              "bullets": [
+                "Millennium Prize problems carry a $1 million bounty each.",
+                "Automated verification marks a turning point in mathematical rigor."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Transforming Mathematical Foundations",
+              "body": "This breakthrough accelerates the transition from heuristic human conjectures to machine-checked mathematical architectures, changing how theoretical physics and abstract algebra validate complex proofs.",
+              "bullets": [
+                "Reduces peer-review validation timelines from years to automated hours.",
+                "Expands the horizon for automated reasoning in quantum field theory."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Peer Review and Formal Expansion",
+              "body": "Monitor upcoming journal peer-review feedback on the arXiv preprint and further expansions of the Lean 4 proof archive for adjacent quantum gauge theory conjectures.",
+              "bullets": [
+                "Track upcoming arXiv updates and formal verification archive releases.",
+                "Observe adoption rates of Lean across physics departments."
+              ]
+            }
+          ],
+          "explainers": {
+            "conditional_proof": {
+              "term": "conditional proof",
+              "category": "Mathematics",
+              "definition": "An argument demonstrating that a statement is true under specified underlying assumptions or hypotheses.",
+              "why_it_matters": "It establishes strong structural progress toward a full solution while explicitly defining the boundary conditions required for the math to hold."
+            },
+            "lean": {
+              "term": "Lean",
+              "category": "Computer Science",
+              "definition": "An interactive theorem prover and programming language developed to check mathematical proofs with absolute machine precision.",
+              "why_it_matters": "It removes human error from complex derivations by breaking every logical step down into machine-verifiable axioms."
+            },
+            "yang_mills_mass_gap": {
+              "term": "Yang\u2013Mills mass gap",
+              "category": "Theoretical Physics",
+              "definition": "The quantum mechanical property that quantum Yang-Mills fields have a positive lower bound on the mass of their excitations.",
+              "why_it_matters": "Proving it mathematically underpins the standard model of particle physics and is one of the most famous unsolved problems in science."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "How AI and Lean helped us develop a conditional proof of the Yang\u2013Mills mass gap",
+              "url": "https://phys.org/news/2026-12-ai-conditional-proof-yangmills-mass.html",
+              "published_at": "2026-12-23T17:40:01Z"
+            },
+            {
+              "outlet": "Quanta Magazine",
+              "title": "The Year Mathematics Changed Forever",
+              "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+              "published_at": "2026-12-23T15:18:59Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-nasa-roman-coronagraph-exceeds-performance-goals",
+          "kicker": "Frontier Science 101",
+          "headline": "NASA Roman Space Telescope Coronagraph Exceeds Performance Goals",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-nancy-grace-roman-space-telescope-first-ligh",
+            "thread_title": "Nancy Grace Roman Space Telescope First Light Images",
+            "prior_beats": [
+              {
+                "date": "2026-12-20",
+                "summary": "NASA's Nancy Grace Roman Space Telescope released its first calibration and science images, demonstrating exceptional early operational performance and setting the stage for wide-field cosmic surveys."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Stellar Glare Suppressed 10 Millionfold",
+              "body": "The {{coronagraph|Coronagraph Instrument}} on NASA's {{roman_telescope|Nancy Grace Roman Space Telescope}} successfully blocked stellar light by a factor exceeding 10 million.",
+              "bullets": [
+                "Surpasses NASA's minimum operational success criteria.",
+                "Demonstrates high-precision optics in deep-space conditions."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Direct Imaging of Faint Exoplanets",
+              "body": "Capturing planets orbiting distant stars is extremely difficult because host stars outshine their companions by billions of times.",
+              "bullets": [
+                "Coronagraphs use specialized masks and mirrors to block central starlight.",
+                "Advanced wavefront sensing actively corrects optical imperfections in transit."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Unlocking Habitable Worlds & Biomarkers",
+              "body": "Achieving this suppression depth lowers the technical barrier for detecting Earth-like exoplanets and analyzing atmospheric {{biosignatures|biosignature gases}}.",
+              "bullets": [
+                "Expands direct-imaging capability beyond gas giants to rocky worlds.",
+                "Informs future flagship astrobiology mission architectures."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones & Science Operations",
+              "body": "Monitor upcoming NASA technical disclosures regarding wide-field survey schedules and extended coronagraph technology demonstrations.",
+              "bullets": [
+                "Next watchpoint: Initial target star selection for deep exoplanet imaging.",
+                "Track integration progress for subsequent space observatory pipelines."
+              ]
+            }
+          ],
+          "explainers": {
+            "coronagraph": {
+              "term": "Coronagraph Instrument",
+              "category": "Astronomy Optics",
+              "definition": "A specialized optical device inside a telescope designed to block out the blinding glare of a host star so astronomers can see nearby faint objects.",
+              "why_it_matters": "Without stellar suppression, planets orbiting close to bright stars remain completely washed out and invisible to traditional optics."
+            },
+            "roman_telescope": {
+              "term": "Nancy Grace Roman Space Telescope",
+              "category": "Space Observatories",
+              "definition": "A next-generation NASA observatory engineered to perform wide-field infrared surveys and test advanced starlight-blocking technology.",
+              "why_it_matters": "It serves as a critical bridge toward finding habitable worlds and understanding cosmic expansion."
+            },
+            "biosignatures": {
+              "term": "Biosignature Gases",
+              "category": "Astrobiology",
+              "definition": "Chemical elements or molecules\u2014such as oxygen or methane\u2014that strongly suggest the presence of biological life on an exoplanet.",
+              "why_it_matters": "Detecting these gases in exoplanet atmospheres is the primary scientific pathway to identifying life beyond our solar system."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
+              "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+              "published_at": "2026-12-23T15:20:05Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-24-hollow-knight-silksong-steelslayer-expansion",
+          "kicker": "PC Gaming & Metroidvania",
+          "headline": "Team Cherry Announces Free Hollow Knight: Silksong Expansion Steelslayer",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "Steelslayer Expansion Announced",
+              "body": "Team Cherry has revealed {{steelslayer|Steelslayer}}, the second free {{dlc|expansion}} for {{silksong|Hollow Knight: Silksong}}, arriving next year.",
+              "bullets": [
+                "Follows closely on the heels of the Sea of Sorrow release.",
+                "Comes completely free of charge for all players."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Lethal Bosses and New Tools",
+              "body": "The upcoming content drop promises severe challenges as protagonist Hornet is hunted by mysterious assassins across Pharloom.",
+              "bullets": [
+                "Features lethal new boss fights and expanded toolsets.",
+                "Includes a brand new musical score composed by Chris Larkin."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Tailored Ripple Effects",
+              "title": "Indie Craft and Post-Launch Value",
+              "body": "Team Cherry continues to buck modern monetization trends by delivering substantial, high-craft content updates entirely gratis.",
+              "bullets": [
+                "Reinforces player goodwill and long-tail engagement for the premium indie title.",
+                "Maintains high player retention standards across the PC and Steam ecosystem."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones Ahead",
+              "body": "Monitor upcoming developer announcements throughout next year for an exact release date and gameplay previews.",
+              "bullets": [
+                "Watch for gameplay trailers showcasing the new assassin enemy types.",
+                "Listen for preview tracks from composer Chris Larkin."
+              ]
+            }
+          ],
+          "explainers": {
+            "steelslayer": {
+              "term": "Steelslayer",
+              "category": "Game Expansion",
+              "definition": "The second free post-launch content expansion announced for Hollow Knight: Silksong by developer Team Cherry.",
+              "why_it_matters": "Extends the lifecycle of a major indie release with fresh narrative challenges and mechanics without adding extra costs for players."
+            },
+            "dlc": {
+              "term": "Expansion",
+              "category": "Game Development",
+              "definition": "Downloadable Content that adds significant new areas, bosses, equipment, and story chapters to an existing video game.",
+              "why_it_matters": "Represents a traditional approach to game enrichment, offering substantial content value compared to minor cosmetic microtransactions."
+            },
+            "silksong": {
+              "term": "Hollow Knight: Silksong",
+              "category": "PC Gaming",
+              "definition": "A critically acclaimed action-adventure metroidvania developed and published by independent studio Team Cherry.",
+              "why_it_matters": "Serves as a benchmark for high-craft independent game development and community-driven anticipation in the PC ecosystem."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Rock Paper Shotgun",
+              "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
+              "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
+              "published_at": "2026-12-23T11:17:20Z"
+            },
+            {
+              "outlet": "Eurogamer",
+              "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+              "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+              "published_at": "2026-12-23T18:53:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-saber-kotor-2-revival-likelihood",
+          "kicker": "PC Gaming & RPGs",
+          "headline": "Saber Interactive Confirms KOTOR 2 Revival Likelihood and KOTOR Remake Details",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "The Signal",
+              "title": "KOTOR 2 Revival Chances High",
+              "body": "Following the long-awaited reveal of the original {{kotor_remake|Star Wars: Knights of the Old Republic Remake}}, Saber Interactive CEO states that an updated revival of {{kotor2|Knights of the Old Republic 2}} is \"much more likely than not.\"",
+              "bullets": [
+                "Saber Interactive confirms high likelihood for a KOTOR 2 revival project.",
+                "Comes in the wake of the official franchise reveal at The Game Awards."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "Structural Context",
+              "title": "Store Leaks and Real-Time Combat",
+              "body": "The project's re-emergence follows a major Microsoft Store leak that exposed new screenshots, story details, and a shift to a real-time combat system.",
+              "bullets": [
+                "Saber clarified that leaked Xbox trailer logos suggesting day-one {{game_pass|Game Pass}} availability were an error.",
+                "The studio confirmed it has \"no idea\" why the subscription logo appeared on the leaked promotional footage."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "Ripple Effects",
+              "title": "Strategy for PC and Steam Ecosystems",
+              "body": "For PC RPG enthusiasts and the {{steam_ecosystem|Steam ecosystem}}, Saber's stewardship signals a renewed commercial appetite for classic narrative-driven CRPG remasters built for modern hardware.",
+              "bullets": [
+                "Reignites fan speculation regarding restored cut content from Obsidian's original rushed development cycle.",
+                "Positions Saber as a key developer reviving dormant prestige sci-fi intellectual properties."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "Watch Next",
+              "title": "Milestones & Production Roadmaps",
+              "body": "Track official developer roadmaps, further casting announcements, and definitive platform distribution details as the KOTOR Remake moves through active production cycles.",
+              "bullets": [
+                "Monitor upcoming Saber Interactive studio briefings for formal KOTOR 2 greenlight confirmations.",
+                "Observe retail pre-order alignments and finalized storefront listings on PC and console."
+              ]
+            }
+          ],
+          "explainers": {
+            "kotor_remake": {
+              "term": "Star Wars: Knights of the Old Republic Remake",
+              "category": "PC Gaming",
+              "definition": "A ground-up modern rebuilding of BioWare's legendary 2003 sci-fi role-playing game.",
+              "why_it_matters": "Represents a major technical and narrative revival of one of gaming's most celebrated universes."
+            },
+            "kotor2": {
+              "term": "Knights of the Old Republic 2",
+              "category": "PC Gaming",
+              "definition": "The critically acclaimed 2004 sequel developed by Obsidian Entertainment focusing on deconstructing Star Wars tropes.",
+              "why_it_matters": "A potential revival offers a chance to restore famously cut endgame narrative content."
+            },
+            "game_pass": {
+              "term": "Game Pass",
+              "category": "Cloud & Subscription",
+              "definition": "Microsoft's monthly video game subscription service offering a rotating library of titles across PC and Xbox.",
+              "why_it_matters": "Day-one inclusion significantly alters launch monetization and initial player acquisition volume."
+            },
+            "steam_ecosystem": {
+              "term": "Steam ecosystem",
+              "category": "PC Gaming",
+              "definition": "Valve's dominant digital distribution platform and community marketplace for personal computer games.",
+              "why_it_matters": "The primary retail bellwether for assessing long-tail PC engagement and modding community health."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
+              "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+              "published_at": "2026-12-23T18:09:30Z"
+            },
+            {
+              "outlet": "Eurogamer",
+              "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
+              "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+              "published_at": "2026-12-23T09:37:00Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

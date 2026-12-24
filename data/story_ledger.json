@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T18:51:53.653537Z",
+  "updated_at": "2026-12-24T12:32:38.199991Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -114,7 +114,7 @@
       "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
       "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-24",
       "beats": [
         {
           "date": "2026-12-11",
@@ -131,6 +131,10 @@
         {
           "date": "2026-12-16",
           "summary": "Ukraine and Russia execute the largest prisoner exchange of the war in Belarus involving over 2,000 detainees, facilitated with attendance from US envoys Kushner and Witkoff."
+        },
+        {
+          "date": "2026-12-24",
+          "summary": "Ukraine and Western allies pushed for a 48-hour Christmas ceasefire to be extended into a multi-week truce as holiday fighting paused."
         }
       ]
     },
@@ -314,7 +318,7 @@
       "thread_id": "thr-ai-breakthroughs-in-mathematical-problem-sol",
       "thread_title": "AI Breakthroughs in Mathematical Problem Solving",
       "track_id": "frontier-science",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-24",
       "beats": [
         {
           "date": "2026-12-11",
@@ -335,6 +339,10 @@
         {
           "date": "2026-12-19",
           "summary": "Anthropic and OpenAI models successfully proposed proofs for Valiant's 47-year-old mathematical conjecture, advancing automated reasoning in frontier science."
+        },
+        {
+          "date": "2026-12-24",
+          "summary": "Researchers announced a conditional proof of the Yang-Mills mass gap with every numbered result machine-verified using Lean, continuing the active thread on AI-driven mathematical proofs."
         }
       ]
     },
@@ -1022,11 +1030,15 @@
       "thread_id": "thr-nancy-grace-roman-space-telescope-first-ligh",
       "thread_title": "Nancy Grace Roman Space Telescope First Light Images",
       "track_id": "frontier-science",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-24",
       "beats": [
         {
           "date": "2026-12-20",
           "summary": "NASA's Nancy Grace Roman Space Telescope released its first calibration and science images, demonstrating exceptional early operational performance and setting the stage for wide-field cosmic surveys."
+        },
+        {
+          "date": "2026-12-24",
+          "summary": "NASA's Nancy Grace Roman Space Telescope Coronagraph Instrument successfully blocked stellar light by more than 10 millionfold, surpassing key performance goals for direct exoplanet imaging."
         }
       ]
     },
@@ -1258,11 +1270,15 @@
       "thread_id": "thr-serbia-s-political-transition-and-student-mo",
       "thread_title": "Serbia's Political Transition and Student Movement Government Formation",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-24",
       "beats": [
         {
           "date": "2026-12-23",
           "summary": "Serbia's Student List movement nominated former central bank governor Dejan \u0160o\u0161ki\u0107 for prime minister, two months after ousting Aleksandar Vu\u010di\u0107."
+        },
+        {
+          "date": "2026-12-24",
+          "summary": "Serbia's Student List formally nominated former central bank governor Dejan \u0160o\u0161ki\u0107 for prime minister, two months after ousting Aleksandar Vu\u010di\u0107."
         }
       ]
     },
@@ -1282,11 +1298,15 @@
       "thread_id": "thr-stockport-st-petersgate-189-flat-hq-transfor",
       "thread_title": "Stockport St Petersgate 189-Flat HQ Transformation",
       "track_id": "uk-northwest-money",
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-24",
       "beats": [
         {
           "date": "2026-12-23",
           "summary": "Edward Meller lodges plans designed by Ollier Smurthwaite Architects to transform its Stockport St Petersgate headquarters into a 189-flat residential scheme."
+        },
+        {
+          "date": "2026-12-24",
+          "summary": "Edward Mellor formally lodges Ollier Smurthwaite Architects-designed plans to transform its Stockport St Petersgate headquarters into a 189-flat residential scheme."
         }
       ]
     },
@@ -1294,11 +1314,15 @@
       "thread_id": "thr-trafford-green-hydrogen-project-construction",
       "thread_title": "Trafford Green Hydrogen Project Construction Commitment",
       "track_id": "uk-northwest-money",
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-24",
       "beats": [
         {
           "date": "2026-12-23",
           "summary": "Schroders Greencoat and Carlton Power's GHECO platform has committed to construct the Trafford Green Hydrogen Project to power Wienerberger's Denton brickworks."
+        },
+        {
+          "date": "2026-12-24",
+          "summary": "Schroders Greencoat and Carlton Power's GHECO platform commits to constructing the Trafford Green Hydrogen Project to supply Wienerberger's Denton brickworks."
         }
       ]
     },
@@ -1311,6 +1335,78 @@
         {
           "date": "2026-12-23",
           "summary": "Nintendo revealed the first trailer and cast details for the live-action Legend of Zelda film during a Direct presentation featuring a tribute to Sam Neill."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-spacex-starlink-speed-restrictions-on-ukrain",
+      "thread_title": "SpaceX Starlink Speed Restrictions on Ukrainian Military Drones",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-24",
+      "beats": [
+        {
+          "date": "2026-12-24",
+          "summary": "SpaceX restricted Starlink satellite speeds in Ukraine due to unauthorized military drone activity, highlighting the vulnerabilities of relying on commercial dual-use infrastructure in modern conflict."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-aws-european-sovereign-cloud-partition-aware",
+      "thread_title": "AWS European Sovereign Cloud Partition-Aware Infrastructure as Code",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-24",
+      "beats": [
+        {
+          "date": "2026-12-24",
+          "summary": "AWS introduced esc-preflight and architectural principles enabling unified Terraform and CDK pipelines for the AWS European Sovereign Cloud."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-ocean-powered-ai-datacenters-and-coastal-mar",
+      "thread_title": "Ocean-Powered AI Datacenters and Coastal Marine Impact",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-24",
+      "beats": [
+        {
+          "date": "2026-12-24",
+          "summary": "Tech firms are proposing ocean-powered AI datacenters to bypass terrestrial grid constraints and freshwater cooling limits, sparking marine environmental and regulatory debates."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-danish-economic-resilience-amid-aggressive-g",
+      "thread_title": "Danish Economic Resilience Amid Aggressive Green Targets",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-24",
+      "beats": [
+        {
+          "date": "2026-12-24",
+          "summary": "Denmark's growth minister Lars Aagaard reports that aggressive climate targets and livestock levies have not hindered national economic growth, maintaining strong employment and low public debt."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-hollow-knight-silksong-steelslayer-expansion",
+      "thread_title": "Hollow Knight Silksong Steelslayer Expansion Announcement",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-24",
+      "beats": [
+        {
+          "date": "2026-12-24",
+          "summary": "Team Cherry announced Steelslayer, the second free expansion for Hollow Knight: Silksong, featuring new bosses and tools for next year."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-saber-interactive-star-wars-kotor-and-kotor-",
+      "thread_title": "Saber Interactive Star Wars KOTOR and KOTOR 2 Remake Updates",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-24",
+      "beats": [
+        {
+          "date": "2026-12-24",
+          "summary": "Saber Interactive CEO confirmed that a revival of Star Wars: Knights of the Old Republic 2 is highly likely following trailer details and store leaks for the main KOTOR Remake."
         }
       ]
     }
