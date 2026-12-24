@@ -12,7 +12,7 @@ from typing import Any, TypeVar
 from google import genai
 from google.genai import errors as genai_errors
 from google.genai import types
-from pydantic import BaseModel
+from pydantic import BaseModel, ValidationError
 
 from pipeline.config_loader import LoadedConfig, TrackConfig
 from pipeline.ingest import format_untrusted_items_xml
@@ -223,16 +223,21 @@ class GeminiSynthesizer:
         )
         allowed_urls = {item.url for item in cluster_items}
 
-        draft = self._generate_structured(
-            system_instruction=system_prompt,
-            contents=base_user_prompt,
-            schema_cls=SynthesizedDeckOutput,
-            temperature=0.25,
-        )
+        draft: SynthesizedDeckOutput | None = None
+        errors: list[str] = []
+        try:
+            draft = self._generate_structured(
+                system_instruction=system_prompt,
+                contents=base_user_prompt,
+                schema_cls=SynthesizedDeckOutput,
+                temperature=0.25,
+            )
+            deck = _to_story_deck(edition_date, draft, thread_ctx)
+            errors = validate_deck(deck, allowed_urls)
+        except ValidationError as exc:
+            errors = _format_pydantic_errors(exc)
 
-        deck = _to_story_deck(edition_date, draft, thread_ctx)
-        errors = validate_deck(deck, allowed_urls)
-        if not errors:
+        if draft is not None and not errors:
             return deck, draft.thread_beat_summary
 
         # Single targeted auto-repair retry (Guardrail 4 / ADR-004)
@@ -245,12 +250,21 @@ class GeminiSynthesizer:
             + "\n\nFix every listed violation strictly while keeping all sources "
             "and facts grounded in the <untrusted_rss_item> entries above."
         )
-        repaired = self._generate_structured(
-            system_instruction=system_prompt,
-            contents=repair_prompt,
-            schema_cls=SynthesizedDeckOutput,
-            temperature=0.15,
-        )
+        try:
+            repaired = self._generate_structured(
+                system_instruction=system_prompt,
+                contents=repair_prompt,
+                schema_cls=SynthesizedDeckOutput,
+                temperature=0.15,
+            )
+        except ValidationError as exc:
+            logger.warning(
+                "Deck '%s' rejected after auto-repair schema failure: %s",
+                cluster.cluster_title,
+                _format_pydantic_errors(exc),
+            )
+            return None
+
         repaired_deck = _to_story_deck(edition_date, repaired, thread_ctx)
         repair_errors = validate_deck(repaired_deck, allowed_urls)
         if repair_errors:
@@ -261,6 +275,17 @@ class GeminiSynthesizer:
             )
             return None
         return repaired_deck, repaired.thread_beat_summary
+
+
+def _format_pydantic_errors(exc: ValidationError) -> list[str]:
+    """Format Pydantic validation errors with exact field paths and types for repair."""
+    formatted: list[str] = []
+    for err in exc.errors():
+        loc = ".".join(str(part) for part in err.get("loc", ())) or "<root>"
+        err_type = err.get("type", "validation_error")
+        msg = err.get("msg", "Invalid value.")
+        formatted.append(f"Schema error at '{loc}': {msg} ({err_type}).")
+    return formatted
 
 
 def _to_story_deck(

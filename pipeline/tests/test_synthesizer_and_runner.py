@@ -16,7 +16,7 @@ from pipeline.models import (
     Track,
     TriageCluster,
 )
-from pipeline.run_daily import update_edition_index
+from pipeline.run_daily import TrackDiagnostics, format_job_summary, update_edition_index
 from pipeline.synthesizer import GeminiSynthesizer, build_gemini_response_schema
 
 
@@ -190,3 +190,150 @@ def test_synthesizer_skips_unavailable_fallback_model_gracefully(monkeypatch: ob
     except RuntimeError as exc:
         assert "429" in str(exc) or "Quota" in str(exc)
     assert mock_call.call_count == 2
+
+
+def test_format_job_summary_includes_track_diagnostics_and_skip_reasons() -> None:
+    config = load_pipeline_config()
+    synth = GeminiSynthesizer(api_key="test-key", config=config)
+    edition = ParallaxDailyEdition(
+        edition_date="2026-12-23",
+        generated_at="2026-12-23T05:30:00Z",
+        edition_summary="Summary.",
+        tracks=[
+            Track(
+                id="macro-energy-climate",
+                title="Macro, Energy & Climate",
+                layer="pull",
+                daily_cap=4,
+                decks=[],
+            )
+        ],
+    )
+    stats = [
+        TrackDiagnostics(
+            track_id="macro-energy-climate",
+            title="Macro, Energy & Climate",
+            daily_cap=4,
+            ingested=42,
+            healthy_feeds=8,
+            total_feeds=8,
+            triaged=2,
+            published=0,
+            dropped_validation=2,
+            notes=["Cluster 'UK Grid' rejected by validation after auto-repair."],
+        )
+    ]
+
+    summary = format_job_summary(
+        edition=edition,
+        health_reports=[],
+        synthesizer=synth,
+        duration_seconds=12.3,
+        track_stats=stats,
+    )
+    assert "| Track | Decks | Ingested | Triaged | Feeds | Drops |" in summary
+    assert "| Macro, Energy & Climate | 0 / 4 | 42 | 2 | 8/8 | 2 |" in summary
+    assert "### Track Skip Reasons" in summary
+    assert "rejected by validation after auto-repair" in summary
+
+
+def _build_string_too_long_error() -> object:
+    from pydantic import ValidationError
+
+    try:
+        SynthesizedDeckOutput.model_validate(
+            {
+                **_build_draft(
+                    source_url="https://aws.amazon.com/blogs/architecture/agents"
+                ).model_dump(),
+                "headline": "X" * 140,
+            }
+        )
+    except ValidationError as exc:
+        return exc
+    raise AssertionError("Expected ValidationError for headline > 120 chars")
+
+
+def test_synthesizer_repairs_pydantic_validation_error_once(monkeypatch: object) -> None:
+    config = load_pipeline_config()
+    synth = GeminiSynthesizer(api_key="test-key", config=config)
+
+    too_long_error = _build_string_too_long_error()
+    good_draft = _build_draft(source_url="https://aws.amazon.com/blogs/architecture/agents")
+
+    mock_generate = MagicMock(side_effect=[too_long_error, good_draft])
+    monkeypatch.setattr(synth, "_generate_structured", mock_generate)  # type: ignore[attr-defined]
+
+    track_cfg = next(t for t in config.sources.tracks if t.id == "enterprise-ai")
+    cluster = TriageCluster(
+        cluster_title="QCon AI Playbooks",
+        item_ids=["ente-1234"],
+        rationale="Enterprise agent guardrails.",
+    )
+    items = [
+        FeedItem(
+            item_id="ente-1234",
+            track_id="enterprise-ai",
+            outlet="AWS Blog",
+            title="Cost-Bounded Agents",
+            summary="Hard token limits.",
+            url="https://aws.amazon.com/blogs/architecture/agents",
+        )
+    ]
+    ledger = StoryLedger(updated_at="2026-12-24T05:30:00Z", threads=[])
+
+    result = synth.synthesize_cluster(
+        edition_date="2026-12-24",
+        track=track_cfg,
+        cluster=cluster,
+        cluster_items=items,
+        ledger=ledger,
+    )
+    assert result is not None
+    assert synth.usage.repair_retries == 1
+    assert mock_generate.call_count == 2
+    repair_contents = mock_generate.call_args_list[1].kwargs["contents"]
+    assert "headline" in repair_contents
+    assert "string_too_long" in repair_contents
+
+
+def test_synthesizer_returns_none_when_repair_also_fails_validation_error(
+    monkeypatch: object,
+) -> None:
+    config = load_pipeline_config()
+    synth = GeminiSynthesizer(api_key="test-key", config=config)
+
+    too_long_first = _build_string_too_long_error()
+    too_long_second = _build_string_too_long_error()
+
+    mock_generate = MagicMock(side_effect=[too_long_first, too_long_second])
+    monkeypatch.setattr(synth, "_generate_structured", mock_generate)  # type: ignore[attr-defined]
+
+    track_cfg = next(t for t in config.sources.tracks if t.id == "enterprise-ai")
+    cluster = TriageCluster(
+        cluster_title="QCon AI Playbooks",
+        item_ids=["ente-1234"],
+        rationale="Enterprise agent guardrails.",
+    )
+    items = [
+        FeedItem(
+            item_id="ente-1234",
+            track_id="enterprise-ai",
+            outlet="AWS Blog",
+            title="Cost-Bounded Agents",
+            summary="Hard token limits.",
+            url="https://aws.amazon.com/blogs/architecture/agents",
+        )
+    ]
+    ledger = StoryLedger(updated_at="2026-12-24T05:30:00Z", threads=[])
+
+    result = synth.synthesize_cluster(
+        edition_date="2026-12-24",
+        track=track_cfg,
+        cluster=cluster,
+        cluster_items=items,
+        ledger=ledger,
+    )
+    assert result is None
+    assert synth.usage.repair_retries == 1
+    assert mock_generate.call_count == 2

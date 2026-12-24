@@ -9,6 +9,7 @@ import logging
 import os
 import sys
 import time
+from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -16,7 +17,7 @@ from zoneinfo import ZoneInfo
 from pydantic import BaseModel, ConfigDict, Field
 
 from pipeline.config_loader import REPO_ROOT, LoadedConfig, load_pipeline_config
-from pipeline.ingest import FeedHealth, fetch_track_items
+from pipeline.ingest import FeedHealth, fetch_track_items, select_triage_candidates
 from pipeline.ledger import load_story_ledger, prune_ledger, record_beat_in_ledger
 from pipeline.models import (
     EditionIndex,
@@ -107,12 +108,29 @@ def update_edition_index(
     return updated
 
 
+@dataclass
+class TrackDiagnostics:
+    track_id: str
+    title: str
+    daily_cap: int
+    ingested: int = 0
+    healthy_feeds: int = 0
+    total_feeds: int = 0
+    triaged: int = 0
+    published: int = 0
+    dropped_unmatched_refs: int = 0
+    dropped_validation: int = 0
+    dropped_errors: int = 0
+    notes: list[str] = field(default_factory=list)
+
+
 def format_job_summary(
     *,
     edition: ParallaxDailyEdition,
     health_reports: list[FeedHealth],
     synthesizer: GeminiSynthesizer,
     duration_seconds: float,
+    track_stats: list[TrackDiagnostics] | None = None,
 ) -> str:
     """Generate a Markdown Job Summary for GitHub Actions observability."""
     ok_feeds = sum(1 for h in health_reports if h.ok)
@@ -130,11 +148,34 @@ def format_job_summary(
         f"{synthesizer.usage.output_tokens:,} out",
         f"- **Duration:** {duration_seconds:.1f}s",
         "",
-        "| Track | Decks |",
-        "| :--- | :---: |",
     ]
-    for track in edition.tracks:
-        lines.append(f"| {track.title} | {len(track.decks)} / {track.daily_cap} |")
+    if track_stats:
+        lines.extend(
+            [
+                "| Track | Decks | Ingested | Triaged | Feeds | Drops |",
+                "| :--- | :---: | :---: | :---: | :---: | :---: |",
+            ]
+        )
+        for st in track_stats:
+            drops = st.dropped_unmatched_refs + st.dropped_validation + st.dropped_errors
+            lines.append(
+                f"| {st.title} | {st.published} / {st.daily_cap} | {st.ingested} | "
+                f"{st.triaged} | {st.healthy_feeds}/{st.total_feeds} | {drops} |"
+            )
+        notes = [(st.track_id, note) for st in track_stats for note in st.notes]
+        if notes:
+            lines.extend(["", "### Track Skip Reasons"])
+            for tid, note in notes:
+                lines.append(f"- `{tid}`: {note}")
+    else:
+        lines.extend(
+            [
+                "| Track | Decks |",
+                "| :--- | :---: |",
+            ]
+        )
+        for track in edition.tracks:
+            lines.append(f"| {track.title} | {len(track.decks)} / {track.daily_cap} |")
 
     if degraded:
         lines.extend(["", "### Degraded Feeds (Isolated & Skipped)"])
@@ -183,11 +224,20 @@ async def run_pipeline(
 
     all_health: list[FeedHealth] = []
     published_tracks: list[Track] = []
+    track_stats: list[TrackDiagnostics] = []
     remaining_budget = config.sources.edition_settings.max_total_decks
 
     for track_cfg, (items, health) in zip(config.sources.tracks, ingest_results, strict=True):
         all_health.extend(health)
         healthy_feeds = sum(1 for h in health if h.ok)
+        stats = TrackDiagnostics(
+            track_id=track_cfg.id,
+            title=track_cfg.title,
+            daily_cap=track_cfg.daily_cap,
+            ingested=len(items),
+            healthy_feeds=healthy_feeds,
+            total_feeds=len(health),
+        )
         logger.info(
             "Track '%s': %d candidate items ingested (%d/%d feeds healthy).",
             track_cfg.id,
@@ -198,15 +248,33 @@ async def run_pipeline(
         item_by_id: dict[str, FeedItem] = {item.item_id: item for item in items}
         item_by_url: dict[str, FeedItem] = {item.url: item for item in items}
 
+        triage_items = select_triage_candidates(items, track_cfg)
+        if len(triage_items) < len(items):
+            logger.info(
+                "Track '%s': capped Stage 1 candidates from %d to %d for context efficiency.",
+                track_cfg.id,
+                len(items),
+                len(triage_items),
+            )
+            stats.notes.append(
+                f"Stage 1 candidates capped from {len(items)} to {len(triage_items)} "
+                "(tier-1 & outlet diversity)."
+            )
+
         try:
-            clusters = synthesizer.triage_track(track_cfg, items, ledger)
+            clusters = synthesizer.triage_track(track_cfg, triage_items, ledger)
         except Exception as exc:
             logger.warning(
                 "Skipping track '%s' after Stage 1 triage failure: %s",
                 track_cfg.id,
                 exc,
             )
+            stats.notes.append(f"Stage 1 triage failed: {exc}")
             clusters = []
+
+        stats.triaged = len(clusters)
+        if items and not clusters and not stats.notes:
+            stats.notes.append(f"Stage 1 triage returned 0 clusters from {len(items)} items.")
 
         logger.info(
             "Track '%s': Stage 1 selected %d cluster(s).",
@@ -227,6 +295,11 @@ async def run_pipeline(
                     cluster_items.append(matched)
 
             if not cluster_items:
+                stats.dropped_unmatched_refs += 1
+                stats.notes.append(
+                    f"Cluster '{cluster.cluster_title}' dropped: unmatched item refs "
+                    f"{cluster.item_ids}."
+                )
                 logger.warning(
                     "Skipping cluster '%s' in track '%s': 0 matched items for refs %s.",
                     cluster.cluster_title,
@@ -243,6 +316,8 @@ async def run_pipeline(
                     ledger=ledger,
                 )
             except Exception as exc:
+                stats.dropped_errors += 1
+                stats.notes.append(f"Cluster '{cluster.cluster_title}' synthesis error: {exc}")
                 logger.warning(
                     "Skipping cluster '%s' after synthesis failure: %s",
                     cluster.cluster_title,
@@ -250,6 +325,10 @@ async def run_pipeline(
                 )
                 continue
             if synthesized is None:
+                stats.dropped_validation += 1
+                stats.notes.append(
+                    f"Cluster '{cluster.cluster_title}' rejected by validation after auto-repair."
+                )
                 continue
             deck, beat_summary = synthesized
             decks.append(deck)
@@ -264,6 +343,8 @@ async def run_pipeline(
                 new_thread_title=cluster.new_thread_title,
             )
 
+        stats.published = len(decks)
+        track_stats.append(stats)
         published_tracks.append(
             Track(
                 id=track_cfg.id,
@@ -313,6 +394,7 @@ async def run_pipeline(
         health_reports=all_health,
         synthesizer=synthesizer,
         duration_seconds=time.monotonic() - started,
+        track_stats=track_stats,
     )
     print(summary_md)
 

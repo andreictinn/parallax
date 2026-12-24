@@ -22,6 +22,8 @@ logger = logging.getLogger(__name__)
 
 MAX_SUMMARY_CHARS = 1200
 MAX_TITLE_CHARS = 200
+DEFAULT_MAX_CANDIDATES_PER_TRACK = 40
+DEFAULT_MAX_CANDIDATES_PER_OUTLET = 10
 TRACKING_QUERY_PARAMS = frozenset(
     {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid"}
 )
@@ -244,6 +246,66 @@ async def fetch_track_items(
             deduped.append(item)
 
     return deduped, health_reports
+
+
+def _sort_key_newest_first(item: FeedItem) -> tuple[int, float]:
+    """Return a sort key placing newest ISO-timestamped items first."""
+    if not item.published_at:
+        return (1, 0.0)
+    try:
+        parsed = datetime.fromisoformat(item.published_at.replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=UTC)
+        return (0, -parsed.timestamp())
+    except ValueError:
+        return (1, 0.0)
+
+
+def select_triage_candidates(
+    items: list[FeedItem],
+    track: TrackConfig,
+    *,
+    max_total: int = DEFAULT_MAX_CANDIDATES_PER_TRACK,
+    max_per_outlet: int = DEFAULT_MAX_CANDIDATES_PER_OUTLET,
+) -> list[FeedItem]:
+    """Deterministically cap Stage 1 candidates while preserving tier-1 & outlet diversity.
+
+    Groups items by outlet (each sorted newest-first), then round-robins across outlets
+    ordered by feed tier (tier 1 before tier 2) and name so noisy feeds cannot crowd out
+    slower, high-signal outlets.
+    """
+    if max_total <= 0 or max_per_outlet <= 0 or not items:
+        return []
+
+    tier_by_outlet = {feed.name: feed.tier for feed in track.feeds}
+    by_outlet: dict[str, list[FeedItem]] = {}
+    for item in items:
+        by_outlet.setdefault(item.outlet, []).append(item)
+
+    for outlet_items in by_outlet.values():
+        outlet_items.sort(key=_sort_key_newest_first)
+
+    ordered_outlets = sorted(
+        by_outlet.keys(),
+        key=lambda outlet: (tier_by_outlet.get(outlet, 2), outlet.lower()),
+    )
+
+    selected: list[FeedItem] = []
+    round_idx = 0
+    while len(selected) < max_total and round_idx < max_per_outlet:
+        added_this_round = False
+        for outlet in ordered_outlets:
+            outlet_items = by_outlet[outlet]
+            if round_idx < len(outlet_items):
+                selected.append(outlet_items[round_idx])
+                added_this_round = True
+                if len(selected) >= max_total:
+                    break
+        if not added_this_round:
+            break
+        round_idx += 1
+
+    return selected
 
 
 def format_untrusted_items_xml(items: list[FeedItem]) -> str:
