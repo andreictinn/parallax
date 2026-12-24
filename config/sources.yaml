@@ -3,8 +3,8 @@
 
 edition_settings:
   timezone: "Europe/London"
-  lookback_hours: 36
-  max_total_decks: 13
+  lookback_hours: 72
+  max_total_decks: 23
   archive_window_days: 7
   ledger_memory_days: 21
 
@@ -12,7 +12,7 @@ tracks:
   - id: "core-geopolitics"
     title: "Core: Geopolitics & IR"
     layer: "push"
-    daily_cap: 3
+    daily_cap: 5
     feeds:
       - name: "BBC World"
         url: "https://feeds.bbci.co.uk/news/world/rss.xml"
@@ -42,7 +42,7 @@ tracks:
   - id: "enterprise-ai"
     title: "Enterprise AI & Cloud"
     layer: "pull"
-    daily_cap: 2
+    daily_cap: 4
     feeds:
       - name: "MIT Technology Review AI"
         url: "https://www.technologyreview.com/topic/artificial-intelligence/feed"
@@ -52,6 +52,15 @@ tracks:
         tier: 1
       - name: "AWS Architecture Blog"
         url: "https://aws.amazon.com/blogs/architecture/feed/"
+        tier: 1
+      - name: "AWS Machine Learning Blog"
+        url: "https://aws.amazon.com/blogs/machine-learning/feed/"
+        tier: 1
+      - name: "Google Cloud Blog"
+        url: "https://cloudblog.withgoogle.com/rss/"
+        tier: 1
+      - name: "OpenAI News"
+        url: "https://openai.com/news/rss.xml"
         tier: 1
       - name: "Microsoft Azure & AI Blog"
         url: "https://azure.microsoft.com/en-us/blog/feed/"
@@ -66,7 +75,7 @@ tracks:
   - id: "uk-northwest-money"
     title: "UK, North West & Money"
     layer: "pull"
-    daily_cap: 2
+    daily_cap: 4
     feeds:
       - name: "Bank of England News"
         url: "https://www.bankofengland.co.uk/rss/news"
@@ -74,12 +83,21 @@ tracks:
       - name: "The Guardian Economics"
         url: "https://www.theguardian.com/business/economics/rss"
         tier: 1
+      - name: "The Guardian UK Business"
+        url: "https://www.theguardian.com/uk/business/rss"
+        tier: 1
+      - name: "FT UK"
+        url: "https://www.ft.com/world/uk?format=rss"
+        tier: 1
       - name: "Resolution Foundation"
         url: "https://www.resolutionfoundation.org/feed/"
         tier: 1
       - name: "BBC UK Business"
         url: "https://feeds.bbci.co.uk/news/business/rss.xml"
         tier: 1
+      - name: "City A.M."
+        url: "https://www.cityam.com/feed/"
+        tier: 2
       - name: "Computer Weekly UK IT"
         url: "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml"
         tier: 2
@@ -90,10 +108,13 @@ tracks:
   - id: "macro-energy-climate"
     title: "Macro, Energy & Climate"
     layer: "pull"
-    daily_cap: 2
+    daily_cap: 4
     feeds:
       - name: "FT Global Economy"
         url: "https://www.ft.com/global-economy?format=rss"
+        tier: 1
+      - name: "The Economist Finance"
+        url: "https://www.economist.com/finance-and-economics/rss.xml"
         tier: 1
       - name: "ECB Press Releases"
         url: "https://www.ecb.europa.eu/rss/press.html"
@@ -107,11 +128,17 @@ tracks:
       - name: "The Guardian Energy"
         url: "https://www.theguardian.com/environment/energy/rss"
         tier: 1
+      - name: "BBC Science & Environment"
+        url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+        tier: 1
+      - name: "CleanTechnica"
+        url: "https://cleantechnica.com/feed/"
+        tier: 2
 
   - id: "frontier-science"
     title: "Frontier Science 101"
     layer: "pull"
-    daily_cap: 2
+    daily_cap: 3
     feeds:
       - name: "Quanta Magazine"
         url: "https://www.quantamagazine.org/feed/"
@@ -129,7 +156,7 @@ tracks:
   - id: "pc-film-sff"
     title: "PC Gaming, Film & Sci-Fi"
     layer: "pull"
-    daily_cap: 2
+    daily_cap: 3
     feeds:
       - name: "Rock Paper Shotgun"
         url: "https://www.rockpapershotgun.com/feed"

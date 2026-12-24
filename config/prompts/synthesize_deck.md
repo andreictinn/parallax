@@ -14,7 +14,13 @@ You are the Senior Intelligence Writer for **Parallax**. Transform the verified 
 {{MATCHED_THREAD_JSON}}
 
 ## Synthesis Requirements
-1. Produce **exact 4 cards** in order: `signal`, `context`, `ripples`, `watch_next`.
+1. Produce **exact 4 cards** in order with these exact `slot` and `label` pairs (never invent labels like "Tailored Ripple Effects"):
+   - `signal` → `01 · Signal`
+   - `context` → `02 · Context`
+   - `ripples` → `03 · Ripples`
+   - `watch_next` → `04 · Watch Next`
 2. Keep each card concise (**≤ 65 words** across `body` and `bullets` combined) so each card fits cleanly on an Android viewport without vertical scrolling.
 3. Embed **2–4 inline explainers** (`3–5` for `frontier-science`) using the exact token format `{{term_id|Display Text}}` where `term_id` is `snake_case`.
+   - **High-signal educational bar:** Reserve explainers for genuinely informative *mechanisms, treaties, economic ratios, technical architectures, lesser-known institutions, or scientific principles* (e.g. `balance_of_payments`, `grid_balancing_costs`, `deterrence_by_denial`, `kv_cache`, `montreux_convention`).
+   - **Never** create explainers for obvious everyday terms or household acronyms a general news reader already knows (e.g. do NOT define `NATO`, `EU`, `ceasefire`, `inflation`, `drone`, or `critical infrastructure`).
 4. Populate `explainers[term_id]` for **every single** `{{term_id|...}}` token used anywhere in `cards`—zero orphaned tokens and zero unused explainer keys.

@@ -42,7 +42,7 @@ class EditionSettings(BaseModel):
 
     timezone: str = "Europe/London"
     lookback_hours: int = Field(ge=1, le=168, default=36)
-    max_total_decks: int = Field(ge=1, le=20, default=13)
+    max_total_decks: int = Field(ge=1, le=30, default=13)
     archive_window_days: int = Field(ge=1, le=30, default=7)
     ledger_memory_days: int = Field(ge=1, le=90, default=21)
 
