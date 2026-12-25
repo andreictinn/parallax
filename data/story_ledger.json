@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-24T12:32:38.199991Z",
+  "updated_at": "2026-12-25T12:18:34.962401Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -62,7 +62,7 @@
       "thread_id": "thr-enterprise-agent-finops",
       "thread_title": "Enterprise AI Agent Governance & Token Economics",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-25",
       "beats": [
         {
           "date": "2026-11-30",
@@ -75,6 +75,10 @@
         {
           "date": "2026-12-23",
           "summary": "QyrusAI leveraged Amazon Bedrock AgentCore and AWS Device Farm to achieve a 79% reduction in mobile testing costs."
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Amazon Bedrock AgentCore expanded its governance ecosystem by adding support for third-party security guardrails, decoupling policy decisions from agent execution code."
         }
       ]
     },
@@ -114,7 +118,7 @@
       "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
       "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "beats": [
         {
           "date": "2026-12-11",
@@ -135,6 +139,10 @@
         {
           "date": "2026-12-24",
           "summary": "Ukraine and Western allies pushed for a 48-hour Christmas ceasefire to be extended into a multi-week truce as holiday fighting paused."
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "A 48-hour Christmas truce between Russia and Ukraine held largely across frontlines despite localized violations, though the Kremlin rejected Western and Ukrainian calls for an extension."
         }
       ]
     },
@@ -878,7 +886,7 @@
       "thread_id": "thr-paradox-interactive-generative-ai-policy-man",
       "thread_title": "Paradox Interactive Generative AI Policy Mandate",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-25",
       "beats": [
         {
           "date": "2026-12-18",
@@ -891,6 +899,10 @@
         {
           "date": "2026-12-23",
           "summary": "The Elder Kings 2 modding team split from Crusader Kings 3 compatibility updates in protest of Paradox Interactive's generative AI mandate."
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "The Elder Kings 2 modding team officially split from Crusader Kings 3 compatibility updates in protest of Paradox Interactive's generative AI mandate."
         }
       ]
     },
@@ -1270,7 +1282,7 @@
       "thread_id": "thr-serbia-s-political-transition-and-student-mo",
       "thread_title": "Serbia's Political Transition and Student Movement Government Formation",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "beats": [
         {
           "date": "2026-12-23",
@@ -1279,6 +1291,10 @@
         {
           "date": "2026-12-24",
           "summary": "Serbia's Student List formally nominated former central bank governor Dejan \u0160o\u0161ki\u0107 for prime minister, two months after ousting Aleksandar Vu\u010di\u0107."
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Serbia holds presidential elections on December 27 with student-movement-backed Radomir Saicic poised to win as Vu\u010di\u0107's party enforces a boycott."
         }
       ]
     },
@@ -1354,11 +1370,15 @@
       "thread_id": "thr-aws-european-sovereign-cloud-partition-aware",
       "thread_title": "AWS European Sovereign Cloud Partition-Aware Infrastructure as Code",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "beats": [
         {
           "date": "2026-12-24",
           "summary": "AWS introduced esc-preflight and architectural principles enabling unified Terraform and CDK pipelines for the AWS European Sovereign Cloud."
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "AWS introduced esc-preflight and four architectural principles enabling unified Terraform and CDK pipelines for the AWS European Sovereign Cloud."
         }
       ]
     },
@@ -1366,11 +1386,15 @@
       "thread_id": "thr-ocean-powered-ai-datacenters-and-coastal-mar",
       "thread_title": "Ocean-Powered AI Datacenters and Coastal Marine Impact",
       "track_id": "macro-energy-climate",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "beats": [
         {
           "date": "2026-12-24",
           "summary": "Tech firms are proposing ocean-powered AI datacenters to bypass terrestrial grid constraints and freshwater cooling limits, sparking marine environmental and regulatory debates."
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Ocean-powered AI datacenters are advancing as a workaround for terrestrial grid and water limits, prompting fresh concerns over marine wildlife protection and regulatory oversight."
         }
       ]
     },
@@ -1378,11 +1402,15 @@
       "thread_id": "thr-danish-economic-resilience-amid-aggressive-g",
       "thread_title": "Danish Economic Resilience Amid Aggressive Green Targets",
       "track_id": "macro-energy-climate",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "beats": [
         {
           "date": "2026-12-24",
           "summary": "Denmark's growth minister Lars Aagaard reports that aggressive climate targets and livestock levies have not hindered national economic growth, maintaining strong employment and low public debt."
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Danish Growth Minister Lars Aagaard reaffirmed that aggressive climate targets and livestock levies have not hindered national economic growth, maintaining strong employment and low public debt."
         }
       ]
     },
@@ -1390,11 +1418,15 @@
       "thread_id": "thr-hollow-knight-silksong-steelslayer-expansion",
       "thread_title": "Hollow Knight Silksong Steelslayer Expansion Announcement",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "beats": [
         {
           "date": "2026-12-24",
           "summary": "Team Cherry announced Steelslayer, the second free expansion for Hollow Knight: Silksong, featuring new bosses and tools for next year."
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Team Cherry announced Steelslayer, a second free expansion for Hollow Knight: Silksong featuring new boss fights and tools, arriving next year."
         }
       ]
     },
@@ -1402,11 +1434,135 @@
       "thread_id": "thr-saber-interactive-star-wars-kotor-and-kotor-",
       "thread_title": "Saber Interactive Star Wars KOTOR and KOTOR 2 Remake Updates",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "beats": [
         {
           "date": "2026-12-24",
           "summary": "Saber Interactive CEO confirmed that a revival of Star Wars: Knights of the Old Republic 2 is highly likely following trailer details and store leaks for the main KOTOR Remake."
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Saber Interactive CEO confirmed that a revival of Star Wars: Knights of the Old Republic 2 is much more likely than not following ongoing KOTOR remake developments."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-finnish-border-security-interception-of-unma",
+      "thread_title": "Finnish Border Security Interception of Unmanned Cross-Border Object",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-25",
+      "beats": [
+        {
+          "date": "2026-12-25",
+          "summary": "Finnish authorities intercepted and destroyed an unmanned aerial object that crossed the eastern border from Russia, intensifying Nordic and Baltic security monitoring."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-zuora-production-trace-agent-optimization-wi",
+      "thread_title": "Zuora Production Trace Agent Optimization with Qwen and Bedrock AgentCore",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-25",
+      "beats": [
+        {
+          "date": "2026-12-25",
+          "summary": "Zuora successfully transitioned its incident-triage agent from proprietary models to Qwen3.6-27B using Amazon Bedrock AgentCore and Amazon SageMaker AI, raising P2 incident recall to 93.3% using live production traces."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-aws-and-sap-amazon-nova-post-training-for-en",
+      "thread_title": "AWS and SAP Amazon Nova Post-Training for Enterprise ABAP Code",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-25",
+      "beats": [
+        {
+          "date": "2026-12-25",
+          "summary": "AWS and SAP successfully post-trained Amazon Nova for proprietary ABAP and Ariba codebases using a two-stage adaptation recipe."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-mcr-property-bauhaus-manchester-office-acqui",
+      "thread_title": "MCR Property Bauhaus Manchester Office Acquisition",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-25",
+      "beats": [
+        {
+          "date": "2026-12-25",
+          "summary": "MCR Property Group concludes its 2026 acquisition drive by purchasing the 50,000 sq ft Bauhaus office building on Quay Street in Manchester."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-place-north-west-2026-year-in-review-and-q4-",
+      "thread_title": "Place North West 2026 Year-in-Review and Q4 Analysis",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-25",
+      "beats": [
+        {
+          "date": "2026-12-25",
+          "summary": "Place North West published its 2026 year-in-review series highlighting robust Q4 retail and regeneration activity across the North of England alongside top regional architectural renderings."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-energy-importing-nations-2026-fuel-cost-surg",
+      "thread_title": "Energy-Importing Nations 2026 Fuel Cost Surge",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-25",
+      "beats": [
+        {
+          "date": "2026-12-25",
+          "summary": "Energy-importing economies faced an extra $680 billion in fuel costs during 2026 due to conflict-driven shocks to Russian and Middle Eastern energy infrastructure."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-power-roll-printable-solar-efficiency-record",
+      "thread_title": "Power Roll Printable Solar Efficiency Record",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-25",
+      "beats": [
+        {
+          "date": "2026-12-25",
+          "summary": "Power Roll establishes a global efficiency record for its lightweight, printable solar film in collaboration with the UK National Physical Laboratory."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-custom-protein-scaffolds-guide-mineral-growt",
+      "thread_title": "Custom Protein Scaffolds Guide Mineral Growth",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-25",
+      "beats": [
+        {
+          "date": "2026-12-25",
+          "summary": "Researchers at the UW Medicine Institute for Protein Design have engineered custom protein scaffolds to guide inorganic mineral growth with atomic-level precision."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-kagome-quantum-magnet-fractional-magnetizati",
+      "thread_title": "Kagome Quantum Magnet Fractional Magnetization Plateau",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-25",
+      "beats": [
+        {
+          "date": "2026-12-25",
+          "summary": "Researchers at the University of Tokyo used 120-tesla magnetic fields to observe a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-laser-wavelength-control-of-molecular-electr",
+      "thread_title": "Laser Wavelength Control of Molecular Electron Emission",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-25",
+      "beats": [
+        {
+          "date": "2026-12-25",
+          "summary": "Researchers at Shizuoka University demonstrated that altering laser wavelength redirects electron emission from a single molecule without beam movement."
         }
       ]
     }

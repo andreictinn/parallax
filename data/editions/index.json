@@ -1,8 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-24T12:34:19.058465Z",
-  "latest_date": "2026-12-24",
+  "updated_at": "2026-12-25T12:20:34.585355Z",
+  "latest_date": "2026-12-25",
   "editions": [
+    {
+      "date": "2026-12-25",
+      "summary": "Christmas Truce Holds Across Frontlines as Kremlin Resists Extension; Amazon Bedrock AgentCore Expands Third-Party Guardrails Support; MCR Property Group Concludes 2026 Drive With Manchester Bauhaus Office Acquisition",
+      "deck_count": 20,
+      "core_count": 4
+    },
     {
       "date": "2026-12-24",
       "summary": "Ukraine and Allies Push for Extended Truce as Holiday Ceasefire Holds; Partition-Aware Terraform and CDK Pipelines for the AWS European Sovereign Cloud; Edward Mellor Advances 189-Flat Stockport HQ Transformation",
@@ -38,12 +44,6 @@
       "summary": "Japan Approves Major Defense Spending Boost Amid Rising Regional Friction With China; Simon Willison Releases Open Data Portal Search & Ingestion Plugins for Datasette; Second Mayfield Office Scheme 'The Poulton' Clears Planning Ahead of\u2026",
       "deck_count": 13,
       "core_count": 3
-    },
-    {
-      "date": "2026-12-18",
-      "summary": "US Congress Overrides Trump's Veto of Epstein Files Bill in Rare Bipartisan Stand; Merck and AWS Build Composable Serverless Clinical Data Layer; Blackburn Investor Vehicle Rescues Poundland in 10,500-Job Deal",
-      "deck_count": 9,
-      "core_count": 2
     }
   ]
 }
