@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T12:18:34.962401Z",
+  "updated_at": "2026-12-26T11:44:10.023137Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -62,7 +62,7 @@
       "thread_id": "thr-enterprise-agent-finops",
       "thread_title": "Enterprise AI Agent Governance & Token Economics",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-11-30",
@@ -79,6 +79,10 @@
         {
           "date": "2026-12-25",
           "summary": "Amazon Bedrock AgentCore expanded its governance ecosystem by adding support for third-party security guardrails, decoupling policy decisions from agent execution code."
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "Amazon Bedrock AgentCore expanded its governance ecosystem by integrating third-party security guardrails, decoupling policy decisions from agent code."
         }
       ]
     },
@@ -118,7 +122,7 @@
       "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
       "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-12-11",
@@ -143,6 +147,10 @@
         {
           "date": "2026-12-25",
           "summary": "A 48-hour Christmas truce between Russia and Ukraine held largely across frontlines despite localized violations, though the Kremlin rejected Western and Ukrainian calls for an extension."
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "Russia resumed missile strikes across Kyiv, Zaporizhzhia, and Odessa following the expiration of the 48-hour holiday truce and the Kremlin's rejection of an extension."
         }
       ]
     },
@@ -1198,11 +1206,15 @@
       "thread_id": "thr-anthropic-claude-5-6-frontier-models-and-pre",
       "thread_title": "Anthropic Claude 5.6 Frontier Models and Pretraining Research Safeguards",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-12-22",
           "summary": "Anthropic released Claude 5.6 Sonnet and Opus with record-breaking benchmark scores and lower costs, alongside strict new guardrails blocking models from assisting in LLM pretraining research."
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "Anthropic engineers highlight that Claude 5.6's excessive rule caution and guardrail over-compliance create significant workflow friction and productivity bottlenecks."
         }
       ]
     },
@@ -1282,7 +1294,7 @@
       "thread_id": "thr-serbia-s-political-transition-and-student-mo",
       "thread_title": "Serbia's Political Transition and Student Movement Government Formation",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-12-23",
@@ -1294,6 +1306,10 @@
         },
         {
           "date": "2026-12-25",
+          "summary": "Serbia holds presidential elections on December 27 with student-movement-backed Radomir Saicic poised to win as Vu\u010di\u0107's party enforces a boycott."
+        },
+        {
+          "date": "2026-12-26",
           "summary": "Serbia holds presidential elections on December 27 with student-movement-backed Radomir Saicic poised to win as Vu\u010di\u0107's party enforces a boycott."
         }
       ]
@@ -1370,7 +1386,7 @@
       "thread_id": "thr-aws-european-sovereign-cloud-partition-aware",
       "thread_title": "AWS European Sovereign Cloud Partition-Aware Infrastructure as Code",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-12-24",
@@ -1379,6 +1395,10 @@
         {
           "date": "2026-12-25",
           "summary": "AWS introduced esc-preflight and four architectural principles enabling unified Terraform and CDK pipelines for the AWS European Sovereign Cloud."
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "AWS introduced esc-preflight and four architectural principles enabling unified Terraform and CDK pipelines for the AWS European Sovereign Cloud."
         }
       ]
     },
@@ -1386,7 +1406,7 @@
       "thread_id": "thr-ocean-powered-ai-datacenters-and-coastal-mar",
       "thread_title": "Ocean-Powered AI Datacenters and Coastal Marine Impact",
       "track_id": "macro-energy-climate",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-12-24",
@@ -1395,6 +1415,10 @@
         {
           "date": "2026-12-25",
           "summary": "Ocean-powered AI datacenters are advancing as a workaround for terrestrial grid and water limits, prompting fresh concerns over marine wildlife protection and regulatory oversight."
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "Tech firms are advancing ocean-powered AI datacenters to bypass terrestrial grid and water limits, prompting fresh regulatory and marine environmental concerns."
         }
       ]
     },
@@ -1402,7 +1426,7 @@
       "thread_id": "thr-danish-economic-resilience-amid-aggressive-g",
       "thread_title": "Danish Economic Resilience Amid Aggressive Green Targets",
       "track_id": "macro-energy-climate",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-12-24",
@@ -1411,6 +1435,10 @@
         {
           "date": "2026-12-25",
           "summary": "Danish Growth Minister Lars Aagaard reaffirmed that aggressive climate targets and livestock levies have not hindered national economic growth, maintaining strong employment and low public debt."
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "Danish Growth Minister Lars Aagaard reaffirmed that aggressive climate targets and livestock levies have not hindered national economic growth, maintaining strong employment and low public debt."
         }
       ]
     },
@@ -1418,7 +1446,7 @@
       "thread_id": "thr-hollow-knight-silksong-steelslayer-expansion",
       "thread_title": "Hollow Knight Silksong Steelslayer Expansion Announcement",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-12-24",
@@ -1427,6 +1455,10 @@
         {
           "date": "2026-12-25",
           "summary": "Team Cherry announced Steelslayer, a second free expansion for Hollow Knight: Silksong featuring new boss fights and tools, arriving next year."
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "Team Cherry announced Steelslayer, the second free expansion for Hollow Knight: Silksong, featuring new lethal boss fights and tools for next year."
         }
       ]
     },
@@ -1434,7 +1466,7 @@
       "thread_id": "thr-saber-interactive-star-wars-kotor-and-kotor-",
       "thread_title": "Saber Interactive Star Wars KOTOR and KOTOR 2 Remake Updates",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-12-24",
@@ -1442,6 +1474,10 @@
         },
         {
           "date": "2026-12-25",
+          "summary": "Saber Interactive CEO confirmed that a revival of Star Wars: Knights of the Old Republic 2 is much more likely than not following ongoing KOTOR remake developments."
+        },
+        {
+          "date": "2026-12-26",
           "summary": "Saber Interactive CEO confirmed that a revival of Star Wars: Knights of the Old Republic 2 is much more likely than not following ongoing KOTOR remake developments."
         }
       ]
@@ -1510,11 +1546,15 @@
       "thread_id": "thr-energy-importing-nations-2026-fuel-cost-surg",
       "thread_title": "Energy-Importing Nations 2026 Fuel Cost Surge",
       "track_id": "macro-energy-climate",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-12-25",
           "summary": "Energy-importing economies faced an extra $680 billion in fuel costs during 2026 due to conflict-driven shocks to Russian and Middle Eastern energy infrastructure."
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "Energy-importing economies absorbed $680 billion in extra fuel costs during 2026 due to regional conflicts involving Iran and attacks on Russian oil infrastructure."
         }
       ]
     },
@@ -1534,10 +1574,14 @@
       "thread_id": "thr-custom-protein-scaffolds-guide-mineral-growt",
       "thread_title": "Custom Protein Scaffolds Guide Mineral Growth",
       "track_id": "frontier-science",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "beats": [
         {
           "date": "2026-12-25",
+          "summary": "Researchers at the UW Medicine Institute for Protein Design have engineered custom protein scaffolds to guide inorganic mineral growth with atomic-level precision."
+        },
+        {
+          "date": "2026-12-26",
           "summary": "Researchers at the UW Medicine Institute for Protein Design have engineered custom protein scaffolds to guide inorganic mineral growth with atomic-level precision."
         }
       ]
@@ -1563,6 +1607,90 @@
         {
           "date": "2026-12-25",
           "summary": "Researchers at Shizuoka University demonstrated that altering laser wavelength redirects electron emission from a single molecule without beam movement."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-belgium-s-political-crisis-and-royal-interve",
+      "thread_title": "Belgium's Political Crisis and Royal Intervention",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-26",
+      "beats": [
+        {
+          "date": "2026-12-26",
+          "summary": "King Philippe of Belgium issued a rare Christmas appeal to resolve the nation's severe political crisis and prime ministerial resignation."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-sudan-ethiopia-border-security-friction",
+      "thread_title": "Sudan-Ethiopia Border Security Friction",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-26",
+      "beats": [
+        {
+          "date": "2026-12-26",
+          "summary": "Sudan's army and RSF paramilitaries clashed near the Ethiopian border, resulting in cross-border artillery fire that injured dozens of civilians in Ethiopian towns."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-hpe-ai-powered-multicloud-finops-on-aws-quic",
+      "thread_title": "HPE AI-Powered Multicloud FinOps on AWS Quick",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-26",
+      "beats": [
+        {
+          "date": "2026-12-26",
+          "summary": "HPE deployed an AI-powered semantic layer on AWS to give engineers and executives self-service natural language visibility into multicloud costs."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-germany-chp-reform-and-hydrogen-market-limit",
+      "thread_title": "Germany CHP Reform and Hydrogen Market Limitations",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-26",
+      "beats": [
+        {
+          "date": "2026-12-26",
+          "summary": "Germany's cabinet-approved Combined Heat and Power subsidy reform scales back market expectations for hydrogen, signaling headwinds for industrial decarbonization and capital expenditure."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-neanderthal-cannibalism-rethink-via-science-",
+      "thread_title": "Neanderthal Cannibalism Rethink via Science Advances",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-26",
+      "beats": [
+        {
+          "date": "2026-12-26",
+          "summary": "A new study in Science Advances re-examines fossil evidence and challenges traditional assumptions of Neanderthal cannibalism."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-comprehensive-mammalian-brain-wiring-map",
+      "thread_title": "Comprehensive Mammalian Brain Wiring Map",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-26",
+      "beats": [
+        {
+          "date": "2026-12-26",
+          "summary": "An international research team featuring George Mason University scientists has released a detailed new mouse brain map, advancing our understanding of mammalian neural wiring and cellular connectivity."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-gen-ai-malware-attacks-target-vimm-s-lair-an",
+      "thread_title": "Gen-AI Malware Attacks Target Vimm's Lair and Brotato Steam Workshop",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-26",
+      "beats": [
+        {
+          "date": "2026-12-26",
+          "summary": "Gen-AI malware attacks compromised Vimm's Lair and the Brotato Steam Workshop page, highlighting rising automated supply chain risks in PC gaming."
         }
       ]
     }
