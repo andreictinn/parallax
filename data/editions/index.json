@@ -1,8 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-27T11:52:49.822074Z",
-  "latest_date": "2026-12-27",
+  "updated_at": "2026-12-28T14:28:35.264292Z",
+  "latest_date": "2026-12-28",
   "editions": [
+    {
+      "date": "2026-12-28",
+      "summary": "US Precision Strikes Hit Havana Naval Facility Amid Rising Friction; Airbus Files 10-Year Flight Plan to Migrate 100+ SAP Systems to the Cloud; Poundstretcher Braces for Administration Threatening 3,000 Jobs",
+      "deck_count": 19,
+      "core_count": 4
+    },
     {
       "date": "2026-12-27",
       "summary": "Israeli Strike Kills Top Hezbollah Commander Amid Regional Tensions; Anthropic Engineers Detail Guardrail Friction and Over-Compliance in Claude 5.6; Floating AI Datacenters Spark Marine Battles Over Grid Escape",
@@ -36,12 +42,6 @@
     {
       "date": "2026-12-22",
       "summary": "Crimean Bridge Rail Suspension Severely Disrupts Russian Supply Lines; Anthropic Drops Claude 5.6 With Record Benchmark Scores and Strict Pretraining Ban; Clarion and Manchester Ink 400-Home Gorton Accord",
-      "deck_count": 10,
-      "core_count": 3
-    },
-    {
-      "date": "2026-12-21",
-      "summary": "Fresh Ukrainian Strikes on Crimean Bridge Sever Russian Rail Links; Simon Willison Releases Datasette Lite Web Component for Browser-Based SQLite; Tameside Acquires Land to Unlock 300,000 sq ft Ashton Moss Advanced Manufacturing Hub",
       "deck_count": 10,
       "core_count": 3
     }

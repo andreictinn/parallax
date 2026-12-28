@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-27T11:51:19.745843Z",
+  "updated_at": "2026-12-28T14:25:23.267265Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -1210,7 +1210,7 @@
       "thread_id": "thr-anthropic-claude-5-6-frontier-models-and-pre",
       "thread_title": "Anthropic Claude 5.6 Frontier Models and Pretraining Research Safeguards",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "beats": [
         {
           "date": "2026-12-22",
@@ -1223,6 +1223,10 @@
         {
           "date": "2026-12-27",
           "summary": "Anthropic engineers revealed that Claude 5.6's strict rule over-compliance and paranoid safety guardrails create internal developer friction and data-pruning bottlenecks."
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Anthropic engineers highlighted that Claude 5.6's strict guardrail over-compliance creates significant internal developer friction and data-pruning bottlenecks."
         }
       ]
     },
@@ -1302,7 +1306,7 @@
       "thread_id": "thr-serbia-s-political-transition-and-student-mo",
       "thread_title": "Serbia's Political Transition and Student Movement Government Formation",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "beats": [
         {
           "date": "2026-12-23",
@@ -1323,6 +1327,10 @@
         {
           "date": "2026-12-27",
           "summary": "Serbia held presidential elections on December 27 with student-movement-backed Radomir Saicic favored to win amidst an opposition boycott by Vucic's party and the backdrop of recent factory explosions."
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Radomir Sai\u010di\u0107 won Serbia's December presidential election in a landslide following an opposition boycott, firmly cementing the Student List movement's control over the executive and legislative branches."
         }
       ]
     },
@@ -1502,11 +1510,15 @@
       "thread_id": "thr-finnish-border-security-interception-of-unma",
       "thread_title": "Finnish Border Security Interception of Unmanned Cross-Border Object",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-28",
       "beats": [
         {
           "date": "2026-12-25",
           "summary": "Finnish authorities intercepted and destroyed an unmanned aerial object that crossed the eastern border from Russia, intensifying Nordic and Baltic security monitoring."
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Finland launched a formal investigation into a new suspected Russian territorial airspace violation, following closely on the heels of previous border interceptions."
         }
       ]
     },
@@ -1718,11 +1730,15 @@
       "thread_id": "thr-hezbollah-israel-escalation-leadership-strik",
       "thread_title": "Hezbollah-Israel Escalation & Leadership Strikes",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "beats": [
         {
           "date": "2026-12-27",
           "summary": "An Israeli airstrike killed Hezbollah's top military commander under Prime Minister Gadi Eisenkot, prompting strikes in the Bekaa Valley and sparking severe domestic transport disruptions in Beirut."
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Israel expanded airstrikes into Lebanon's eastern Bekaa Valley following evacuation warnings, directly following a targeted strike that killed a senior Hezbollah commander near Beirut."
         }
       ]
     },
@@ -1730,11 +1746,15 @@
       "thread_id": "thr-us-cuba-strategic-friction-regime-stability",
       "thread_title": "US-Cuba Strategic Friction & Regime Stability",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "beats": [
         {
           "date": "2026-12-27",
           "summary": "US UN Ambassador Mike Waltz publicly described Cuba's regime as shaky amid rising speculation regarding potential US military and strategic pressure in the Caribbean."
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "US forces executed precision strikes against a naval facility in Havana, marking a major material escalation from previous diplomatic friction and rhetoric."
         }
       ]
     },
@@ -1790,10 +1810,14 @@
       "thread_id": "thr-uk-green-hydrogen-industrial-decarbonization",
       "thread_title": "UK Green Hydrogen Industrial Decarbonization",
       "track_id": "macro-energy-climate",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "beats": [
         {
           "date": "2026-12-27",
+          "summary": "A UK brickworks facility is transitioning its gas kilns to green hydrogen to bypass volatile fossil fuel supply chains driven by geopolitical instability."
+        },
+        {
+          "date": "2026-12-28",
           "summary": "A UK brickworks facility is transitioning its gas kilns to green hydrogen to bypass volatile fossil fuel supply chains driven by geopolitical instability."
         }
       ]
@@ -1862,11 +1886,159 @@
       "thread_id": "thr-robert-eggers-werwulf-release-and-cinematogr",
       "thread_title": "Robert Eggers Werwulf Release and Cinematography",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "beats": [
         {
           "date": "2026-12-27",
           "summary": "Robert Eggers' 'Werwulf' opened at the holiday box office with $2.3 million, backed by unique orthochromatic-inspired cinematography."
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Robert Eggers' hard-R horror film 'Werwulf' opened to $20 million over the Christmas holiday, validating his orthochromatic cinematography experiment."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-airbus-10-year-sap-cloud-migration-strategy",
+      "thread_title": "Airbus 10-Year SAP Cloud Migration Strategy",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "Airbus launches a 10-year enterprise migration plan to consolidate over 100 legacy SAP systems into roughly 30 modernized S/4 HANA cloud applications."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-hpc-infrastructure-challenges-in-the-ai-era",
+      "thread_title": "HPC Infrastructure Challenges in the AI Era",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "The enterprise AI boom is forcing practitioners to confront classical high-performance computing rack and cluster scaling challenges."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-coding-agents-and-enterprise-technical-debt-",
+      "thread_title": "Coding Agents and Enterprise Technical Debt Realignment",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "Coding agents are altering enterprise technical debt economics by turning complex multi-file refactoring into prompt-driven background tasks."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-poundstretcher-administration-threat",
+      "thread_title": "Poundstretcher Administration Threat",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "Poundstretcher faces impending administration, putting 3,000 high street jobs at risk and threatening regional retail centers."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-ai-data-center-energy-backlash-and-sourcing-",
+      "thread_title": "AI Data Center Energy Backlash and Sourcing Pressures",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "In 2026, mounting public backlash against the massive energy footprint of AI data centers began forcing a reassessment of future tech infrastructure siting and grid strategy."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-us-balcony-plug-in-solar-regulatory-expansio",
+      "thread_title": "US Balcony Plug-In Solar Regulatory Expansion",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "Over 30 US states pursued legislation in 2026 to legalize portable plug-in balcony solar, replicating established European adoption models."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-baaja-reforms-and-distributed-energy-growth",
+      "thread_title": "BAAJA Reforms and Distributed Energy Growth",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "New BAAJA distributed energy resource reforms have bolstered localized solar and storage while closing the door on coal power revivals in the US."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-lens-inspired-approach-for-giant-quantum-sta",
+      "thread_title": "Lens-Inspired Approach for Giant Quantum States",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "Researchers proposed a lens-inspired method to prepare giant quantum states with over 10,000 photons, advancing optical quantum information processing and measurement tools."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-comparative-animal-vocalization-and-joy-expr",
+      "thread_title": "Comparative Animal Vocalization and Joy Expressions",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "A new PNAS study shows that kea parrots and dolphins use specific acoustic signals, previously linked only to play, to express positive states in broader contexts."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-real-world-myrmecopathogenic-fungus-corpse-d",
+      "thread_title": "Real-World Myrmecopathogenic Fungus Corpse Dynamics",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "A new study reveals that real-world zombie-ant fungi preserve infected insect corpses far longer than expected by reinforcing host tissue against decay."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-kingdom-hearts-4-2027-launch-confirmation",
+      "thread_title": "Kingdom Hearts 4 2027 Launch Confirmation",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "Square Enix co-director Tai Yasue confirmed Kingdom Hearts 4 will officially launch in 2027."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-pokemon-winds-and-waves-development-status-a",
+      "thread_title": "Pokemon Winds and Waves Development Status and Leaks",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-28",
+      "beats": [
+        {
+          "date": "2026-12-28",
+          "summary": "Game Freak confirmed Pok\u00e9mon Winds and Waves development is progressing strongly with a 2027 release window after holiday gameplay leaks."
         }
       ]
     }
