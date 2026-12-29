@@ -56,6 +56,12 @@ export interface StoryDeck {
   cards: [DeckCard, DeckCard, DeckCard, DeckCard];
   explainers: Record<string, InlineExplainer>;
   sources: SourceCitation[];
+  /** True if every cited source belongs to one publisher. Absent in older editions. */
+  single_source?: boolean | null;
+}
+
+export function isSingleSource(deck: StoryDeck): boolean {
+  return deck.single_source ?? deck.sources.length === 1;
 }
 
 export interface Track {

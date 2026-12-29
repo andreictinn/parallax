@@ -189,6 +189,19 @@
           "minItems": 1,
           "title": "Sources",
           "type": "array"
+        },
+        "single_source": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "True if every cited source belongs to one publisher. None in editions made before this was measured.",
+          "title": "Single Source"
         }
       },
       "required": [

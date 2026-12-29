@@ -37,6 +37,7 @@ from pipeline.models import (
     StoryLedger,
     Track,
 )
+from pipeline.source_bar import core_objection, label_deck_sources, measure_sources
 from pipeline.synthesizer import DEFAULT_MODEL, GeminiSynthesizer
 
 logger = logging.getLogger(__name__)
@@ -141,6 +142,7 @@ class TrackDiagnostics:
     dropped_unmatched_refs: int = 0
     dropped_validation: int = 0
     dropped_errors: int = 0
+    dropped_sourcing: int = 0
     notes: list[str] = field(default_factory=list)
 
 
@@ -177,7 +179,12 @@ def format_job_summary(
             ]
         )
         for st in track_stats:
-            drops = st.dropped_unmatched_refs + st.dropped_validation + st.dropped_errors
+            drops = (
+                st.dropped_unmatched_refs
+                + st.dropped_validation
+                + st.dropped_errors
+                + st.dropped_sourcing
+            )
             lines.append(
                 f"| {st.title} | {st.published} / {st.daily_cap} | {st.ingested} | "
                 f"{st.triaged} | {st.healthy_feeds}/{st.total_feeds} | {drops} |"
@@ -250,6 +257,7 @@ async def run_pipeline(
     published_tracks: list[Track] = []
     track_stats: list[TrackDiagnostics] = []
     remaining_budget = config.sources.edition_settings.max_total_decks
+    core_exceptions_left = config.sources.edition_settings.core_single_source_limit
 
     for position, (track_cfg, (items, health)) in enumerate(
         zip(config.sources.tracks, ingest_results, strict=True)
@@ -348,6 +356,14 @@ async def run_pipeline(
                     cluster.item_ids,
                 )
                 continue
+
+            # Check before writing the story, to avoid a wasted AI call
+            is_core = track_cfg.layer == "push"
+            strength = measure_sources(cluster_items, track_cfg)
+            if is_core and (reason := core_objection(strength, core_exceptions_left)):
+                stats.dropped_sourcing += 1
+                stats.notes.append(f"'{cluster.cluster_title}' left out of Core: {reason}.")
+                continue
             try:
                 synthesized = synthesizer.synthesize_cluster(
                     edition_date=target_date,
@@ -372,6 +388,15 @@ async def run_pipeline(
                 )
                 continue
             deck, beat_summary = synthesized
+
+            # Check again, because the story may cite fewer sources than it was given
+            strength = label_deck_sources(deck, cluster_items, track_cfg)
+            if is_core and (reason := core_objection(strength, core_exceptions_left)):
+                stats.dropped_sourcing += 1
+                stats.notes.append(f"'{cluster.cluster_title}' left out of Core: {reason}.")
+                continue
+            if is_core and strength.is_single:
+                core_exceptions_left -= 1
             decks.append(deck)
             covered_today.extend(cluster_items)
             remaining_budget -= 1

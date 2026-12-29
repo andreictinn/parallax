@@ -48,6 +48,7 @@ import type {
   StoryThread,
   TrackId,
 } from './types/edition';
+import { isSingleSource } from './types/edition';
 import type {
   MicrolearningModule,
   ModuleManifestEntry,
@@ -60,6 +61,7 @@ import { LearnView } from './components/LearnView';
 import { ModuleReaderModal } from './components/ModuleReaderModal';
 import { RecallReviewModal } from './components/RecallReviewModal';
 import { SettingsSheet } from './components/SettingsSheet';
+import { SingleSourceLabel } from './components/SingleSourceLabel';
 import { ThreadSheet } from './components/ThreadSheet';
 
 const DOCK_TRACK_LABELS: Record<TrackId, string> = {
@@ -1020,6 +1022,11 @@ export function App() {
                             <h3 className="font-serif story-headline font-bold text-ink leading-snug group-hover:text-accent transition-colors">
                               {deck.headline}
                             </h3>
+                            {isSingleSource(deck) && (
+                              <div className="mt-2">
+                                <SingleSourceLabel />
+                              </div>
+                            )}
 
                             {leadPreview && (
                               <p className="mt-2 story-preview text-muted leading-relaxed line-clamp-2">

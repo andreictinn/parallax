@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Versioned migration path for learning data, and a safe phone-update guide in `docs/operations.md`.
 
 ### Changed
+- Stories that rely on one publisher are labelled "Single source" in the app. Core needs two separate publishers, with at most one tier-1 exception a day. Feeds from the same publisher count as one, and outlet names now come from the feed list, not the AI.
 - Lowered the story limits: 10 per edition (was 23), Core 3 (was 5), other tracks 2 (was 3–4). They are ceilings, not targets, and a busy day keeps a place for every track with articles.
 
 ### Fixed

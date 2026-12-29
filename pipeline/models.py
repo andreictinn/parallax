@@ -106,6 +106,13 @@ class StoryDeck(BaseModel):
         ),
     )
     sources: list[SourceCitation] = Field(min_length=1)
+    single_source: bool | None = Field(
+        default=None,
+        description=(
+            "True if every cited source belongs to one publisher. "
+            "None in editions made before this was measured."
+        ),
+    )
 
 
 class Track(BaseModel):

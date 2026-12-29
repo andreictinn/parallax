@@ -4,13 +4,15 @@ import { Haptics, ImpactStyle, NotificationType } from '@capacitor/haptics';
 import { isNativeCapacitorRuntime } from '../lib/api';
 import { parseInlineTokens } from '../lib/tokens';
 import { sanitizeExternalUrl } from '../lib/url';
-import type {
-  CardSlot,
-  InlineExplainer,
-  StoryDeck,
-  StoryThread,
+import {
+  isSingleSource,
+  type CardSlot,
+  type InlineExplainer,
+  type StoryDeck,
+  type StoryThread,
 } from '../types/edition';
 import { RichTextWithExplainers } from './RichTextWithExplainers';
+import { SingleSourceLabel } from './SingleSourceLabel';
 
 interface DeckReaderModalProps {
   deck: StoryDeck;
@@ -275,6 +277,11 @@ export function DeckReaderModal({
             <h2 className="font-serif text-lg sm:text-xl font-bold text-ink leading-snug">
               {deck.headline}
             </h2>
+            {isSingleSource(deck) && (
+              <div className="mt-2">
+                <SingleSourceLabel />
+              </div>
+            )}
           </div>
         ) : (
           <div className="text-xs text-muted truncate mb-2.5">
@@ -327,12 +334,18 @@ export function DeckReaderModal({
               </ul>
             )}
 
-            {/* Card 4: Verified Grounded Sources */}
+            {/* Card 4: Sources */}
             {activeCard.slot === 'watch_next' && deck.sources.length > 0 && (
               <div className="mt-5 pt-4 border-t border-line">
                 <div className="text-xs font-semibold uppercase tracking-wider text-muted mb-2.5">
-                  Grounded Sources ({String(deck.sources.length)})
+                  Sources ({String(deck.sources.length)})
                 </div>
+                {isSingleSource(deck) && (
+                  <p className="mb-2.5 text-xs text-muted leading-relaxed">
+                    This story relies on one publisher. No second one confirms
+                    it here.
+                  </p>
+                )}
                 <ul className="space-y-2">
                   {deck.sources.map((src, sIdx) => {
                     const safeUrl = sanitizeExternalUrl(src.url);

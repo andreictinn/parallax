@@ -25,6 +25,8 @@ class FeedConfig(BaseModel):
     name: str = Field(min_length=1)
     url: str = Field(pattern=r"^https://")
     tier: int = Field(ge=1, le=2)
+    # Set when several feeds belong to one publisher; otherwise the feed name is used
+    publisher: str | None = Field(default=None, min_length=1)
 
 
 class TrackConfig(BaseModel):
@@ -43,6 +45,7 @@ class EditionSettings(BaseModel):
     timezone: str = "Europe/London"
     lookback_hours: int = Field(ge=1, le=168, default=36)
     max_total_decks: int = Field(ge=1, le=30, default=10)
+    core_single_source_limit: int = Field(ge=0, le=5, default=1)
     archive_window_days: int = Field(ge=1, le=30, default=7)
     ledger_memory_days: int = Field(ge=1, le=90, default=21)
 

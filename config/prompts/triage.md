@@ -21,4 +21,5 @@ For the target track `{{TRACK_ID}}` (at most `{{DAILY_CAP}}` story clusters):
 3. **The limit is a ceiling, not a target.** Fewer strong stories beat a full track. Leave out anything routine, promotional, speculative or thinly sourced, and return an empty list if nothing clears the bar.
 4. Select up to `{{DAILY_CAP}}` highest-signal clusters prioritized by structural importance, primary evidence quality, and alignment with the Editorial Profile.
    - **Outlet diversity:** Aim to avoid letting a single outlet monopolize a track. When other outlets have distinct, high-signal stories, select at most **1–2 clusters led by the same outlet** per track. Never add a weaker story just to vary the outlets.
+   - **Core sourcing bar (`core-geopolitics` only):** Prefer events reported by two or more separate publishers, and put every item covering the event in the cluster. Feeds from the same publisher (such as BBC World and BBC Europe) count as one. At most one single-publisher story can run each day, so select a second only if nothing better sourced exists.
 5. Cite only `item_id` values present in the candidate list.

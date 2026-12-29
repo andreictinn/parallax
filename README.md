@@ -15,7 +15,7 @@ Most news products fail in one of two ways: **infinite-scroll headline feeds** t
 
 **Parallax** applies **Lean "just-in-time" pull principles** and **microlearning UX** to daily intelligence:
 - **Finite Morning Ritual (~3 mins):** One **Push** track (*Core: Geopolitics & IR*) capped at 3 essential stories, paired with 5 optional **Pull** tabs (*Enterprise AI & Cloud*, *UK, North West & Money*, *Macro, Energy & Climate*, *Frontier Science 101*, and *PC Gaming, Film & Sci-Fi*).
-- **4-Card Swipeable Decks:** Every story is distilled from multiple primary sources into four structured cards: *The Signal* → *Structural Context* → *Tailored Ripple Effects* → *Watch Next & Grounded Sources*.
+- **4-Card Swipeable Decks:** Every story is distilled from the news feeds it cites into four structured cards: *The Signal* → *Structural Context* → *Tailored Ripple Effects* → *Watch Next & Grounded Sources*.
 - **0ms Pre-Baked Microlearning:** Inline dotted terms open instant offline **Tap-to-Explain** bottom sheets, while ongoing sagas link to a rolling **`"Previously on..."` Story Ledger**—all pre-computed at 05:30 UK time with zero live server latency.
 - **Warm Editorial Craft:** *Warm Paper & Burgundy Ink* (`#FAF6F0` / `#9E2A2B`) by day; *Espresso OLED* (`#12100E`) by night, packaged as a standalone Android APK via Capacitor.
 
@@ -62,7 +62,7 @@ flowchart LR
 
 1. **Contract-First Architecture:** [`schemas/edition.v1.json`](schemas/edition.v1.json) acts as the strict versioned contract between Pydantic v2 (`pipeline/`) and TypeScript (`web/`), ensuring offline cached editions remain backwards-compatible across UI deployments.
 2. **Prompts as Declarative Data:** Zero editorial prompts or source URLs are hardcoded in Python. Tuning tone, track caps, or RSS sources requires only declarative edits in [`config/`](config/).
-3. **Two-Stage Context Engineering:** Rather than stuffing 150 raw RSS items into a single prompt ("lost in the middle" degradation), Stage 1 deduplicates candidates against a 21-day `story_ledger.json`, and Stage 2 synthesizes only the winning multi-source cluster per deck.
+3. **Two-Stage Context Engineering:** Rather than stuffing 150 raw RSS items into a single prompt ("lost in the middle" degradation), Stage 1 deduplicates candidates against a 21-day `story_ledger.json`, and Stage 2 writes each story from its own source items. Core stories need two separate publishers, with at most one labelled single-source exception a day.
 4. **Deterministic Anti-Hallucination Gates (Poka-Yoke):** Before any edition commits to `main`, code-level validators verify card count, mobile word-count budgets (≤65 words/card), 100% referential integrity on `{{term_id|Text}}` explainers, and **100% URL provenance** (every cited URL must exist verbatim in that morning's fetched RSS bundle).
 5. **OWASP LLM01 & LLM05 Hardening:** Untrusted RSS feeds are stripped of HTML/scripts and isolated inside `<untrusted_rss_item>` delimiters; the frontend renders inline tokens via deterministic AST/token parsing (`zero dangerouslySetInnerHTML`) and enforces `https://` link allowlists.
 

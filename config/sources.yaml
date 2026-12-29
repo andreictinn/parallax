@@ -6,6 +6,8 @@ edition_settings:
   lookback_hours: 72
   # Limits are ceilings, not targets. A quiet day publishes fewer stories.
   max_total_decks: 10
+  # Core stories need two separate publishers. This many a day may have one, if it is tier 1.
+  core_single_source_limit: 1
   archive_window_days: 7
   ledger_memory_days: 21
 
@@ -16,9 +18,11 @@ tracks:
     daily_cap: 3
     feeds:
       - name: "BBC World"
+        publisher: "BBC"
         url: "https://feeds.bbci.co.uk/news/world/rss.xml"
         tier: 1
       - name: "BBC Europe"
+        publisher: "BBC"
         url: "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
         tier: 1
       - name: "Deutsche Welle World"
@@ -52,9 +56,11 @@ tracks:
         url: "https://feeds.arstechnica.com/arstechnica/technology-lab"
         tier: 1
       - name: "AWS Architecture Blog"
+        publisher: "AWS"
         url: "https://aws.amazon.com/blogs/architecture/feed/"
         tier: 1
       - name: "AWS Machine Learning Blog"
+        publisher: "AWS"
         url: "https://aws.amazon.com/blogs/machine-learning/feed/"
         tier: 1
       - name: "Google Cloud Blog"
@@ -82,18 +88,22 @@ tracks:
         url: "https://www.bankofengland.co.uk/rss/news"
         tier: 1
       - name: "The Guardian Economics"
+        publisher: "The Guardian"
         url: "https://www.theguardian.com/business/economics/rss"
         tier: 1
       - name: "The Guardian UK Business"
+        publisher: "The Guardian"
         url: "https://www.theguardian.com/uk/business/rss"
         tier: 1
       - name: "FT UK"
+        publisher: "Financial Times"
         url: "https://www.ft.com/world/uk?format=rss"
         tier: 1
       - name: "Resolution Foundation"
         url: "https://www.resolutionfoundation.org/feed/"
         tier: 1
       - name: "BBC UK Business"
+        publisher: "BBC"
         url: "https://feeds.bbci.co.uk/news/business/rss.xml"
         tier: 1
       - name: "City A.M."
@@ -112,6 +122,7 @@ tracks:
     daily_cap: 2
     feeds:
       - name: "FT Global Economy"
+        publisher: "Financial Times"
         url: "https://www.ft.com/global-economy?format=rss"
         tier: 1
       - name: "The Economist Finance"
@@ -127,9 +138,11 @@ tracks:
         url: "https://www.canarymedia.com/rss.rss"
         tier: 1
       - name: "The Guardian Energy"
+        publisher: "The Guardian"
         url: "https://www.theguardian.com/environment/energy/rss"
         tier: 1
       - name: "BBC Science & Environment"
+        publisher: "BBC"
         url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
         tier: 1
       - name: "CleanTechnica"

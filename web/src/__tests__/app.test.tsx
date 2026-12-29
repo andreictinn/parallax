@@ -99,7 +99,7 @@ describe('Parallax Android Editorial UI (Flow A)', () => {
 
     fireEvent.click(screen.getByRole('button', { name: /Next Card \(4\/4\)/i }));
     expect(screen.getByText('04 · Watch Next')).toBeInTheDocument();
-    expect(screen.getByText(/Grounded Sources/i)).toBeInTheDocument();
+    expect(screen.getByText(/^Sources \(/)).toBeInTheDocument();
 
     // 5. Complete & return to list — verify read progress updated to 1 of 3 Core Read
     fireEvent.click(screen.getByRole('button', { name: /Brief Complete/i }));
