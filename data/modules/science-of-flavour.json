@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "id": "science-of-flavour",
+  "pillar_id": "science-craft-wonder",
+  "pillar_title": "Science, Craft & Everyday Wonder",
+  "title": "The Science of Flavour: Salt, Fat, Acid & Heat",
+  "learning_goal": "Taste a dish you are cooking and immediately diagnose which of the four elements will make it sing.",
+  "depth": "practitioner",
+  "estimated_minutes": 4,
+  "generated_at": "2026-12-29T13:45:00Z",
+  "cards": [
+    {
+      "label": "01 · Mental Model",
+      "title": "Forget memorising recipes. Learn the four dials.",
+      "body": "Chef Samin Nosrat noticed that every great kitchen on earth tunes the same four levers: Salt, Fat, Acid, and Heat.",
+      "bullets": [
+        "Salt turns up the volume on existing aroma and sweetness.",
+        "Fat carries flavour molecules and coats the tongue smoothly."
+      ]
+    },
+    {
+      "label": "02 · Missing Spark",
+      "title": "Why home-cooked soup tastes fine instead of vivid",
+      "body": "When dinner tastes strangely dull even after proper salting, you rarely need exotic spices—you almost always need {{acid_brightening|acid brightening}}.",
+      "bullets": [
+        "Lemon juice, vinegar, or yoghurt slices right through heavy richness.",
+        "Chefs quietly finish stews and roasts with acid right before serving."
+      ]
+    },
+    {
+      "label": "03 · Kitchen Chemistry",
+      "title": "Heat is transformation, not just temperature",
+      "body": "High, dry heat unlocks the {{maillard_reaction|Maillard reaction}}, turning pale surfaces into savoury golden crust, while gentle wet heat melts tough fibres tender.",
+      "bullets": [
+        "Overcrowding a pan traps steam and kills golden browning.",
+        "Give mushrooms or meat space so moisture evaporates cleanly."
+      ]
+    },
+    {
+      "label": "04 · Takeaway",
+      "title": "Run a ten-second taste check before plating",
+      "body": "Taste one spoonful at the stove: bland means add salt; thin or harsh means add fat; heavy or flat means add a splash of acid.",
+      "bullets": [
+        "Four simple dials unlock confident improvisation without a recipe."
+      ]
+    }
+  ],
+  "explainers": {
+    "acid_brightening": {
+      "term": "Acid Brightening",
+      "category": "Culinary Science",
+      "definition": "Adding a small hit of citrus, vinegar, wine, or fermented dairy at the end of cooking to contrast salt and fat.",
+      "why_it_matters": "Stimulates salivation and makes heavy dishes feel crisp and balanced rather than sour."
+    },
+    "maillard_reaction": {
+      "term": "Maillard Reaction",
+      "category": "Food Chemistry",
+      "definition": "A cascade of reactions between amino acids and sugars above ~140°C producing hundreds of nutty, roasted, umami aroma compounds.",
+      "why_it_matters": "Explains why seared steak, toast, and roasted coffee taste vastly richer than boiled equivalents."
+    }
+  },
+  "recall_questions": [
+    {
+      "id": "rc-flavour-1",
+      "question": "What distinct job does each of Salt, Fat, Acid, and Heat perform in cooking?",
+      "answer": "Salt amplifies flavour, fat carries aroma and coats the palate, acid brightens heaviness, and heat transforms texture and creates Maillard browning."
+    },
+    {
+      "id": "rc-flavour-2",
+      "question": "When a dish still tastes 'flat' even after salting it properly, what element is almost always missing?",
+      "answer": "A splash of acid (such as lemon juice or vinegar) to brighten the flavours and cut through richness."
+    }
+  ]
+}

@@ -43,3 +43,9 @@
 ## 4. Git & Change Management
 - **Workflow:** Solo + Agent Trunk-Based Development on `main` with atomic **Conventional Commits** (`feat:`, `fix:`, `docs:`, `config:`, `test:`, `ci:`, `chore:`).
 - **Definition of Done:** All relevant linters, strict type checks, unit tests, and schema drift checks pass before committing, and `CHANGELOG.md` is updated at milestone boundaries.
+
+## 5. Session Close-Out Protocol
+When the owner says **"close out the session"** (or similar wrap-up cue):
+1. Update `PROJECT_STATUS.md` (keep ≤20 lines: current stage/version, last shipped, active blockers, next smallest action, and `Last Updated` date)—this serves as the live status summary.
+2. Verify quality gates pass, then stage and commit (Conventional Commit). Ask the owner before pushing to GitHub.
+3. Output a short, scannable **Session Summary** (what shipped, commit hash/push status, and next smallest action).

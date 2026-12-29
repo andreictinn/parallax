@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "id": "why-empires-overstretch",
+  "pillar_id": "history-power",
+  "pillar_title": "History, Power & Civilizations",
+  "title": "Why Empires Overstretch (From Rome to the Cold War)",
+  "learning_goal": "Understand how imperial expansion creates rising maintenance costs that eventually outpace the resources that funded it.",
+  "depth": "101",
+  "estimated_minutes": 4,
+  "generated_at": "2026-12-29T13:45:00Z",
+  "cards": [
+    {
+      "label": "01 · The Hook",
+      "title": "Winning is cheap. Keeping is expensive.",
+      "body": "Conquering a new province makes a great parade. Paying garrisons and policing quiet frontiers for two centuries is the silent killer historian Paul Kennedy called {{imperial_overstretch|imperial overstretch}}.",
+      "bullets": [
+        "Every new border adds two new neighbours to worry about.",
+        "Security bills compound long after the victory speeches end."
+      ]
+    },
+    {
+      "label": "02 · Everyday Analogy",
+      "title": "The country mansion you cannot afford to heat",
+      "body": "Imagine winning a forty-room estate on an ordinary salary. Within five years the roof leaks, heating eats your paycheque, and you borrow just to mow the lawn.",
+      "bullets": [
+        "Rome patrolled from Scotland to Iraq on horse-speed logistics.",
+        "Late-Soviet defence commitments consumed roughly 15–20% of output."
+      ]
+    },
+    {
+      "label": "03 · The Trap",
+      "title": "Why superpowers almost never downsize early",
+      "body": "Retreating looks like weakness to rivals and betrayal to allies. Leaders keep borrowing or taxing their productive core until {{fiscal_exhaustion|fiscal exhaustion}} hollows the state from inside.",
+      "bullets": [
+        "Prestige commitments linger long after their economic value fades.",
+        "Decline looks boring right until a small crisis tips the balance."
+      ]
+    },
+    {
+      "label": "04 · Takeaway",
+      "title": "Audit the maintenance bill, not the trophy",
+      "body": "Whether reading history or judging an ambitious project, ask one question: is the economic engine still growing faster than the promises attached to it?",
+      "bullets": [
+        "Empires rarely fall in one battle; overhead wears them down first."
+      ]
+    }
+  ],
+  "explainers": {
+    "imperial_overstretch": {
+      "term": "Imperial Overstretch",
+      "category": "Grand Strategy",
+      "definition": "Paul Kennedy's concept describing when an empire's global military and administrative obligations grow faster than the economic base paying for them.",
+      "why_it_matters": "It explains why great powers often appear most dominant right before their finances snap."
+    },
+    "fiscal_exhaustion": {
+      "term": "Fiscal Exhaustion",
+      "category": "Political Economy",
+      "definition": "When servicing past debts, garrisons, and subsidies crowds out investment in infrastructure, trade, and innovation at home.",
+      "why_it_matters": "Internal hollowing almost always precedes visible external defeat."
+    }
+  },
+  "recall_questions": [
+    {
+      "id": "rc-empires-overstretch-1",
+      "question": "What is Paul Kennedy's concept of 'imperial overstretch'?",
+      "answer": "When the ongoing cost of defending an empire's borders and external commitments outgrows the domestic economic engine sustaining them."
+    },
+    {
+      "id": "rc-empires-overstretch-2",
+      "question": "Why is imperial decline rarely caused by a single dramatic battle?",
+      "answer": "Because collapse is usually driven by slow fiscal, logistical, and institutional exhaustion long before the final shock arrives."
+    }
+  ]
+}

@@ -9,3 +9,4 @@ Immutable lightweight records capturing significant architectural choices in **P
 | [ADR-003](003-offline-first-android-webapk.md) | Offline-First Android Chrome WebAPK Over Native Store App | Accepted |
 | [ADR-004](004-two-stage-grounded-synthesis-and-gates.md) | Two-Stage Context Funnel & Deterministic Poka-Yoke Gates | Accepted |
 | [ADR-005](005-capacitor-native-android-apk.md) | Native Android APK Packaging via Capacitor | Accepted |
+| [ADR-006](006-microlearning-fsrs-and-local-telemetry.md) | Client-Side FSRS Microlearning & On-Device Activity Telemetry | Accepted |

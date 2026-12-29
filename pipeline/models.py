@@ -237,3 +237,101 @@ class SynthesizedDeckOutput(BaseModel):
         max_length=240,
         description="One-sentence factual beat summary for story_ledger.json.",
     )
+
+
+# --- v2.0 Evergreen Microlearning Module Contract (`schemas/modules.v1.json`) ---
+
+PillarId = Literal[
+    "history-power",
+    "human-nature-eq",
+    "mental-models",
+    "plain-english-tech",
+    "science-craft-wonder",
+]
+ModuleDepth = Literal["101", "practitioner"]
+ModuleStatus = Literal["available", "queued"]
+
+
+class ModuleCard(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    label: str = Field(min_length=1, max_length=40)
+    title: str = Field(min_length=1, max_length=100)
+    body: str = Field(
+        min_length=1,
+        description=(
+            "Warm, concise narrative paragraph (~60 words) supporting "
+            "{{term_id|Display Text}} inline tokens."
+        ),
+    )
+    bullets: list[str] = Field(
+        default_factory=list,
+        max_length=4,
+        description=(
+            "Optional crisp bullet takeaways supporting {{term_id|Display Text}} inline tokens."
+        ),
+    )
+
+
+class RecallQuestion(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    id: str = Field(pattern=r"^[a-z0-9-]+$", max_length=80)
+    question: str = Field(min_length=1, max_length=220)
+    answer: str = Field(min_length=1, max_length=360)
+
+
+class MicrolearningModule(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    schema_version: Literal["1.0"] = Field(
+        default="1.0",
+        description="Contract version for offline microlearning module parsing.",
+    )
+    id: str = Field(pattern=r"^[a-z0-9-]+$", max_length=80)
+    pillar_id: PillarId
+    pillar_title: str = Field(min_length=1, max_length=80)
+    title: str = Field(min_length=1, max_length=120)
+    learning_goal: str = Field(min_length=1, max_length=240)
+    depth: ModuleDepth
+    estimated_minutes: int = Field(ge=2, le=8)
+    generated_at: str = Field(min_length=1)
+    cards: list[ModuleCard] = Field(
+        min_length=4,
+        max_length=6,
+        description="4 to 6 swipeable teaching cards (~60 words per card).",
+    )
+    explainers: dict[str, InlineExplainer] = Field(
+        default_factory=dict,
+        description=(
+            "Lookup map keyed by term_id for every {{term_id|Display Text}} token used in cards."
+        ),
+    )
+    recall_questions: list[RecallQuestion] = Field(
+        min_length=1,
+        max_length=2,
+        description="1 to 2 active-recall checks scheduled locally via ts-fsrs.",
+    )
+
+
+class ModuleManifestEntry(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    id: str = Field(pattern=r"^[a-z0-9-]+$", max_length=80)
+    pillar_id: PillarId
+    pillar_title: str = Field(min_length=1, max_length=80)
+    title: str = Field(min_length=1, max_length=120)
+    learning_goal: str = Field(min_length=1, max_length=240)
+    depth: ModuleDepth
+    estimated_minutes: int = Field(ge=2, le=8)
+    status: ModuleStatus
+    card_count: int = Field(ge=0, le=6)
+    recall_count: int = Field(ge=0, le=2)
+
+
+class ModulesManifest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    schema_version: Literal["1.0"] = "1.0"
+    updated_at: str = Field(min_length=1)
+    modules: list[ModuleManifestEntry] = Field(default_factory=list)

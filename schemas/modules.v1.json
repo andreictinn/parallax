@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://parallax.local/schemas/modules.v1.json",
+  "title": "MicrolearningModule",
+  "description": "Versioned contract for evergreen microlearning decks and recall checks between the Parallax Python pipeline and client-side ts-fsrs scheduler.",
+  "$defs": {
+    "InlineExplainer": {
+      "additionalProperties": false,
+      "properties": {
+        "term": {
+          "minLength": 1,
+          "title": "Term",
+          "type": "string"
+        },
+        "category": {
+          "minLength": 1,
+          "title": "Category",
+          "type": "string"
+        },
+        "definition": {
+          "minLength": 1,
+          "title": "Definition",
+          "type": "string"
+        },
+        "why_it_matters": {
+          "minLength": 1,
+          "title": "Why It Matters",
+          "type": "string"
+        }
+      },
+      "required": [
+        "term",
+        "category",
+        "definition",
+        "why_it_matters"
+      ],
+      "title": "InlineExplainer",
+      "type": "object"
+    },
+    "ModuleCard": {
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "maxLength": 40,
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "body": {
+          "description": "Warm, concise narrative paragraph (~60 words) supporting {{term_id|Display Text}} inline tokens.",
+          "minLength": 1,
+          "title": "Body",
+          "type": "string"
+        },
+        "bullets": {
+          "description": "Optional crisp bullet takeaways supporting {{term_id|Display Text}} inline tokens.",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4,
+          "title": "Bullets",
+          "type": "array"
+        }
+      },
+      "required": [
+        "label",
+        "title",
+        "body"
+      ],
+      "title": "ModuleCard",
+      "type": "object"
+    },
+    "RecallQuestion": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 80,
+          "pattern": "^[a-z0-9-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "question": {
+          "maxLength": 220,
+          "minLength": 1,
+          "title": "Question",
+          "type": "string"
+        },
+        "answer": {
+          "maxLength": 360,
+          "minLength": 1,
+          "title": "Answer",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "question",
+        "answer"
+      ],
+      "title": "RecallQuestion",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "description": "Contract version for offline microlearning module parsing.",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "id": {
+      "maxLength": 80,
+      "pattern": "^[a-z0-9-]+$",
+      "title": "Id",
+      "type": "string"
+    },
+    "pillar_id": {
+      "enum": [
+        "history-power",
+        "human-nature-eq",
+        "mental-models",
+        "plain-english-tech",
+        "science-craft-wonder"
+      ],
+      "title": "Pillar Id",
+      "type": "string"
+    },
+    "pillar_title": {
+      "maxLength": 80,
+      "minLength": 1,
+      "title": "Pillar Title",
+      "type": "string"
+    },
+    "title": {
+      "maxLength": 120,
+      "minLength": 1,
+      "title": "Title",
+      "type": "string"
+    },
+    "learning_goal": {
+      "maxLength": 240,
+      "minLength": 1,
+      "title": "Learning Goal",
+      "type": "string"
+    },
+    "depth": {
+      "enum": [
+        "101",
+        "practitioner"
+      ],
+      "title": "Depth",
+      "type": "string"
+    },
+    "estimated_minutes": {
+      "maximum": 8,
+      "minimum": 2,
+      "title": "Estimated Minutes",
+      "type": "integer"
+    },
+    "generated_at": {
+      "minLength": 1,
+      "title": "Generated At",
+      "type": "string"
+    },
+    "cards": {
+      "description": "4 to 6 swipeable teaching cards (~60 words per card).",
+      "items": {
+        "$ref": "#/$defs/ModuleCard"
+      },
+      "maxItems": 6,
+      "minItems": 4,
+      "title": "Cards",
+      "type": "array"
+    },
+    "explainers": {
+      "additionalProperties": {
+        "$ref": "#/$defs/InlineExplainer"
+      },
+      "description": "Lookup map keyed by term_id for every {{term_id|Display Text}} token used in cards.",
+      "title": "Explainers",
+      "type": "object"
+    },
+    "recall_questions": {
+      "description": "1 to 2 active-recall checks scheduled locally via ts-fsrs.",
+      "items": {
+        "$ref": "#/$defs/RecallQuestion"
+      },
+      "maxItems": 2,
+      "minItems": 1,
+      "title": "Recall Questions",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "pillar_id",
+    "pillar_title",
+    "title",
+    "learning_goal",
+    "depth",
+    "estimated_minutes",
+    "generated_at",
+    "cards",
+    "recall_questions"
+  ],
+  "type": "object"
+}

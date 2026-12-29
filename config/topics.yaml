@@ -1,0 +1,212 @@
+# Parallax v2.0 — Personal Microlearning Curriculum
+# Declarative topic registry and editorial tone constraints for evergreen modules.
+
+editorial_guidelines:
+  tone: >
+    Smart-generalist, warm, witty, and perceptive: vivid everyday
+    analogies, crisp structure, light dry humour, zero corporate cheerleading,
+    and zero academic fluff.
+  card_constraints:
+    cards_per_module: "4-6"
+    words_per_card: 60
+    max_words_per_card: 70
+    read_time_minutes: "3-5"
+    recall_questions: "1-2"
+  exclude:
+    - Coding syntax, code snippets, or framework-specific developer tutorials
+    - Hustle-culture or generic self-help clichés (e.g., "wake up at 5am", grindset)
+    - Work/career exam prep (no professional certification or exam prep)
+    - Narrow one-off news trivia that won't matter in 6 months
+
+pillars:
+  - id: "history-power"
+    title: "History, Power & Civilizations"
+  - id: "human-nature-eq"
+    title: "Human Nature, EQ & Presence"
+  - id: "mental-models"
+    title: "Mental Models & Clear Thinking"
+  - id: "plain-english-tech"
+    title: "How Things Actually Work"
+  - id: "science-craft-wonder"
+    title: "Science, Craft & Everyday Wonder"
+
+topics:
+  # ─────────────────────────────────────────────
+  # PILLAR 1: History, Power & Civilizations
+  # ─────────────────────────────────────────────
+  - id: "why-empires-overstretch"
+    pillar_id: "history-power"
+    pillar: "History, Power & Civilizations"
+    title: "Why Empires Overstretch (From Rome to the Cold War)"
+    learning_goal: "Understand how imperial expansion creates rising maintenance costs that eventually outpace the resources that funded it."
+    depth: "101"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Paul Kennedy's 'imperial overstretch': when the cost of defending borders and commitments exceeds the economic engine sustaining them."
+      - "Decline is rarely one dramatic battle—it is usually slow fiscal, logistical, and institutional exhaustion."
+
+  - id: "thucydides-trap"
+    pillar_id: "history-power"
+    pillar: "History, Power & Civilizations"
+    title: "The Thucydides Trap: Why Rising Powers Trigger War"
+    learning_goal: "Recognize the structural fear dynamic between an established power and a rising rival, from Athens vs. Sparta to modern geopolitics."
+    depth: "101"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Thucydides' core insight: war often erupts not from evil intent, but from the fear a rising power inspires in an established one."
+      - "Small third-party crises act as sparks only when rival alliances are already locked into rigid commitments."
+
+  - id: "roads-printing-sea-lanes"
+    pillar_id: "history-power"
+    pillar: "History, Power & Civilizations"
+    title: "How Roads, Printing & Sea Lanes Built Modern Power"
+    learning_goal: "See how breakthroughs in moving people, goods, and ideas repeatedly redraw who holds power in society."
+    depth: "101"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Infrastructure is never neutral: Roman roads centralized empire, while the printing press decentralized authority."
+      - "Control of bottlenecks (chokepoints, trade routes, information networks) often matters more than raw territory."
+
+  # ─────────────────────────────────────────────
+  # PILLAR 2: Human Nature, EQ & Presence
+  # ─────────────────────────────────────────────
+  - id: "healthy-boundaries-without-guilt"
+    pillar_id: "human-nature-eq"
+    pillar: "Human Nature, EQ & Presence"
+    title: "Healthy Boundaries Without Guilt (Staying Kind Without Overcommitting)"
+    learning_goal: "Learn how to stay warm and supportive in relationships without absorbing one-sided emotional labour."
+    depth: "practitioner"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Compassion without boundaries breeds quiet resentment; clear limits protect the relationship rather than harming it."
+      - "Empathy means understanding someone's storm without stepping inside it and taking responsibility for fixing it."
+
+  - id: "buddhist-non-attachment"
+    pillar_id: "human-nature-eq"
+    pillar: "Human Nature, EQ & Presence"
+    title: "Buddhist Non-Attachment (Letting Go Without Going Numb)"
+    learning_goal: "Distinguish healthy care and engagement from clinging, and use that distinction to stay steady under pressure."
+    depth: "101"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Non-attachment is not apathy—it means caring deeply about your actions while loosening your grip on outcomes you cannot control."
+      - "Suffering often comes from the 'second arrow': the story and resistance we add on top of an already unpleasant event."
+
+  - id: "narrative-identity"
+    pillar_id: "human-nature-eq"
+    pillar: "Human Nature, EQ & Presence"
+    title: "Narrative Identity: How the Stories We Tell Become Who We Are"
+    learning_goal: "Spot how unconscious identity labels ('I'm bad at maths', 'I'm not creative') quietly steer daily choices."
+    depth: "101"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Humans act to stay consistent with their self-story; updating an outdated label unlocks behaviour change faster than willpower."
+      - "Separating a temporary state ('I feel tired today') from a fixed identity ('I am lazy') creates room to grow."
+
+  # ─────────────────────────────────────────────
+  # PILLAR 3: Mental Models & Clear Thinking
+  # ─────────────────────────────────────────────
+  - id: "satisficing-vs-maximizing"
+    pillar_id: "mental-models"
+    pillar: "Mental Models & Clear Thinking"
+    title: "Satisficing vs. Maximizing: Why 'Good Enough' Wins"
+    learning_goal: "Know when to stop researching and commit to a solid option instead of chasing an imaginary 100% optimal choice."
+    depth: "practitioner"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Maximizers spend far more time and feel worse afterward due to regret; satisficers pick 3 criteria, take the first match, and move on."
+      - "Reserve deep analysis for irreversible 'one-way door' decisions—use fast, good-enough rules for reversible 'two-way doors'."
+
+  - id: "second-order-thinking"
+    pillar_id: "mental-models"
+    pillar: "Mental Models & Clear Thinking"
+    title: "Second-Order Thinking: Seeing the Ripple After the Splash"
+    learning_goal: "Habitually ask 'and then what?' so you catch downstream consequences before committing to a tempting quick fix."
+    depth: "101"
+    estimated_minutes: 3
+    key_takeaways:
+      - "First-order thinking asks what feels good right now; second-order thinking asks what happens next week or next year because of it."
+      - "Easy short-term wins frequently hide compounding long-term costs, while small upfront friction often pays recurring dividends."
+
+  - id: "goodharts-law"
+    pillar_id: "mental-models"
+    pillar: "Mental Models & Clear Thinking"
+    title: "Goodhart's Law: Why Clever Metrics Always Backfire"
+    learning_goal: "Understand how measuring human behaviour changes it—often in hilariously unintended ways."
+    depth: "101"
+    estimated_minutes: 3
+    key_takeaways:
+      - "Goodhart's Law: 'When a measure becomes a target, it ceases to be a good measure' (people optimize the score, not the goal)."
+      - "The Cobra Effect: poorly designed incentives can reward people for secretly creating more of the exact problem you tried to solve."
+
+  # ─────────────────────────────────────────────
+  # PILLAR 4: How Things Actually Work (Plain-English Tech & AI)
+  # ─────────────────────────────────────────────
+  - id: "how-llms-actually-think"
+    pillar_id: "plain-english-tech"
+    pillar: "How Things Actually Work"
+    title: "How LLMs Actually 'Think' (And Why They Hallucinate)"
+    learning_goal: "Hold a clear mental model of next-token prediction so you know when to trust AI and when to verify it."
+    depth: "101"
+    estimated_minutes: 4
+    key_takeaways:
+      - "LLMs predict plausible continuations from patterns rather than looking up verified facts—hallucination is confident guesswork, not lying."
+      - "Grounding an AI with explicit source text and narrow constraints dramatically reduces made-up details."
+
+  - id: "apis-and-contracts"
+    pillar_id: "plain-english-tech"
+    pillar: "How Things Actually Work"
+    title: "APIs & Contracts: The Invisible Waiters of the Internet"
+    learning_goal: "Explain in plain English how apps talk to each other behind the scenes without knowing each other's internals."
+    depth: "101"
+    estimated_minutes: 4
+    key_takeaways:
+      - "An API is a restaurant menu and waiter: your app asks for a structured item, and the kitchen returns a predictable response without exposing the kitchen."
+      - "A 'schema/contract' is the strict agreement on what shape the data must take so neither side crashes when talking."
+
+  - id: "deterministic-vs-probabilistic-ai"
+    pillar_id: "plain-english-tech"
+    pillar: "How Things Actually Work"
+    title: "Deterministic Code vs. Probabilistic AI: Knowing Which Tool Fits"
+    learning_goal: "Recognize which parts of a digital product should use strict, predictable rules and which parts actually need AI."
+    depth: "101"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Deterministic code gives the exact same output every time (ideal for math, dates, filtering, and money); AI is probabilistic (ideal for synthesis and nuance)."
+      - "Great AI products wrap probabilistic models inside deterministic guardrails rather than asking the AI to do everything."
+
+  # ─────────────────────────────────────────────
+  # PILLAR 5: Science, Craft & Everyday Wonder
+  # ─────────────────────────────────────────────
+  - id: "science-of-flavour"
+    pillar_id: "science-craft-wonder"
+    pillar: "Science, Craft & Everyday Wonder"
+    title: "The Science of Flavour: Salt, Fat, Acid & Heat"
+    learning_goal: "Taste a dish you are cooking and immediately diagnose which of the four elements will make it sing."
+    depth: "practitioner"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Salt amplifies flavour, fat carries aroma and coats the palate, acid brightens heaviness, and heat transforms texture and sweetness (Maillard browning)."
+      - "When a home-cooked meal tastes 'flat' even after salting, a splash of acid (lemon, vinegar) is almost always the missing spark."
+
+  - id: "why-great-strategy-games-hook-us"
+    pillar_id: "science-craft-wonder"
+    pillar: "Science, Craft & Everyday Wonder"
+    title: "Why Great Strategy Games Hook Us (Meaningful Choices & Loops)"
+    learning_goal: "Spot the core design principles that turn simple rules into deeply absorbing strategy games."
+    depth: "101"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Sid Meier's rule: a great game is 'a series of interesting decisions' where every option has a real trade-off rather than one obvious best move."
+      - "Tight feedback loops (small action -> clear outcome -> tempting next risk) create flow far more reliably than massive graphics or complex lore."
+
+  - id: "the-fermi-paradox"
+    pillar_id: "science-craft-wonder"
+    pillar: "Science, Craft & Everyday Wonder"
+    title: "The Fermi Paradox: If the Universe Is Huge, Where Is Everybody?"
+    learning_goal: "Understand the famous contradiction between cosmic probability and cosmic silence—and the Great Filter hypothesis."
+    depth: "101"
+    estimated_minutes: 4
+    key_takeaways:
+      - "Given billions of Sun-like stars older than ours, alien civilizations should be statistically common—yet we observe total silence."
+      - "The Great Filter asks whether the hardest hurdle for life is already behind us (rare origin of complex life) or still ahead of us (civilizations self-destructing)."

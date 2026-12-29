@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "id": "satisficing-vs-maximizing",
+  "pillar_id": "mental-models",
+  "pillar_title": "Mental Models & Clear Thinking",
+  "title": "Satisficing vs. Maximizing: Why 'Good Enough' Wins",
+  "learning_goal": "Know when to stop researching and commit to a solid option instead of chasing an imaginary 100% optimal choice.",
+  "depth": "practitioner",
+  "estimated_minutes": 4,
+  "generated_at": "2026-12-29T13:45:00Z",
+  "cards": [
+    {
+      "label": "01 · The Paradox",
+      "title": "Why forty-seven browser tabs make you miserable",
+      "body": "You need decent headphones. Three hours later you are comparing frequency graphs on forums and feeling exhausted. Nobel laureate Herbert Simon contrasted maximizing with {{satisficing|satisficing}}.",
+      "bullets": [
+        "Maximizers hunt for the theoretical #1 option on earth.",
+        "Satisficers set three clear criteria and buy the first match."
+      ]
+    },
+    {
+      "label": "02 · The Evidence",
+      "title": "Slightly better specs, noticeably worse mood",
+      "body": "Psychologist Barry Schwartz showed that maximizers occasionally land objectively better deals yet feel measurably less happy afterward.",
+      "bullets": [
+        "Every minor flaw reminds maximizers of twelve unchosen alternatives.",
+        "Satisficers close the tabs once decided, starving buyer's remorse."
+      ]
+    },
+    {
+      "label": "03 · Decision Filter",
+      "title": "Match your effort to the door type",
+      "body": "Save deep research for permanent life commitments, not a {{two_way_door|two-way door}} like picking a weekend hotel, dinner spot, or note-taking app.",
+      "bullets": [
+        "Irreversible one-way door: slow down and compare thoroughly.",
+        "Reversible two-way door: decide in ten minutes and move on."
+      ]
+    },
+    {
+      "label": "04 · Takeaway",
+      "title": "Write your three rules before opening tab one",
+      "body": "Before researching any everyday purchase or plan, jot down three non-negotiables. The moment an option clears all three, take it and reclaim your evening.",
+      "bullets": [
+        "Perfectionism on small choices is procrastination in a suit."
+      ]
+    }
+  ],
+  "explainers": {
+    "satisficing": {
+      "term": "Satisficing",
+      "category": "Decision Science",
+      "definition": "A blend of 'satisfy' and 'suffice' coined by Herbert Simon: choosing the first option that meets your threshold rather than scanning every possibility.",
+      "why_it_matters": "Protects attention and boosts post-decision contentment."
+    },
+    "two_way_door": {
+      "term": "Two-Way Door Decision",
+      "category": "Mental Model",
+      "definition": "A reversible choice you can undo or swap cheaply if it disappoints, unlike a high-stakes one-way door.",
+      "why_it_matters": "Most daily overthinking happens when we treat two-way doors like permanent commitments."
+    }
+  },
+  "recall_questions": [
+    {
+      "id": "rc-satisficing-1",
+      "question": "Why do maximizers often feel worse afterward than satisficers, even when they pick well?",
+      "answer": "They spend far more time searching and keep comparing their choice against imagined alternatives afterward, fueling regret."
+    },
+    {
+      "id": "rc-satisficing-2",
+      "question": "When should you maximize versus satisfice?",
+      "answer": "Reserve deep analysis for irreversible 'one-way door' decisions, and use fast, three-criteria satisficing rules for reversible 'two-way doors'."
+    }
+  ]
+}

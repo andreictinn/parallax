@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "id": "deterministic-vs-probabilistic-ai",
+  "pillar_id": "plain-english-tech",
+  "pillar_title": "How Things Actually Work",
+  "title": "Deterministic Code vs. Probabilistic AI: Knowing Which Tool Fits",
+  "learning_goal": "Recognize which parts of a digital product should use strict, predictable rules and which parts actually need AI.",
+  "depth": "101",
+  "estimated_minutes": 4,
+  "generated_at": "2026-12-29T13:45:00Z",
+  "cards": [
+    {
+      "label": "01 · Mental Model",
+      "title": "A pocket calculator versus a sharp colleague",
+      "body": "Ask a calculator for 19 × 47 and you want the exact same answer every time—that is {{deterministic_code|deterministic code}}. Ask someone to distil a messy article into four takeaways and you want {{probabilistic_ai|probabilistic AI}}.",
+      "bullets": [
+        "Deterministic tools follow fixed rules with zero surprise.",
+        "Probabilistic models weigh patterns to make educated judgements."
+      ]
+    },
+    {
+      "label": "02 · Common Blunder",
+      "title": "Hiring a novelist to balance your tax return",
+      "body": "Many fragile AI apps ask the language model to count words, calculate dates, check permissions, and invent URLs—tasks where creativity is actively harmful.",
+      "bullets": [
+        "Use AI for messy language, synthesis, tone, and analogy.",
+        "Use plain rules for arithmetic, schedules, money, and security."
+      ]
+    },
+    {
+      "label": "03 · Architecture",
+      "title": "Wrap the creative brain inside boring guardrails",
+      "body": "Reliable products let AI draft the nuanced content, then force that draft past strict deterministic checks before a user ever sees it.",
+      "bullets": [
+        "AI handles the ambiguous heavy lifting.",
+        "Strict code acts as the unbribable bouncer at the door."
+      ]
+    },
+    {
+      "label": "04 · Takeaway",
+      "title": "Split every problem into nuance and certainty",
+      "body": "Whenever you evaluate an AI workflow, draw a clean line: hand fuzzy judgement to the model, and keep facts, math, and limits in predictable code.",
+      "bullets": [
+        "Certainty belongs to rules; nuance belongs to AI."
+      ]
+    }
+  ],
+  "explainers": {
+    "deterministic_code": {
+      "term": "Deterministic Code",
+      "category": "Software Fundamentals",
+      "definition": "Classical rule-based logic where identical input always produces the exact same output, 100% of the time.",
+      "why_it_matters": "Essential for anything involving dates, payments, schemas, or safety gates."
+    },
+    "probabilistic_ai": {
+      "term": "Probabilistic AI",
+      "category": "AI Fundamentals",
+      "definition": "Statistical models that sample plausible outputs based on learned patterns rather than executing fixed if/then formulas.",
+      "why_it_matters": "Unlocks human-like synthesis on unstructured text, but requires guardrails against confident errors."
+    }
+  },
+  "recall_questions": [
+    {
+      "id": "rc-det-prob-1",
+      "question": "Which tasks belong in deterministic code versus probabilistic AI?",
+      "answer": "Deterministic code fits math, dates, filtering, and money where identical outputs are required; probabilistic AI fits synthesis, language, and nuance."
+    },
+    {
+      "id": "rc-det-prob-2",
+      "question": "How do dependable AI products combine probabilistic models with deterministic code?",
+      "answer": "They wrap the probabilistic AI inside deterministic guardrails—letting AI draft synthesis while strict code validates schemas, limits, and provenance."
+    }
+  ]
+}

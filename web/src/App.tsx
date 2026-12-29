@@ -4,10 +4,29 @@ import { SystemBars, SystemBarsStyle } from '@capacitor/core';
 import {
   fetchDailyEdition,
   fetchEditionIndex,
+  fetchMicrolearningModule,
+  fetchModulesManifest,
   formatEditionDateLong,
   formatEditionDateShort,
   isNativeCapacitorRuntime,
 } from './lib/api';
+import {
+  appendActivityEvent,
+  buildLearningExportJson,
+  getDueRecallSummary,
+  hydrateLearningStoreFromPreferences,
+  loadLearningStore,
+  markModuleCompleted,
+  parseLearningStoreJson,
+  rateRecallCard,
+  saveLearningStore,
+  setRecallCardArchived,
+  type AppMode,
+  type ParallaxLearningStore,
+  type RecallCardMeta,
+  type RecallRatingLabel,
+  type StoredRecallCard,
+} from './lib/learning';
 import {
   loadLocalState,
   saveLocalState,
@@ -26,9 +45,17 @@ import type {
   StoryThread,
   TrackId,
 } from './types/edition';
+import type {
+  MicrolearningModule,
+  ModuleManifestEntry,
+  ModulesManifest,
+} from './types/modules';
 import { DeckReaderModal } from './components/DeckReaderModal';
 import { EditionSwitcherSheet } from './components/EditionSwitcherSheet';
 import { ExplainerSheet } from './components/ExplainerSheet';
+import { LearnView } from './components/LearnView';
+import { ModuleReaderModal } from './components/ModuleReaderModal';
+import { RecallReviewModal } from './components/RecallReviewModal';
 import { SettingsSheet } from './components/SettingsSheet';
 import { ThreadSheet } from './components/ThreadSheet';
 
@@ -51,15 +78,34 @@ export function App() {
   const [localState, setLocalState] = useState<Required<ParallaxLocalState>>(
     () => loadLocalState(),
   );
+  const [learningStore, setLearningStore] = useState<ParallaxLearningStore>(
+    () => loadLearningStore(),
+  );
+  const [mode, setMode] = useState<AppMode>('briefing');
+
+  // Briefing states
   const [editionIndex, setEditionIndex] = useState<EditionIndex | null>(null);
   const [activeDate, setActiveDate] = useState<string>('');
   const [edition, setEdition] = useState<DailyEdition | null>(null);
   const [activeTrackId, setActiveTrackId] = useState<TrackId>(
     () => localState.defaultTrack,
   );
-
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
+
+  // Microlearning states
+  const [modulesManifest, setModulesManifest] =
+    useState<ModulesManifest | null>(null);
+  const [modulesLoading, setModulesLoading] = useState<boolean>(false);
+  const [modulesError, setModulesError] = useState<string | null>(null);
+  const [openingModuleId, setOpeningModuleId] = useState<string | null>(null);
+  const [activeModule, setActiveModule] = useState<MicrolearningModule | null>(
+    null,
+  );
+  const [reviewSessionQueue, setReviewSessionQueue] = useState<
+    StoredRecallCard[] | null
+  >(null);
+
   const [isOffline, setIsOffline] = useState<boolean>(
     typeof navigator !== 'undefined' ? !navigator.onLine : false,
   );
@@ -80,6 +126,31 @@ export function App() {
     () => getSurfaceMeta(localState.theme),
     [localState.theme],
   );
+
+  const dueSummary = useMemo(
+    () => getDueRecallSummary(learningStore),
+    [learningStore],
+  );
+
+  // Hydrate durable Android SharedPreferences for FSRS & telemetry on mount
+  useEffect(() => {
+    let cancelled = false;
+    void hydrateLearningStoreFromPreferences(learningStore).then((restored) => {
+      if (!cancelled && restored) {
+        setLearningStore(restored);
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+    // Run once on cold boot
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Persist learning store whenever FSRS records or telemetry events change
+  useEffect(() => {
+    saveLearningStore(learningStore);
+  }, [learningStore]);
 
   // Sync reading surface + accent + text size + Android native system bars
   useEffect(() => {
@@ -140,6 +211,12 @@ export function App() {
         setIsSwitcherOpen(false);
       } else if (activeDeck) {
         setActiveDeck(null);
+      } else if (activeModule) {
+        setActiveModule(null);
+      } else if (reviewSessionQueue) {
+        setReviewSessionQueue(null);
+      } else if (mode === 'learn') {
+        setMode('briefing');
       } else {
         void CapApp.exitApp();
       }
@@ -160,16 +237,19 @@ export function App() {
   }, [
     activeDeck,
     activeExplainer,
+    activeModule,
     activeThread,
     isSettingsOpen,
     isSwitcherOpen,
+    mode,
+    reviewSessionQueue,
   ]);
 
   const openDeck = useCallback((deck: StoryDeck) => {
     setActiveDeck(deck);
   }, []);
 
-  // Initial index load
+  // Initial briefing index load + quiet modules manifest prefetch
   useEffect(() => {
     let cancelled = false;
     async function init() {
@@ -202,11 +282,55 @@ export function App() {
         setLoading(false);
       }
     }
+
     void init();
+    void fetchModulesManifest()
+      .then((manifest) => {
+        if (!cancelled) {
+          setModulesManifest(manifest);
+        }
+      })
+      .catch(() => {
+        // Silent prefetch fallback; explicit error shown only if Learn tab fails to load
+      });
+
     return () => {
       cancelled = true;
     };
   }, []);
+
+  // Ensure modules manifest is loaded when switching to Learn mode
+  useEffect(() => {
+    if (mode !== 'learn' || modulesManifest) return;
+    let cancelled = false;
+    setModulesLoading(true);
+    setModulesError(null);
+
+    void fetchModulesManifest()
+      .then((manifest) => {
+        if (!cancelled) {
+          setModulesManifest(manifest);
+        }
+      })
+      .catch((err: unknown) => {
+        if (!cancelled) {
+          setModulesError(
+            err instanceof Error
+              ? err.message
+              : 'Unable to load microlearning library.',
+          );
+        }
+      })
+      .finally(() => {
+        if (!cancelled) {
+          setModulesLoading(false);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [mode, modulesManifest]);
 
   // Foreground resume sync for 05:30 UK daily editions
   useEffect(() => {
@@ -228,6 +352,11 @@ export function App() {
           if (nextLatest && nextLatest > activeDate) {
             setActiveDate(nextLatest);
           }
+        })
+        .catch(() => {});
+      void fetchModulesManifest()
+        .then((manifest) => {
+          setModulesManifest(manifest);
         })
         .catch(() => {});
     }).then((handle) => {
@@ -281,6 +410,23 @@ export function App() {
     };
   }, [activeDate]);
 
+  const switchMode = useCallback(
+    (nextMode: AppMode) => {
+      if (nextMode === mode) return;
+      setMode(nextMode);
+      setLearningStore((prev) =>
+        appendActivityEvent(prev, {
+          type: 'mode_switched',
+          at: new Date().toISOString(),
+          toMode: nextMode,
+          dueCount: getDueRecallSummary(prev).totalDueCount,
+        }),
+      );
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+    [mode],
+  );
+
   const setSurface = useCallback((nextSurface: SurfaceTheme) => {
     setLocalState((prev) => ({ ...prev, theme: nextSurface }));
   }, []);
@@ -317,6 +463,11 @@ export function App() {
   const handleRefreshIndex = useCallback(() => {
     if (isRefreshingIndex) return;
     setIsRefreshingIndex(true);
+    void fetchModulesManifest()
+      .then((manifest) => {
+        setModulesManifest(manifest);
+      })
+      .catch(() => {});
     void fetchEditionIndex()
       .then((idx) => {
         lastIndexFetchMsRef.current = Date.now();
@@ -334,19 +485,157 @@ export function App() {
 
   const markDeckCompleted = useCallback(
     (deckId: string) => {
+      const completionDate =
+        activeDate || new Date().toISOString().slice(0, 10);
       setLocalState((prev) => {
         if (prev.completedDecks[deckId]) return prev;
         return {
           ...prev,
           completedDecks: {
             ...prev.completedDecks,
-            [deckId]: activeDate || new Date().toISOString().slice(0, 10),
+            [deckId]: completionDate,
           },
         };
       });
+
+      const matchingTrack =
+        edition?.tracks.find((t) => t.decks.some((d) => d.id === deckId))?.id ??
+        activeTrackId;
+
+      setLearningStore((prev) =>
+        appendActivityEvent(prev, {
+          type: 'briefing_deck_completed',
+          at: new Date().toISOString(),
+          trackId: matchingTrack,
+          deckId,
+          editionDate: completionDate,
+        }),
+      );
     },
-    [activeDate],
+    [activeDate, activeTrackId, edition],
   );
+
+  // --- Microlearning & FSRS Handlers ---
+
+  const openModuleById = useCallback(
+    (moduleId: string, pillarFallback?: ModuleManifestEntry['pillar_id']) => {
+      setOpeningModuleId(moduleId);
+      setModulesError(null);
+      void fetchMicrolearningModule(moduleId, (revalidated) => {
+        setActiveModule((curr) =>
+          curr && curr.id === revalidated.id ? revalidated : curr,
+        );
+      })
+        .then((loaded) => {
+          setActiveModule(loaded);
+          setLearningStore((prev) =>
+            appendActivityEvent(prev, {
+              type: 'module_opened',
+              at: new Date().toISOString(),
+              moduleId: loaded.id,
+              pillarId: pillarFallback ?? loaded.pillar_id,
+            }),
+          );
+        })
+        .catch((err: unknown) => {
+          setModulesError(
+            err instanceof Error
+              ? err.message
+              : `Unable to open module ${moduleId}.`,
+          );
+        })
+        .finally(() => {
+          setOpeningModuleId(null);
+        });
+    },
+    [],
+  );
+
+  const handleOpenModuleEntry = useCallback(
+    (entry: ModuleManifestEntry) => {
+      if (entry.status !== 'available') return;
+      openModuleById(entry.id, entry.pillar_id);
+    },
+    [openModuleById],
+  );
+
+  const handleRateModuleRecall = useCallback(
+    (meta: RecallCardMeta, rating: RecallRatingLabel, thinkingMs: number) => {
+      let labelOut = '';
+      setLearningStore((prev) => {
+        const res = rateRecallCard(prev, meta, rating, {
+          source: 'module',
+          thinkingMs,
+        });
+        labelOut = res.scheduledLabel;
+        return res.nextStore;
+      });
+      return { scheduledLabel: labelOut || 'soon' };
+    },
+    [],
+  );
+
+  const handleRateQueueRecall = useCallback(
+    (meta: RecallCardMeta, rating: RecallRatingLabel, thinkingMs: number) => {
+      setLearningStore((prev) => {
+        const res = rateRecallCard(prev, meta, rating, {
+          source: 'review_queue',
+          thinkingMs,
+        });
+        return res.nextStore;
+      });
+    },
+    [],
+  );
+
+  const handleCompleteModule = useCallback(
+    (
+      completedMod: MicrolearningModule,
+      durationSec: number,
+      explainersTapped: number,
+    ) => {
+      setLearningStore((prev) =>
+        markModuleCompleted(prev, {
+          moduleId: completedMod.id,
+          pillarId: completedMod.pillar_id,
+          durationSec,
+          explainersTapped,
+        }),
+      );
+    },
+    [],
+  );
+
+  const handleArchiveCard = useCallback((cardId: string) => {
+    setLearningStore((prev) => setRecallCardArchived(prev, cardId, true));
+  }, []);
+
+  const handleJumpToModuleFromReview = useCallback(
+    (cardId: string, moduleId: string) => {
+      setLearningStore((prev) =>
+        appendActivityEvent(prev, {
+          type: 'recall_reread_tapped',
+          at: new Date().toISOString(),
+          cardId,
+          moduleId,
+        }),
+      );
+      setReviewSessionQueue(null);
+      openModuleById(moduleId);
+    },
+    [openModuleById],
+  );
+
+  const handleExportLearningJson = useCallback(() => {
+    return buildLearningExportJson(learningStore);
+  }, [learningStore]);
+
+  const handleImportLearningJson = useCallback((rawJson: string): boolean => {
+    const parsed = parseLearningStoreJson(rawJson);
+    if (!parsed) return false;
+    setLearningStore(parsed);
+    return true;
+  }, []);
 
   const coreTrack = useMemo(
     () => edition?.tracks.find((t) => t.id === 'core-geopolitics') ?? null,
@@ -382,261 +671,347 @@ export function App() {
     <div className="min-h-screen bg-paper text-ink font-sans flex flex-col">
       {/* Solid Sticky Top Masthead */}
       <header className="sticky top-0 z-20 bg-paper border-b border-line safe-top">
-        <div className="max-w-xl mx-auto px-4 pb-3 flex items-center justify-between gap-3">
-          <div className="min-w-0">
-            <div className="flex items-center gap-2">
-              <h1 className="font-serif text-2xl font-bold tracking-tight text-ink leading-none">
-                Parallax<span className="text-accent">.</span>
-              </h1>
-              {isOffline && (
-                <span className="text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded bg-chip text-muted">
-                  Offline
-                </span>
-              )}
+        <div className="max-w-xl mx-auto px-4 pb-3 space-y-2">
+          <div className="flex items-center justify-between gap-2">
+            <div className="min-w-0">
+              <div className="flex items-center gap-2">
+                <h1 className="font-serif text-2xl font-bold tracking-tight text-ink leading-none">
+                  Parallax<span className="text-accent">.</span>
+                </h1>
+                {isOffline && (
+                  <span className="text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded bg-chip text-muted">
+                    Offline
+                  </span>
+                )}
+              </div>
             </div>
 
-            {editionIndex && editionIndex.editions.length > 0 && (
+            <div className="flex items-center gap-2 shrink-0">
+              {/* 2-Way Mode Switch: Briefing | Learn */}
+              <div
+                className="inline-flex p-1 rounded-xl border border-line bg-chip"
+                role="tablist"
+                aria-label="Parallax mode"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={mode === 'briefing'}
+                  onClick={() => {
+                    switchMode('briefing');
+                  }}
+                  className={`min-h-[34px] px-3 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                    mode === 'briefing'
+                      ? 'bg-card text-ink shadow-sm'
+                      : 'text-muted hover:text-ink'
+                  }`}
+                >
+                  Briefing
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={mode === 'learn'}
+                  onClick={() => {
+                    switchMode('learn');
+                  }}
+                  className={`min-h-[34px] px-3 py-1 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer ${
+                    mode === 'learn'
+                      ? 'bg-card text-ink shadow-sm'
+                      : 'text-muted hover:text-ink'
+                  }`}
+                >
+                  <span>Learn</span>
+                  {dueSummary.totalDueCount > 0 && (
+                    <span
+                      aria-label={`${String(dueSummary.totalDueCount)} recall cards due`}
+                      className="px-1.5 py-0.5 rounded-full bg-accent-solid text-accent-ink text-[10px] font-bold leading-none"
+                    >
+                      {String(dueSummary.totalDueCount)}
+                    </span>
+                  )}
+                </button>
+              </div>
+
               <button
                 type="button"
                 onClick={() => {
-                  setIsSwitcherOpen(true);
+                  setIsSettingsOpen(true);
                 }}
-                className="mt-1 inline-flex items-center gap-1 text-xs font-medium text-muted hover:text-accent transition-colors cursor-pointer"
-                aria-label="Switch daily edition"
+                className="w-[42px] h-[42px] rounded-xl border border-line bg-card text-ink flex items-center justify-center hover:border-accent transition-colors cursor-pointer"
+                aria-label="Open settings"
+                title="Settings"
               >
-                <span>
-                  {activeDate
-                    ? formatEditionDateLong(activeDate)
-                    : formatEditionDateShort(
-                        editionIndex.editions[0]?.date ?? '',
-                      )}
-                </span>
-                <span aria-hidden="true">▾</span>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+                </svg>
               </button>
-            )}
+            </div>
           </div>
 
-          <div className="flex items-center gap-2 shrink-0">
-            {edition && coreStats.total > 0 && (
-              <button
-                type="button"
-                onClick={() => {
-                  setActiveTrackId('core-geopolitics');
-                }}
-                className={`min-h-[42px] px-3 py-1.5 rounded-xl border text-xs font-semibold transition-colors cursor-pointer ${
-                  coreStats.isAllDone
-                    ? 'border-success bg-chip text-success'
-                    : 'border-line bg-card text-ink hover:border-accent'
-                }`}
-                aria-label={`Core briefing progress: ${String(coreStats.completed)} of ${String(coreStats.total)} Core Read`}
-              >
-                {coreStats.isAllDone
-                  ? '✓ Core Done'
-                  : `${String(coreStats.completed)} of ${String(coreStats.total)} Core Read`}
-              </button>
-            )}
+          {/* Sub-row: Edition Switcher + Core Progress (Briefing) OR Calm Library Status (Learn) */}
+          {mode === 'briefing' ? (
+            <div className="flex items-center justify-between gap-2">
+              {editionIndex && editionIndex.editions.length > 0 ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsSwitcherOpen(true);
+                  }}
+                  className="inline-flex items-center gap-1 text-xs font-medium text-muted hover:text-accent transition-colors cursor-pointer"
+                  aria-label="Switch daily edition"
+                >
+                  <span>
+                    {activeDate
+                      ? formatEditionDateLong(activeDate)
+                      : formatEditionDateShort(
+                          editionIndex.editions[0]?.date ?? '',
+                        )}
+                  </span>
+                  <span aria-hidden="true">▾</span>
+                </button>
+              ) : (
+                <span />
+              )}
 
-            <button
-              type="button"
-              onClick={() => {
-                setIsSettingsOpen(true);
-              }}
-              className="w-[42px] h-[42px] rounded-xl border border-line bg-card text-ink flex items-center justify-center hover:border-accent transition-colors cursor-pointer"
-              aria-label="Open settings"
-              title="Settings"
-            >
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <circle cx="12" cy="12" r="3" />
-                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
-              </svg>
-            </button>
-          </div>
+              {edition && coreStats.total > 0 && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setActiveTrackId('core-geopolitics');
+                  }}
+                  className={`px-2.5 py-1 rounded-lg border text-xs font-semibold transition-colors cursor-pointer ${
+                    coreStats.isAllDone
+                      ? 'border-success bg-chip text-success'
+                      : 'border-line bg-card text-ink hover:border-accent'
+                  }`}
+                  aria-label={`Core briefing progress: ${String(coreStats.completed)} of ${String(coreStats.total)} Core Read`}
+                >
+                  {coreStats.isAllDone
+                    ? '✓ Core Done'
+                    : `${String(coreStats.completed)} of ${String(coreStats.total)} Core Read`}
+                </button>
+              )}
+            </div>
+          ) : (
+            <div className="flex items-center justify-between gap-2 text-xs text-muted">
+              <span>Personal Microlearning · 5 Pillars</span>
+              <span>
+                {String(Object.keys(learningStore.completedModules).length)}{' '}
+                learned
+              </span>
+            </div>
+          )}
         </div>
       </header>
 
       {/* Spacious Editorial Reading Canvas */}
       <main className="flex-1 max-w-xl w-full mx-auto px-4 pt-5 pb-6 flex flex-col">
-        {loading && (
-          <div className="my-auto py-16 text-center text-sm text-muted">
-            Loading briefing…
-          </div>
-        )}
-
-        {!loading && error && (
-          <div
-            role="alert"
-            className="my-auto rounded-2xl border border-accent bg-card p-5 text-sm text-ink"
-          >
-            <div className="font-serif font-bold text-base mb-1">
-              Briefing Unavailable
-            </div>
-            <p className="text-muted">{error}</p>
-          </div>
-        )}
-
-        {!loading && !error && !edition && (
-          <div className="my-auto rounded-2xl border border-line bg-card p-6 text-center">
-            <h2 className="font-serif text-lg font-bold mb-1">
-              No Editions Published Yet
-            </h2>
-            <p className="text-sm text-muted">
-              The daily 05:30 UK pipeline will populate editions here.
-            </p>
-          </div>
-        )}
-
-        {!loading && !error && edition && activeTrack && (
+        {mode === 'learn' ? (
+          <LearnView
+            manifest={modulesManifest}
+            loading={modulesLoading}
+            error={modulesError}
+            openingModuleId={openingModuleId}
+            learningStore={learningStore}
+            dueSummary={dueSummary}
+            onStartReview={() => {
+              if (dueSummary.sessionQueue.length > 0) {
+                setReviewSessionQueue(dueSummary.sessionQueue);
+              }
+            }}
+            onOpenModule={handleOpenModuleEntry}
+          />
+        ) : (
           <>
-            {/* Calm Track Heading */}
-            <div className="mb-4">
-              <div className="flex items-center justify-between gap-2 mb-1">
-                <span className="text-xs font-semibold text-accent">
-                  {activeTrack.layer === 'push'
-                    ? 'Daily Core Briefing'
-                    : 'Topic Pull Briefing'}
-                </span>
-                <span className="text-xs text-muted">
-                  {activeTrack.decks.length === 0
-                    ? 'Quiet day'
-                    : `${String(activeTrack.decks.length)} ${
-                        activeTrack.decks.length === 1 ? 'story' : 'stories'
-                      }`}
-                </span>
+            {loading && (
+              <div className="my-auto py-16 text-center text-sm text-muted">
+                Loading briefing…
               </div>
+            )}
 
-              <h2 className="font-serif text-2xl font-bold text-ink tracking-tight">
-                {activeTrack.title}
-              </h2>
-
-              {activeTrack.id === 'core-geopolitics' && coreStats.total > 0 && (
-                <div className="mt-3">
-                  <div className="w-full h-1 bg-chip rounded-full overflow-hidden">
-                    <div
-                      className="h-full bg-accent-solid transition-all duration-300"
-                      style={{
-                        width: `${String(
-                          Math.round(
-                            (coreStats.completed / coreStats.total) * 100,
-                          ),
-                        )}%`,
-                      }}
-                    />
-                  </div>
-                  {coreStats.isAllDone && (
-                    <p className="mt-2 text-xs font-medium text-success">
-                      ✓ Core briefing complete — explore optional tracks below
-                      whenever useful.
-                    </p>
-                  )}
+            {!loading && error && (
+              <div
+                role="alert"
+                className="my-auto rounded-2xl border border-accent bg-card p-5 text-sm text-ink"
+              >
+                <div className="font-serif font-bold text-base mb-1">
+                  Briefing Unavailable
                 </div>
-              )}
-            </div>
+                <p className="text-muted">{error}</p>
+              </div>
+            )}
 
-            {/* Track Story Cards */}
-            {activeTrack.decks.length === 0 ? (
-              <div className="my-auto rounded-2xl border border-line bg-card p-7 text-center">
-                <div className="font-serif font-bold text-lg text-ink mb-1.5">
-                  Quiet Signal Day
-                </div>
-                <p className="text-sm text-muted leading-relaxed max-w-sm mx-auto">
-                  No developments cleared today’s editorial threshold in{' '}
-                  <span className="font-medium text-ink">
-                    {activeTrack.title}
-                  </span>
-                  . Pick another track from the dock below.
+            {!loading && !error && !edition && (
+              <div className="my-auto rounded-2xl border border-line bg-card p-6 text-center">
+                <h2 className="font-serif text-lg font-bold mb-1">
+                  No Editions Published Yet
+                </h2>
+                <p className="text-sm text-muted">
+                  The daily 05:30 UK pipeline will populate editions here.
                 </p>
               </div>
-            ) : (
-              <div className="space-y-3.5">
-                {activeTrack.decks.map((deck, index) => {
-                  const isRead = Boolean(localState.completedDecks[deck.id]);
-                  const leadPreview = stripInlineTokens(deck.cards[0].body);
-                  const indexLabel = String(index + 1).padStart(2, '0');
+            )}
 
-                  return (
-                    <article
-                      key={deck.id}
-                      className={`group rounded-2xl border p-5 transition-all ${
-                        isRead
-                          ? 'bg-paper border-line opacity-80 hover:opacity-100'
-                          : 'bg-card border-line hover:border-accent shadow-sm'
-                      }`}
-                    >
-                      <button
-                        type="button"
-                        onClick={() => {
-                          openDeck(deck);
-                        }}
-                        aria-label={`Open 4-card brief: ${deck.headline}`}
-                        className="w-full text-left cursor-pointer"
-                      >
-                        <div className="flex items-center justify-between gap-2 mb-2">
-                          <span className="text-xs font-semibold uppercase tracking-wider text-accent">
-                            {indexLabel} · {deck.kicker}
-                          </span>
-                          {isRead && (
-                            <span
-                              className="text-xs font-semibold text-success shrink-0"
-                              aria-label="Completed"
-                            >
-                              ✓ Read
-                            </span>
-                          )}
+            {!loading && !error && edition && activeTrack && (
+              <>
+                {/* Calm Track Heading */}
+                <div className="mb-4">
+                  <div className="flex items-center justify-between gap-2 mb-1">
+                    <span className="text-xs font-semibold text-accent">
+                      {activeTrack.layer === 'push'
+                        ? 'Daily Core Briefing'
+                        : 'Topic Pull Briefing'}
+                    </span>
+                    <span className="text-xs text-muted">
+                      {activeTrack.decks.length === 0
+                        ? 'Quiet day'
+                        : `${String(activeTrack.decks.length)} ${
+                            activeTrack.decks.length === 1 ? 'story' : 'stories'
+                          }`}
+                    </span>
+                  </div>
+
+                  <h2 className="font-serif text-2xl font-bold text-ink tracking-tight">
+                    {activeTrack.title}
+                  </h2>
+
+                  {activeTrack.id === 'core-geopolitics' &&
+                    coreStats.total > 0 && (
+                      <div className="mt-3">
+                        <div className="w-full h-1 bg-chip rounded-full overflow-hidden">
+                          <div
+                            className="h-full bg-accent-solid transition-all duration-300"
+                            style={{
+                              width: `${String(
+                                Math.round(
+                                  (coreStats.completed / coreStats.total) * 100,
+                                ),
+                              )}%`,
+                            }}
+                          />
                         </div>
-
-                        <h3 className="font-serif story-headline font-bold text-ink leading-snug group-hover:text-accent transition-colors">
-                          {deck.headline}
-                        </h3>
-
-                        {leadPreview && (
-                          <p className="mt-2 story-preview text-muted leading-relaxed line-clamp-2">
-                            {leadPreview}
+                        {coreStats.isAllDone && (
+                          <p className="mt-2 text-xs font-medium text-success">
+                            ✓ Core briefing complete — explore optional tracks
+                            below whenever useful.
                           </p>
                         )}
-                      </button>
+                      </div>
+                    )}
+                </div>
 
-                      {deck.thread && (
-                        <div className="mt-3.5 pt-3 border-t border-line flex items-center">
+                {/* Track Story Cards */}
+                {activeTrack.decks.length === 0 ? (
+                  <div className="my-auto rounded-2xl border border-line bg-card p-7 text-center">
+                    <div className="font-serif font-bold text-lg text-ink mb-1.5">
+                      Quiet Signal Day
+                    </div>
+                    <p className="text-sm text-muted leading-relaxed max-w-sm mx-auto">
+                      No developments cleared today’s editorial threshold in{' '}
+                      <span className="font-medium text-ink">
+                        {activeTrack.title}
+                      </span>
+                      . Pick another track from the dock below.
+                    </p>
+                  </div>
+                ) : (
+                  <div className="space-y-3.5">
+                    {activeTrack.decks.map((deck, index) => {
+                      const isRead = Boolean(
+                        localState.completedDecks[deck.id],
+                      );
+                      const leadPreview = stripInlineTokens(deck.cards[0].body);
+                      const indexLabel = String(index + 1).padStart(2, '0');
+
+                      return (
+                        <article
+                          key={deck.id}
+                          className={`group rounded-2xl border p-5 transition-all ${
+                            isRead
+                              ? 'bg-paper border-line opacity-80 hover:opacity-100'
+                              : 'bg-card border-line hover:border-accent shadow-sm'
+                          }`}
+                        >
                           <button
                             type="button"
                             onClick={() => {
-                              if (deck.thread) {
-                                setActiveThread({
-                                  thread: deck.thread,
-                                  headline: deck.headline,
-                                  date: edition.edition_date,
-                                });
-                              }
+                              openDeck(deck);
                             }}
-                            className="min-h-[38px] inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-full bg-chip text-ink hover:bg-accent-soft hover:text-accent transition-colors cursor-pointer"
+                            aria-label={`Open 4-card brief: ${deck.headline}`}
+                            className="w-full text-left cursor-pointer"
                           >
-                            <span>
-                              ↺ Previously on ({deck.thread.prior_beats.length})
-                            </span>
+                            <div className="flex items-center justify-between gap-2 mb-2">
+                              <span className="text-xs font-semibold uppercase tracking-wider text-accent">
+                                {indexLabel} · {deck.kicker}
+                              </span>
+                              {isRead && (
+                                <span
+                                  className="text-xs font-semibold text-success shrink-0"
+                                  aria-label="Completed"
+                                >
+                                  ✓ Read
+                                </span>
+                              )}
+                            </div>
+
+                            <h3 className="font-serif story-headline font-bold text-ink leading-snug group-hover:text-accent transition-colors">
+                              {deck.headline}
+                            </h3>
+
+                            {leadPreview && (
+                              <p className="mt-2 story-preview text-muted leading-relaxed line-clamp-2">
+                                {leadPreview}
+                              </p>
+                            )}
                           </button>
-                        </div>
-                      )}
-                    </article>
-                  );
-                })}
-              </div>
+
+                          {deck.thread && (
+                            <div className="mt-3.5 pt-3 border-t border-line flex items-center">
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  if (deck.thread) {
+                                    setActiveThread({
+                                      thread: deck.thread,
+                                      headline: deck.headline,
+                                      date: edition.edition_date,
+                                    });
+                                  }
+                                }}
+                                className="min-h-[38px] inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-full bg-chip text-ink hover:bg-accent-soft hover:text-accent transition-colors cursor-pointer"
+                              >
+                                <span>
+                                  ↺ Previously on (
+                                  {deck.thread.prior_beats.length})
+                                </span>
+                              </button>
+                            </div>
+                          )}
+                        </article>
+                      );
+                    })}
+                  </div>
+                )}
+              </>
             )}
           </>
         )}
       </main>
 
-      {/* Solid Bottom 6-Track Thumb Dock */}
-      {edition && (
+      {/* Solid Bottom 6-Track Thumb Dock (Briefing Mode Only) */}
+      {mode === 'briefing' && edition && (
         <nav
           aria-label="Intelligence tracks"
           className="sticky bottom-0 z-20 bg-paper border-t border-line pt-2 safe-bottom"
@@ -668,7 +1043,9 @@ export function App() {
                         : 'bg-card border-line text-ink hover:border-accent'
                   }`}
                 >
-                  <span className="truncate">{DOCK_TRACK_LABELS[track.id]}</span>
+                  <span className="truncate">
+                    {DOCK_TRACK_LABELS[track.id]}
+                  </span>
                   {isTrackComplete ? (
                     <span
                       className={`text-[11px] font-bold shrink-0 ${
@@ -693,7 +1070,7 @@ export function App() {
         </nav>
       )}
 
-      {/* Distraction-Free 4-Card Swipe Reader */}
+      {/* Distraction-Free 4-Card News Swipe Reader */}
       {activeDeck && edition && (
         <DeckReaderModal
           deck={activeDeck}
@@ -708,6 +1085,44 @@ export function App() {
           }}
           onClose={() => {
             setActiveDeck(null);
+          }}
+        />
+      )}
+
+      {/* Evergreen Microlearning Module + Active Recall Reader */}
+      {activeModule && (
+        <ModuleReaderModal
+          module={activeModule}
+          storedCards={learningStore.cards}
+          onSelectExplainer={(termId, explainer) => {
+            setActiveExplainer(explainer);
+            setLearningStore((prev) =>
+              appendActivityEvent(prev, {
+                type: 'module_explainer_tapped',
+                at: new Date().toISOString(),
+                moduleId: activeModule.id,
+                termId,
+              }),
+            );
+          }}
+          onRateRecall={handleRateModuleRecall}
+          onCompleteModule={handleCompleteModule}
+          onClose={() => {
+            setActiveModule(null);
+          }}
+        />
+      )}
+
+      {/* Standalone 30-Second FSRS Due Recall Session */}
+      {reviewSessionQueue && reviewSessionQueue.length > 0 && (
+        <RecallReviewModal
+          queue={reviewSessionQueue}
+          storedCards={learningStore.cards}
+          onRateRecall={handleRateQueueRecall}
+          onArchiveCard={handleArchiveCard}
+          onJumpToModule={handleJumpToModuleFromReview}
+          onClose={() => {
+            setReviewSessionQueue(null);
           }}
         />
       )}
@@ -741,11 +1156,18 @@ export function App() {
         coreCompleted={coreStats.completed}
         coreTotal={coreStats.total}
         totalCompleted={totalCompletedCount}
+        learningModulesCompleted={
+          Object.keys(learningStore.completedModules).length
+        }
+        learningActiveCards={dueSummary.activeCardCount}
+        learningActivityCount={learningStore.activityLog.length}
         isRefreshing={isRefreshingIndex}
         onSelectSurface={setSurface}
         onSelectAccent={setAccent}
         onSelectTextSize={setTextSize}
         onSelectDefaultTrack={setDefaultTrack}
+        onExportLearningJson={handleExportLearningJson}
+        onImportLearningJson={handleImportLearningJson}
         onRefresh={handleRefreshIndex}
         onResetTodayProgress={resetTodayProgress}
         onResetAllProgress={resetAllProgress}

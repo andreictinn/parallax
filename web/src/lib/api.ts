@@ -5,9 +5,17 @@ import {
   type DailyEdition,
   type EditionIndex,
 } from '../types/edition';
+import {
+  isValidMicrolearningModule,
+  isValidModulesManifest,
+  type MicrolearningModule,
+  type ModulesManifest,
+} from '../types/modules';
 
 const REMOTE_EDITIONS_BASE =
   'https://andreictinn.github.io/parallax/data/editions';
+const REMOTE_MODULES_BASE =
+  'https://andreictinn.github.io/parallax/data/modules';
 const NATIVE_CACHE_PREFIX = 'parallax.native_cache.v1.';
 const NATIVE_EDITION_PREFIX = `${NATIVE_CACHE_PREFIX}edition.`;
 const FETCH_TIMEOUT_MS = 2500;
@@ -265,4 +273,80 @@ export function formatEditionDateLong(isoDate: string): string {
   const ms = Date.parse(`${isoDate}T12:00:00Z`);
   if (Number.isNaN(ms)) return isoDate;
   return LONG_FORMATTER.format(new Date(ms));
+}
+
+export async function fetchModulesManifest(): Promise<ModulesManifest> {
+  if (isNativeCapacitorRuntime()) {
+    try {
+      const remote = await fetchJsonWithValidator(
+        `${REMOTE_MODULES_BASE}/manifest.json`,
+        isValidModulesManifest,
+        'remote modules manifest',
+        FETCH_TIMEOUT_MS,
+      );
+      writeNativeCache('modules_manifest', remote);
+      return remote;
+    } catch {
+      const cached = readNativeCache(
+        'modules_manifest',
+        isValidModulesManifest,
+      );
+      if (cached) return cached;
+    }
+  }
+
+  return fetchJsonWithValidator(
+    './data/modules/manifest.json',
+    isValidModulesManifest,
+    'modules manifest',
+  );
+}
+
+export async function fetchMicrolearningModule(
+  moduleId: string,
+  onRevalidated?: (updated: MicrolearningModule) => void,
+): Promise<MicrolearningModule> {
+  if (!/^[a-z0-9-]+$/.test(moduleId)) {
+    throw new Error(`Invalid module identifier: ${moduleId}`);
+  }
+
+  const cacheKey = `module.${moduleId}`;
+  if (isNativeCapacitorRuntime()) {
+    const cached = readNativeCache(cacheKey, isValidMicrolearningModule);
+    if (cached) {
+      void fetchJsonWithValidator(
+        `${REMOTE_MODULES_BASE}/${moduleId}.json`,
+        isValidMicrolearningModule,
+        `remote module ${moduleId}`,
+        FETCH_TIMEOUT_MS,
+      )
+        .then((remote) => {
+          if (remote.generated_at !== cached.generated_at) {
+            writeNativeCache(cacheKey, remote);
+            onRevalidated?.(remote);
+          }
+        })
+        .catch(() => {});
+      return cached;
+    }
+
+    try {
+      const remote = await fetchJsonWithValidator(
+        `${REMOTE_MODULES_BASE}/${moduleId}.json`,
+        isValidMicrolearningModule,
+        `remote module ${moduleId}`,
+        FETCH_TIMEOUT_MS,
+      );
+      writeNativeCache(cacheKey, remote);
+      return remote;
+    } catch {
+      // Fall through to bundled APK assets
+    }
+  }
+
+  return fetchJsonWithValidator(
+    `./data/modules/${moduleId}.json`,
+    isValidMicrolearningModule,
+    `module ${moduleId}`,
+  );
 }

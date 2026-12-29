@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "id": "buddhist-non-attachment",
+  "pillar_id": "human-nature-eq",
+  "pillar_title": "Human Nature, EQ & Presence",
+  "title": "Buddhist Non-Attachment (Letting Go Without Going Numb)",
+  "learning_goal": "Distinguish healthy care and engagement from clinging, and use that distinction to stay steady under pressure.",
+  "depth": "101",
+  "estimated_minutes": 4,
+  "generated_at": "2026-12-29T13:45:00Z",
+  "cards": [
+    {
+      "label": "01 · The Myth",
+      "title": "Letting go does not mean becoming a beige robot",
+      "body": "People hear {{non_attachment|non-attachment}} and picture sitting in a cave shrugging at life. That is actually detachment—emotional numbness wearing a spiritual disguise.",
+      "bullets": [
+        "Detachment says: I don't care.",
+        "Non-attachment says: I care deeply, without shattering if plans change."
+      ]
+    },
+    {
+      "label": "02 · Everyday Analogy",
+      "title": "Holding a songbird on an open palm",
+      "body": "Squeeze a bird in your fist so it never leaves and you crush what you love. Open your palm: you enjoy its presence fully, and breathe easily when it flies.",
+      "bullets": [
+        "Clinging turns good things like love or ambition into quiet dread.",
+        "Care invests in your effort; clinging demands a guaranteed outcome."
+      ]
+    },
+    {
+      "label": "03 · The Mechanism",
+      "title": "Catching the second arrow in mid-air",
+      "body": "Buddhist psychology distinguishes unavoidable pain from {{second_arrow|the second arrow}}: getting caught in rain is arrow one; fuming for an hour that your week is ruined is arrow two.",
+      "bullets": [
+        "Arrow one is raw reality—unpleasant, but usually brief.",
+        "Arrow two is our mental resistance—optional and exhausting."
+      ]
+    },
+    {
+      "label": "04 · Takeaway",
+      "title": "Wholehearted effort, loose grip on the verdict",
+      "body": "Next time a plan stalls or stings, pause for three seconds and ask: am I handling the real event, or firing a second arrow at myself?",
+      "bullets": [
+        "Give full care to your actions; release control over what follows."
+      ]
+    }
+  ],
+  "explainers": {
+    "non_attachment": {
+      "term": "Non-Attachment (Upadana-free Care)",
+      "category": "Buddhist Psychology",
+      "definition": "Engaging warmly and responsibly with life while accepting that moods, people, and outcomes are impermanent and never completely controllable.",
+      "why_it_matters": "It lets you stay calm under pressure without shutting down empathy or ambition."
+    },
+    "second_arrow": {
+      "term": "The Second Arrow",
+      "category": "Mindfulness",
+      "definition": "From the Sallatha Sutta: the first arrow is an external setback; the second arrow is the self-inflicted spiral of blame, catastrophizing, and resentment.",
+      "why_it_matters": "Dropping the second arrow eliminates most everyday emotional friction."
+    }
+  },
+  "recall_questions": [
+    {
+      "id": "rc-non-attachment-1",
+      "question": "How does Buddhist non-attachment differ from apathy or detachment?",
+      "answer": "Non-attachment means caring deeply about your actions and presence while loosening your grip on outcomes you cannot control, rather than going numb."
+    },
+    {
+      "id": "rc-non-attachment-2",
+      "question": "In the Buddhist 'two arrows' parable, what is the second arrow?",
+      "answer": "The optional story, resistance, and rumination we pile on top of an already unpleasant event."
+    }
+  ]
+}
