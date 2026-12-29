@@ -62,7 +62,13 @@ Before changing prompt templates in `config/prompts/` or upgrading the Gemini mo
 ```powershell
 uv run python -m pipeline.eval
 ```
-This replays frozen RSS fixtures in `evals/fixtures/` through the synthesis and validator pipeline, reporting deterministic pass rates, word-count compliance, explainer integrity, and token consumption.
+This checks the config, feed cleaning and one reference story. It makes no AI calls.
+
+To compare models on the same real articles, with your key in `.env`:
+```powershell
+uv run python -m pipeline.compare_models --save gemini-3.5-flash-lite gemini-3.8-flash
+```
+Results go to `tmp/compare/` (gitignored). Live data is not touched. Never commit the saved articles: they are publishers' text.
 
 ---
 

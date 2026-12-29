@@ -31,8 +31,8 @@ from pipeline.validators import validate_deck
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_MODEL = "gemini-2.5-flash"
-FALLBACK_MODEL = "gemini-2.5-pro"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
+FALLBACK_MODEL = "gemini-3.8-flash"
 # Extra stories Stage 1 may offer, to replace any that fail a check
 TRIAGE_SPARES = 2
 ModelT = TypeVar("ModelT", bound=BaseModel)
@@ -100,7 +100,6 @@ class GeminiSynthesizer:
         system_instruction: str,
         contents: str,
         schema_cls: type[ModelT],
-        temperature: float = 0.2,
     ) -> ModelT:
         models_to_try = [self._model]
         if self._fallback_model and self._fallback_model != self._model:
@@ -117,7 +116,6 @@ class GeminiSynthesizer:
                             system_instruction=system_instruction,
                             response_mime_type="application/json",
                             response_schema=build_gemini_response_schema(schema_cls),
-                            temperature=temperature,
                         ),
                     )
                     self.usage.add_response(response)
@@ -193,7 +191,6 @@ class GeminiSynthesizer:
             system_instruction=system_prompt,
             contents=user_content,
             schema_cls=TrackTriageOutput,
-            temperature=0.1,
         )
         return result.clusters[: track.daily_cap + TRIAGE_SPARES]
 
@@ -235,7 +232,6 @@ class GeminiSynthesizer:
                     system_instruction=system_prompt,
                     contents=contents,
                     schema_cls=SynthesizedDeckOutput,
-                    temperature=0.2,
                 )
             except ValidationError as exc:
                 return None, None, _format_pydantic_errors(exc)

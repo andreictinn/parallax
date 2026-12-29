@@ -10,5 +10,5 @@
   - Phase 1: learning data protected against corrupt, newer-version and slow storage; confirmed restores; real backup files. The owner confirmed backup, restore and in-place update on the phone on 2026-12-29.
 - **Known Issues:** Repeated and single-source stories, and late scheduled runs (Phase 2). Learn completion, due count and module sources (Phase 3).
 - **Active Blockers:** None for local work. Live model checks need a Gemini key in `.env`. Do not push without asking.
-- **Next Smallest Action:** Phase 2 repeats, limits, Core bar, fact check and evening run are done locally. Next: choose the Gemini model and trial the fact check live (needs a key in `.env`), then ask the owner to approve a push. The 5-day check starts after that.
+- **Next Smallest Action:** Phase 2 code is done locally. Still to do: run `pipeline.compare_models` live (needs a key in `.env`) to confirm the model and measure how many stories the fact check rejects. Then ask the owner to approve a push; the 5-day check starts after that.
 - **Last Updated:** 2026-12-29

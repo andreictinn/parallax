@@ -38,7 +38,7 @@ from pipeline.models import (
     Track,
 )
 from pipeline.source_bar import core_objection, label_deck_sources, measure_sources
-from pipeline.synthesizer import DEFAULT_MODEL, GeminiSynthesizer
+from pipeline.synthesizer import DEFAULT_MODEL, FALLBACK_MODEL, GeminiSynthesizer
 
 logger = logging.getLogger(__name__)
 
@@ -227,7 +227,11 @@ async def run_pipeline(
     dry_run: bool = False,
     model: str = DEFAULT_MODEL,
     skip_if_exists: bool = False,
+    fallback_model: str = FALLBACK_MODEL,
+    samples: dict[str, list[FeedItem]] | None = None,
+    staging_dir: Path | None = None,
 ) -> int:
+    """Make one edition. `samples` replaces the live feeds when comparing models."""
     started = time.monotonic()
     _load_dotenv_if_present(REPO_ROOT / ".env")
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -254,18 +258,24 @@ async def run_pipeline(
     seed_ledger_from_editions(ledger, EDITIONS_DIR, target_date)
     covered_today: list[FeedItem] = []
 
-    synthesizer = GeminiSynthesizer(api_key=api_key, config=config, model=model)
+    synthesizer = GeminiSynthesizer(
+        api_key=api_key, config=config, model=model, fallback_model=fallback_model
+    )
 
     # 1. Concurrent RSS ingestion per track
-    ingest_results = await asyncio.gather(
-        *[
-            fetch_track_items(
-                track,
-                lookback_hours=config.sources.edition_settings.lookback_hours,
-            )
-            for track in config.sources.tracks
-        ]
-    )
+    ingest_results: list[tuple[list[FeedItem], list[FeedHealth]]]
+    if samples is not None:
+        ingest_results = [(list(samples.get(t.id, [])), []) for t in config.sources.tracks]
+    else:
+        ingest_results = await asyncio.gather(
+            *[
+                fetch_track_items(
+                    track,
+                    lookback_hours=config.sources.edition_settings.lookback_hours,
+                )
+                for track in config.sources.tracks
+            ]
+        )
 
     all_health: list[FeedHealth] = []
     published_tracks: list[Track] = []
@@ -441,6 +451,9 @@ async def run_pipeline(
     total_decks = sum(len(t.decks) for t in published_tracks)
     if total_decks == 0:
         logger.error("Zero valid decks synthesized; aborting publish to protect live edition.")
+        for st in track_stats:
+            for note in st.notes:
+                logger.error("%s: %s", st.track_id, note)
         return 1
 
     record_covered_sources(ledger, target_date, covered_today)
@@ -454,8 +467,9 @@ async def run_pipeline(
     )
 
     # Atomic staging in tmp/ before touching data/editions/
-    TMP_DIR.mkdir(parents=True, exist_ok=True)
-    staged_path = TMP_DIR / f"{target_date}.json"
+    staging = staging_dir or TMP_DIR
+    staging.mkdir(parents=True, exist_ok=True)
+    staged_path = staging / f"{target_date}.json"
     staged_json = json.dumps(edition.model_dump(mode="json"), indent=2) + "\n"
     staged_path.write_text(staged_json, encoding="utf-8")
     ParallaxDailyEdition.model_validate_json(staged_path.read_text(encoding="utf-8"))
@@ -482,6 +496,8 @@ async def run_pipeline(
         track_stats=track_stats,
     )
     print(summary_md)
+    if staging_dir is not None:
+        (staging_dir / "summary.md").write_text(summary_md, encoding="utf-8")
 
     step_summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if step_summary_path:
