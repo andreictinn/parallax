@@ -15,7 +15,7 @@ from google.genai import types
 from pydantic import BaseModel, ValidationError
 
 from pipeline.config_loader import LoadedConfig, TrackConfig
-from pipeline.grounding import check_grounding, replace_unsupported_labels
+from pipeline.grounding import check_grounding, replace_unsupported_labels, restore_name_casing
 from pipeline.ingest import format_untrusted_items_xml
 from pipeline.ledger import build_deck_thread_context
 from pipeline.models import (
@@ -236,6 +236,7 @@ class GeminiSynthesizer:
             except ValidationError as exc:
                 return None, None, _format_pydantic_errors(exc)
             deck = _to_story_deck(edition_date, draft, thread_ctx)
+            restore_name_casing(deck, cluster_items, self._config.grounding)
             return draft, deck, self._check(deck, draft.thread_beat_summary, cluster_items)
 
         self.last_rejection = []

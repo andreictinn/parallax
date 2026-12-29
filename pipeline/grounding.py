@@ -471,6 +471,52 @@ class GroundingIssue:
         )
 
 
+def _cited_items(deck: StoryDeck, items: list[FeedItem]) -> list[FeedItem]:
+    cited = {normalize_https_url(source.url) for source in deck.sources}
+    return [i for i in items if normalize_https_url(i.url) in cited]
+
+
+# Ordinary words that match a name or abbreviation once capitals are ignored
+_AMBIGUOUS_WORDS = _GENERIC_WORDS | {"us", "who", "ram", "march"}
+
+
+def restore_name_casing(deck: StoryDeck, items: list[FeedItem], config: GroundingConfig) -> None:
+    """Put back capitals the AI dropped in the headline and card titles.
+
+    The topic label (kicker) only gets abbreviations corrected.
+
+    The fact check finds names by their capitals, so a lower-case name would skip it.
+    Source headlines are not used, because many are in Title Case.
+    """
+    cited = _cited_items(deck, items)
+    bodies = [_INLINE_LABEL_RE.sub(r"\1", "\n".join([c.body, *c.bullets])) for c in deck.cards]
+    casing: dict[str, str] = {}
+    lower_case: set[str] = set()
+    for text in [*(i.summary for i in cited), *bodies]:
+        for sentence in _SENTENCE_RE.split(text):
+            for index, word in enumerate(re.findall(r"[^\W_]+", sentence)):
+                if word.islower():
+                    lower_case.add(word)
+                elif index > 0:
+                    casing.setdefault(word.lower(), word)
+    casing = {w: c for w, c in casing.items() if w not in lower_case}
+    acronyms = {t.lower(): t for t in config.common_terms if _is_acronym(t)}
+    casing |= acronyms
+
+    def fix(text: str, casing: dict[str, str]) -> str:
+        return re.sub(
+            r"[^\W_]+",
+            lambda m: m[0] if m[0] in _AMBIGUOUS_WORDS else casing.get(m[0], m[0]),
+            text,
+        )
+
+    deck.headline = fix(deck.headline, casing)
+    deck.kicker = fix(deck.kicker, acronyms)
+    for card in deck.cards:
+        if "{{" not in card.title:
+            card.title = fix(card.title, casing)
+
+
 def check_grounding(
     deck: StoryDeck, beat_summary: str, items: list[FeedItem], config: GroundingConfig
 ) -> list[GroundingIssue]:
@@ -478,8 +524,7 @@ def check_grounding(
 
     Only the sources the story cites count as evidence.
     """
-    cited = {normalize_https_url(source.url) for source in deck.sources}
-    evidence = SourceEvidence([i for i in items if normalize_https_url(i.url) in cited], config)
+    evidence = SourceEvidence(_cited_items(deck, items), config)
     issues: list[GroundingIssue] = []
     bodies = [_INLINE_TOKEN_RE.sub(" ; ", "\n".join([c.body, *c.bullets])) for c in deck.cards]
     used = [name for body in bodies for name in extract_text_facts(body).names]

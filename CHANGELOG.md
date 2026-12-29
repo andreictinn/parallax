@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Versioned migration path for learning data, and a safe phone-update guide in `docs/operations.md`.
 
 ### Changed
+- After a live trial: names the AI writes in lower case get their capitals back before the fact check, and the AI instructions now keep separate articles apart and describe first-person and how-to pieces as such.
 - Gemini models are named directly (`gemini-3.5-flash-lite`, fallback `gemini-3.8-flash`) instead of through retired 2.5 names, and the retired temperature setting is gone. `pipeline.compare_models` compares models on the same saved articles.
 - Editions are made the evening before (17:17 UK time, backup at 20:17) with an explicit edition date. The app shows when each edition was made, keeps today's open until midnight and saves tomorrow's early.
 - Figures, dates and names in headlines and cards must now appear in the cited source text, or the story is repaired once and then dropped. Spare stories replace rejected ones. The prompts no longer ask for dates or names the sources do not give, and Tap-to-Explain text is labelled as unchecked AI background.

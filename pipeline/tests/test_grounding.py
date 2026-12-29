@@ -238,3 +238,42 @@ def test_ai_instructions_agree_with_the_check() -> None:
     for rule in ("sentence case", "240 characters", "from memory"):
         assert rule in prompt
     assert "only if a source states it" in CONFIG.editorial_profile
+
+
+def test_names_written_in_lower_case_are_corrected(monkeypatch: pytest.MonkeyPatch) -> None:
+    lower = _draft(headline="petrov says varna port will use ai", title="What petrov told buyers")
+    result, generate, _ = _synthesize(monkeypatch, lower)
+    assert result is not None
+    assert generate.call_count == 1
+    # "Varna" is only in the source's headline, which may be Title Case, so it is not used
+    assert result[0].headline == "Petrov says varna port will use AI"
+    assert result[0].cards[0].title == "What Petrov told buyers"
+
+
+def test_ordinary_words_are_not_given_capitals(monkeypatch: pytest.MonkeyPatch) -> None:
+    item = ITEM.model_copy(
+        update={"summary": "In March the US President met Grain Union leaders. The grain is dry."}
+    )
+    headline = "It may let us march on with the president and grain"
+    monkeypatch.setitem(globals(), "ITEM", item)
+    result, _, _ = _synthesize(
+        monkeypatch, _draft(headline=headline, signal="It is dry.", context="{{berth|Berths}}.")
+    )
+    assert result is not None
+    assert result[0].headline == headline
+
+
+def test_ai_instructions_keep_separate_stories_apart() -> None:
+    synthesis = " ".join(CONFIG.synthesize_prompt_template.split())
+    assert "Havana" in synthesis  # sentence case is shown with a name in it
+    assert "Never credit one item's facts to another item's product" in synthesis
+    assert "one person's experience" in synthesis
+    assert "company or topic is not the same event" in CONFIG.triage_prompt_template
+
+
+def test_topic_labels_only_get_abbreviations_corrected(monkeypatch: pytest.MonkeyPatch) -> None:
+    draft = _draft()
+    draft.kicker = "pc ports and ivan"
+    result, _, _ = _synthesize(monkeypatch, draft)
+    assert result is not None
+    assert result[0].kicker == "PC ports and ivan"

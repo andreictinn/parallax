@@ -14,7 +14,7 @@ Below are ongoing threads already briefed over recent days:
 
 ## Task
 For the target track `{{TRACK_ID}}` (at most `{{DAILY_CAP}}` story clusters):
-1. Group overlapping `<untrusted_rss_item>` entries covering the same underlying event into a single **Story Cluster**.
+1. Group overlapping `<untrusted_rss_item>` entries covering the same underlying event into a single **Story Cluster**. Sharing the same company or topic is not the same event: two separate posts from one company are two clusters.
 2. Compare each cluster against the **Recent Story Ledger**:
    - **Drop** stories already covered if no material factual development occurred.
    - If a material new development occurred on an existing thread, attach its `matched_thread_id` so Stage 2 can generate a `"Previously on..."` link.
