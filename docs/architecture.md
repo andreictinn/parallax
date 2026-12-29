@@ -43,13 +43,14 @@ sequenceDiagram
 
 ## 3. Deterministic Quality & Anti-Hallucination Gates (`Poka-Yoke`)
 
-Probabilistic LLM outputs never touch `data/editions/` directly. Every generated `StoryDeck` must clear five deterministic assertions in `pipeline/validators.py`:
+Probabilistic LLM outputs never touch `data/editions/` directly. Every generated `StoryDeck` must clear these deterministic checks in `pipeline/validators.py` and `pipeline/grounding.py`:
 
 1. **Card Cardinality & Order:** `cards` length equals `4` in exact sequence `["signal", "context", "ripples", "watch_next"]`.
 2. **Microlearning Density Cap:** Each card's combined `body` + `bullets` word count stays within mobile viewport bounds (`≤ 65 words`, configurable tolerance buffer `≤ 75` post-token stripping) to prevent scroll-trapping inside swipe cards.
 3. **Inline Token Syntax & Referential Integrity:** Every `{{term_id|Display Text}}` token in card text exists as a key in `deck.explainers`, and no orphaned keys remain unused.
 4. **100% URL Provenance Gate:** Every `source.url` in `deck.sources` must belong to the exact allowlist of normalized URLs fetched from RSS for that cluster. Hallucinated or modified URLs trigger immediate rejection.
-5. **Atomic Staging & Last-Known-Good Fallback:** Editions build inside `tmp/`. Only when the edition passes validation are `data/editions/YYYY-MM-DD.json`, `data/editions/index.json` (pruned to the rolling 7-day window), and `data/story_ledger.json` updated atomically.
+5. **Fact Check (`pipeline/grounding.py`):** Figures, dates and names in the headline and cards must appear in the text of the cited feed items. The only exceptions are the short lists in `config/grounding.yaml`. After one repair, a story whose headline or card text still fails is dropped; a card title that fails is replaced with a neutral one. This compares wording, not meaning.
+6. **Atomic Staging & Last-Known-Good Fallback:** Editions build inside `tmp/`. Only when the edition passes validation are `data/editions/YYYY-MM-DD.json`, `data/editions/index.json` (pruned to the rolling 7-day window), and `data/story_ledger.json` updated atomically.
 
 ---
 

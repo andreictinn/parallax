@@ -28,7 +28,9 @@ DailyRun = Callable[..., tuple[ParallaxDailyEdition, str]]
 
 @pytest.fixture
 def daily_run(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> DailyRun:
-    def run(offer: Offer, *, cite_only_first: bool = False) -> tuple[ParallaxDailyEdition, str]:
+    def run(
+        offer: Offer, *, cite_only_first: bool = False, reject: Sequence[str] = ()
+    ) -> tuple[ParallaxDailyEdition, str]:
         monkeypatch.setenv("GEMINI_API_KEY", "test-key")
         monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(tmp_path / "summary.md"))
         monkeypatch.setattr(run_daily, "DATA_DIR", tmp_path)
@@ -66,8 +68,11 @@ def daily_run(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> DailyRun:
             ]
 
         def fake_synthesize(
-            self: object, *, cluster_items: list[FeedItem], **_: object
-        ) -> tuple[StoryDeck, str]:
+            self: GeminiSynthesizer, *, cluster_items: list[FeedItem], **_: object
+        ) -> tuple[StoryDeck, str] | None:
+            if cluster_items[0].title in reject:
+                self.last_rejection = ["a made-up reason"]
+                return None
             cited = cluster_items[:1] if cite_only_first else cluster_items
             deck = StoryDeck.model_validate(golden_deck)
             deck.headline = cluster_items[0].title

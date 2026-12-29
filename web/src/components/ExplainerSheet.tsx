@@ -49,6 +49,10 @@ export function ExplainerSheet({ explainer, onClose }: ExplainerSheetProps) {
               {explainer.why_it_matters}
             </p>
           </div>
+
+          <p className="mt-3 text-xs text-muted leading-relaxed">
+            Background written by AI, not checked against sources.
+          </p>
         </>
       )}
     </BottomSheet>

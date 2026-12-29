@@ -30,7 +30,7 @@ def _build_draft(*, source_url: str) -> SynthesizedDeckOutput:
     return SynthesizedDeckOutput(
         slug="mock-deck",
         kicker="AI · GOVERNANCE",
-        headline="Mocked Deck Headline",
+        headline="Cost-bounded agents get token limits",
         reading_seconds=45,
         cards=[
             DeckCard(

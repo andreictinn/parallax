@@ -13,7 +13,7 @@ from pathlib import Path
 import yaml
 from pydantic import BaseModel, ConfigDict, Field
 
-from pipeline.models import TrackId, TrackLayer
+from pipeline.models import CardSlot, TrackId, TrackLayer
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 CONFIG_DIR = REPO_ROOT / "config"
@@ -57,9 +57,22 @@ class SourcesConfig(BaseModel):
     tracks: list[TrackConfig] = Field(min_length=1)
 
 
+class GroundingConfig(BaseModel):
+    """The only exceptions to "every detail must be in the cited source"."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    common_terms: list[str] = Field(default_factory=list)
+    reader_lens_names: list[str] = Field(default_factory=list)
+    same_names: list[list[str]] = Field(default_factory=list)
+    neutral_titles: dict[CardSlot, str]
+    known_names: list[str] = Field(default_factory=list)
+
+
 @dataclass(frozen=True)
 class LoadedConfig:
     sources: SourcesConfig
+    grounding: GroundingConfig
     editorial_profile: str
     triage_prompt_template: str
     synthesize_prompt_template: str
@@ -71,6 +84,7 @@ def load_pipeline_config(config_dir: Path | None = None) -> LoadedConfig:
 
     sources_raw = yaml.safe_load((root / "sources.yaml").read_text(encoding="utf-8"))
     sources = SourcesConfig.model_validate(sources_raw)
+    grounding_raw = yaml.safe_load((root / "grounding.yaml").read_text(encoding="utf-8"))
 
     editorial_profile = (root / "editorial_profile.md").read_text(encoding="utf-8").strip()
     private_notes = os.environ.get("PRIVATE_EDITORIAL_NOTES", "").strip()
@@ -82,6 +96,7 @@ def load_pipeline_config(config_dir: Path | None = None) -> LoadedConfig:
 
     return LoadedConfig(
         sources=sources,
+        grounding=GroundingConfig.model_validate(grounding_raw),
         editorial_profile=editorial_profile,
         triage_prompt_template=triage_template,
         synthesize_prompt_template=synthesize_template,

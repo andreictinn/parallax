@@ -35,10 +35,10 @@ Information workers face a structural failure in modern news consumption:
 ### 4.1 Reading Flow (`Flow A`: Headline Scan → Distraction-Free 4-Card Deck)
 1. **Track View:** Readers land on today's edition (`7-Day Edition Switcher` in header) showing concise story rows with kicker tags, reading time (`~45s`), `"Previously on..."` badges, and local read checkmarks.
 2. **Focused 4-Card Swipe Reader:** Tapping a story opens a full-screen card deck:
-   - **Card 1 — The Signal:** Crisp thesis + 2–3 verified facts.
+   - **Card 1 — The Signal:** Crisp thesis + 2–3 key facts from the cited sources.
    - **Card 2 — Structural Context:** Historical, economic, or technical drivers behind the event.
    - **Card 3 — Ripple Effects:** Second-order consequences mapped to the track's analytical lens.
-   - **Card 4 — Watch Next & Sources:** Concrete upcoming milestones + verified clickable source citations.
+   - **Card 4 — Watch Next & Sources:** What to look for next (dated only if a source gives a date) + clickable source citations.
 3. **Completion Feedback:** Finishing Core stories surfaces a calm *"Core Briefing Complete"* state—eliminating endless scrolling.
 
 ### 4.2 Pre-Baked Interactive Layers

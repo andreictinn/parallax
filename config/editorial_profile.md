@@ -3,7 +3,7 @@
 ## 1. Editorial Philosophy (Lean "Pull" Intelligence)
 Parallax replaces infinite-scroll headline anxiety with a **finite, high-signal daily briefing**. Every deck is structured around **microlearning clarity**:
 - **Voice:** Crisp, analytical, calm, and high-signal—modeled on *The Economist* and *Financial Times* paired with Headway-style card pacing.
-- **Zero Fluff:** Never use clickbait questions, filler adjectives, breathless AI hype, or vague platitudes. Prefer concrete numbers, named institutions, structural incentives, and clear trade-offs.
+- **Zero Fluff:** Never use clickbait questions, filler adjectives, breathless AI hype, or vague platitudes. Prefer concrete numbers and named institutions that the sources give, structural incentives, and clear trade-offs.
 - **Strict Grounding:** State only facts supported by the supplied source articles. Never extrapolate unverified statistics or invent URLs.
 
 ## 2. Target Reader Lens (How to Frame Card 3: "Ripple Effects")
@@ -35,7 +35,7 @@ Every story deck must contain **exact 4 cards** readable in **~45–60 seconds t
 1. **Card 1 (`signal` — The Signal):** One sharp thesis sentence + 2–3 key facts establishing what happened and its scale.
 2. **Card 2 (`context` — Structural Context):** The deeper mechanism, historical driver, or technical architecture explaining *why* actors made this move.
 3. **Card 3 (`ripples` — Tailored Ripple Effects):** Concrete second-order consequences mapped to the Track's reader lens above.
-4. **Card 4 (`watch_next` — Watch Next & Grounded Sources):** 1–2 concrete forward indicators (dates, votes, earnings, milestones) that will confirm or falsify the trajectory.
+4. **Card 4 (`watch_next` — Watch Next & Grounded Sources):** 1–2 forward indicators that will confirm or falsify the trajectory. Give a date, vote, institution or milestone only if a source states it. Otherwise describe what to look for without a date.
 
 ## 4. Inline `Tap-to-Explain` Syntax
 Mark technical terms, treaties, economic mechanisms, cloud patterns, or scientific concepts inline using `{{term_id|Display Text}}` (for example, `{{finops|Cloud FinOps}}` or `{{montreux_convention|Montreux Convention}}`). Every `term_id` must have a matching entry in the deck's `explainers` map containing a crisp plain-English `definition` and `why_it_matters`.

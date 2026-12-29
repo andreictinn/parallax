@@ -10,5 +10,5 @@
   - Phase 1: learning data protected against corrupt, newer-version and slow storage; confirmed restores; real backup files. The owner confirmed backup, restore and in-place update on the phone on 2026-12-29.
 - **Known Issues:** Repeated and single-source stories, and late scheduled runs (Phase 2). Learn completion, due count and module sources (Phase 3).
 - **Active Blockers:** None for local work. Live model checks need a Gemini key in `.env`. Do not push without asking.
-- **Next Smallest Action:** Phase 2 repeat blocking, story limits and the source label with Core bar are done locally. Next: prompts and fact check together (`check_grounding` exists but is not connected), evening run, models.
+- **Next Smallest Action:** Phase 2 repeats, limits, Core bar and fact check are done locally. Next: evening run with generation time, then models. The fact check needs a live trial (Gemini key in `.env`) before any push, because its real rejection rate is unknown.
 - **Last Updated:** 2026-12-29

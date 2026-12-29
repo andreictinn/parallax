@@ -1,0 +1,86 @@
+# Parallax — Fact Check Settings
+# Every figure, date and name in a story must appear in the sources it cites.
+# These short lists hold the only exceptions. Never add a figure or a date here.
+
+# General abbreviations and everyday terms that are not facts about a story.
+common_terms:
+  - AI
+  - AAA
+  - API
+  - BI
+  - CapEx
+  - CEO
+  - Cloud FinOps
+  - CPU
+  - CRPG
+  - DevOps
+  - ERP
+  - ESG
+  - English
+  - GDP
+  - GPU
+  - IaC
+  - ID
+  - IP
+  - IT
+  - JRPG
+  - LLM
+  - PC
+  - QA
+  - RAM
+  - RPG
+  - SQL
+
+# Places the reader cares about. Allowed only on the Ripples card, which discusses
+# what a story could mean for the reader. It is analysis, not reported fact.
+reader_lens_names:
+  - UK
+  - EU
+  - Europe
+  - European
+  - Greater Manchester
+  - North West
+  - Romania
+  - Romanian
+  - Black Sea
+
+# Different ways to write the same name. If a source uses one, a story may use another.
+same_names:
+  - [UK, U.K., United Kingdom, Britain, Great Britain, British]
+  - [US, U.S., USA, United States, America, American]
+  - [EU, European Union]
+  - [UN, United Nations]
+  - [Denmark, Danish]
+  - [Finland, Finnish]
+  - [France, French]
+  - [Greece, Greek]
+  - [Ireland, Irish]
+  - [Netherlands, Dutch]
+  - [Norway, Norwegian]
+  - [Poland, Polish]
+  - [Spain, Spanish]
+  - [Switzerland, Swiss]
+  - [Wales, Welsh]
+
+# Used when a card title still fails the check after one repair.
+neutral_titles:
+  signal: What happened
+  context: The background
+  ripples: What it could affect
+  watch_next: What to watch
+
+# Every sentence starts with a capital, so a single name in first place looks like an
+# ordinary word. These are always treated as names there. Names used elsewhere in the
+# same story are picked up automatically.
+known_names: [
+  Africa, America, Ankara, Asia, Athens, Australia, Austria, Baghdad, Beijing, Belarus, Belgium,
+  Belgrade, Berlin, Brazil, Britain, Brussels, Bucharest, Budapest, Bulgaria, Cairo, Canada, China,
+  Copenhagen, Cuba, Damascus, Delhi, Denmark, Dublin, Egypt, Europe, Finland, France, Gaza, Germany,
+  Greece, Havana, Hungary, India, Iran, Iraq, Ireland, Israel, Istanbul, Italy, Japan, Jerusalem,
+  Kremlin, Kyiv, Lebanon, London, Madrid, Mexico, Moldova, Moscow, Netherlands, Norway, Pakistan,
+  Paris, Poland, Prague, Riyadh, Romania, Rome, Russia, Scotland, Serbia, Seoul, Spain, Stockholm,
+  Sweden, Switzerland, Syria, Taiwan, Tehran, Tokyo, Turkey, Ukraine, Vienna, Wales, Warsaw,
+  Washington, Westminster,
+  Amazon, Anthropic, Apple, Google, Intel, Meta, Microsoft, Nintendo, Nvidia, OpenAI, Oracle,
+  Salesforce, Samsung, ServiceNow, Snowflake, Sony, Steam, Tesla, Valve,
+]

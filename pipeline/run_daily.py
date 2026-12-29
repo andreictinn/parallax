@@ -384,7 +384,8 @@ async def run_pipeline(
             if synthesized is None:
                 stats.dropped_validation += 1
                 stats.notes.append(
-                    f"Cluster '{cluster.cluster_title}' rejected by validation after auto-repair."
+                    f"Cluster '{cluster.cluster_title}' rejected by validation after auto-repair: "
+                    f"{' '.join(synthesizer.last_rejection)[:400]}"
                 )
                 continue
             deck, beat_summary = synthesized

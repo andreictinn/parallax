@@ -15,6 +15,7 @@ from google.genai import types
 from pydantic import BaseModel, ValidationError
 
 from pipeline.config_loader import LoadedConfig, TrackConfig
+from pipeline.grounding import check_grounding, replace_unsupported_labels
 from pipeline.ingest import format_untrusted_items_xml
 from pipeline.ledger import build_deck_thread_context
 from pipeline.models import (
@@ -32,6 +33,8 @@ logger = logging.getLogger(__name__)
 
 DEFAULT_MODEL = "gemini-2.5-flash"
 FALLBACK_MODEL = "gemini-2.5-pro"
+# Extra stories Stage 1 may offer, to replace any that fail a check
+TRIAGE_SPARES = 2
 ModelT = TypeVar("ModelT", bound=BaseModel)
 
 
@@ -89,6 +92,7 @@ class GeminiSynthesizer:
         self._fallback_model = fallback_model
         self._max_api_retries = max_api_retries
         self.usage = TokenUsageStats()
+        self.last_rejection: list[str] = []
 
     def _generate_structured(
         self,
@@ -178,6 +182,7 @@ class GeminiSynthesizer:
             .replace("{{STORY_LEDGER_JSON}}", json.dumps(track_threads, indent=2))
             .replace("{{TRACK_ID}}", track.id)
             .replace("{{DAILY_CAP}}", str(track.daily_cap))
+            .replace("{{MAX_OFFERED}}", str(track.daily_cap + TRIAGE_SPARES))
         )
         user_content = (
             f"Candidate RSS items for track '{track.id}' ({track.title}):\n\n"
@@ -190,7 +195,7 @@ class GeminiSynthesizer:
             schema_cls=TrackTriageOutput,
             temperature=0.1,
         )
-        return result.clusters[: track.daily_cap]
+        return result.clusters[: track.daily_cap + TRIAGE_SPARES]
 
     def synthesize_cluster(
         self,
@@ -221,60 +226,64 @@ class GeminiSynthesizer:
             f"Editorial Rationale: {cluster.rationale}\n\n"
             "Verified Source Evidence:\n" + format_untrusted_items_xml(cluster_items)
         )
-        allowed_urls = {item.url for item in cluster_items}
 
-        draft: SynthesizedDeckOutput | None = None
-        errors: list[str] = []
-        try:
-            draft = self._generate_structured(
-                system_instruction=system_prompt,
-                contents=base_user_prompt,
-                schema_cls=SynthesizedDeckOutput,
-                temperature=0.25,
-            )
+        def attempt(
+            contents: str,
+        ) -> tuple[SynthesizedDeckOutput | None, StoryDeck | None, list[str]]:
+            try:
+                draft = self._generate_structured(
+                    system_instruction=system_prompt,
+                    contents=contents,
+                    schema_cls=SynthesizedDeckOutput,
+                    temperature=0.2,
+                )
+            except ValidationError as exc:
+                return None, None, _format_pydantic_errors(exc)
             deck = _to_story_deck(edition_date, draft, thread_ctx)
-            errors = validate_deck(deck, allowed_urls)
-        except ValidationError as exc:
-            errors = _format_pydantic_errors(exc)
+            return draft, deck, self._check(deck, draft.thread_beat_summary, cluster_items)
 
-        if draft is not None and not errors:
-            return deck, draft.thread_beat_summary
+        self.last_rejection = []
+        first, first_deck, errors = attempt(base_user_prompt)
+        if first is not None and first_deck is not None and not errors:
+            return first_deck, first.thread_beat_summary
 
         # Single targeted auto-repair retry (Guardrail 4 / ADR-004)
         self.usage.repair_retries += 1
         logger.info("Auto-repairing deck '%s': %s", cluster.cluster_title, errors)
+        previous = f"{first.model_dump_json()}\n\n" if first is not None else ""
         repair_prompt = (
             f"{base_user_prompt}\n\n"
             "PREVIOUS DRAFT FAILED DETERMINISTIC VALIDATION:\n"
+            + previous
             + "\n".join(f"- {err}" for err in errors)
-            + "\n\nFix every listed violation strictly while keeping all sources "
-            "and facts grounded in the <untrusted_rss_item> entries above."
+            + "\n\nFix every listed violation and keep the rest of the draft. Use only facts "
+            "in the <untrusted_rss_item> entries above."
         )
-        try:
-            repaired = self._generate_structured(
-                system_instruction=system_prompt,
-                contents=repair_prompt,
-                schema_cls=SynthesizedDeckOutput,
-                temperature=0.15,
-            )
-        except ValidationError as exc:
-            logger.warning(
-                "Deck '%s' rejected after auto-repair schema failure: %s",
-                cluster.cluster_title,
-                _format_pydantic_errors(exc),
-            )
-            return None
+        second, second_deck, errors = attempt(repair_prompt)
 
-        repaired_deck = _to_story_deck(edition_date, repaired, thread_ctx)
-        repair_errors = validate_deck(repaired_deck, allowed_urls)
-        if repair_errors:
-            logger.warning(
-                "Deck '%s' rejected after auto-repair: %s",
-                cluster.cluster_title,
-                repair_errors,
-            )
-            return None
-        return repaired_deck, repaired.thread_beat_summary
+        # Prefer the repaired draft, then the first one if the repair made things worse
+        for draft, deck in ((second, second_deck), (first, first_deck)):
+            if draft is None or deck is None:
+                continue
+            beat, remaining = self._make_safe(deck, draft.thread_beat_summary, cluster_items)
+            if not remaining:
+                return deck, beat
+        self.last_rejection = errors
+        logger.warning("Deck '%s' rejected after auto-repair: %s", cluster.cluster_title, errors)
+        return None
+
+    def _check(self, deck: StoryDeck, beat: str, items: list[FeedItem]) -> list[str]:
+        """Format checks, then the fact check against the cited source text."""
+        issues = check_grounding(deck, beat, items, self._config.grounding)
+        return validate_deck(deck, {i.url for i in items}) + [i.message for i in issues]
+
+    def _make_safe(
+        self, deck: StoryDeck, beat: str, items: list[FeedItem]
+    ) -> tuple[str, list[str]]:
+        """Replace unsupported card titles, then return whatever is still wrong."""
+        issues = check_grounding(deck, beat, items, self._config.grounding)
+        beat, _ = replace_unsupported_labels(deck, beat, issues, self._config.grounding)
+        return beat, self._check(deck, beat, items)
 
 
 def _format_pydantic_errors(exc: ValidationError) -> list[str]:

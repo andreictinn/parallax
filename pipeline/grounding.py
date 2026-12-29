@@ -8,11 +8,15 @@ from __future__ import annotations
 
 import re
 import unicodedata
-from collections.abc import Iterable
+from collections.abc import Collection, Iterable
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, timedelta
+from decimal import ROUND_HALF_UP, Decimal
+from typing import Literal
 
-from pipeline.models import FeedItem, StoryDeck
+from pipeline.config_loader import GroundingConfig
+from pipeline.ingest import normalize_https_url
+from pipeline.models import CardSlot, FeedItem, StoryDeck
 
 _MAGNITUDES = {
     "k": 1e3,
@@ -53,6 +57,16 @@ _NUMBER_WORDS = {
         ],
         start=1,
     )
+}
+_TENS = {
+    "twenty": 20,
+    "thirty": 30,
+    "forty": 40,
+    "fifty": 50,
+    "sixty": 60,
+    "seventy": 70,
+    "eighty": 80,
+    "ninety": 90,
 }
 _MONTHS = [
     "january",
@@ -212,8 +226,11 @@ def _parse_figure(match: re.Match[str]) -> Figure:
     )
 
 
-def _extract_names(text: str) -> list[str]:
-    """Runs of capitalised words, ignoring a lone capital that just starts a sentence."""
+def _extract_names(text: str, known_names: Collection[str] = ()) -> list[str]:
+    """Runs of capitalised words, ignoring a capital that just starts a sentence.
+
+    A first word is kept if it is an acronym or one of `known_names` (lower case).
+    """
     names: list[str] = []
     for sentence in _SENTENCE_RE.split(text):
         run: list[str] = []
@@ -221,7 +238,8 @@ def _extract_names(text: str) -> list[str]:
         previous_end = 0
 
         def close(run: list[str], starts_sentence: bool) -> None:
-            words = run[1:] if starts_sentence and not _is_acronym(run[0]) else run
+            is_name = _is_acronym(run[0]) or _fold(run[0]) in known_names
+            words = run[1:] if starts_sentence and not is_name else run
             if any(_fold(w) not in _GENERIC_WORDS for w in words):
                 names.append(" ".join(words))
 
@@ -242,11 +260,34 @@ def _extract_names(text: str) -> list[str]:
     return names
 
 
+def _round_figure(value: float, digits: int) -> float:
+    """Round halves up, as people do: 1.25 to two digits is 1.3."""
+    if value == 0:
+        return 0.0
+    exact = Decimal(str(value))
+    step = Decimal(1).scaleb(exact.adjusted() - digits + 1)
+    return float((exact / step).quantize(Decimal(1), ROUND_HALF_UP) * step)
+
+
+def _spelled_numbers(folded_text: str) -> set[int]:
+    """Numbers written as words, such as 'three' or 'twenty-five'."""
+    found: set[int] = set()
+    for word in _WORD_RE.findall(folded_text):
+        tens, _, unit = word.partition("-")
+        if word in _NUMBER_WORDS:
+            found.add(_NUMBER_WORDS[word])
+        elif tens in _TENS:
+            found.add(_TENS[tens] + (_NUMBER_WORDS.get(unit, 0)))
+    return found
+
+
 def _is_acronym(word: str) -> bool:
     return len(word) > 1 and word.isupper()
 
 
-def extract_text_facts(text: str, *, include_names: bool = True) -> TextFacts:
+def extract_text_facts(
+    text: str, *, include_names: bool = True, known_names: Collection[str] = ()
+) -> TextFacts:
     cleaned = _clean(text)
     facts = TextFacts()
 
@@ -265,7 +306,7 @@ def extract_text_facts(text: str, *, include_names: bool = True) -> TextFacts:
     facts.weekdays = {_WEEKDAYS.index(m[1].lower()) for m in _WEEKDAY_RE.finditer(rest)}
 
     if include_names:
-        facts.names = _extract_names(rest)
+        facts.names = _extract_names(rest, known_names)
     facts.names.extend(m[0] for m in _CODE_RE.finditer(rest))
     facts.figures = [_parse_figure(m) for m in _FIGURE_RE.finditer(_CODE_RE.sub(" ", rest))]
     return facts
@@ -284,10 +325,13 @@ def _published_date(item: FeedItem) -> date | None:
 class SourceEvidence:
     """Everything a story is allowed to state, taken from its sources' text."""
 
-    def __init__(self, items: Iterable[FeedItem], common_terms: Iterable[str] = ()) -> None:
-        items = list(items)
-        self._common_words = _term_words(common_terms)
+    def __init__(self, items: list[FeedItem], config: GroundingConfig) -> None:
         text = "\n".join(f"{i.title}\n{i.summary}\n{i.outlet}" for i in items)
+        self._allowed = _term_words(config.common_terms)
+        for group in config.same_names:
+            # Case matters here: "US" is a country, "us" is not
+            if any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text) for n in group):
+                self._allowed |= _term_words(group)
         facts = extract_text_facts(text)
         self._figures = list(facts.figures)
         self._days = set(facts.days)
@@ -296,7 +340,7 @@ class SourceEvidence:
         self._words = {w.removesuffix("'s") for w in _WORD_RE.findall(folded)}
         self._words |= {part for w in self._words for part in re.split(r"[-.&]", w) if part}
         self._compact = re.sub(r"[^a-z0-9]", "", folded)
-        self._number_words = {v for w, v in _NUMBER_WORDS.items() if w in self._words}
+        self._number_words = _spelled_numbers(folded)
         self._acronyms = {
             "".join(w[0] for w in _fold(n).split() if w not in {"of", "the", "for", "and"})
             for n in facts.names
@@ -339,7 +383,7 @@ class SourceEvidence:
             for wanted in claim.values:
                 for found in source.values:
                     rounded = (
-                        float(f"{found:.{claim.significant_digits}g}")
+                        _round_figure(found, claim.significant_digits)
                         if claim.significant_digits >= 2 and not claim.is_year
                         else found
                     )
@@ -372,9 +416,15 @@ class SourceEvidence:
         # The surname (or last word) must be there; a first name alone is not enough
         return bool(words) and self._has_word(words[-1])
 
-    def unsupported(self, text: str, *, allowed_names: Iterable[str] = ()) -> list[str]:
+    def unsupported(
+        self,
+        text: str,
+        *,
+        allowed_names: Iterable[str] = (),
+        known_names: Collection[str] = (),
+    ) -> list[str]:
         """Details in `text` that the sources do not contain."""
-        allowed = self._common_words | _term_words(allowed_names)
+        allowed = self._allowed | _term_words(allowed_names)
         # Tap-to-Explain labels are AI background and are marked as such in the app,
         # so their names are skipped. Their figures and dates are still checked.
         label_free = _INLINE_TOKEN_RE.sub(" ; ", text)
@@ -390,7 +440,7 @@ class SourceEvidence:
         problems += [
             f"day '{_WEEKDAYS[d].capitalize()}'" for d in sorted(facts.weekdays - self._weekdays)
         ]
-        for name in extract_text_facts(label_free).names:
+        for name in extract_text_facts(label_free, known_names=known_names).names:
             words = _term_words([name])
             if not words <= allowed and not self._has_name(name):
                 problems.append(f"name '{name}'")
@@ -400,42 +450,75 @@ class SourceEvidence:
 def _term_words(terms: Iterable[str]) -> set[str]:
     """Single lower-case words, treating 'APIs' and 'API' as the same."""
     words = {w for term in terms for w in _fold(term).split()}
-    return {w[:-1] if len(w) > 3 and w.endswith("s") else w for w in words}
+    return {w[:-1] if len(w) > 2 and w.endswith("s") else w for w in words}
+
+
+@dataclass(frozen=True)
+class GroundingIssue:
+    """Details in one part of a story that its cited sources do not contain."""
+
+    part: Literal["headline", "title", "card", "beat"]
+    slot: CardSlot | None
+    details: list[str]
+
+    @property
+    def message(self) -> str:
+        where = f"{self.slot} {self.part}" if self.slot else self.part
+        return (
+            f"Not in the cited source text ({where}): {', '.join(self.details)}. "
+            "Remove it or use only what the sources state. Write in sentence case, "
+            "so ordinary words are not mistaken for names."
+        )
 
 
 def check_grounding(
-    deck: StoryDeck,
-    beat_summary: str,
-    items: list[FeedItem],
-    *,
-    common_terms: Iterable[str] = (),
-    reader_lens_names: Iterable[str] = (),
-) -> list[str]:
-    """Return one error per part of the story that states something its sources do not.
+    deck: StoryDeck, beat_summary: str, items: list[FeedItem], config: GroundingConfig
+) -> list[GroundingIssue]:
+    """List every part of the story that states something its cited sources do not.
 
-    Only the sources the story cites count as evidence. `common_terms` are general
-    abbreviations such as "AI". `reader_lens_names` are places the reader cares about;
-    they are allowed only in the ripples card, which discusses the effect on the reader.
+    Only the sources the story cites count as evidence.
     """
-    cited = {source.url for source in deck.sources}
-    evidence = SourceEvidence((i for i in items if i.url in cited), common_terms)
-    parts = [("headline", deck.headline)]
-    for card in deck.cards:
-        parts.append((f"card '{card.slot}' title", card.title))
-        parts.append((f"card '{card.slot}'", "\n".join([card.body, *card.bullets])))
-    parts.append(("thread_beat_summary", beat_summary))
+    cited = {normalize_https_url(source.url) for source in deck.sources}
+    evidence = SourceEvidence([i for i in items if normalize_https_url(i.url) in cited], config)
+    issues: list[GroundingIssue] = []
+    bodies = [_INLINE_TOKEN_RE.sub(" ; ", "\n".join([c.body, *c.bullets])) for c in deck.cards]
+    used = [name for body in bodies for name in extract_text_facts(body).names]
+    known = {w for name in [*config.known_names, *used] for w in _fold(name).split()}
 
-    errors: list[str] = []
-    for label, text in parts:
-        lens = reader_lens_names if label.startswith("card 'ripples'") else ()
-        problems = evidence.unsupported(text, allowed_names=lens)
-        if problems:
-            errors.append(
-                f"Not in the cited source text ({label}): {', '.join(problems)}. "
-                "Remove it or use only what the sources state. Write in sentence case, "
-                "so ordinary words are not mistaken for names."
-            )
-    return errors
+    def check(
+        part: Literal["headline", "title", "card", "beat"], slot: CardSlot | None, text: str
+    ) -> None:
+        lens = config.reader_lens_names if slot == "ripples" else ()
+        if details := evidence.unsupported(text, allowed_names=lens, known_names=known):
+            issues.append(GroundingIssue(part, slot, details))
+
+    check("headline", None, deck.headline)
+    for card in deck.cards:
+        check("title", card.slot, card.title)
+        check("card", card.slot, "\n".join([card.body, *card.bullets]))
+    check("beat", None, beat_summary)
+    return issues
+
+
+def replace_unsupported_labels(
+    deck: StoryDeck, beat_summary: str, issues: list[GroundingIssue], config: GroundingConfig
+) -> tuple[str, list[GroundingIssue]]:
+    """Swap unsupported card titles and ledger lines for safe text.
+
+    Returns the ledger line to use and the issues that remain. A headline or card that
+    states something unsupported cannot be fixed this way, so it stays in the list.
+    """
+    remaining: list[GroundingIssue] = []
+    for issue in issues:
+        if issue.part == "title":
+            for card in deck.cards:
+                if card.slot == issue.slot:
+                    card.title = config.neutral_titles[card.slot]
+        elif issue.part == "beat":
+            beat_summary = deck.headline
+        else:
+            remaining.append(issue)
+    return beat_summary, remaining
 
 
 def _fact_keys(facts: TextFacts, names: Iterable[str]) -> set[str]:
@@ -457,8 +540,7 @@ def known_item_facts(item: FeedItem) -> list[str]:
         re.sub(r"'s$|'$", "", w) for w in _WORD_RE.findall(_clean(text)) if w[0].isupper()
     ]
     found = _fact_keys(extract_text_facts(text, include_names=False), capitalised)
-    lowered = set(_fold(text).split())
-    found |= {f"figure:{value}" for word, value in _NUMBER_WORDS.items() if word in lowered}
+    found |= {f"figure:{value}" for value in _spelled_numbers(_fold(text))}
     return sorted(found)
 
 
