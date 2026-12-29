@@ -4,7 +4,8 @@
 edition_settings:
   timezone: "Europe/London"
   lookback_hours: 72
-  max_total_decks: 23
+  # Limits are ceilings, not targets. A quiet day publishes fewer stories.
+  max_total_decks: 10
   archive_window_days: 7
   ledger_memory_days: 21
 
@@ -12,7 +13,7 @@ tracks:
   - id: "core-geopolitics"
     title: "Core: Geopolitics & IR"
     layer: "push"
-    daily_cap: 5
+    daily_cap: 3
     feeds:
       - name: "BBC World"
         url: "https://feeds.bbci.co.uk/news/world/rss.xml"
@@ -42,7 +43,7 @@ tracks:
   - id: "enterprise-ai"
     title: "Enterprise AI & Cloud"
     layer: "pull"
-    daily_cap: 4
+    daily_cap: 2
     feeds:
       - name: "MIT Technology Review AI"
         url: "https://www.technologyreview.com/topic/artificial-intelligence/feed"
@@ -75,7 +76,7 @@ tracks:
   - id: "uk-northwest-money"
     title: "UK, North West & Money"
     layer: "pull"
-    daily_cap: 4
+    daily_cap: 2
     feeds:
       - name: "Bank of England News"
         url: "https://www.bankofengland.co.uk/rss/news"
@@ -108,7 +109,7 @@ tracks:
   - id: "macro-energy-climate"
     title: "Macro, Energy & Climate"
     layer: "pull"
-    daily_cap: 4
+    daily_cap: 2
     feeds:
       - name: "FT Global Economy"
         url: "https://www.ft.com/global-economy?format=rss"
@@ -138,7 +139,7 @@ tracks:
   - id: "frontier-science"
     title: "Frontier Science 101"
     layer: "pull"
-    daily_cap: 3
+    daily_cap: 2
     feeds:
       - name: "Quanta Magazine"
         url: "https://www.quantamagazine.org/feed/"
@@ -156,7 +157,7 @@ tracks:
   - id: "pc-film-sff"
     title: "PC Gaming, Film & Sci-Fi"
     layer: "pull"
-    daily_cap: 3
+    daily_cap: 2
     feeds:
       - name: "Rock Paper Shotgun"
         url: "https://www.rockpapershotgun.com/feed"

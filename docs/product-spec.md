@@ -57,5 +57,5 @@ Information workers face a structural failure in modern news consumption:
 
 ### `$0.00/Month` Unit Economics Breakdown
 - **Compute & Cron (`GitHub Actions`):** ~3 mins/day × 30 days = ~90 mins/month (`$0` on public repositories).
-- **LLM Inference (`Google AI Studio Free Tier`):** 6 Stage-1 triage calls + ~12 Stage-2 deck synthesis calls = **~18 requests/day** at 05:30 UK (`<5%` of free-tier daily quota; `$0`).
+- **LLM Inference (`Google AI Studio Free Tier`):** 6 Stage-1 triage calls + at most 10 Stage-2 stories (one repair retry each) = **~16 requests/day**, 26 at most before API retries, at 05:30 UK (`<5%` of free-tier daily quota; `$0`).
 - **Hosting & CDN (`GitHub Pages`):** ~120 KB static JSON per day + <50 KB gzipped app shell (`$0`).

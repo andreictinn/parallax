@@ -146,8 +146,8 @@ def test_daily_run_removes_repeats_before_the_ai_and_records_every_story(
     def fake_synthesize(
         self: object, *, edition_date: str, cluster_items: list[FeedItem], **_: object
     ) -> tuple[StoryDeck, str]:
-        saved = json.loads((REPO_ROOT / "data/editions/2026-12-29.json").read_text("utf-8"))
-        deck = StoryDeck.model_validate(saved["tracks"][0]["decks"][0])
+        golden = REPO_ROOT / "evals" / "fixtures" / "golden_rss.json"
+        deck = StoryDeck.model_validate(json.loads(golden.read_text("utf-8"))["golden_deck"])
         deck.sources = [SourceCitation(outlet="x", title="x", url=cluster_items[0].url)]
         return deck, "A beat."
 

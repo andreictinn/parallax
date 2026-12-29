@@ -13,11 +13,12 @@ Below are ongoing threads already briefed over recent days:
 {{STORY_LEDGER_JSON}}
 
 ## Task
-For the target track `{{TRACK_ID}}` (daily cap: `{{DAILY_CAP}}` story clusters):
+For the target track `{{TRACK_ID}}` (at most `{{DAILY_CAP}}` story clusters):
 1. Group overlapping `<untrusted_rss_item>` entries covering the same underlying event into a single **Story Cluster**.
 2. Compare each cluster against the **Recent Story Ledger**:
    - **Drop** stories already covered if no material factual development occurred.
    - If a material new development occurred on an existing thread, attach its `matched_thread_id` so Stage 2 can generate a `"Previously on..."` link.
-3. Select up to `{{DAILY_CAP}}` highest-signal clusters prioritized by structural importance, primary evidence quality, and alignment with the Editorial Profile.
-   - **Outlet diversity:** Aim to avoid letting a single outlet monopolize a track. When other outlets have distinct, high-signal stories, select at most **1–2 clusters led by the same outlet** per track (never drop a track to 0 just for diversity—always prefer filling the track with relevant distinct events).
-4. Cite only `item_id` values present in the candidate list.
+3. **The limit is a ceiling, not a target.** Fewer strong stories beat a full track. Leave out anything routine, promotional, speculative or thinly sourced, and return an empty list if nothing clears the bar.
+4. Select up to `{{DAILY_CAP}}` highest-signal clusters prioritized by structural importance, primary evidence quality, and alignment with the Editorial Profile.
+   - **Outlet diversity:** Aim to avoid letting a single outlet monopolize a track. When other outlets have distinct, high-signal stories, select at most **1–2 clusters led by the same outlet** per track. Never add a weaker story just to vary the outlets.
+5. Cite only `item_id` values present in the candidate list.

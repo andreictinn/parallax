@@ -12,7 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Restore preview with confirmation, automatic safety copies, and real backup files on Android (`BackupFilePlugin`).
 - Versioned migration path for learning data, and a safe phone-update guide in `docs/operations.md`.
 
+### Changed
+- Lowered the story limits: 10 per edition (was 23), Core 3 (was 5), other tracks 2 (was 3–4). They are ceilings, not targets, and a busy day keeps a place for every track with articles.
+
 ### Fixed
+- Stories whose sources were all covered in the last 21 days are removed before triage, unless the article gained a new figure, date or name.
 - Learning data is no longer saved before native storage has loaded, and unreadable data is copied unchanged before anything is written over it.
 - Failed loads, saves and exports are now reported instead of ignored.
 

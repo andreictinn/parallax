@@ -251,7 +251,13 @@ async def run_pipeline(
     track_stats: list[TrackDiagnostics] = []
     remaining_budget = config.sources.edition_settings.max_total_decks
 
-    for track_cfg, (items, health) in zip(config.sources.tracks, ingest_results, strict=True):
+    for position, (track_cfg, (items, health)) in enumerate(
+        zip(config.sources.tracks, ingest_results, strict=True)
+    ):
+        # Keep one place for each later track that has articles, so early tracks
+        # cannot use up the whole edition on a busy day
+        reserved = sum(1 for later_items, _ in ingest_results[position + 1 :] if later_items)
+        track_limit = min(track_cfg.daily_cap, max(0, remaining_budget - reserved))
         all_health.extend(health)
         healthy_feeds = sum(1 for h in health if h.ok)
         stats = TrackDiagnostics(
@@ -295,6 +301,8 @@ async def run_pipeline(
 
         try:
             clusters = synthesizer.triage_track(track_cfg, triage_items, ledger)
+            if items and not clusters:
+                stats.notes.append(f"Stage 1 triage returned 0 clusters from {len(items)} items.")
         except Exception as exc:
             logger.warning(
                 "Skipping track '%s' after Stage 1 triage failure: %s",
@@ -305,8 +313,6 @@ async def run_pipeline(
             clusters = []
 
         stats.triaged = len(clusters)
-        if items and not clusters:
-            stats.notes.append(f"Stage 1 triage returned 0 clusters from {len(items)} items.")
 
         logger.info(
             "Track '%s': Stage 1 selected %d cluster(s).",
@@ -315,8 +321,11 @@ async def run_pipeline(
         )
         decks: list[StoryDeck] = []
 
-        for cluster in clusters:
-            if remaining_budget <= 0 or len(decks) >= track_cfg.daily_cap:
+        for tried, cluster in enumerate(clusters):
+            if len(decks) >= track_limit:
+                stats.notes.append(
+                    f"{len(clusters) - tried} selected story(ies) over the story limit."
+                )
                 break
             cluster_items: list[FeedItem] = []
             seen_cluster_ids: set[str] = set()
