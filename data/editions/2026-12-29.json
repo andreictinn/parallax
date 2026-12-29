@@ -1,0 +1,1561 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-29",
+  "generated_at": "2026-12-29T13:40:45.713794Z",
+  "edition_summary": "Radomir Sai\u010di\u0107 Wins Presidency, Cementing Student List Power; WEX Deploys Identity-Aware MCP Gateway for 6,500 Users and AI Agents via AWS; Poundstretcher files notice of administration threatening 3,000 jobs",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 5,
+      "decks": [
+        {
+          "id": "2026-12-29-radomir-saicic-wins-serbian-presidency",
+          "kicker": "Serbian Political Transition",
+          "headline": "Radomir Sai\u010di\u0107 Wins Presidency, Cementing Student List Power",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-serbia-s-political-transition-and-student-mo",
+            "thread_title": "Serbia's Political Transition and Student Movement Government Formation",
+            "prior_beats": [
+              {
+                "date": "2026-12-23",
+                "summary": "Serbia's Student List movement nominated former central bank governor Dejan \u0160o\u0161ki\u0107 for prime minister, two months after ousting Aleksandar Vu\u010di\u0107."
+              },
+              {
+                "date": "2026-12-24",
+                "summary": "Serbia's Student List formally nominated former central bank governor Dejan \u0160o\u0161ki\u0107 for prime minister, two months after ousting Aleksandar Vu\u010di\u0107."
+              },
+              {
+                "date": "2026-12-25",
+                "summary": "Serbia holds presidential elections on December 27 with student-movement-backed Radomir Saicic poised to win as Vu\u010di\u0107's party enforces a boycott."
+              },
+              {
+                "date": "2026-12-26",
+                "summary": "Serbia holds presidential elections on December 27 with student-movement-backed Radomir Saicic poised to win as Vu\u010di\u0107's party enforces a boycott."
+              },
+              {
+                "date": "2026-12-27",
+                "summary": "Serbia held presidential elections on December 27 with student-movement-backed Radomir Saicic favored to win amidst an opposition boycott by Vucic's party and the backdrop of recent factory explosions."
+              },
+              {
+                "date": "2026-12-28",
+                "summary": "Radomir Sai\u010di\u0107 won Serbia's December presidential election in a landslide following an opposition boycott, firmly cementing the Student List movement's control over the executive and legislative branches."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Landslide Presidential Victory",
+              "body": "Chemistry professor Radomir Sai\u010di\u0107 secured a landslide victory in Serbia's presidential election, solidifying absolute control for the {{student_list|Student List}} movement following their October parliamentary triumph.",
+              "bullets": [
+                "Sai\u010di\u0107 dominated a three-way race against Ivica Dacic and Bogoljub Karic.",
+                "The former ruling Serbian Progressive Party enforced a total election boycott."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "From Street Protests to State Power",
+              "body": "The political newcomer's rise stems from grassroots anti-corruption momentum that ousted long-serving elites. The opposition's strategy of boycotting the polls backfired by handing uncontested executive and legislative authority to the reformist movement.",
+              "bullets": [
+                "Academic background marks a stark break from traditional career politicians.",
+                "Rapid consolidation of both parliament and presidency under a single coalition."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Balkan Stability and Institutional Reform",
+              "body": "The peaceful transition reshapes regional diplomacy and Western Balkan integration dynamics. Brussels is monitoring whether the new administration can dismantle entrenched patronage networks without triggering institutional paralysis or executive overreach.",
+              "bullets": [
+                "Tests the durability of grassroots democratic governance in southeast Europe.",
+                "Shifts geopolitical calculus for EU accession and regional security cooperation."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Cabinet Formation and Policy Rollout",
+              "body": "Watch for the formal inauguration of Radomir Sai\u010di\u0107 and the subsequent legislative agenda proposed alongside nominated prime minister Dejan \u0160o\u0161ki\u0107.",
+              "bullets": [
+                "Monitor cabinet appointments for technocratic versus partisan balance.",
+                "Observe how the boycotted opposition responds outside formal parliamentary channels."
+              ]
+            }
+          ],
+          "explainers": {
+            "student_list": {
+              "term": "Student List",
+              "category": "Political Movement",
+              "definition": "A grassroots reformist movement formed during Serbian anti-corruption protests.",
+              "why_it_matters": "It successfully transitioned from civil disobedience to capturing both the legislature and the presidency."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Balkan Insight",
+              "title": "Serbia\u2019s Historic Elections Offer a Lesson in Democracy",
+              "url": "https://balkaninsight.com/2026/12/29/serbias-historic-elections-offer-a-lesson-in-democracy/bi/",
+              "published_at": "2026-12-29T07:02:10Z"
+            },
+            {
+              "outlet": "Balkan Insight",
+              "title": "Radomir Saicic Wins Serbia\u2019s Presidency by Landslide, Cementing Student List\u2019s Rule",
+              "url": "https://balkaninsight.com/2026/12/28/radomir-saicic-wins-serbias-presidency-by-landslide-cementing-student-lists-rule/bi/",
+              "published_at": "2026-12-28T06:49:41Z"
+            },
+            {
+              "outlet": "Deutsche Welle World",
+              "title": "Serbia's student movement declares victory in presidential election",
+              "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+              "published_at": "2026-12-27T20:31:00Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-hasina-failed-return-india-bangladesh",
+          "kicker": "South Asia Diplomacy",
+          "headline": "Sheikh Hasina's Foiled Return to Bangladesh Tests New Delhi's Strategy",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "A Foiled Homecoming",
+              "body": "Former Bangladeshi Prime Minister Sheikh Hasina's aborted attempt to return from India has severely tested New Delhi's regional {{diplomatic_balancing|diplomatic balancing}} act.",
+              "bullets": [
+                "Hasina attempted a high-stakes return from her safe haven in India.",
+                "The failed move exposes vulnerabilities in New Delhi's long-term regional strategy.",
+                "Bilateral tensions between New Delhi and Dhaka have immediately escalated."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "The Awami League Gamble",
+              "body": "For years, New Delhi staked its security interests heavily on the {{awami_league|Awami League}} regime, creating acute friction following Hasina's sudden ouster.",
+              "bullets": [
+                "India's policy relied heavily on continuous Awami League political dominance.",
+                "Hosting Hasina after her exile directly complicates outreach to interim authorities in Dhaka."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Strategic Dilemmas for New Delhi",
+              "body": "This episode underscores the perils of personalization in foreign policy, forcing Indian strategists to recalibrate bilateral engagement without reliable domestic anchors in Dhaka.",
+              "bullets": [
+                "Security cooperation and border management face renewed diplomatic friction.",
+                "Regional rivals gain leverage as New Delhi navigates a hostile public sentiment in Bangladesh."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Monitoring Bilateral Trajectories",
+              "body": "Watch for formal diplomatic communiqu\u00e9s from Dhaka regarding extradition requests, and monitor shifts in Indian security posture along the eastern border.",
+              "bullets": [
+                "Track upcoming official diplomatic exchanges between New Delhi and Dhaka.",
+                "Observe public rhetoric from interim Bangladeshi leadership regarding bilateral treaties."
+              ]
+            }
+          ],
+          "explainers": {
+            "diplomatic_balancing": {
+              "term": "Diplomatic Balancing",
+              "category": "Geopolitics",
+              "definition": "The delicate art of managing conflicting alliances, political interests, and bilateral ties across unstable borders.",
+              "why_it_matters": "Failure to balance interests can isolate a regional power and alienate emerging leadership in neighboring states."
+            },
+            "awami_league": {
+              "term": "Awami League",
+              "category": "Political Parties",
+              "definition": "A major center-left political party in Bangladesh historically aligned with secularism and close ties to India.",
+              "why_it_matters": "Its political eclipse has upended decades-old diplomatic assumptions across South Asia."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Deutsche Welle World",
+              "title": "Hasina's failed return poses a dilemma for India",
+              "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
+              "published_at": "2026-12-29T12:24:00Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+              "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-29T00:02:30Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-ukraine-domestic-missile-operational-milestone",
+          "kicker": "Core Geopolitics",
+          "headline": "Ukraine Deploys Homegrown Ballistic and Cruise Missiles in Deep Strikes",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
+            "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "Vladimir Putin declared eastern conquest inevitable during a marathon phone-in as fatal strikes and a Kyiv car bombing killed dozens, while US officials confirmed an unannounced visit by FBI Director Kash Patel to Moscow."
+              },
+              {
+                "date": "2026-12-12",
+                "summary": "Ukraine and Russia signal openness to Trump-backed holiday ceasefires and prisoner swaps amid severe ongoing strikes and senior military casualties."
+              },
+              {
+                "date": "2026-12-14",
+                "summary": "Vladimir Putin addressed the G20 via video rejecting invasion labels while Russia confirmed holiday ceasefires, prompting sharp pushback from Western leaders."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "Ukraine and Russia execute the largest prisoner exchange of the war in Belarus involving over 2,000 detainees, facilitated with attendance from US envoys Kushner and Witkoff."
+              },
+              {
+                "date": "2026-12-24",
+                "summary": "Ukraine and Western allies pushed for a 48-hour Christmas ceasefire to be extended into a multi-week truce as holiday fighting paused."
+              },
+              {
+                "date": "2026-12-25",
+                "summary": "A 48-hour Christmas truce between Russia and Ukraine held largely across frontlines despite localized violations, though the Kremlin rejected Western and Ukrainian calls for an extension."
+              },
+              {
+                "date": "2026-12-26",
+                "summary": "Russia resumed missile strikes across Kyiv, Zaporizhzhia, and Odessa following the expiration of the 48-hour holiday truce and the Kremlin's rejection of an extension."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Domestic Missile Milestones",
+              "body": "President Volodymyr Zelensky confirmed that Ukraine achieved its strategic goal of deploying {{domestic_missiles|homegrown ballistic and cruise missiles}} into active operational strikes against Russian targets before year-end.",
+              "bullets": [
+                "Unveiled operational use in major strike operations.",
+                "Marks complete national transition to sovereign defense manufacturing."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Breaking Reliance on Foreign Arsenals",
+              "body": "Faced with strict international restrictions on targeting restrictions and Western stockpile bottlenecks, Kyiv accelerated independent military-industrial programs to ensure continuous {{strategic_depth|strategic depth}} without reliance on allied export licenses.",
+              "bullets": [
+                "Overcomes allied restrictions on cross-border Western munitions.",
+                "Insulates defense operations from foreign political shifts."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "European Security & Procurement Shifts",
+              "body": "For European allies and the UK, Kyiv's success validates decentralized defense industrial bases, encouraging NATO partners to co-invest directly in Ukrainian production infrastructure to bypass domestic fiscal constraints.",
+              "bullets": [
+                "Reduces long-term Western aid dependency burdens.",
+                "Demonstrates rapid validation loops for advanced military tech."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Production Scaling & Target Sets",
+              "body": "Monitor upcoming joint European defense venture announcements and reports of strike frequencies targeting Russian logistics hubs to gauge industrial scaling speeds.",
+              "bullets": [
+                "Track volume scaling of indigenous propulsion units.",
+                "Observe Russian air defense adaptations against new indigenous vectors."
+              ]
+            }
+          ],
+          "explainers": {
+            "domestic_missiles": {
+              "term": "homegrown ballistic and cruise missiles",
+              "category": "Defense Technology",
+              "definition": "Locally designed and manufactured long-range guided strike weapons produced entirely within a nation's sovereign defense sector.",
+              "why_it_matters": "Eliminates reliance on foreign allies' export permissions and inventory constraints during protracted conflicts."
+            },
+            "strategic_depth": {
+              "term": "strategic depth",
+              "category": "Military Strategy",
+              "definition": "The distances and logistical capacity that allow a nation to absorb military setbacks, protect supply lines, and sustain operations.",
+              "why_it_matters": "Sovereign strike capabilities allow militaries to project power and deter adversaries independently of external allies."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC Europe",
+              "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+              "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-27T23:05:52Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 4,
+      "decks": [
+        {
+          "id": "2026-12-29-wex-aws-identity-aware-mcp-gateway",
+          "kicker": "Enterprise AI Architecture",
+          "headline": "WEX Deploys Identity-Aware MCP Gateway for 6,500 Users and AI Agents via AWS",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-enterprise-agent-finops",
+            "thread_title": "Enterprise AI Agent Governance & Token Economics",
+            "prior_beats": [
+              {
+                "date": "2026-11-30",
+                "summary": "Cloud providers introduced per-agent identity principals separating autonomous tool calls from human session tokens."
+              },
+              {
+                "date": "2026-12-08",
+                "summary": "Hyperscalers rolled out hard circuit-breaker budgets and deterministic audit logs for multi-step enterprise workflows."
+              },
+              {
+                "date": "2026-12-23",
+                "summary": "QyrusAI leveraged Amazon Bedrock AgentCore and AWS Device Farm to achieve a 79% reduction in mobile testing costs."
+              },
+              {
+                "date": "2026-12-25",
+                "summary": "Amazon Bedrock AgentCore expanded its governance ecosystem by adding support for third-party security guardrails, decoupling policy decisions from agent execution code."
+              },
+              {
+                "date": "2026-12-26",
+                "summary": "Amazon Bedrock AgentCore expanded its governance ecosystem by integrating third-party security guardrails, decoupling policy decisions from agent code."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "WEX Unveils Shared MCP Gateway",
+              "body": "WEX and AWS Professional Services deployed a shared {{mcp_protocol|Model Context Protocol}} gateway on {{bedrock_agentcore|Amazon Bedrock AgentCore}}.",
+              "bullets": [
+                "Connects nearly 6,500 personnel and autonomous agents.",
+                "Delivers Okta-authenticated access to Jira, GitHub, and Splunk.",
+                "Ensures every action is attributable to a named identity."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Unifying Human and Agent Access",
+              "body": "Enterprise deployment of autonomous agents often breaks traditional perimeter security by granting broad API credentials. WEX solved this by building an intermediary routing layer that standardizes tool calls.",
+              "bullets": [
+                "Decouples enterprise tool definitions from agent execution code.",
+                "Enforces unified OAuth and Okta session policies across human and agent actors."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for Enterprise AI Governance",
+              "body": "For AI Product Owners and cloud consultants, this architecture sets a benchmark for secure multi-agent orchestration, moving away from brittle, hardcoded API tokens.",
+              "bullets": [
+                "Eliminates shadow IT risks introduced by unmonitored agent scripts.",
+                "Simplifies compliance auditing by centralizing transaction logs through Splunk."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Next Milestones in Agentic Infrastructure",
+              "body": "Watch for enterprise cloud providers to release native multi-tenant protocol routers that minimize custom AWS Professional Services integration overhead.",
+              "bullets": [
+                "Track adoption metrics of third-party security guardrails on Bedrock AgentCore.",
+                "Monitor enterprise FinOps reports detailing latency impacts of identity-aware gateways."
+              ]
+            }
+          ],
+          "explainers": {
+            "bedrock_agentcore": {
+              "term": "Amazon Bedrock AgentCore",
+              "category": "Cloud & AI Infrastructure",
+              "definition": "A managed runtime and orchestration service for building, securing, and scaling autonomous enterprise AI agents.",
+              "why_it_matters": "Provides foundational primitives for agentic state management, security boundaries, and tool execution."
+            },
+            "mcp_protocol": {
+              "term": "Model Context Protocol",
+              "category": "Software Architecture",
+              "definition": "An open standard created to connect AI models securely to enterprise data sources and software tools.",
+              "why_it_matters": "Replaces bespoke API integrations with a universal plug-and-play connector framework for LLMs and agents."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "AWS Machine Learning Blog",
+              "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+              "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+              "published_at": "2026-12-28T18:05:17Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-amazon-bedrock-managed-agents-openai",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Amazon Bedrock Integrates OpenAI Codex Agent Loops with Local Execution",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-enterprise-agent-finops",
+            "thread_title": "Enterprise AI Agent Governance & Token Economics",
+            "prior_beats": [
+              {
+                "date": "2026-11-30",
+                "summary": "Cloud providers introduced per-agent identity principals separating autonomous tool calls from human session tokens."
+              },
+              {
+                "date": "2026-12-08",
+                "summary": "Hyperscalers rolled out hard circuit-breaker budgets and deterministic audit logs for multi-step enterprise workflows."
+              },
+              {
+                "date": "2026-12-23",
+                "summary": "QyrusAI leveraged Amazon Bedrock AgentCore and AWS Device Farm to achieve a 79% reduction in mobile testing costs."
+              },
+              {
+                "date": "2026-12-25",
+                "summary": "Amazon Bedrock AgentCore expanded its governance ecosystem by adding support for third-party security guardrails, decoupling policy decisions from agent execution code."
+              },
+              {
+                "date": "2026-12-26",
+                "summary": "Amazon Bedrock AgentCore expanded its governance ecosystem by integrating third-party security guardrails, decoupling policy decisions from agent code."
+              },
+              {
+                "date": "2026-12-29",
+                "summary": "AWS introduced Amazon Bedrock Managed Agents for OpenAI in preview, allowing enterprises to run stateful Codex agent loops while keeping inference on Bedrock and tool execution locally controlled."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Managed Codex Loops on AWS",
+              "body": "AWS launched a preview of Amazon Bedrock Managed Agents for OpenAI, enabling enterprises to execute stateful, long-running agent loops directly within their cloud environment.",
+              "bullets": [
+                "Inference and session state remain anchored on Amazon Bedrock infrastructure.",
+                "Tool execution stays securely on compute infrastructure controlled directly by the enterprise."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Bridging Proprietary Loops and AWS Guardrails",
+              "body": "The preview architecture decouples model reasoning from client execution, allowing {{model_context_protocol|Model Context Protocol}} gateways and identity principals to govern autonomous workflows.",
+              "bullets": [
+                "Leverages OpenAI's Codex agent loop capability within enterprise AWS boundaries.",
+                "Solves persistent friction between multi-step agent reasoning and strict corporate data residency."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Impact on Enterprise FinOps and Security",
+              "body": "For Cloud FinOps teams, keeping inference state centralized on Bedrock simplifies token tracking while local tool execution prevents unauthorized external data exposure.",
+              "bullets": [
+                "AI Product Owners can integrate third-party reasoning loops without rewriting internal security guardrails.",
+                "Consultants advising AWS shops gain a native pattern for hybrid agent governance."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Preview Expansion and General Availability",
+              "body": "Monitor upcoming AWS service updates for multi-region support, broader LLM selection beyond Codex, and GA pricing structures.",
+              "bullets": [
+                "Track enterprise migration case studies from the initial preview cohort.",
+                "Watch for deeper integration with AWS IAM and third-party security policy engines."
+              ]
+            }
+          ],
+          "explainers": {
+            "model_context_protocol": {
+              "term": "Model Context Protocol",
+              "category": "Enterprise Architecture",
+              "definition": "An open standard created to connect AI models securely to enterprise data sources and developer tools.",
+              "why_it_matters": "It establishes standardized authorization boundaries so autonomous agents interact with internal systems safely."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "AWS Machine Learning Blog",
+              "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+              "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+              "published_at": "2026-12-28T17:08:11Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-coding-agents-tech-debt-realign",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Coding Agents Compress the Cost of Multi-File Code Refactoring",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-coding-agents-and-enterprise-technical-debt-",
+            "thread_title": "Coding Agents and Enterprise Technical Debt Realignment",
+            "prior_beats": [
+              {
+                "date": "2026-12-28",
+                "summary": "Coding agents are altering enterprise technical debt economics by turning complex multi-file refactoring into prompt-driven background tasks."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Tolerance for Technical Debt Plummets",
+              "body": "Practitioner commentary from Colin Percival highlights how {{coding_agents|AI coding agents}} are fundamentally reshaping software economics. Developers can now delegate sweeping code cleanups to automated backgrounds tasks rather than deferring maintenance.",
+              "bullets": [
+                "Multi-file restructuring is transformed into prompt-driven workflows.",
+                "Engineers review generated patches in minutes instead of manually refactoring."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "The Economic Shift in Code Maintenance",
+              "body": "Traditionally, accumulating {{technical_debt|technical debt}} was accepted as a necessary trade-off for short-term shipping velocity, with repayment postponed indefinitely. Autonomous tools now invert that calculus by making refactoring trivial.",
+              "bullets": [
+                "Agents automatically update associated tests and documentation alongside code restructuring.",
+                "The traditional excuse for leaving messy codebases behind is rapidly eroding."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for Enterprise Product Teams",
+              "body": "For enterprise AI product owners and architects, lower maintenance friction alters capacity planning. Teams can allocate fewer cycles to legacy upkeep, though governance must adapt to manage high volumes of automated code modifications.",
+              "bullets": [
+                "Engineering leads must redefine code review standards for agent-generated diffs.",
+                "Open source and enterprise communities face cultural friction as legacy workflows shift."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Key Indicators to Monitor",
+              "body": "Watch for enterprise engineering teams updating their internal coding standards and code-review tooling to handle high-frequency agent refactoring in production codebases.",
+              "bullets": [
+                "Adoption rates of autonomous refactoring tools in large enterprise repositories.",
+                "Shifts in open-source community governance regarding AI training data and contributions."
+              ]
+            }
+          ],
+          "explainers": {
+            "coding_agents": {
+              "term": "AI coding agents",
+              "category": "Enterprise AI",
+              "definition": "Autonomous software models capable of writing, testing, and modifying multi-file codebases based on natural language prompts.",
+              "why_it_matters": "They shift software engineering from manual syntax writing to high-level system supervision and architecture design."
+            },
+            "technical_debt": {
+              "term": "technical debt",
+              "category": "Software Engineering",
+              "definition": "The implied cost of future reworking required when choosing an easy, short-term solution instead of a better long-term approach.",
+              "why_it_matters": "It historically slowed down enterprise feature velocity until automated tools made continuous refactoring economically viable."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+              "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+              "published_at": "2026-12-27T10:05:56Z"
+            },
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "Endings and Beginnings",
+              "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+              "published_at": "2026-12-27T11:54:04Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-bedrock-model-lifecycle-end-of-life",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Managing Foundation Model End-of-Life on AWS Bedrock",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "The Lifecycle Shock",
+              "body": "Foundation models on {{amazon_bedrock|Amazon Bedrock}} follow Active, Legacy, and End-of-Life phases. Enterprise teams treating model IDs as static code rather than dynamic configuration face abrupt disruption when deprecation notices arrive.",
+              "bullets": [
+                "Models transition through predictable phases requiring architectural readiness.",
+                "Hardcoded model IDs create silent production failure points."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Engineering for Ephemerality",
+              "body": "Managing fast-changing model versions requires proactive design patterns. Architects must decouple model identifiers from application code and maintain regional visibility.",
+              "bullets": [
+                "Establish comprehensive model-by-Region inventories to track deprecation clocks.",
+                "Externalize model IDs into configuration stores instead of code."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Enterprise Governance Impact",
+              "body": "For {{finops|Cloud FinOps}} practitioners and AI product owners, shifting from static deployments to active lifecycle management introduces necessary operational overhead.",
+              "bullets": [
+                "Standing evaluation harnesses must continuously validate fallback model accuracy.",
+                "Pre-qualified fallback models prevent costly downtime during forced migrations."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Actionable Milestones",
+              "body": "Platform teams should immediately audit existing LLM integrations for hardcoded endpoints and build automated inventory alerts.",
+              "bullets": [
+                "Monitor AWS Bedrock console notifications for upcoming Legacy phase transitions.",
+                "Implement automated regression testing suites for newly introduced model versions."
+              ]
+            }
+          ],
+          "explainers": {
+            "amazon_bedrock": {
+              "term": "Amazon Bedrock",
+              "category": "Cloud Platforms",
+              "definition": "A fully managed AWS service that offers high-performing foundation models from leading AI companies via a single API.",
+              "why_it_matters": "Enables enterprises to build scalable generative AI applications while inheriting cloud-native security and governance controls."
+            },
+            "finops": {
+              "term": "Cloud FinOps",
+              "category": "Cloud Economics",
+              "definition": "An operational framework that brings financial accountability to the variable spend model of cloud computing.",
+              "why_it_matters": "Helps organizations optimize AI infrastructure costs and prevent unexpected budget overruns during model migrations."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "AWS Machine Learning Blog",
+              "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+              "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+              "published_at": "2026-12-28T16:30:45Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 4,
+      "decks": [
+        {
+          "id": "2026-12-29-poundstretcher-administration-filing-3000-jobs",
+          "kicker": "UK Retail Sector",
+          "headline": "Poundstretcher files notice of administration threatening 3,000 jobs",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-poundstretcher-administration-threat",
+            "thread_title": "Poundstretcher Administration Threat",
+            "prior_beats": [
+              {
+                "date": "2026-12-28",
+                "summary": "Poundstretcher faces impending administration, putting 3,000 high street jobs at risk and threatening regional retail centers."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Formal Administration Notice Filed",
+              "body": "Budget high street chain Poundstretcher has formally filed a {{notice_to_appoint_administrators|notice of intention to appoint administrators}} after failing to secure a buyer, placing roughly 3,000 jobs at risk across the UK.",
+              "bullets": [
+                "Owned by US private equity firm Fortress Investment Group.",
+                "Filing secures 10 business days of legal protection from creditors."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Private Equity Ownership and Creditor Moratorium",
+              "body": "The {{notice_to_appoint_administrators|formal administration filing}} grants directors a crucial 10-working-day breathing space. This moratorium halts creditor enforcement actions while management and advisers frantically attempt to carve out a rescue deal or asset sale.",
+              "bullets": [
+                "Directors exhausted buyer search options before filing.",
+                "Reflects severe structural pressures on traditional discount physical retail formats."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "High Street Footfall and Regional Vulnerability",
+              "body": "The potential collapse threatens local economies and commercial property landlords across regional towns and suburban retail parks, compounding wider UK consumer sector strain amid elevated business rates and shifting discretionary spending patterns.",
+              "bullets": [
+                "Direct threat to regional high street leasing demand.",
+                "Heightened scrutiny on private equity turnaround strategies in low-margin retail."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Key Milestones Ahead",
+              "body": "Monitor the expiration of the 10-working-day statutory protection window for emergency rescue acquisitions, formal appointment updates, and potential store closure announcements by insolvency practitioners.",
+              "bullets": [
+                "Watch for buyer interest before the moratorium expires.",
+                "Track insolvency practitioner appointments and restructuring plans."
+              ]
+            }
+          ],
+          "explainers": {
+            "notice_to_appoint_administrators": {
+              "term": "Notice of Intention to Appoint Administrators",
+              "category": "Insolvency Law",
+              "definition": "A formal legal document filed in court by a company's directors signalling imminent insolvency, triggering a temporary moratorium against creditor legal action.",
+              "why_it_matters": "It provides distressed companies with a vital 10-day shield to negotiate rescue packages, stabilize operations, or seek buyers without immediate liquidation pressure."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC UK Business",
+              "title": "Discount retailer Poundstretcher on brink of administration",
+              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-29T13:21:02Z"
+            },
+            {
+              "outlet": "City A.M.",
+              "title": "Poundstretcher files notice to appoint administrators with thousands of jobs at risk",
+              "url": "https://www.cityam.com/poundstretcher-files-notice-to-appoint-administrators-with-thousands-of-jobs-at-risk/",
+              "published_at": "2026-12-29T11:53:37Z"
+            },
+            {
+              "outlet": "The Guardian UK Business",
+              "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+              "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+              "published_at": "2026-12-29T11:27:12Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 4,
+      "decks": [
+        {
+          "id": "2026-12-29-uk-rosebank-oilfield-reliance-warning",
+          "kicker": "Macro & Energy Strategy",
+          "headline": "UK Energy Minister Michael Shanks Draws Line in Sand on Rosebank Oilfield",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-uk-10-year-climate-and-energy-strategy",
+            "thread_title": "UK 10-Year Climate and Energy Strategy",
+            "prior_beats": [
+              {
+                "date": "2026-12-18",
+                "summary": "UK Prime Minister Andy Burnham unveiled a 10-year national plan linking climate and energy policy directly to national security."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "A Line in the Sand for UK Energy",
+              "body": "Energy Minister Michael Shanks warned that the UK faces a definitive {{line_in_the_sand|policy inflection point}} regarding the Rosebank oilfield decision, framing it as vital to breaking Britain's exposure to volatile {{fossil_fuel_markets|global commodity shocks}}.",
+              "bullets": [
+                "Government resists heavy pressure to roll back net zero targets.",
+                "Minister asserts long-term price stability requires breaking the fossil fuel link."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Escaping Volatile Markets",
+              "body": "The debate over Rosebank sits at the intersection of domestic energy security and climate commitments. UK officials argue that extracting more domestic oil does not insulate consumers from internationally priced {{brent_crude|petroleum benchmarks}}, making structural transition the only true hedge against price spikes.",
+              "bullets": [
+                "Rosebank represents the UK's largest undeveloped oil and gas field.",
+                "Policymakers weigh near-term extraction against long-term renewable decoupling."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Enterprise & Industrial Impact",
+              "body": "For UK enterprises and energy-intensive manufacturers across Greater Manchester and the North West, prolonged exposure to volatile fuel pricing strains capital expenditure, reinforcing the urgency of localized {{grid_decarbonization|grid infrastructure upgrades}} and direct corporate power purchase agreements.",
+              "bullets": [
+                "Industrial consumers face persistent risk premiums tied to fossil markets.",
+                "Regional policy increasingly links decarbonization directly to industrial defense."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Milestones to Monitor",
+              "body": "Track the Department for Energy Security and Net Zero for the formal regulatory verdict on Rosebank and subsequent updates to the national 10-year energy strategy framework.",
+              "bullets": [
+                "Official cabinet ruling on Rosebank development consent.",
+                "Parliamentary committee responses on industrial electricity pricing."
+              ]
+            }
+          ],
+          "explainers": {
+            "line_in_the_sand": {
+              "term": "Policy Inflection Point",
+              "category": "Governance",
+              "definition": "A decisive boundary or threshold where a government must commit to a permanent strategic direction.",
+              "why_it_matters": "Signals to investors and industrial partners whether long-term state policy will prioritize structural transition or fallback extraction."
+            },
+            "fossil_fuel_markets": {
+              "term": "Global Commodity Shocks",
+              "category": "Macroeconomics",
+              "definition": "International pricing mechanisms where supply disruptions cause rapid, unpredictable spikes in oil and gas costs.",
+              "why_it_matters": "Exposes domestic consumers and corporate balance sheets to geopolitical events outside national regulatory control."
+            },
+            "brent_crude": {
+              "term": "Petroleum Benchmarks",
+              "category": "Energy Markets",
+              "definition": "The major trading classification of sweet light crude that serves as a global price reference for oil.",
+              "why_it_matters": "Because oil is traded globally, locally extracted oil is sold at international market rates rather than discounted for domestic users."
+            },
+            "grid_decarbonization": {
+              "term": "Grid Infrastructure Upgrades",
+              "category": "Hard Infrastructure",
+              "definition": "The physical modernization of transmission networks to handle distributed renewable generation and high-load industrial demand.",
+              "why_it_matters": "Determines whether regional industrial hubs can access stable, predictable power pricing independent of fossil fuel volatility."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Guardian Energy",
+              "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+              "published_at": "2026-12-29T10:45:23Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-gb-grid-balancing-costs-5bn",
+          "kicker": "Macro, Energy & Climate",
+          "headline": "Great Britain Grid Operator Faces Record \u00a35bn Balancing Costs",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-ai-data-center-energy-backlash-and-sourcing-",
+            "thread_title": "AI Data Center Energy Backlash and Sourcing Pressures",
+            "prior_beats": [
+              {
+                "date": "2026-12-28",
+                "summary": "In 2026, mounting public backlash against the massive energy footprint of AI data centers began forcing a reassessment of future tech infrastructure siting and grid strategy."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "A Record \u00a35 Billion Constraint Bill",
+              "body": "Great Britain's energy system operator is projected to spend almost \u00a35bn in 2026 to balance the network, driven by severe transmission bottlenecks and localized supply mismatches.",
+              "bullets": [
+                "Households face an estimated \u00a34.7bn bill to cover network rebalancing.",
+                "Costs soar as operators pay windfarms to turn off while firing up idle gas plants."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "The Anatomy of Grid Congestion",
+              "body": "The ballooning {{balancing_costs|balancing costs}} stem from structural transmission bottlenecks where renewable generation in remote areas cannot physically reach high-demand urban centers due to underdeveloped infrastructure.",
+              "bullets": [
+                "Network congestion forces grid operators to pay {{constraint_payments|constraint payments}} to curtail wind output.",
+                "Standby fossil-fuel generators must be ramped up locally to maintain frequency stability."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Enterprise and Consumer Headwinds",
+              "body": "For UK enterprises and Greater Manchester industrial consumers, surging network costs threaten to erode the competitiveness of localized decarbonization and electrifying heat or fleets.",
+              "bullets": [
+                "Retail energy bills absorb transmission constraints, keeping power prices elevated despite high renewable penetration.",
+                "Infrastructure delays highlight urgent needs for capital investment in regional grid capacity."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Key Indicators & Milestones",
+              "body": "Monitor upcoming regulatory reviews from Ofgem and NESO quarterly infrastructure updates to gauge whether transmission upgrades can outpace accelerating renewable deployments.",
+              "bullets": [
+                "Watch for revised regional pricing proposals aimed at incentivizing local demand matching.",
+                "Track legislative adjustments to infrastructure planning approvals for high-voltage transmission lines."
+              ]
+            }
+          ],
+          "explainers": {
+            "balancing_costs": {
+              "term": "balancing costs",
+              "category": "Energy Infrastructure",
+              "definition": "The expenses incurred by a grid operator to match electricity supply and demand in real-time and manage local transmission constraints.",
+              "why_it_matters": "When networks are congested, balancing costs surge as operators must pay generators to alter output, ultimately inflating consumer utility bills."
+            },
+            "constraint_payments": {
+              "term": "constraint payments",
+              "category": "Energy Markets",
+              "definition": "Compensations paid by network operators to power producers\u2014typically windfarms\u2014when local transmission lines lack the capacity to carry their electricity.",
+              "why_it_matters": "They represent an economic inefficiency where clean energy is wasted while expensive fossil-fuel backup plants are simultaneously turned on."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Guardian Energy",
+              "title": "Great Britain\u2019s grid operator to spend almost \u00a35bn to keep lights on in 2026",
+              "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+              "published_at": "2026-12-29T10:36:47Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-ukraine-renewable-energy-surge-2026",
+          "kicker": "Macro, Energy & Climate",
+          "headline": "Ukraine Accelerates Renewable Buildout Amid Infrastructure War",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "A Record Renewable Surge",
+              "body": "Ukraine is projected to connect more wind and solar capacity in 2026 than in any year since the full-scale invasion, powering nearly two million homes.",
+              "bullets": [
+                "Industry data shows the fastest clean-energy expansion in almost five years.",
+                "The buildout directly targets capacity lost to persistent Russian infrastructure strikes."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Decentralized Grid Resilience",
+              "body": "Centralized thermal and hydro plants remain primary targets for missile strikes, forcing a strategic pivot toward {{decentralized_generation|distributed energy assets}} that are harder for adversaries to systematically degrade.",
+              "bullets": [
+                "Smaller wind and solar installations create a resilient, harder-to-target grid architecture.",
+                "Urgent replacement of lost baseload power accelerates renewable deployment timelines."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Industrial Policy & Grid Bottlenecks",
+              "body": "For European energy firms and equipment suppliers, this shift demands rapid adaptation in {{grid_balancing_costs|grid integration}} and localized power management under extreme wartime constraints.",
+              "bullets": [
+                "Accelerates technical integration between the Ukrainian grid and wider European networks.",
+                "Presents heavy capex requirements for secure power electronics and physical hardening."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Key Deployment Milestones",
+              "body": "Monitor upcoming quarterly energy ministry disclosures and European grid interconnection capacity metrics to track the actual megawatt delivery against stated 2026 targets.",
+              "bullets": [
+                "Track quarterly utility-scale solar and wind commissioning figures.",
+                "Observe European financing mechanisms backing war-zone green infrastructure."
+              ]
+            }
+          ],
+          "explainers": {
+            "decentralized_generation": {
+              "term": "distributed energy assets",
+              "category": "Energy Infrastructure",
+              "definition": "Power generation units located close to the point of consumption rather than centralized mega-plants.",
+              "why_it_matters": "Spreading power production across many small sites prevents a single missile strike from taking out entire regional grids."
+            },
+            "grid_balancing_costs": {
+              "term": "grid integration",
+              "category": "Power Systems",
+              "definition": "The technical measures and expenditures required to match intermittent renewable generation with fluctuating consumer demand.",
+              "why_it_matters": "Managing high shares of wind and solar requires robust transmission infrastructure and real-time balancing to prevent blackouts."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Guardian Energy",
+              "title": "Ukraine on track to connect most renewable energy in almost five years",
+              "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+              "published_at": "2026-12-29T06:00:42Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-nordic-capitals-clean-air-2030",
+          "kicker": "Macro, Energy & Climate",
+          "headline": "Nordic Capitals Already Meet EU 2030 Clean Air Targets",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Nordic Exception on Clean Air",
+              "body": "Copenhagen, Greater Stockholm, and Greater Helsinki stand as the only major European urban centers already complying with strict {{eu_air_limits|EU pollution thresholds}} scheduled for 2030.",
+              "bullets": [
+                "Air pollution claims roughly 300,000 lives annually across the EU.",
+                "A recent 40-city analysis highlights the Nordic vanguard against urban toxins."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Structural Urban Planning",
+              "body": "The success of these capitals stems from decades of centralized district heating, aggressive municipal transit policies, and tight industrial zoning that successfully curbed particulate emissions.",
+              "bullets": [
+                "Prioritization of non-motorized transport networks.",
+                "Early adoption of clean municipal heating grids."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Municipal Capex & Grid Pressure",
+              "body": "Meeting these standards forces mainland European cities to accelerate heavy municipal infrastructure investment, pressuring local municipal bonds and testing urban grid capacities.",
+              "bullets": [
+                "Higher capital expenditure demands for continental municipal authorities.",
+                "Increased focus on electrification and public transit overhauls."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Milestones & Compliance Tracking",
+              "body": "Monitor upcoming municipal budget allocations across major Western European capitals as 2030 compliance deadlines draw closer.",
+              "bullets": [
+                "Track enforcement actions by European regulatory bodies.",
+                "Observe urban transit funding shifts in Central and Southern European capitals."
+              ]
+            }
+          ],
+          "explainers": {
+            "eu_air_limits": {
+              "term": "EU pollution thresholds",
+              "category": "Regulatory Policy",
+              "definition": "Legally binding limits set by the European Union on ambient air pollutants like fine particulate matter and nitrogen dioxide.",
+              "why_it_matters": "Impose strict compliance mandates on member states, driving multi-billion-euro overhauls in urban transport and industrial energy systems."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Guardian Energy",
+              "title": "\u2018It\u2019s easy to take clean air for granted here\u2019: how three Nordic capitals became the envy of Europe",
+              "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+              "published_at": "2026-12-29T13:06:39Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-29-mitochondrial-shape-gene-expression-mapping",
+          "kicker": "Frontier Science 101",
+          "headline": "Cell-Level Mapping Links Mitochondrial Shape Changes to Gene Expression",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Mapping Mitochondrial Morphology",
+              "body": "Researchers at Nagoya University have developed a breakthrough method linking individual {{mitochondria|mitochondria}} morphology directly to single-cell {{gene_expression|gene expression}} in human neural cells.",
+              "bullets": [
+                "Unveiled a novel technique connecting organelle shape variations to cellular activity.",
+                "Focuses on human neural cells to identify subtle disease markers under stress."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "The Powerhouse Structural Shift",
+              "body": "Traditionally viewed merely as energy producers, {{mitochondria|mitochondria}} alter their physical size and network structure under pathological stress. Until now, tracking these morphological shifts alongside active {{gene_expression|gene expression}} within the exact same living cell remained technically out of reach.",
+              "bullets": [
+                "Cellular stress routinely induces physical fragmentation or elongation of organelles.",
+                "New imaging protocols bridge structural biology with single-cell transcriptomics."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Unlocking Neurodegenerative Diagnostics",
+              "body": "By correlating physical structural traits with molecular outputs, this technique sharpens early detection for neurodegenerative disorders where metabolic dysfunction precedes clinical symptoms.",
+              "bullets": [
+                "Enhances identification of disease-associated cellular changes in human tissue.",
+                "Provides pharmaceutical researchers with a high-resolution biomarker screening axis."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Next Milestones & Validation",
+              "body": "Watch for follow-up peer-reviewed studies scaling this single-cell mapping approach across broader tissue types and translating the pipeline into automated drug-screening platforms.",
+              "bullets": [
+                "Expansion of methodology to non-neural disease models.",
+                "Integration with automated high-content screening hardware."
+              ]
+            }
+          ],
+          "explainers": {
+            "mitochondria": {
+              "term": "Mitochondria",
+              "category": "Cell Biology",
+              "definition": "Double-membrane-bound organelles known as the cellular powerhouses, responsible for generating chemical energy (ATP) and regulating metabolic signaling.",
+              "why_it_matters": "Their structural adaptability serves as an early indicator of cellular health, stress, and metabolic disease."
+            },
+            "gene_expression": {
+              "term": "Gene Expression",
+              "category": "Genetics",
+              "definition": "The multi-step process by which information encoded in a gene is directed to synthesize functional gene products like proteins.",
+              "why_it_matters": "Monitoring variations in expression reveals how cells respond dynamically to internal and external stressors."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
+              "url": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
+              "published_at": "2026-12-29T10:00:03Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-infrared-microscope-tip-co-vibration",
+          "kicker": "Frontier Science 101",
+          "headline": "Microscope Tip Climbs the Molecular Vibrational Ladder",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Stepping Up Carbon Monoxide",
+              "body": "Physicists have used a specialized microscope tip to focus {{infrared|infrared light}} and selectively excite carbon monoxide molecules, driving them up a {{vibrational_ladder|vibrational ladder}} one quantum step at a time.",
+              "bullets": [
+                "Conducted via precise infrared photon absorption.",
+                "Targets specific vibrational modes within the molecule."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Quantized Energy Levels",
+              "body": "Molecular vibrational energy is {{quantized|quantized}}, meaning it exists in fixed, discrete levels rather than a continuous spectrum. Climbing this ladder requires precise, successive absorption of energy without losing it to the surrounding environment.",
+              "bullets": [
+                "Historically difficult to control at the single-molecule scale.",
+                "Specialized optical microscope tips act as nanoscale antennae."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Controlling Chemical Dynamics",
+              "body": "By mastering this stepwise excitation, researchers gain unprecedented control over quantum states and {{chemical_reaction_dynamics|chemical reaction dynamics}}. This paves the way for catalysing specific bonds at the atomic scale rather than heating entire compounds.",
+              "bullets": [
+                "Opens new pathways for precision synthesis.",
+                "Bridges optics and single-molecule quantum mechanics."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Next Milestones in Quantum Control",
+              "body": "Watch for follow-up studies attempting to apply this stepwise infrared ladder climbing to more complex multi-atomic organic molecules and surface catalysts.",
+              "bullets": [
+                "Scaling from carbon monoxide to complex chains.",
+                "Integration with ultra-high vacuum scanning probe setups."
+              ]
+            }
+          ],
+          "explainers": {
+            "infrared": {
+              "term": "Infrared light",
+              "category": "Optics & Physics",
+              "definition": "Electromagnetic radiation with wavelengths longer than visible light, directly corresponding to the thermal and vibrational energy scales of molecules.",
+              "why_it_matters": "Infrared frequencies match the natural vibrational frequencies of chemical bonds, making it the ideal tool for probing and manipulating molecular structures."
+            },
+            "vibrational_ladder": {
+              "term": "Vibrational ladder",
+              "category": "Quantum Mechanics",
+              "definition": "A conceptual ladder representing the discrete, stepped energy states that a molecule's chemical bonds can occupy when vibrating.",
+              "why_it_matters": "Just like climbing a physical ladder, a molecule must absorb exact amounts of energy to step from one rung to the next higher vibrational state."
+            },
+            "quantized": {
+              "term": "Quantized",
+              "category": "Quantum Physics",
+              "definition": "The property of being restricted to specific, discrete values rather than a continuous smooth range.",
+              "why_it_matters": "Quantization dictates that subatomic and molecular systems can only absorb or emit exact packets of energy, preventing arbitrary intermediate states."
+            },
+            "chemical_reaction_dynamics": {
+              "term": "Chemical reaction dynamics",
+              "category": "Physical Chemistry",
+              "definition": "The study of the detailed rates, pathways, and atomic movements by which chemical reactants transform into products.",
+              "why_it_matters": "Controlling these dynamics allows scientists to dictate which specific molecular bonds break or form during a reaction."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+              "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+              "published_at": "2026-12-28T21:00:01Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-host-guest-structures-amorphous-polymer",
+          "kicker": "Frontier Science 101",
+          "headline": "Host-Guest Structures Uncovered in Amorphous Polymer Regions",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Mapping Disorder in Polymers",
+              "body": "Researchers at Keio University and Kanazawa University have uncovered how solvent molecules occupy disordered zones in polymers, revealing a new physical phenomenon.",
+              "bullets": [
+                "Identified a host-guest coamorphous structure in polymers.",
+                "Observed using {{x_ray_diffraction|X-ray diffraction analysis}} on swollen polymer networks."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Decoding the Diffraction Signal",
+              "body": "Unlike crystalline solids with neat repeating atomic lattices, {{amorphous_material|amorphous materials}} lack long-range order, making their internal cavities notoriously difficult to map.",
+              "bullets": [
+                "Solvent entry triggers a weakening in the {{fsdp|first sharp diffraction peak}}.",
+                "Signals structural reorganization when guest molecules lodge inside host matrices."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Engineering Smart Materials",
+              "body": "Understanding guest-host packing in disordered polymers transforms how engineers design functional films, selective membranes, and drug-delivery matrices.",
+              "bullets": [
+                "Enables precise tuning of permeability for chemical separation.",
+                "Aids development of durable stimuli-responsive soft actuators."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Next Milestones",
+              "body": "Watch for follow-up spectroscopic studies testing whether this coamorphous host-guest mechanism applies broadly across diverse synthetic and biological polymer families.",
+              "bullets": [
+                "Expansion into polymer-solvent systems with varying molecular weights.",
+                "Integration of computational molecular dynamics to simulate FSDP shifts."
+              ]
+            }
+          ],
+          "explainers": {
+            "x_ray_diffraction": {
+              "term": "X-ray diffraction analysis",
+              "category": "physics",
+              "definition": "A technique where X-rays are beamed at a material to reveal its atomic and molecular structure based on how the waves scatter.",
+              "why_it_matters": "It serves as the primary lens for visualizing internal molecular spacing without destroying the sample."
+            },
+            "amorphous_material": {
+              "term": "amorphous materials",
+              "category": "materials_science",
+              "definition": "Solids whose atoms or molecules are arranged in a random, disordered state rather than a rigid periodic lattice.",
+              "why_it_matters": "They make up vital plastics, glasses, and gels, but their structural randomness complicates precise engineering."
+            },
+            "fsdp": {
+              "term": "first sharp diffraction peak",
+              "category": "crystallography",
+              "definition": "A distinct low-angle scattering spike appearing in diffraction data that indicates intermediate-range atomic ordering.",
+              "why_it_matters": "Its attenuation gives researchers a direct clue that guest molecules are disrupting intermediate packing zones."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "Researchers uncover host\u2013guest structures in the amorphous regions of a polymer",
+              "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+              "published_at": "2026-12-28T20:00:01Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-29-robert-eggers-werwulf-box-office-cinematography",
+          "kicker": "Film & Cinematography",
+          "headline": "Robert Eggers' 'Werwulf' Scores $20 Million Holiday Opening Via Orthochromatic Experiment",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-robert-eggers-werwulf-release-and-cinematogr",
+            "thread_title": "Robert Eggers Werwulf Release and Cinematography",
+            "prior_beats": [
+              {
+                "date": "2026-12-27",
+                "summary": "Robert Eggers' 'Werwulf' opened at the holiday box office with $2.3 million, backed by unique orthochromatic-inspired cinematography."
+              },
+              {
+                "date": "2026-12-28",
+                "summary": "Robert Eggers' hard-R horror film 'Werwulf' opened to $20 million over the Christmas holiday, validating his orthochromatic cinematography experiment."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "A $20 Million Counter-Programming Hit",
+              "body": "Focus Features secured an impressive $20 million holiday box office opening for Robert Eggers' hard-R horror film 'Werwulf', cementing the director's status as a master of Christmas counter-programming.",
+              "bullets": [
+                "Distributed by Focus Features using the holiday strategy previously tested by 'Nosferatu'.",
+                "Acclaimed by critics as a brutal, breathtaking masterpiece and a contender for the best film of 2026."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "The {{orthochromatic|Orthochromatic}} Visual Experiment",
+              "body": "Though captured in color, 'Werwulf' was printed in black and white and graded to mimic {{orthochromatic|orthochromatic film stock}} from early silent cinema, creating a stark, high-contrast aesthetic.",
+              "bullets": [
+                "Deliberately rejects modern digital gloss in favor of historical emulsion characteristics.",
+                "Pushes technical boundaries to evoke raw, period-accurate terror."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Validating High-Concept AA/Indie Craft",
+              "body": "The box office triumph proves that auteur-driven, high-concept genre cinema can dominate major holiday slates without relying on four-quadrant superhero IP.",
+              "bullets": [
+                "Encourages studios to back unconventional stylistic risks in prestige horror.",
+                "Demonstrates commercial viability for specialized historical cinematography techniques."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Global Rollout & Awards Trajectory",
+              "body": "Monitor upcoming international box office expansions and guilds nominations to see if 'Werwulf' translates its domestic holiday momentum into sustained global theatrical legs.",
+              "bullets": [
+                "Track international release dates across European territories.",
+                "Watch for technical guild and cinematography award nominations."
+              ]
+            }
+          ],
+          "explainers": {
+            "orthochromatic": {
+              "term": "Orthochromatic",
+              "category": "Cinematography",
+              "definition": "A photographic emulsion type sensitive only to blue and ultraviolet light, rendering reds as dark and blues as bright.",
+              "why_it_matters": "It defines the stark, dramatic look of early 20th-century cinema, which Eggers emulates to heighten period atmosphere."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Reactor Magazine (SFF)",
+              "title": "With Werwulf, Robert Eggers May Have Made The Best Film of 2026",
+              "url": "https://reactormag.com/movie-review-werwulf/",
+              "published_at": "2026-12-28T14:30:06Z"
+            },
+            {
+              "outlet": "IndieWire",
+              "title": "Box Office: \u2018Werwulf\u2019 Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming",
+              "url": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+              "published_at": "2026-12-27T17:44:13Z"
+            },
+            {
+              "outlet": "IndieWire",
+              "title": "\u2018Werwulf\u2019 Isn\u2019t Black-and-White \u2014 Robert Eggers Explains Why It Almost Looks That Way",
+              "url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+              "published_at": "2026-12-26T18:21:48Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-kingdom-hearts-4-2027-launch-confirmation",
+          "kicker": "PC Gaming & SFF",
+          "headline": "Kingdom Hearts 4 Locks In 2027 Launch Window",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-kingdom-hearts-4-2027-launch-confirmation",
+            "thread_title": "Kingdom Hearts 4 2027 Launch Confirmation",
+            "prior_beats": [
+              {
+                "date": "2026-12-28",
+                "summary": "Square Enix co-director Tai Yasue confirmed Kingdom Hearts 4 will officially launch in 2027."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Square Enix Confirms 2027 Release",
+              "body": "Co-director Tai Yasue has officially confirmed that {{unreal_engine_5|Unreal Engine 5}} flagship Kingdom Hearts 4 will launch in 2027, resolving years of development silence.",
+              "bullets": [
+                "Announcement delivered via Eurogamer interview in late December 2026.",
+                "Marks the definitive end of production ambiguity for the sequel."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "A Long-Awaited Transition",
+              "body": "Following its initial teaser trailer, the title faced a prolonged production cycle as Square Enix migrated internal workflows to modern tech stacks.",
+              "bullets": [
+                "Engine migration extended the development timeline significantly.",
+                "Fans have awaited a concrete update since the initial 2022 reveal."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "PC Port & Platform Strategy",
+              "body": "With Square Enix pursuing simultaneous multi-platform strategies, PC players anticipate a well-optimized Steam ecosystem rollout matching prior series ports.",
+              "bullets": [
+                "Validates long-term viability for major JRPG franchises on Steam.",
+                "Sets high technical performance benchmarks for UE5 asset streaming."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Upcoming Milestone Trackers",
+              "body": "Watch for formal gameplay trailers, system requirement disclosures, and official release date announcements throughout 2027.",
+              "bullets": [
+                "Monitor upcoming Square Enix investor briefings for fiscal scheduling.",
+                "Look for extended showcase footage confirming final world reveals."
+              ]
+            }
+          ],
+          "explainers": {
+            "unreal_engine_5": {
+              "term": "Unreal Engine 5",
+              "category": "Technology Architecture",
+              "definition": "Epic Games' flagship 3D creation tool featuring advanced real-time global illumination and polygon virtualized geometry.",
+              "why_it_matters": "Enables cinematic fidelity in modern RPGs but often requires extensive pipeline overhauls for legacy studios."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+              "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+              "published_at": "2026-12-28T10:59:30Z"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-pokemon-winds-and-waves-development-status",
+          "kicker": "PC Gaming & Franchise SFF",
+          "headline": "Game Freak Confirms Pok\u00e9mon Winds and Waves Is 'Going Strong' Following Christmas Leaks",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-pokemon-winds-and-waves-development-status-a",
+            "thread_title": "Pokemon Winds and Waves Development Status and Leaks",
+            "prior_beats": [
+              {
+                "date": "2026-12-28",
+                "summary": "Game Freak confirmed Pok\u00e9mon Winds and Waves development is progressing strongly with a 2027 release window after holiday gameplay leaks."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Development Remains Active",
+              "body": "Game Freak formally addressed recent {{holiday_leaks|holiday gameplay leaks}} by assuring fans that production on Pok\u00e9mon Winds and Waves remains on track.",
+              "bullets": [
+                "Development is reportedly 'still going strong' across studios.",
+                "The upcoming generation remains tied to its broader roadmap."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Maintaining the 2027 Window",
+              "body": "Despite unauthorized material circulating over Christmas, developers declined to adjust the established release targets, leaving expectations anchored to {{release_window|2027}}.",
+              "bullets": [
+                "Holiday leaks have historically forced premature corporate communication.",
+                "Game Freak maintained discretion regarding final launch dates."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "PC & Handheld Ecosystem Impact",
+              "body": "Major franchise reveals heavily influence hardware discourse across the PC and portable emulation communities, driving ongoing demand for performance optimization and modern hardware configurations.",
+              "bullets": [
+                "Enthusiast platforms closely monitor development updates for technical scale.",
+                "Speculation around fidelity and performance shapes community hardware discussions."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Upcoming Milestones",
+              "body": "Monitor upcoming Nintendo and Game Freak promotional showcases throughout 2027 for official trailers, gameplay deep-dives, and finalized release scheduling.",
+              "bullets": [
+                "Watch for official direct broadcasts later in the production cycle.",
+                "Track verified assets to gauge generational graphical improvements."
+              ]
+            }
+          ],
+          "explainers": {
+            "holiday_leaks": {
+              "term": "Holiday Gameplay Leaks",
+              "category": "Industry Security",
+              "definition": "Unauthorized distribution of internal development builds, design documents, or gameplay footage occurring during major holiday shutdown windows.",
+              "why_it_matters": "Leaks disrupt controlled marketing schedules and force developers to issue reactive status statements outside of standard media cycles."
+            },
+            "release_window": {
+              "term": "Release Window",
+              "category": "Project Management",
+              "definition": "A targeted timeframe (such as a specific year or quarter) announced by developers prior to locking in an exact calendar release date.",
+              "why_it_matters": "Broad windows allow studios flexibility during production while managing consumer expectations against unforeseen development delays."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "Game Freak says Pok\u00e9mon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+              "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+              "published_at": "2026-12-28T12:20:10Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
