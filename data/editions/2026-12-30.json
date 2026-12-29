@@ -1,0 +1,645 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-30",
+  "generated_at": "2026-12-29T22:01:26.346074Z",
+  "edition_summary": "US defends Havana strike at emergency UN meeting amid global criticism; Amazon Bedrock AgentCore expands governed OAuth gateway access for unattended coding agents; Investment firm Xyra Group plots \u00a31 Poundstretcher rescue bid as collaps\u2026",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-30-us-cuba-strike-un-fallout",
+          "kicker": "Geopolitics briefing",
+          "headline": "US defends Havana strike at emergency UN meeting amid global criticism",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-us-cuba-strategic-friction-regime-stability",
+            "thread_title": "US-Cuba Strategic Friction & Regime Stability",
+            "prior_beats": [
+              {
+                "date": "2026-12-27",
+                "summary": "US UN Ambassador Mike Waltz publicly described Cuba's regime as shaky amid rising speculation regarding potential US military and strategic pressure in the Caribbean."
+              },
+              {
+                "date": "2026-12-28",
+                "summary": "US forces executed precision strikes against a naval facility in Havana, marking a major material escalation from previous diplomatic friction and rhetoric."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "US defends strike at emergency UN session",
+              "body": "The United States defended its precision strike on a Havana shipyard during an emergency UN meeting following fierce condemnation from China and Russia.",
+              "bullets": [
+                "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching {{international_law|international law}}.",
+                "Cubans report widespread anxiety and uncertainty over what will follow the military action."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Decades of rivalry escalate",
+              "body": "The strike on a Havana naval facility marks a dramatic military escalation in a bilateral rivalry spanning over six decades between Washington and Havana under Donald Trump's administration.",
+              "bullets": [
+                "Analysts are assessing Washington's strategic objectives and the likelihood of future negotiated solutions.",
+                "Social media platforms have seen viral circulation of old, unrelated videos falsely linked to the recent attack."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Global diplomatic friction and calls for restraint",
+              "body": "International fallout has intensified diplomatic divisions across multilateral bodies, prompting regional actors to urge strict adherence to the {{un_charter|UN Charter}} to prevent broader instability.",
+              "bullets": [
+                "Romania urged dialogue and respect for international law through foreign minister Dan Necul\u0103escu.",
+                "Russia and China continue to challenge Washington's justification for the unilateral action."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Indicators for further diplomatic and security escalation",
+              "body": "Monitor upcoming UN statements and further official responses from Russia and China to gauge whether diplomatic friction will translate into broader countermeasures.",
+              "bullets": [
+                "Watch for potential shifts in security postures.",
+                "Track official diplomatic communications regarding crisis mediation."
+              ]
+            }
+          ],
+          "explainers": {
+            "international_law": {
+              "term": "International law",
+              "category": "Geopolitics",
+              "definition": "The set of rules, agreements, and treaties that bindingly govern relations between sovereign states.",
+              "why_it_matters": "Accusations of breaching international law in the UN shape global legitimacy and alliance cohesion during military crises."
+            },
+            "un_charter": {
+              "term": "UN Charter",
+              "category": "International Relations",
+              "definition": "The foundational treaty of the United Nations that outlines member obligations and the peaceful settlement of international disputes.",
+              "why_it_matters": "References to the charter serve as the legal baseline for member states condemning or defending unilateral military actions."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+              "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-29T21:34:32Z"
+            },
+            {
+              "outlet": "Deutsche Welle World",
+              "title": "By attacking Cuba, what is Trump trying to achieve?",
+              "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
+              "published_at": "2026-12-29T21:04:00Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-29T20:40:58Z"
+            },
+            {
+              "outlet": "Romania Insider",
+              "title": "Romania urges dialogue and respect for international law after US attack on Cuba",
+              "url": "https://www.romania-insider.com/romania-urges-dialogue-respect-international-law-us-attack",
+              "published_at": "2026-12-29T10:35:16Z"
+            }
+          ],
+          "single_source": false
+        },
+        {
+          "id": "2026-12-30-putin-apologises-to-finland-for-cruise-missile-incursion",
+          "kicker": "Nordic Security",
+          "headline": "Putin admits Russian cruise missile entered Finnish airspace in rare apology",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-finnish-border-security-interception-of-unma",
+            "thread_title": "Finnish Border Security Interception of Unmanned Cross-Border Object",
+            "prior_beats": [
+              {
+                "date": "2026-12-25",
+                "summary": "Finnish authorities intercepted and destroyed an unmanned aerial object that crossed the eastern border from Russia, intensifying Nordic and Baltic security monitoring."
+              },
+              {
+                "date": "2026-12-28",
+                "summary": "Finland launched a formal investigation into a new suspected Russian territorial airspace violation, following closely on the heels of previous border interceptions."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Vladimir Putin admits missile incursion",
+              "body": "Vladimir Putin acknowledged that a Russian cruise missile crossed into Finnish airspace, attributing the breach to a {{technical_error|technical error}}.",
+              "bullets": [
+                "The admission followed a phone call with Finnish President Alexander Stubb.",
+                "President Stubb noted that such an {{presidential_apology|apology}} is quite rare."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "A rare diplomatic admission",
+              "body": "Direct acknowledgments and apologies for territorial violations involving military ordnance are highly unusual.",
+              "bullets": [
+                "President Stubb publicly detailed the conversation to the BBC, highlighting the unusual nature of the outreach.",
+                "The incident comes amid heightened border surveillance following previous aerial interceptions."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for border deterrence",
+              "body": "The rapid transparency and direct dialogue between the leaders could recalibrate regional risk management along the border.",
+              "bullets": [
+                "European observers may closely study direct crisis communication channels.",
+                "Defense planners continue to evaluate robust air defense measures to maintain border integrity."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Next diplomatic and security signals",
+              "body": "Observer nations will monitor whether future border anomalies prompt similar admissions or if stricter interception protocols take precedence.",
+              "bullets": [
+                "Watch for further statements from Finnish security authorities regarding investigations.",
+                "Observe subsequent airspace monitoring updates across the region."
+              ]
+            }
+          ],
+          "explainers": {
+            "technical_error": {
+              "term": "Technical Error",
+              "category": "Military Operations",
+              "definition": "An unintended malfunction in guidance systems, flight programming, or telemetry that causes a munition to deviate from its planned trajectory.",
+              "why_it_matters": "Distinguishing between deliberate probes and equipment failures is vital for avoiding unintended military escalation."
+            },
+            "presidential_apology": {
+              "term": "Presidential Apology",
+              "category": "Diplomacy",
+              "definition": "A formal expression of regret issued directly by a head of state for a breach of international law or territorial sovereignty.",
+              "why_it_matters": "Direct top-level apologies are exceptionally rare in geopolitical disputes and signal a deliberate effort to de-escalate tension."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC Europe",
+              "title": "Putin admits Russian cruise missile entered Finnish airspace",
+              "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-28T20:03:17Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+              "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-29T16:44:33Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-30-bedrock-agentcore-oauth-gateway",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Amazon Bedrock AgentCore expands governed OAuth gateway access for unattended coding agents",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-enterprise-agent-finops",
+            "thread_title": "Enterprise AI Agent Governance & Token Economics",
+            "prior_beats": [
+              {
+                "date": "2026-11-30",
+                "summary": "Cloud providers introduced per-agent identity principals separating autonomous tool calls from human session tokens."
+              },
+              {
+                "date": "2026-12-08",
+                "summary": "Hyperscalers rolled out hard circuit-breaker budgets and deterministic audit logs for multi-step enterprise workflows."
+              },
+              {
+                "date": "2026-12-23",
+                "summary": "QyrusAI leveraged Amazon Bedrock AgentCore and AWS Device Farm to achieve a 79% reduction in mobile testing costs."
+              },
+              {
+                "date": "2026-12-25",
+                "summary": "Amazon Bedrock AgentCore expanded its governance ecosystem by adding support for third-party security guardrails, decoupling policy decisions from agent execution code."
+              },
+              {
+                "date": "2026-12-26",
+                "summary": "Amazon Bedrock AgentCore expanded its governance ecosystem by integrating third-party security guardrails, decoupling policy decisions from agent code."
+              },
+              {
+                "date": "2026-12-29",
+                "summary": "AWS introduced Amazon Bedrock Managed Agents for OpenAI in preview, allowing enterprises to run stateful Codex agent loops while keeping inference on Bedrock and tool execution locally controlled."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Unattended coding agents get short-lived machine identities",
+              "body": "Amazon Bedrock AgentCore introduced governed model access for headless coding agents running without human browser supervision, utilizing short-lived machine identities and {{oauth_grant|OAuth 2.0 client credentials}}.",
+              "bullets": [
+                "Agents receive revocable credentials for automated inference.",
+                "Gateway inference targets route autonomous requests securely."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Solving headless auth and knowledge drift",
+              "body": "Traditional interactive logins fail when autonomous code loops execute overnight. Concurrently, the reuse layer pattern captures tuned prompts and pipelines when engineers rotate off projects.",
+              "bullets": [
+                "Replaces permanent API keys with ephemeral service principals.",
+                "Indexes validated building blocks into a governed catalog for agents."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for enterprise AI and platform teams",
+              "body": "Enterprise cloud consultants and AI product owners can now deploy autonomous overnight coding agents with rigorous governance, reducing rework across UK and European development hubs.",
+              "bullets": [
+                "Audit logs capture every automated token call without human sessions.",
+                "Prevents knowledge loss when forward-deployed engineering teams rotate off."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Next steps in unattended agent security",
+              "body": "Watch for enterprise adoption of automated reuse layers and expanded OAuth gateway integrations across cloud environments.",
+              "bullets": [
+                "Monitor enterprise platform updates for automated credential rotation.",
+                "Track adoption metrics of governed catalog reuse layers."
+              ]
+            }
+          ],
+          "explainers": {
+            "oauth_grant": {
+              "term": "OAuth 2.0 Client Credentials Grant",
+              "category": "Cloud Security",
+              "definition": "An authorization flow that allows machine-to-machine applications to authenticate directly with an authorization server using client keys.",
+              "why_it_matters": "Enables headless scripts and autonomous agents to securely obtain short-lived tokens without requiring a human user to complete a browser sign-in."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "AWS Machine Learning Blog",
+              "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+              "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+              "published_at": "2026-12-29T16:50:05Z"
+            },
+            {
+              "outlet": "AWS Machine Learning Blog",
+              "title": "Reuse Layer: What compounds when AI engineers leave the room",
+              "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+              "published_at": "2026-12-29T16:52:04Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-30-poundstretcher-xyra-group-rescue-bid",
+          "kicker": "UK Retail Restructuring",
+          "headline": "Investment firm Xyra Group plots \u00a31 Poundstretcher rescue bid as collapse looms",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-poundstretcher-administration-threat",
+            "thread_title": "Poundstretcher Administration Threat",
+            "prior_beats": [
+              {
+                "date": "2026-12-28",
+                "summary": "Poundstretcher faces impending administration, putting 3,000 high street jobs at risk and threatening regional retail centers."
+              },
+              {
+                "date": "2026-12-29",
+                "summary": "Poundstretcher formally filed a notice of intention to appoint administrators after failing to secure a buyer, granting a 10-day creditor moratorium while 3,000 jobs remain at risk."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Xyra Group tables \u00a31 takeover offer",
+              "body": "Investment firm Xyra Group Holdings has offered to acquire the entirety of discount chain Poundstretcher for a nominal \u00a31 fee from investment giant Fortress.",
+              "bullets": [
+                "Xyra Group previously vied to purchase rival chain Poundland.",
+                "The takeover proposal comes as Poundstretcher stands on the edge of collapse."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Nominal acquisitions in distressed retail",
+              "body": "When a high street retailer faces imminent {{insolvency|insolvency}}, potential buyers often structure rescue bids for a nominal sum like \u00a31 to shoulder massive underlying debt obligations and lease liabilities without paying upfront equity value.",
+              "bullets": [
+                "Fortress currently holds ownership stakes influencing the distressed retailer.",
+                "Formal administration notices trigger urgent restructuring maneuvers."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for high street jobs and retail portfolios",
+              "body": "A successful last-minute rescue by Xyra Group could protect thousands of regional retail jobs across the UK, safeguarding local footprints in high street centers heavily dependent on discount retail footfall.",
+              "bullets": [
+                "North West logistics and regional supply chains watch the restructuring closely.",
+                "Creditors face critical decisions during statutory moratorium windows."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Creditor negotiations and administration filings",
+              "body": "Monitor upcoming filings regarding administrator appointments and whether Fortress accepts the nominal \u00a31 purchase terms during the creditor moratorium.",
+              "bullets": [
+                "Watch for formal statements from Xyra Group regarding store portfolio retention.",
+                "Track potential impacts on remaining high street competitor market share."
+              ]
+            }
+          ],
+          "explainers": {
+            "insolvency": {
+              "term": "Insolvency",
+              "category": "Corporate Finance",
+              "definition": "A financial state where a business or individual can no longer meet debt obligations to creditors as they fall due.",
+              "why_it_matters": "Insolvency triggers formal legal restructuring proceedings, potential administration, and emergency takeover bids to salvage going-concern value."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "City A.M.",
+              "title": "Poundland bidder plots \u00a31 Poundstretcher rescue as retailer nears collapse",
+              "url": "https://www.cityam.com/investment-firm-plots-1-poundstretcher-rescue-as-retailer-nears-collapse/",
+              "published_at": "2026-12-29T14:48:23Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-30-light-driven-electron-spin-reversal",
+          "kicker": "Frontier Science 101",
+          "headline": "Physicists use light pulses to reverse electron spin without magnetic fields",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Light pulse flips electron spin",
+              "body": "Physicists at the University of Regensburg demonstrated a method to selectively turn magnetic properties on and off in an otherwise nonmagnetic material using ultrashort light pulses.",
+              "bullets": [
+                "Led by Professor Rupert Huber at the University of Regensburg.",
+                "Controlled {{electron_spin|electron spin}} alignment within a fraction of a trillionth of a second."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Bypassing external magnets",
+              "body": "Traditional magnetic data storage relies on bulky external magnetic fields to manipulate spin states, introducing physical speed limits. This new technique uses optical fields to directly steer microscopic {{quantum_mechanical|quantum-mechanical}} properties at unprecedented speeds.",
+              "bullets": [
+                "Achieved entirely without applying external magnetic fields.",
+                "Operates on ultrafast sub-picosecond timescales."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Ultrafast computing horizons",
+              "body": "This optics-driven control mechanism could profoundly impact enterprise hardware design, offering a pathway toward terahertz-frequency memory devices and energy-efficient data processing systems.",
+              "bullets": [
+                "May enable hardware developers to bypass current semiconductor thermal limits.",
+                "Could transform optoelectronic storage architectures across European research labs."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Scaling optical control",
+              "body": "Watch for follow-up studies from solid-state physics laboratories attempting to replicate this optical spin reversal at room temperature and integrate it into prototype device architectures.",
+              "bullets": [
+                "Track subsequent publications from the University of Regensburg team.",
+                "Monitor progress toward room-temperature stability for practical device integration."
+              ]
+            }
+          ],
+          "explainers": {
+            "electron_spin": {
+              "term": "electron spin",
+              "category": "Quantum Physics",
+              "definition": "A fundamental quantum property of electrons akin to an intrinsic angular momentum or tiny internal compass needle.",
+              "why_it_matters": "Controlling this spin without magnets is the foundational basis for ultra-fast spintronic memory and computing devices."
+            },
+            "quantum_mechanical": {
+              "term": "quantum-mechanical",
+              "category": "Physics",
+              "definition": "Relating to the branch of physics that describes nature at the smallest atomic and subatomic scales.",
+              "why_it_matters": "At these scales, particles exhibit wave-particle duality and discrete energy states that defy classical physics intuition."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+              "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+              "published_at": "2026-12-29T16:00:10Z"
+            }
+          ],
+          "single_source": true
+        },
+        {
+          "id": "2026-12-30-aircraft-sulfur-stratosphere",
+          "kicker": "Frontier Science 101",
+          "headline": "Commercial aviation leaves a sulfur and aerosol footprint in the stratosphere",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "A decade of airborne measurements reveals high sulfur",
+              "body": "A new study using a decade of airborne measurements shows that commercial aviation alters the chemistry of the lower stratosphere.",
+              "bullets": [
+                "{{sulfur_dioxide|Sulfur dioxide}} from standard jet fuel combustion accumulates in the northern lower stratosphere.",
+                "Concentrations reach levels more than five times higher than baseline stratospheric backgrounds."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Jet fuel byproducts in high-altitude flights",
+              "body": "Commercial aircraft burn standard jet fuel at cruising altitudes that frequently intersect the lower boundary of the atmosphere's stable layer.",
+              "bullets": [
+                "Sulphur impurities in jet fuel oxidize during combustion into gas-phase emissions.",
+                "Accumulated {{aerosol|Aerosols}} and gases alter chemical balances, with potential consequences for the ozone layer."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for atmospheric research and climate",
+              "body": "The findings compel atmospheric researchers and aerospace engineers to re-examine the full environmental impact of high-altitude flight paths.",
+              "bullets": [
+                "Regional variations may intensify over heavily trafficked northern hemispheric air corridors.",
+                "Future environmental assessments could target fuel sulfur purification standards."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Monitoring stratospheric changes and fuel standards",
+              "body": "Watch for follow-up measurements examining how persistent aerosol accumulation interacts with regional ozone dynamics.",
+              "bullets": [
+                "Track further scientific assessments on commercial aviation's long-term radiative forcing.",
+                "Note any proposed regulatory changes regarding sulfur limits in commercial jet fuel formulations."
+              ]
+            }
+          ],
+          "explainers": {
+            "sulfur_dioxide": {
+              "term": "Sulfur dioxide",
+              "category": "Atmospheric Chemistry",
+              "definition": "A colorless gas produced by the combustion of sulfur-containing fossil fuels.",
+              "why_it_matters": "In the stratosphere, it forms sulfate particles that reflect sunlight and influence chemical reactions."
+            },
+            "aerosol": {
+              "term": "Aerosols",
+              "category": "Atmospheric Science",
+              "definition": "Tiny solid particles or liquid droplets suspended in the atmosphere.",
+              "why_it_matters": "Stratospheric aerosols scatter and absorb incoming solar radiation, affecting global climate systems."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
+              "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
+              "published_at": "2026-12-29T16:20:04Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-30-marbles-on-stream-ai-backlash",
+          "kicker": "PC Gaming & AI",
+          "headline": "Marbles on Stream developer doubles down on generative AI despite community backlash",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Developer defends AI usage",
+              "body": "Pixel by Pixel Studios refuses to abandon {{generative_ai|generative AI}} tools for Marbles on Stream, despite facing a Twitch boycott and negative reviews on Steam.",
+              "bullets": [
+                "CEO responded to community pushback",
+                "Streamers and players protested the game"
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Studio workflow versus player sentiment",
+              "body": "Independent developers increasingly adopt AI tools to accelerate asset production, creating severe friction with players who prioritize human-made art and transparency on platforms like {{steam|Steam}}.",
+              "bullets": [
+                "Backlash centered on automated asset generation",
+                "Public pressure mounts against unannounced AI integration"
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Broader studio integration friction",
+              "body": "Independent PC studios navigating {{generative_ai|generative AI}} may face similar community boycotts and review bombing campaigns if they fail to disclose tool usage transparently to players.",
+              "bullets": [
+                "Platform review scores remain vulnerable to protest",
+                "Streamer advocacy can quickly amplify community disputes"
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Monitoring platform policies",
+              "body": "Watch for future updates on player retention metrics for Marbles on Stream and potential policy adjustments by distribution platforms regarding {{generative_ai|generative AI}} asset disclosure.",
+              "bullets": [
+                "Track ongoing player sentiment and review trends",
+                "Observe developer communication strategies"
+              ]
+            }
+          ],
+          "explainers": {
+            "generative_ai": {
+              "term": "Generative AI",
+              "category": "Technology",
+              "definition": "Artificial intelligence algorithms capable of generating text, images, or other media based on prompts.",
+              "why_it_matters": "Its adoption in game development disrupts traditional creative workflows and sparks intense debate among players and artists."
+            },
+            "steam": {
+              "term": "Steam",
+              "category": "Platform",
+              "definition": "A digital distribution service and storefront for PC gaming operated by Valve Corporation.",
+              "why_it_matters": "User reviews and community forums on the platform heavily influence consumer purchasing decisions and studio reputations."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+              "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+              "published_at": "2026-12-29T15:52:10Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    }
+  ]
+}

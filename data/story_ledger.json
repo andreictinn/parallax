@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T13:36:32.838522Z",
+  "updated_at": "2026-12-29T22:00:15.342912Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -39,30 +39,10 @@
       ]
     },
     {
-      "thread_id": "thr-eu-defence-edis",
-      "thread_title": "European Defence Industrial Strategy (EDIS) Financing",
-      "track_id": "core-geopolitics",
-      "last_updated": "2026-12-08",
-      "beats": [
-        {
-          "date": "2026-11-28",
-          "summary": "EU finance ministers debated local-content thresholds for joint air-defence and artillery procurement grants."
-        },
-        {
-          "date": "2026-12-07",
-          "summary": "Draft compromise proposed 65% European value-chain rules with structured exemptions for third-country security partners."
-        },
-        {
-          "date": "2026-12-08",
-          "summary": "UK-EU defence industrial dialogue gained momentum around reciprocal component eligibility for munitions supply chains."
-        }
-      ]
-    },
-    {
       "thread_id": "thr-enterprise-agent-finops",
       "thread_title": "Enterprise AI Agent Governance & Token Economics",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-29",
+      "last_updated": "2026-12-30",
       "beats": [
         {
           "date": "2026-11-30",
@@ -87,6 +67,10 @@
         {
           "date": "2026-12-29",
           "summary": "AWS introduced Amazon Bedrock Managed Agents for OpenAI in preview, allowing enterprises to run stateful Codex agent loops while keeping inference on Bedrock and tool execution locally controlled."
+        },
+        {
+          "date": "2026-12-30",
+          "summary": "Amazon Bedrock AgentCore expanded governance by enabling short-lived machine identities and OAuth 2.0 gateway access for unattended coding agents."
         }
       ]
     },
@@ -1526,7 +1510,7 @@
       "thread_id": "thr-finnish-border-security-interception-of-unma",
       "thread_title": "Finnish Border Security Interception of Unmanned Cross-Border Object",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-30",
       "beats": [
         {
           "date": "2026-12-25",
@@ -1535,6 +1519,10 @@
         {
           "date": "2026-12-28",
           "summary": "Finland launched a formal investigation into a new suspected Russian territorial airspace violation, following closely on the heels of previous border interceptions."
+        },
+        {
+          "date": "2026-12-30",
+          "summary": "Vladimir Putin admitted to Finnish President Alexander Stubb that a Russian cruise missile entered Finnish airspace due to a technical error, issuing a rare apology."
         }
       ]
     },
@@ -1762,7 +1750,7 @@
       "thread_id": "thr-us-cuba-strategic-friction-regime-stability",
       "thread_title": "US-Cuba Strategic Friction & Regime Stability",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-30",
       "beats": [
         {
           "date": "2026-12-27",
@@ -1771,6 +1759,10 @@
         {
           "date": "2026-12-28",
           "summary": "US forces executed precision strikes against a naval facility in Havana, marking a major material escalation from previous diplomatic friction and rhetoric."
+        },
+        {
+          "date": "2026-12-30",
+          "summary": "The US defended its precision strike on a Havana naval facility at an emergency UN meeting, drawing sharp criticism from China, Russia, and UN leadership while prompting calls for dialogue from Romania."
         }
       ]
     },
@@ -1962,7 +1954,7 @@
       "thread_id": "thr-poundstretcher-administration-threat",
       "thread_title": "Poundstretcher Administration Threat",
       "track_id": "uk-northwest-money",
-      "last_updated": "2026-12-29",
+      "last_updated": "2026-12-30",
       "beats": [
         {
           "date": "2026-12-28",
@@ -1971,6 +1963,10 @@
         {
           "date": "2026-12-29",
           "summary": "Poundstretcher formally filed a notice of intention to appoint administrators after failing to secure a buyer, granting a 10-day creditor moratorium while 3,000 jobs remain at risk."
+        },
+        {
+          "date": "2026-12-30",
+          "summary": "Xyra Group Holdings stepped in with a nominal \u00a31 takeover offer to rescue Poundstretcher from imminent collapse."
         }
       ]
     },
@@ -2164,6 +2160,985 @@
           "date": "2026-12-29",
           "summary": "Researchers at Keio and Kanazawa universities discovered host-guest coamorphous structures in polymers by observing X-ray diffraction peak shifts."
         }
+      ]
+    },
+    {
+      "thread_id": "thr-light-driven-electron-spin-reversal-without-",
+      "thread_title": "Light-Driven Electron Spin Reversal Without Magnetic Fields",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-30",
+      "beats": [
+        {
+          "date": "2026-12-30",
+          "summary": "University of Regensburg physicists used ultrashort light pulses to control electron spin alignment in nonmagnetic materials without external magnets."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-stratospheric-sulfur-and-aerosol-footprint-f",
+      "thread_title": "Stratospheric Sulfur and Aerosol Footprint from Commercial Aviation",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-30",
+      "beats": [
+        {
+          "date": "2026-12-30",
+          "summary": "A decade-long study reveals that commercial aviation jet fuel emissions cause sulfur dioxide to accumulate in the northern lower stratosphere at concentrations five times higher than baseline."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-marbles-on-stream-generative-ai-policy-backl",
+      "thread_title": "Marbles on Stream Generative AI Policy Backlash",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-30",
+      "beats": [
+        {
+          "date": "2026-12-30",
+          "summary": "Pixel by Pixel Studios CEO insists the developer will not abandon generative AI tools for Marbles on Stream despite a Twitch boycott and Steam review backlash."
+        }
+      ]
+    }
+  ],
+  "covered_sources": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://www.placenorthwest.co.uk/stockport-estate-agent-lodges-plans-for-189-flat-hq-transformation/",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://www.placenorthwest.co.uk/jv-platform-gheco-commits-to-green-hydrogen-scheme/",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
+      "date": "2026-12-23",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.placenorthwest.co.uk/stockport-estate-agent-lodges-plans-for-189-flat-hq-transformation/",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.placenorthwest.co.uk/jv-platform-gheco-commits-to-green-hydrogen-scheme/",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-ai-conditional-proof-yangmills-mass.html",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+      "date": "2026-12-24",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.placenorthwest.co.uk/mcr-property-caps-2026-spending-with-manchester-office-buy/",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.placenorthwest.co.uk/place-north-wests-best-read-stories-of-2026/",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.placenorthwest.co.uk/places-review-of-2026-q4/",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.placenorthwest.co.uk/cgis-of-the-year-best-of-the-rest/",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+      "date": "2026-12-25",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.placenorthwest.co.uk/mcr-property-caps-2026-spending-with-manchester-office-buy/",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "date": "2026-12-26",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-molecular-properties.html",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.indiewire.com/news/breaking-news/harry-potter-hbo-series-splits-critics-jk-rowling-trans-views-1235239462/",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.indiewire.com/criticism/shows/harry-potter-review-hbo-series-d-rating-1235238722/",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/",
+      "date": "2026-12-27",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://balkaninsight.com/2026/12/28/radomir-saicic-wins-serbias-presidency-by-landslide-cementing-student-lists-rule/bi/",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.cityam.com/thousand-of-jobs-at-risk-as-poundstretcher-on-the-brink-of-collapse/",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/balcony-solar/balcony-plug-in-solar-panels-us-states",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal/",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/",
+      "date": "2026-12-28",
+      "facts": null
+    },
+    {
+      "url": "https://balkaninsight.com/2026/12/29/serbias-historic-elections-offer-a-lesson-in-democracy/bi/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://balkaninsight.com/2026/12/28/radomir-saicic-wins-serbias-presidency-by-landslide-cementing-student-lists-rule/bi/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.cityam.com/poundstretcher-files-notice-to-appoint-administrators-with-thousands-of-jobs-at-risk/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://reactormag.com/movie-review-werwulf/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "date": "2026-12-29",
+      "facts": null
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30",
+      "facts": [
+        "name:cubans",
+        "name:havana",
+        "name:us"
+      ]
+    },
+    {
+      "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-30",
+      "facts": [
+        "name:cuba",
+        "name:donald",
+        "name:dw",
+        "name:havana",
+        "name:trump",
+        "name:us",
+        "name:washington"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30",
+      "facts": [
+        "name:antonio",
+        "name:china",
+        "name:cuba",
+        "name:guterres",
+        "name:russia",
+        "name:un",
+        "name:us"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30",
+      "facts": [
+        "name:bbc",
+        "name:cuba",
+        "name:moscow",
+        "name:rosenberg",
+        "name:russia",
+        "name:steve",
+        "name:trump",
+        "name:us",
+        "name:what"
+      ]
+    },
+    {
+      "url": "https://www.romania-insider.com/romania-urges-dialogue-respect-international-law-us-attack",
+      "date": "2026-12-30",
+      "facts": [
+        "day:12-28",
+        "name:charter",
+        "name:continue",
+        "name:cuba",
+        "name:dan",
+        "name:december",
+        "name:insider",
+        "name:monday",
+        "name:neculaescu",
+        "name:romania",
+        "name:romanian",
+        "name:un",
+        "name:united",
+        "name:us"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30",
+      "facts": [
+        "figure:6",
+        "name:cuba",
+        "name:havana",
+        "name:how",
+        "name:us"
+      ]
+    },
+    {
+      "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-30",
+      "facts": [
+        "name:but",
+        "name:cuba",
+        "name:fact",
+        "name:old",
+        "name:us",
+        "name:viral"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30",
+      "facts": [
+        "name:alexander",
+        "name:finnish",
+        "name:putin",
+        "name:russian",
+        "name:stubb"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30",
+      "facts": [
+        "name:alexander",
+        "name:bbc",
+        "name:finland",
+        "name:putin",
+        "name:russian",
+        "name:stubb",
+        "name:vladimir"
+      ]
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-30",
+      "facts": [
+        "figure:2",
+        "name:agentcore",
+        "name:amazon",
+        "name:bedrock",
+        "name:coding",
+        "name:no",
+        "name:oauth"
+      ]
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "date": "2026-12-30",
+      "facts": [
+        "name:ai",
+        "name:layer",
+        "name:reuse",
+        "name:what",
+        "name:when"
+      ]
+    },
+    {
+      "url": "https://www.cityam.com/investment-firm-plots-1-poundstretcher-rescue-as-retailer-nears-collapse/",
+      "date": "2026-12-30",
+      "facts": [
+        "figure:1",
+        "name:am",
+        "name:city",
+        "name:fortress",
+        "name:holdings",
+        "name:poundland",
+        "name:poundstretcher",
+        "name:xyra"
+      ]
+    },
+    {
+      "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+      "date": "2026-12-30",
+      "facts": [
+        "name:huber",
+        "name:professor",
+        "name:regensburg",
+        "name:rupert",
+        "name:university"
+      ]
+    },
+    {
+      "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
+      "date": "2026-12-30",
+      "facts": [
+        "figure:5",
+        "name:aircraft",
+        "name:commercial",
+        "name:so2"
+      ]
+    },
+    {
+      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "date": "2026-12-30",
+      "facts": [
+        "name:ai",
+        "name:ceo",
+        "name:marbles",
+        "name:pixel",
+        "name:read",
+        "name:steam",
+        "name:stream",
+        "name:studios",
+        "name:twitch"
       ]
     }
   ]
