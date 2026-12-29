@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28T14:25:23.267265Z",
+  "updated_at": "2026-12-29T13:36:32.838522Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -62,7 +62,7 @@
       "thread_id": "thr-enterprise-agent-finops",
       "thread_title": "Enterprise AI Agent Governance & Token Economics",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-26",
+      "last_updated": "2026-12-29",
       "beats": [
         {
           "date": "2026-11-30",
@@ -83,6 +83,10 @@
         {
           "date": "2026-12-26",
           "summary": "Amazon Bedrock AgentCore expanded its governance ecosystem by integrating third-party security guardrails, decoupling policy decisions from agent code."
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "AWS introduced Amazon Bedrock Managed Agents for OpenAI in preview, allowing enterprises to run stateful Codex agent loops while keeping inference on Bedrock and tool execution locally controlled."
         }
       ]
     },
@@ -126,7 +130,7 @@
       "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
       "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-26",
+      "last_updated": "2026-12-29",
       "beats": [
         {
           "date": "2026-12-11",
@@ -155,6 +159,10 @@
         {
           "date": "2026-12-26",
           "summary": "Russia resumed missile strikes across Kyiv, Zaporizhzhia, and Odessa following the expiration of the 48-hour holiday truce and the Kremlin's rejection of an extension."
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "President Zelensky confirmed the operational deployment of homegrown Ukrainian ballistic and cruise missiles in deep strikes against Russian targets."
         }
       ]
     },
@@ -874,11 +882,15 @@
       "thread_id": "thr-uk-10-year-climate-and-energy-strategy",
       "thread_title": "UK 10-Year Climate and Energy Strategy",
       "track_id": "macro-energy-climate",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-29",
       "beats": [
         {
           "date": "2026-12-18",
           "summary": "UK Prime Minister Andy Burnham unveiled a 10-year national plan linking climate and energy policy directly to national security."
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "Energy Minister Michael Shanks framed the upcoming Rosebank oilfield decision as a crucial line in the sand for breaking the UK's structural reliance on volatile fossil fuel markets."
         }
       ]
     },
@@ -1306,7 +1318,7 @@
       "thread_id": "thr-serbia-s-political-transition-and-student-mo",
       "thread_title": "Serbia's Political Transition and Student Movement Government Formation",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "beats": [
         {
           "date": "2026-12-23",
@@ -1331,6 +1343,10 @@
         {
           "date": "2026-12-28",
           "summary": "Radomir Sai\u010di\u0107 won Serbia's December presidential election in a landslide following an opposition boycott, firmly cementing the Student List movement's control over the executive and legislative branches."
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "Radomir Sai\u010di\u0107 won Serbia's presidential election in a landslide following an opposition boycott, cementing the Student List movement's control over the executive branch."
         }
       ]
     },
@@ -1886,7 +1902,7 @@
       "thread_id": "thr-robert-eggers-werwulf-release-and-cinematogr",
       "thread_title": "Robert Eggers Werwulf Release and Cinematography",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "beats": [
         {
           "date": "2026-12-27",
@@ -1895,6 +1911,10 @@
         {
           "date": "2026-12-28",
           "summary": "Robert Eggers' hard-R horror film 'Werwulf' opened to $20 million over the Christmas holiday, validating his orthochromatic cinematography experiment."
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "Robert Eggers' hard-R horror film 'Werwulf' grossed $20 million in its holiday opening, powered by a unique orthochromatic cinematography experiment."
         }
       ]
     },
@@ -1926,11 +1946,15 @@
       "thread_id": "thr-coding-agents-and-enterprise-technical-debt-",
       "thread_title": "Coding Agents and Enterprise Technical Debt Realignment",
       "track_id": "enterprise-ai",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "beats": [
         {
           "date": "2026-12-28",
           "summary": "Coding agents are altering enterprise technical debt economics by turning complex multi-file refactoring into prompt-driven background tasks."
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "Practitioner commentary highlights how AI coding agents reduce enterprise technical debt tolerance by turning multi-file code refactoring into prompt-driven background tasks."
         }
       ]
     },
@@ -1938,11 +1962,15 @@
       "thread_id": "thr-poundstretcher-administration-threat",
       "thread_title": "Poundstretcher Administration Threat",
       "track_id": "uk-northwest-money",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "beats": [
         {
           "date": "2026-12-28",
           "summary": "Poundstretcher faces impending administration, putting 3,000 high street jobs at risk and threatening regional retail centers."
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "Poundstretcher formally filed a notice of intention to appoint administrators after failing to secure a buyer, granting a 10-day creditor moratorium while 3,000 jobs remain at risk."
         }
       ]
     },
@@ -1950,11 +1978,15 @@
       "thread_id": "thr-ai-data-center-energy-backlash-and-sourcing-",
       "thread_title": "AI Data Center Energy Backlash and Sourcing Pressures",
       "track_id": "macro-energy-climate",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "beats": [
         {
           "date": "2026-12-28",
           "summary": "In 2026, mounting public backlash against the massive energy footprint of AI data centers began forcing a reassessment of future tech infrastructure siting and grid strategy."
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "Great Britain's NESO faces nearly \u00a35bn in grid balancing costs for 2026 as transmission bottlenecks force operators to curtail wind power and dispatch expensive gas backups."
         }
       ]
     },
@@ -2022,11 +2054,15 @@
       "thread_id": "thr-kingdom-hearts-4-2027-launch-confirmation",
       "thread_title": "Kingdom Hearts 4 2027 Launch Confirmation",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "beats": [
         {
           "date": "2026-12-28",
           "summary": "Square Enix co-director Tai Yasue confirmed Kingdom Hearts 4 will officially launch in 2027."
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "Square Enix co-director Tai Yasue confirmed that Kingdom Hearts 4 will officially launch in 2027."
         }
       ]
     },
@@ -2034,11 +2070,99 @@
       "thread_id": "thr-pokemon-winds-and-waves-development-status-a",
       "thread_title": "Pokemon Winds and Waves Development Status and Leaks",
       "track_id": "pc-film-sff",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "beats": [
         {
           "date": "2026-12-28",
           "summary": "Game Freak confirmed Pok\u00e9mon Winds and Waves development is progressing strongly with a 2027 release window after holiday gameplay leaks."
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "Game Freak reaffirmed that Pok\u00e9mon Winds and Waves development is proceeding strongly following unauthorized holiday gameplay leaks."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-sheikh-hasina-s-failed-return-to-bangladesh-",
+      "thread_title": "Sheikh Hasina's Failed Return to Bangladesh & India's Bilateral Dilemma",
+      "track_id": "core-geopolitics",
+      "last_updated": "2026-12-29",
+      "beats": [
+        {
+          "date": "2026-12-29",
+          "summary": "Sheikh Hasina's failed return attempt from India exposes the vulnerabilities of New Delhi's historical reliance on the Awami League and strains diplomatic ties with Dhaka."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-aws-bedrock-foundation-model-lifecycle-eol-d",
+      "thread_title": "AWS Bedrock Foundation Model Lifecycle & EOL Design",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-29",
+      "beats": [
+        {
+          "date": "2026-12-29",
+          "summary": "Enterprise cloud engineers must design robust fallback mechanisms, externalized configurations, and evaluation harnesses to manage fast-changing foundation model lifecycles on Amazon Bedrock."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-ukraine-2026-renewable-energy-capacity-surge",
+      "thread_title": "Ukraine 2026 Renewable Energy Capacity Surge",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-29",
+      "beats": [
+        {
+          "date": "2026-12-29",
+          "summary": "Ukraine is on track in 2026 to connect more wind and solar capacity than in any year since the full-scale invasion, replacing destroyed fossil infrastructure with decentralized renewable power."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-nordic-capitals-clean-air-leadership-and-eu-",
+      "thread_title": "Nordic Capitals Clean Air Leadership and EU 2030 Standards",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2026-12-29",
+      "beats": [
+        {
+          "date": "2026-12-29",
+          "summary": "Copenhagen, Stockholm, and Helsinki emerge as the only major European capitals already complying with stringent EU 2030 clean air limits."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-cell-level-mapping-links-mitochondrial-shape",
+      "thread_title": "Cell-Level Mapping Links Mitochondrial Shape Changes to Gene Expression",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-29",
+      "beats": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nagoya University researchers developed a cell-level mapping method connecting mitochondrial shape changes directly to gene expression in individual human neural cells."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-infrared-microscope-tip-excites-carbon-monox",
+      "thread_title": "Infrared Microscope Tip Excites Carbon Monoxide Vibrational Ladder",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-29",
+      "beats": [
+        {
+          "date": "2026-12-29",
+          "summary": "Researchers used a specialized microscope tip to focus infrared light and drive carbon monoxide molecules up a discrete vibrational ladder one step at a time."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-host-guest-structures-uncovered-in-amorphous",
+      "thread_title": "Host-Guest Structures Uncovered in Amorphous Polymer Regions",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-29",
+      "beats": [
+        {
+          "date": "2026-12-29",
+          "summary": "Researchers at Keio and Kanazawa universities discovered host-guest coamorphous structures in polymers by observing X-ray diffraction peak shifts."
         }
       ]
     }

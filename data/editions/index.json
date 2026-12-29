@@ -1,8 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28T14:28:35.264292Z",
-  "latest_date": "2026-12-28",
+  "updated_at": "2026-12-29T13:40:45.713794Z",
+  "latest_date": "2026-12-29",
   "editions": [
+    {
+      "date": "2026-12-29",
+      "summary": "Radomir Sai\u010di\u0107 Wins Presidency, Cementing Student List Power; WEX Deploys Identity-Aware MCP Gateway for 6,500 Users and AI Agents via AWS; Poundstretcher files notice of administration threatening 3,000 jobs",
+      "deck_count": 18,
+      "core_count": 3
+    },
     {
       "date": "2026-12-28",
       "summary": "US Precision Strikes Hit Havana Naval Facility Amid Rising Friction; Airbus Files 10-Year Flight Plan to Migrate 100+ SAP Systems to the Cloud; Poundstretcher Braces for Administration Threatening 3,000 Jobs",
@@ -37,12 +43,6 @@
       "date": "2026-12-23",
       "summary": "Russian Air Raids Kill 14 and Cripple Kyiv Power Ahead of Holidays; Amazon Bedrock AgentCore Cuts Mobile Testing Costs by 79% at QyrusAI; Edward Meller Submits Plans for 189-Flat St Petersgate HQ Redevelopment",
       "deck_count": 9,
-      "core_count": 3
-    },
-    {
-      "date": "2026-12-22",
-      "summary": "Crimean Bridge Rail Suspension Severely Disrupts Russian Supply Lines; Anthropic Drops Claude 5.6 With Record Benchmark Scores and Strict Pretraining Ban; Clarion and Manchester Ink 400-Home Gorton Accord",
-      "deck_count": 10,
       "core_count": 3
     }
   ]
