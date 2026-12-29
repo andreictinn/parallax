@@ -339,7 +339,7 @@ export function SettingsSheet({
                 <div className="text-xs text-muted truncate">
                   {activeDate
                     ? `Viewing ${activeDate}`
-                    : 'Daily 05:30 UK refresh'}
+                    : 'Made the evening before'}
                 </div>
               </div>
               <button

@@ -8,6 +8,9 @@ import {
   fetchModulesManifest,
   formatEditionDateLong,
   formatEditionDateShort,
+  formatGeneratedAt,
+  pickEditionDate,
+  prefetchNextEdition,
   isNativeCapacitorRuntime,
 } from './lib/api';
 import {
@@ -291,7 +294,8 @@ export function App() {
         lastIndexFetchMsRef.current = Date.now();
         setEditionIndex(idx);
 
-        const initialDate = idx.latest_date ?? idx.editions[0]?.date ?? '';
+        const initialDate = pickEditionDate(idx, new Date());
+        prefetchNextEdition(idx, initialDate);
         if (!initialDate) {
           setLoading(false);
           return;
@@ -362,7 +366,7 @@ export function App() {
     };
   }, [mode, modulesManifest]);
 
-  // Foreground resume sync for 05:30 UK daily editions
+  // On resume: move to a new day's edition, and check for newly made ones
   useEffect(() => {
     if (!isNativeCapacitorRuntime()) return;
     const REFRESH_INTERVAL_MS = 15 * 60 * 1000;
@@ -371,6 +375,10 @@ export function App() {
 
     void CapApp.addListener('appStateChange', ({ isActive }) => {
       if (!isActive) return;
+      const dueNow = editionIndex && pickEditionDate(editionIndex, new Date());
+      if (dueNow && dueNow > activeDate) {
+        setActiveDate(dueNow);
+      }
       if (Date.now() - lastIndexFetchMsRef.current < REFRESH_INTERVAL_MS) {
         return;
       }
@@ -378,7 +386,8 @@ export function App() {
         .then((idx) => {
           lastIndexFetchMsRef.current = Date.now();
           setEditionIndex(idx);
-          const nextLatest = idx.latest_date ?? idx.editions[0]?.date;
+          const nextLatest = pickEditionDate(idx, new Date());
+          prefetchNextEdition(idx, nextLatest);
           if (nextLatest && nextLatest > activeDate) {
             setActiveDate(nextLatest);
           }
@@ -403,7 +412,7 @@ export function App() {
         void listenerHandle.remove();
       }
     };
-  }, [activeDate]);
+  }, [activeDate, editionIndex]);
 
   // Load selected daily edition payload
   useEffect(() => {
@@ -502,7 +511,8 @@ export function App() {
       .then((idx) => {
         lastIndexFetchMsRef.current = Date.now();
         setEditionIndex(idx);
-        const nextLatest = idx.latest_date ?? idx.editions[0]?.date;
+        const nextLatest = pickEditionDate(idx, new Date());
+          prefetchNextEdition(idx, nextLatest);
         if (nextLatest && nextLatest > activeDate) {
           setActiveDate(nextLatest);
         }
@@ -702,6 +712,8 @@ export function App() {
     () => Object.keys(localState.completedDecks).length,
     [localState.completedDecks],
   );
+
+  const generatedAt = formatGeneratedAt(edition?.generated_at);
 
   return (
     <div className="min-h-screen bg-paper text-ink font-sans flex flex-col">
@@ -912,7 +924,7 @@ export function App() {
                   No Editions Published Yet
                 </h2>
                 <p className="text-sm text-muted">
-                  The daily 05:30 UK pipeline will populate editions here.
+                  Each edition is made the evening before and will appear here.
                 </p>
               </div>
             )}
@@ -939,6 +951,11 @@ export function App() {
                   <h2 className="font-serif text-2xl font-bold text-ink tracking-tight">
                     {activeTrack.title}
                   </h2>
+                  {generatedAt && (
+                    <p className="mt-1 text-xs text-muted">
+                      Made {generatedAt} UK time
+                    </p>
+                  )}
 
                   {activeTrack.id === 'core-geopolitics' &&
                     coreStats.total > 0 && (
@@ -1236,7 +1253,7 @@ export function App() {
           isOpen={isSwitcherOpen}
           editions={editionIndex.editions}
           activeDate={activeDate}
-          latestDate={editionIndex.latest_date}
+          latestDate={pickEditionDate(editionIndex, new Date())}
           isRefreshing={isRefreshingIndex}
           onRefresh={handleRefreshIndex}
           onSelectDate={(date) => {

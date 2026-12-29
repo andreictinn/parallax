@@ -13,7 +13,7 @@ Information workers face a structural failure in modern news consumption:
 
 - **Bounded Push, Intentional Pull:** Instead of dumping 30 stories into one feed, Parallax separates **Layer 1: Core Push** (3 essential Geopolitics & IR decks taking ~2.5 minutes) from **Layer 2: Niche Pull Tabs** (pulled *just in time* only when relevant).
 - **Event Synthesis Over Article Paraphrasing:** Multiple wire, think-tank, and trade sources covering the same development are clustered first and synthesized once.
-- **Zero-Latency Contextual Learning:** Every unfamiliar mechanism is highlighted inline (`Tap-to-Explain`) and pre-generated during the 05:30 UK batch run—delivering 0ms popups offline on trains or flights.
+- **Zero-Latency Contextual Learning:** Every unfamiliar mechanism is highlighted inline (`Tap-to-Explain`) and pre-generated during the batch run the evening before—delivering 0ms popups offline on trains or flights.
 
 ---
 
@@ -52,10 +52,10 @@ Information workers face a structural failure in modern news consumption:
 | Product Decision | Chosen Approach | Rejected Alternative | Rationale |
 | :--- | :--- | :--- | :--- |
 | **Interaction Model** | **100% Pre-Baked Inline Explainers** | Live per-story LLM chat box | Eliminates runtime server infrastructure, API key exposure, spinner latency, and offline failures while covering 90% of reader curiosity. |
-| **Mobile Delivery** | **Standalone Android APK (Capacitor)** | Native Kotlin / Play Store build | Compiles `web/dist` into a true Android `.apk` (`com.andreictinn.parallax`) with native Back/status-bar/haptics and 05:30 UK JSON updates from GitHub Pages at `$0` cost. |
+| **Mobile Delivery** | **Standalone Android APK (Capacitor)** | Native Kotlin / Play Store build | Compiles `web/dist` into a true Android `.apk` (`com.andreictinn.parallax`) with native Back/status-bar/haptics and daily JSON updates from GitHub Pages at `$0` cost. |
 | **Personalization Scope** | **Shared Curated Feed (≤5 Readers)** | Per-user accounts & custom feeds | Removes auth, user databases, and N× LLM synthesis multiplication—keeping daily compute deterministic and free. |
 
 ### `$0.00/Month` Unit Economics Breakdown
 - **Compute & Cron (`GitHub Actions`):** ~3 mins/day × 30 days = ~90 mins/month (`$0` on public repositories).
-- **LLM Inference (`Google AI Studio Free Tier`):** 6 Stage-1 triage calls + at most 10 Stage-2 stories (one repair retry each) = **~16 requests/day**, 26 at most before API retries, at 05:30 UK (`<5%` of free-tier daily quota; `$0`).
+- **LLM Inference (`Google AI Studio Free Tier`):** 6 Stage-1 triage calls + at most 10 Stage-2 stories (one repair retry each) = **~16 requests/day**, 26 at most before API retries (`<5%` of free-tier daily quota; `$0`).
 - **Hosting & CDN (`GitHub Pages`):** ~120 KB static JSON per day + <50 KB gzipped app shell (`$0`).

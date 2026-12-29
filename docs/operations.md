@@ -45,7 +45,9 @@ Because this repository is public, never place private employer, client, or pers
 
 ## 4. Triggering a Manual Briefing Run
 
-To generate or refresh today's briefing outside the `05:30 UK` cron schedule:
+The scheduled run starts at 17:17 UK time and makes **tomorrow's** edition. A backup at 20:17 does nothing if that edition already exists. GitHub can start either run many hours late, so the edition date follows the UK clock: from noon it is tomorrow's, before noon it is today's.
+
+To make or replace an edition by hand (the same date rule applies unless you enter a date):
 - **Via GitHub UI:** Navigate to **Actions → Daily Briefing → Run workflow**.
 - **Via CLI:**
   ```powershell
@@ -67,7 +69,7 @@ This replays frozen RSS fixtures in `evals/fixtures/` through the synthesis and 
 ## 6. Observability & Incident Recovery
 
 - **Daily Health Check:** Every `daily-briefing.yml` execution writes a **Markdown Job Summary** visible in the GitHub Actions tab showing feeds fetched vs. failed, candidate items triaged, decks published, token usage, and latency.
-- **If a Morning Run Fails:** Atomic staging guarantees the live GitHub Pages app continues serving the existing 7-day editions unbroken, while the workflow opens/updates a `pipeline-alert` issue for visibility.
+- **If a Run Fails:** Atomic staging guarantees the live GitHub Pages app continues serving the existing 7-day editions unbroken, while the workflow opens/updates a `pipeline-alert` issue for visibility.
 
 ---
 

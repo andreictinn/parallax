@@ -2,12 +2,16 @@ name: Daily Briefing
 
 on:
   schedule:
-    # 05:17 UTC (off-peak minute to reduce GitHub Actions cron queuing delay)
-    - cron: "17 5 * * *"
+    # The evening before, because GitHub often starts scheduled runs many hours late.
+    # The second run is a backup and does nothing if the edition already exists.
+    - cron: "17 17 * * *"
+      timezone: "Europe/London"
+    - cron: "17 20 * * *"
+      timezone: "Europe/London"
   workflow_dispatch:
     inputs:
       date:
-        description: "Optional override date (YYYY-MM-DD)"
+        description: "Edition date (YYYY-MM-DD). Empty: tomorrow from noon UK time, otherwise today"
         required: false
         default: ""
       dry_run:
@@ -15,6 +19,11 @@ on:
         type: boolean
         required: false
         default: false
+
+# One run at a time, so the backup sees what the first run published
+concurrency:
+  group: daily-briefing
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -27,6 +36,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up uv
         uses: astral-sh/setup-uv@v5
@@ -48,6 +59,9 @@ jobs:
           fi
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             ARGS="$ARGS --dry-run"
+          fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            ARGS="$ARGS --skip-if-exists"
           fi
           uv run python -m pipeline.run_daily $ARGS
 

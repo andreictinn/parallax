@@ -2,11 +2,11 @@
 
 ## 1. End-to-End Pipeline Dataflow
 
-Parallax intentionally separates **batch intelligence generation** (Python 3.12+ executed once daily at 05:30 UK) from **client presentation** (standalone offline-first Android APK via Capacitor).
+Parallax intentionally separates **batch intelligence generation** (Python 3.12+ executed once a day, the evening before, from 17:17 UK time) from **client presentation** (standalone offline-first Android APK via Capacitor).
 
 ```mermaid
 sequenceDiagram
-    participant Cron as GitHub Actions (05:30 UK)
+    participant Cron as GitHub Actions (17:17 UK, backup 20:17)
     participant RSS as Curated RSS/Atom Feeds
     participant Ledger as data/story_ledger.json
     participant Gemini as Gemini API (Constrained JSON)
@@ -20,7 +20,7 @@ sequenceDiagram
     Cron->>Ledger: Load active 21-day story threads
     Cron->>Gemini: Stage 1 Triage (cluster & dedupe per track)
     Gemini-->>Cron: Selected story clusters + matched thread IDs
-    loop Per Selected Cluster (≤13/day)
+    loop Per Selected Cluster (≤10 published/day)
         Cron->>Gemini: Stage 2 Synthesis (response_schema = StoryDeck)
         Gemini-->>Cron: Typed JSON Deck
         Cron->>Gate: Validate cards, word caps, explainers & URL provenance

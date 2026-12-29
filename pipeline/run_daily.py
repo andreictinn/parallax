@@ -1,4 +1,4 @@
-"""Daily batch orchestrator for Parallax (`05:30 Europe/London`)."""
+"""Daily batch orchestrator for Parallax (runs the evening before, UK time)."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ import os
 import sys
 import time
 from dataclasses import dataclass, field
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -62,6 +62,15 @@ def _load_dotenv_if_present(env_path: Path) -> None:
             continue
         key, value = stripped.split("=", 1)
         os.environ.setdefault(key.strip(), value.strip())
+
+
+def resolve_edition_date(uk_now: datetime) -> str:
+    """The edition being made: tomorrow's from noon onwards, otherwise today's.
+
+    An evening run that GitHub delays past midnight therefore keeps the right date.
+    """
+    day = uk_now + timedelta(days=1) if uk_now.hour >= 12 else uk_now
+    return day.strftime("%Y-%m-%d")
 
 
 def _build_fallback_summary(tracks: list[Track]) -> str:
@@ -217,6 +226,7 @@ async def run_pipeline(
     edition_date: str | None = None,
     dry_run: bool = False,
     model: str = DEFAULT_MODEL,
+    skip_if_exists: bool = False,
 ) -> int:
     started = time.monotonic()
     _load_dotenv_if_present(REPO_ROOT / ".env")
@@ -226,9 +236,13 @@ async def run_pipeline(
         return 1
 
     config: LoadedConfig = load_pipeline_config()
-    target_date = edition_date or datetime.now(
-        ZoneInfo(config.sources.edition_settings.timezone)
-    ).strftime("%Y-%m-%d")
+    target_date = edition_date or resolve_edition_date(
+        datetime.now(ZoneInfo(config.sources.edition_settings.timezone))
+    )
+    if skip_if_exists and (EDITIONS_DIR / f"{target_date}.json").exists():
+        logger.info("Edition %s already exists; nothing to do.", target_date)
+        return 0
+    logger.info("Making the edition for %s.", target_date)
 
     ledger_path = DATA_DIR / "story_ledger.json"
     ledger = prune_ledger(
@@ -487,8 +501,20 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="Stage output in tmp/ without modifying data/.",
     )
+    parser.add_argument(
+        "--skip-if-exists",
+        action="store_true",
+        help="Do nothing if this edition was already made (used by the backup run).",
+    )
     args = parser.parse_args(argv)
-    return asyncio.run(run_pipeline(edition_date=args.date, dry_run=args.dry_run, model=args.model))
+    return asyncio.run(
+        run_pipeline(
+            edition_date=args.date,
+            dry_run=args.dry_run,
+            model=args.model,
+            skip_if_exists=args.skip_if_exists,
+        )
+    )
 
 
 if __name__ == "__main__":

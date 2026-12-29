@@ -16,7 +16,7 @@ Most news products fail in one of two ways: **infinite-scroll headline feeds** t
 **Parallax** applies **Lean "just-in-time" pull principles** and **microlearning UX** to daily intelligence:
 - **Finite Morning Ritual (~3 mins):** One **Push** track (*Core: Geopolitics & IR*) capped at 3 essential stories, paired with 5 optional **Pull** tabs (*Enterprise AI & Cloud*, *UK, North West & Money*, *Macro, Energy & Climate*, *Frontier Science 101*, and *PC Gaming, Film & Sci-Fi*).
 - **4-Card Swipeable Decks:** Every story is distilled from the news feeds it cites into four structured cards: *The Signal* → *Structural Context* → *Tailored Ripple Effects* → *Watch Next & Grounded Sources*.
-- **0ms Pre-Baked Microlearning:** Inline dotted terms open instant offline **Tap-to-Explain** bottom sheets, while ongoing sagas link to a rolling **`"Previously on..."` Story Ledger**—all pre-computed at 05:30 UK time with zero live server latency.
+- **0ms Pre-Baked Microlearning:** Inline dotted terms open instant offline **Tap-to-Explain** bottom sheets, while ongoing sagas link to a rolling **`"Previously on..."` Story Ledger**—all pre-computed the evening before time with zero live server latency.
 - **Warm Editorial Craft:** *Warm Paper & Burgundy Ink* (`#FAF6F0` / `#9E2A2B`) by day; *Espresso OLED* (`#12100E`) by night, packaged as a standalone Android APK via Capacitor.
 
 ---
@@ -31,7 +31,7 @@ flowchart LR
         C3["config/prompts/*.md"]
     end
 
-    subgraph Pipeline["05:30 UK GitHub Actions (Python + uv)"]
+    subgraph Pipeline["17:17 UK, evening before: GitHub Actions (Python + uv)"]
         P1["RSS Fetch & HTML Sanitizer"]
         P2["Stage 1: Triage & Story Ledger Dedupe"]
         P3["Stage 2: Constrained Gemini Synthesis"]

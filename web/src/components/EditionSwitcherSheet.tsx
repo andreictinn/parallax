@@ -1,4 +1,4 @@
-import { formatEditionDateShort } from '../lib/api';
+import { formatEditionDateShort, localIsoDate } from '../lib/api';
 import type { EditionIndexEntry } from '../types/edition';
 import { BottomSheet } from './BottomSheet';
 
@@ -23,6 +23,8 @@ export function EditionSwitcherSheet({
   onSelectDate,
   onClose,
 }: EditionSwitcherSheetProps) {
+  const today = localIsoDate(new Date());
+
   return (
     <BottomSheet
       isOpen={isOpen}
@@ -91,6 +93,11 @@ export function EditionSwitcherSheet({
                   {isLatest && (
                     <span className="text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded bg-accent-solid text-accent-ink">
                       Latest
+                    </span>
+                  )}
+                  {entry.date > today && (
+                    <span className="text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded bg-chip text-ink">
+                      Tomorrow
                     </span>
                   )}
                 </div>

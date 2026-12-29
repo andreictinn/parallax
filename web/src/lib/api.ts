@@ -248,6 +248,19 @@ export async function fetchDailyEdition(
   );
 }
 
+/** Save tomorrow's edition on the phone early, so it opens offline in the morning. */
+export function prefetchNextEdition(
+  index: EditionIndex,
+  openDate: string,
+): void {
+  if (!isNativeCapacitorRuntime()) return;
+  for (const { date } of index.editions) {
+    if (date > openDate) {
+      void fetchDailyEdition(date).catch(() => {});
+    }
+  }
+}
+
 const SHORT_FORMATTER = new Intl.DateTimeFormat('en-GB', {
   weekday: 'short',
   day: 'numeric',
@@ -262,6 +275,51 @@ const LONG_FORMATTER = new Intl.DateTimeFormat('en-GB', {
   year: 'numeric',
   timeZone: 'UTC',
 });
+
+const GENERATED_FORMATTER = new Intl.DateTimeFormat('en-GB', {
+  weekday: 'short',
+  day: 'numeric',
+  month: 'short',
+  hour: '2-digit',
+  minute: '2-digit',
+  hourCycle: 'h23',
+  timeZone: 'Europe/London',
+});
+
+/** When an edition was made, in UK time, or null if the time is unreadable. */
+export function formatGeneratedAt(
+  generatedAt: string | undefined,
+): string | null {
+  const ms = Date.parse(generatedAt ?? '');
+  if (Number.isNaN(ms)) return null;
+  const parts = Object.fromEntries(
+    GENERATED_FORMATTER.formatToParts(new Date(ms)).map((part) => [
+      part.type,
+      part.value,
+    ]),
+  );
+  return `${String(parts['weekday'])} ${String(parts['day'])} ${String(parts['month'])}, ${String(parts['hour'])}:${String(parts['minute'])}`;
+}
+
+export function localIsoDate(now: Date): string {
+  const month = String(now.getMonth() + 1).padStart(2, '0');
+  const day = String(now.getDate()).padStart(2, '0');
+  return `${String(now.getFullYear())}-${month}-${day}`;
+}
+
+/**
+ * The edition to open: the newest one that is not for a future day. Tomorrow's
+ * edition is made this evening, and must not replace today's before midnight.
+ */
+export function pickEditionDate(index: EditionIndex, now: Date): string {
+  const today = localIsoDate(now);
+  const newest = index.editions
+    .map((entry) => entry.date)
+    .filter((date) => date <= today)
+    .sort()
+    .at(-1);
+  return newest ?? index.latest_date ?? index.editions[0]?.date ?? '';
+}
 
 export function formatEditionDateShort(isoDate: string): string {
   const ms = Date.parse(`${isoDate}T12:00:00Z`);
