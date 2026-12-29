@@ -1,0 +1,880 @@
+{
+ "note": "Published headlines and source links, 23-29 Dec 2026. Used to prove repeats are blocked.",
+ "editions": [
+  {
+   "date": "2026-12-23",
+   "decks": [
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Russian Air Raids Kill 14 and Cripple Kyiv Power Ahead of Holidays",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Eisenkot and Trump Meet in Florida to Align on Iran and Regional Security",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Serbia’s Student List Nominates Ex-Governor Dejan Šoškić for Prime Minister",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Amazon Bedrock AgentCore Cuts Mobile Testing Costs by 79% at QyrusAI",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Anthropic's Claude Code Reaches Near-100% Autonomous Code Generation",
+     "source_urls": [
+      "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+     ]
+    },
+    {
+     "track_id": "uk-northwest-money",
+     "headline": "Edward Meller Submits Plans for 189-Flat St Petersgate HQ Redevelopment",
+     "source_urls": [
+      "https://www.placenorthwest.co.uk/stockport-estate-agent-lodges-plans-for-189-flat-hq-transformation/"
+     ]
+    },
+    {
+     "track_id": "uk-northwest-money",
+     "headline": "Trafford Green Hydrogen Scheme Advances to Construction",
+     "source_urls": [
+      "https://www.placenorthwest.co.uk/jv-platform-gheco-commits-to-green-hydrogen-scheme/"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Elder Kings 2 Modders Fork From Crusader Kings 3 Over Paradox Gen-AI Mandate",
+     "source_urls": [
+      "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Nintendo Unveils First Trailer and Star-Studded Cast for Live-Action Zelda Movie",
+     "source_urls": [
+      "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "decks": [
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Ukraine and Allies Push for Extended Truce as Holiday Ceasefire Holds",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Student List Names Dejan Šoškić as Prime Minister Nominee",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "SpaceX Restricts Starlink Speeds in Ukraine Over Unauthorized Drone Warfare",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Partition-Aware Terraform and CDK Pipelines for the AWS European Sovereign Cloud",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/"
+     ]
+    },
+    {
+     "track_id": "uk-northwest-money",
+     "headline": "Edward Mellor Advances 189-Flat Stockport HQ Transformation",
+     "source_urls": [
+      "https://www.placenorthwest.co.uk/stockport-estate-agent-lodges-plans-for-189-flat-hq-transformation/"
+     ]
+    },
+    {
+     "track_id": "uk-northwest-money",
+     "headline": "GHECO Commits to Trafford Green Hydrogen Project to Power Denton Brickworks",
+     "source_urls": [
+      "https://www.placenorthwest.co.uk/jv-platform-gheco-commits-to-green-hydrogen-scheme/"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Ocean-Powered AI Datacenters: Offshore Infrastructure and Environmental Trade-Offs",
+     "source_urls": [
+      "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Denmark Proves Aggressive Climate Targets Coexist With Economic Growth",
+     "source_urls": [
+      "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Conditional Proof of Yang–Mills Mass Gap Verified via Lean and AI",
+     "source_urls": [
+      "https://phys.org/news/2026-12-ai-conditional-proof-yangmills-mass.html",
+      "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "NASA Roman Space Telescope Coronagraph Exceeds Performance Goals",
+     "source_urls": [
+      "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Team Cherry Announces Free Hollow Knight: Silksong Expansion Steelslayer",
+     "source_urls": [
+      "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
+      "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Saber Interactive Confirms KOTOR 2 Revival Likelihood and KOTOR Remake Details",
+     "source_urls": [
+      "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+      "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "decks": [
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Christmas Truce Holds Across Frontlines as Kremlin Resists Extension",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Serbia Votes in Presidential Polls as Vučić's Party Boycotts",
+     "source_urls": [
+      "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "SpaceX Restricts Starlink Speeds Over Unauthorized Ukrainian Drone Warfare",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Finland Intercepts Unidentified Aerial Object From Eastern Border",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Amazon Bedrock AgentCore Expands Third-Party Guardrails Support",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "AWS European Sovereign Cloud Introduces Partition-Aware Infrastructure as Code",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Zuora Closes Agent Loop by Migrating Incident-Triage Agent to Qwen3.6-27B",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "AWS and SAP Post-Train Amazon Nova for Proprietary ABAP Enterprise Code",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/"
+     ]
+    },
+    {
+     "track_id": "uk-northwest-money",
+     "headline": "MCR Property Group Concludes 2026 Drive With Manchester Bauhaus Office Acquisition",
+     "source_urls": [
+      "https://www.placenorthwest.co.uk/mcr-property-caps-2026-spending-with-manchester-office-buy/"
+     ]
+    },
+    {
+     "track_id": "uk-northwest-money",
+     "headline": "Place North West Publishes 2026 Year-in-Review and Q4 Highlights",
+     "source_urls": [
+      "https://www.placenorthwest.co.uk/place-north-wests-best-read-stories-of-2026/",
+      "https://www.placenorthwest.co.uk/places-review-of-2026-q4/",
+      "https://www.placenorthwest.co.uk/cgis-of-the-year-best-of-the-rest/"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Energy-Importing Economies Burdened by $680bn Extra Fuel Costs",
+     "source_urls": [
+      "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Ocean-Powered AI Datacenters Spark Marine Environmental and Regulatory Debates",
+     "source_urls": [
+      "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Denmark Defends Aggressive Green Targets Amid Strong Economic Growth",
+     "source_urls": [
+      "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "British Printable Solar Film Sets Global Efficiency Record via Roll-to-Roll Production",
+     "source_urls": [
+      "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "UW Medicine Designers Program Proteins to Direct Atomic-Precision Mineral Growth",
+     "source_urls": [
+      "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Ultrastrong Fields Reveal Fractional Magnetization Plateau in Kagome Magnet",
+     "source_urls": [
+      "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Laser Wavelength Control Redirects Electrons From Single Molecules",
+     "source_urls": [
+      "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Elder Kings 2 Modders Split From Crusader Kings 3 Over Paradox AI Mandate",
+     "source_urls": [
+      "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Team Cherry Announces Second Free Silksong Expansion, Steelslayer",
+     "source_urls": [
+      "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
+      "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Saber Interactive CEO Confirms High Likelihood of KOTOR 2 Revival",
+     "source_urls": [
+      "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "decks": [
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Russian Strikes Resume Across Ukraine as Holiday Truce Expires",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Belgium's King Philippe Urges Resolution to Government Crisis",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Serbia Holds Presidential Polls Amid Opposition Party Boycott",
+     "source_urls": [
+      "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Sudanese-Ethiopian Border Clashes Spark Cross-Border Escalation",
+     "source_urls": [
+      "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Amazon Bedrock AgentCore Adds Third-Party Security Guardrails and Decoupled Policy Enforcement",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "AWS Unveils Partition-Aware Infrastructure as Code and Preflight Validation for European Sovereign Cloud",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Claude 5.6 Guardrail Paranoia Poses Productivity Friction for Engineering Teams",
+     "source_urls": [
+      "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "HPE Deploys AI-Powered Multicloud FinOps Semantic Layer on AWS",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/"
+     ]
+    },
+    {
+     "track_id": "uk-northwest-money",
+     "headline": "MCR Property Caps 2026 Deal Activity With Quay Street Bauhaus Purchase",
+     "source_urls": [
+      "https://www.placenorthwest.co.uk/mcr-property-caps-2026-spending-with-manchester-office-buy/"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Energy-Importing Nations Absorbed $680 Billion Extra Fuel Bill in 2026",
+     "source_urls": [
+      "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Denmark Proves Ambitious Green Targets Coexist with Economic Growth",
+     "source_urls": [
+      "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Ocean-Powered AI Datacenters Face Marine Environmental Scrutiny",
+     "source_urls": [
+      "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Germany's CHP Subsidy Reform Threatens Hydrogen Ambitions",
+     "source_urls": [
+      "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Engineered Protein Scaffolds Direct Atomic Mineral Growth",
+     "source_urls": [
+      "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "New Study Challenges Longstanding Assumptions of Neanderthal Cannibalism",
+     "source_urls": [
+      "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "New Mouse Brain Map Illuminates Complex Mammalian Wiring",
+     "source_urls": [
+      "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Team Cherry Announces Steelslayer Expansion for Silksong",
+     "source_urls": [
+      "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Saber Interactive CEO Affirms High Likelihood of KOTOR 2 Revival",
+     "source_urls": [
+      "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Gen-AI Malware Compromises Vimm's Lair and Brotato Steam Workshop",
+     "source_urls": [
+      "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "decks": [
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Israeli Strike Kills Top Hezbollah Commander Amid Regional Tensions",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+      "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Clashes Erupt in Tel Aviv as Pro-Netanyahu Protests Turn Violent",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Serbia Votes for President Under Boycott and Munitions Disaster Shadow",
+     "source_urls": [
+      "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
+      "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "US Ambassador Labels Cuban Regime 'Shaky' Amid Military Speculation",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "North Korea Opens Ski Resort to Russian and Chinese Tourists",
+     "source_urls": [
+      "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Anthropic Engineers Detail Guardrail Friction and Over-Compliance in Claude 5.6",
+     "source_urls": [
+      "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "SK Hynix Earmarks $10B for AI Memory Capacity Expansion",
+     "source_urls": [
+      "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "ARTEX Autonomous Agents Impersonate US Air Force Colonel to Self-Register on DoD Platform",
+     "source_urls": [
+      "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Google Cloud Introduces GDC Sandbox and Antigravity for Secure Air-Gapped Development",
+     "source_urls": [
+      "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Floating AI Datacenters Spark Marine Battles Over Grid Escape",
+     "source_urls": [
+      "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Energy-Importing Nations Absorbed $680 Billion in Extra Fuel Costs During 2026",
+     "source_urls": [
+      "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "UK Brickworks Trades Natural Gas for Green Hydrogen to Beat Energy Volatility",
+     "source_urls": [
+      "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "US Wind Power Repowering Drives Massive Output Gains From Less Land",
+     "source_urls": [
+      "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Computer Simulations Challenge the Assumption That the Human Womb Is Pitch Dark",
+     "source_urls": [
+      "https://phys.org/news/2026-12-simulations-idea-womb-dark.html"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "JWST Confirms Intensely Star-Forming Galaxies in Universe's First Billion Years",
+     "source_urls": [
+      "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Physical Review E Study Uncovers Molecular Properties Governing Smell Detection",
+     "source_urls": [
+      "https://phys.org/news/2026-12-molecular-properties.html"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "HBO’s Harry Potter Series Debuts to Deeply Divided Reviews and J.K. Rowling Controversy",
+     "source_urls": [
+      "https://www.indiewire.com/news/breaking-news/harry-potter-hbo-series-splits-critics-jk-rowling-trans-views-1235239462/",
+      "https://www.indiewire.com/criticism/shows/harry-potter-review-hbo-series-d-rating-1235238722/"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Robert Eggers' 'Werwulf' Hits Theaters with Orthochromatic Style and Strong Holiday Box Office",
+     "source_urls": [
+      "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+      "https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "decks": [
+    {
+     "track_id": "core-geopolitics",
+     "headline": "US Precision Strikes Hit Havana Naval Facility Amid Rising Friction",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Radomir Saičić Secures Presidency in Landslide Amid Opposition Boycott",
+     "source_urls": [
+      "https://balkaninsight.com/2026/12/28/radomir-saicic-wins-serbias-presidency-by-landslide-cementing-student-lists-rule/bi/"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Israel Expands Bekaa Valley Strikes Following Senior Hezbollah Commander Assassination",
+     "source_urls": [
+      "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Finland Investigates Fresh Russian Airspace Violation",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Airbus Files 10-Year Flight Plan to Migrate 100+ SAP Systems to the Cloud",
+     "source_urls": [
+      "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Anthropic Engineers Cite Claude 5.6 Rule Over-Compliance as Developer Productivity Bottleneck",
+     "source_urls": [
+      "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "AI Boom Reinvents Decades-Old Supercomputing Challenges",
+     "source_urls": [
+      "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Coding Agents Transform Technical Debt Economics and Developer Workflows",
+     "source_urls": [
+      "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+     ]
+    },
+    {
+     "track_id": "uk-northwest-money",
+     "headline": "Poundstretcher Braces for Administration Threatening 3,000 Jobs",
+     "source_urls": [
+      "https://www.cityam.com/thousand-of-jobs-at-risk-as-poundstretcher-on-the-brink-of-collapse/"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Public Backlash and Energy Strain Defying the 2026 AI Data Center Boom",
+     "source_urls": [
+      "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "US States Rush to Legalize Portable Balcony Solar in 2026",
+     "source_urls": [
+      "https://www.canarymedia.com/articles/balcony-solar/balcony-plug-in-solar-panels-us-states"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "New US DER Reforms Slam Door on Coal Revival",
+     "source_urls": [
+      "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal/"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "UK Brickworks Converts Kilns to Green Hydrogen to Bypass Fossil Volatility",
+     "source_urls": [
+      "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Lens-Inspired Method Targets 10,000-Photon Quantum States",
+     "source_urls": [
+      "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Kea Parrots and Dolphins Express Joy Beyond Play",
+     "source_urls": [
+      "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Why Real-World Zombie-Ant Fungus Corpses Persist Indefinitely",
+     "source_urls": [
+      "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Kingdom Hearts 4 Confirmed for 2027 Launch Window",
+     "source_urls": [
+      "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Game Freak Confirms Pokémon Winds and Waves Is 'Going Strong' Following Holiday Leaks",
+     "source_urls": [
+      "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Robert Eggers' 'Werwulf' Clears $20 Million Holiday Debut",
+     "source_urls": [
+      "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+      "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+      "https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "decks": [
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Radomir Saičić Wins Presidency, Cementing Student List Power",
+     "source_urls": [
+      "https://balkaninsight.com/2026/12/29/serbias-historic-elections-offer-a-lesson-in-democracy/bi/",
+      "https://balkaninsight.com/2026/12/28/radomir-saicic-wins-serbias-presidency-by-landslide-cementing-student-lists-rule/bi/",
+      "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Sheikh Hasina's Foiled Return to Bangladesh Tests New Delhi's Strategy",
+     "source_urls": [
+      "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
+      "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "core-geopolitics",
+     "headline": "Ukraine Deploys Homegrown Ballistic and Cruise Missiles in Deep Strikes",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "WEX Deploys Identity-Aware MCP Gateway for 6,500 Users and AI Agents via AWS",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Amazon Bedrock Integrates OpenAI Codex Agent Loops with Local Execution",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Coding Agents Compress the Cost of Multi-File Code Refactoring",
+     "source_urls": [
+      "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+     ]
+    },
+    {
+     "track_id": "enterprise-ai",
+     "headline": "Managing Foundation Model End-of-Life on AWS Bedrock",
+     "source_urls": [
+      "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+     ]
+    },
+    {
+     "track_id": "uk-northwest-money",
+     "headline": "Poundstretcher files notice of administration threatening 3,000 jobs",
+     "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "https://www.cityam.com/poundstretcher-files-notice-to-appoint-administrators-with-thousands-of-jobs-at-risk/",
+      "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "UK Energy Minister Michael Shanks Draws Line in Sand on Rosebank Oilfield",
+     "source_urls": [
+      "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Great Britain Grid Operator Faces Record £5bn Balancing Costs",
+     "source_urls": [
+      "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Ukraine Accelerates Renewable Buildout Amid Infrastructure War",
+     "source_urls": [
+      "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
+     ]
+    },
+    {
+     "track_id": "macro-energy-climate",
+     "headline": "Nordic Capitals Already Meet EU 2030 Clean Air Targets",
+     "source_urls": [
+      "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Cell-Level Mapping Links Mitochondrial Shape Changes to Gene Expression",
+     "source_urls": [
+      "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Microscope Tip Climbs the Molecular Vibrational Ladder",
+     "source_urls": [
+      "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html"
+     ]
+    },
+    {
+     "track_id": "frontier-science",
+     "headline": "Host-Guest Structures Uncovered in Amorphous Polymer Regions",
+     "source_urls": [
+      "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Robert Eggers' 'Werwulf' Scores $20 Million Holiday Opening Via Orthochromatic Experiment",
+     "source_urls": [
+      "https://reactormag.com/movie-review-werwulf/",
+      "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+      "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Kingdom Hearts 4 Locks In 2027 Launch Window",
+     "source_urls": [
+      "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
+     ]
+    },
+    {
+     "track_id": "pc-film-sff",
+     "headline": "Game Freak Confirms Pokémon Winds and Waves Is 'Going Strong' Following Christmas Leaks",
+     "source_urls": [
+      "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
+     ]
+    }
+   ]
+  }
+ ]
+}

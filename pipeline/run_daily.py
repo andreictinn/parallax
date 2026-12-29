@@ -18,13 +18,23 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from pipeline.config_loader import REPO_ROOT, LoadedConfig, load_pipeline_config
 from pipeline.ingest import FeedHealth, fetch_track_items, select_triage_candidates
-from pipeline.ledger import load_story_ledger, prune_ledger, record_beat_in_ledger
+from pipeline.ledger import (
+    forget_edition,
+    load_story_ledger,
+    new_facts_since_covered,
+    prune_ledger,
+    record_beat_in_ledger,
+    record_covered_sources,
+    seed_covered_sources,
+    split_repeated_items,
+)
 from pipeline.models import (
     EditionIndex,
     EditionIndexEntry,
     FeedItem,
     ParallaxDailyEdition,
     StoryDeck,
+    StoryLedger,
     Track,
 )
 from pipeline.synthesizer import DEFAULT_MODEL, GeminiSynthesizer
@@ -106,6 +116,16 @@ def update_edition_index(
         encoding="utf-8",
     )
     return updated
+
+
+def seed_ledger_from_editions(ledger: StoryLedger, editions_dir: Path, target_date: str) -> None:
+    """Remember links from saved earlier editions that the ledger does not know about."""
+    for path in sorted(editions_dir.glob("????-??-??.json")):
+        if path.stem >= target_date:
+            continue
+        edition = ParallaxDailyEdition.model_validate_json(path.read_text(encoding="utf-8"))
+        urls = [s.url for t in edition.tracks for d in t.decks for s in d.sources]
+        seed_covered_sources(ledger, edition.edition_date, urls)
 
 
 @dataclass
@@ -199,8 +219,9 @@ async def run_pipeline(
         return 1
 
     config: LoadedConfig = load_pipeline_config()
-    tz = ZoneInfo(config.sources.edition_settings.timezone)
-    target_date = edition_date or datetime.now(tz).strftime("%Y-%m-%d")
+    target_date = edition_date or datetime.now(
+        ZoneInfo(config.sources.edition_settings.timezone)
+    ).strftime("%Y-%m-%d")
 
     ledger_path = DATA_DIR / "story_ledger.json"
     ledger = prune_ledger(
@@ -208,6 +229,9 @@ async def run_pipeline(
         reference_date=target_date,
         memory_days=config.sources.edition_settings.ledger_memory_days,
     )
+    forget_edition(ledger, target_date)
+    seed_ledger_from_editions(ledger, EDITIONS_DIR, target_date)
+    covered_today: list[FeedItem] = []
 
     synthesizer = GeminiSynthesizer(api_key=api_key, config=config, model=model)
 
@@ -245,6 +269,14 @@ async def run_pipeline(
             healthy_feeds,
             len(health),
         )
+        # Repeats are removed here in code, so neither AI stage can choose them
+        items, repeated = split_repeated_items(items, ledger, target_date)
+        if repeated:
+            stats.notes.append(f"{len(repeated)} already-covered article(s) removed.")
+        for item in items:
+            if new_facts := new_facts_since_covered(item, ledger, target_date):
+                stats.notes.append(f"Updated article allowed again: {item.url} ({new_facts[:5]}).")
+
         item_by_id: dict[str, FeedItem] = {item.item_id: item for item in items}
         item_by_url: dict[str, FeedItem] = {item.url: item for item in items}
 
@@ -273,7 +305,7 @@ async def run_pipeline(
             clusters = []
 
         stats.triaged = len(clusters)
-        if items and not clusters and not stats.notes:
+        if items and not clusters:
             stats.notes.append(f"Stage 1 triage returned 0 clusters from {len(items)} items.")
 
         logger.info(
@@ -332,6 +364,7 @@ async def run_pipeline(
                 continue
             deck, beat_summary = synthesized
             decks.append(deck)
+            covered_today.extend(cluster_items)
             remaining_budget -= 1
 
             record_beat_in_ledger(
@@ -341,6 +374,7 @@ async def run_pipeline(
                 beat_summary=beat_summary,
                 matched_thread_id=cluster.matched_thread_id,
                 new_thread_title=cluster.new_thread_title,
+                fallback_title=cluster.cluster_title,
             )
 
         stats.published = len(decks)
@@ -359,6 +393,8 @@ async def run_pipeline(
     if total_decks == 0:
         logger.error("Zero valid decks synthesized; aborting publish to protect live edition.")
         return 1
+
+    record_covered_sources(ledger, target_date, covered_today)
 
     edition = ParallaxDailyEdition(
         schema_version="1.0",

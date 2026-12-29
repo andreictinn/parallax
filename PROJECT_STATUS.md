@@ -9,6 +9,6 @@
   - Phase 0: v2 Learn committed, with the 25–29 Dec editions merged in.
   - Phase 1: learning data protected against corrupt, newer-version and slow storage; confirmed restores; real backup files. The owner confirmed backup, restore and in-place update on the phone on 2026-12-29.
 - **Known Issues:** Repeated and single-source stories, and late scheduled runs (Phase 2). Learn completion, due count and module sources (Phase 3).
-- **Active Blockers:** Phase 2 plan awaiting owner approval. Do not push without asking.
-- **Next Smallest Action:** Phase 2 — block repeated stories in code and replay the 24–29 Dec editions.
+- **Active Blockers:** None for local work. Live model checks need a Gemini key in `.env`. Do not push without asking.
+- **Next Smallest Action:** Phase 2 step 1 (repeat blocking) is done locally. Next: new limits and Core bar, then prompts and fact check together (`check_grounding` exists but is not connected), evening run, models, app labels.
 - **Last Updated:** 2026-12-29

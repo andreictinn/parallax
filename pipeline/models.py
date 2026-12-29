@@ -169,12 +169,26 @@ class LedgerThread(BaseModel):
     beats: list[StoryThreadBeat] = Field(default_factory=list)
 
 
+class CoveredSource(BaseModel):
+    """A source link used by a published story, so the story is not repeated."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    url: str = Field(pattern=HTTPS_URL_PATTERN)
+    date: str = Field(pattern=ISO_DATE_PATTERN)
+    facts: list[str] | None = Field(
+        default=None,
+        description="Figures, dates and names seen in the source text; None if unknown.",
+    )
+
+
 class StoryLedger(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     schema_version: Literal["1.0"] = "1.0"
     updated_at: str = Field(min_length=1)
     threads: list[LedgerThread] = Field(default_factory=list)
+    covered_sources: list[CoveredSource] = Field(default_factory=list)
 
 
 # --- Internal Ingestion & Gemini Structured Output Models ---
