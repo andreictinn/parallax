@@ -1,9 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   clearNativeEditionCache,
   getNativeCacheStats,
   isNativeCapacitorRuntime,
 } from '../lib/api';
+import type { ParallaxLearningStore } from '../lib/learning';
+import type { LearningStorageStatus } from '../lib/learningStorage';
 import type { TextSize } from '../lib/storage';
 import {
   ACCENT_OPTIONS,
@@ -14,6 +16,7 @@ import {
 } from '../lib/theme';
 import type { TrackId } from '../types/edition';
 import { BottomSheet } from './BottomSheet';
+import { LearningDataPanel } from './LearningDataPanel';
 
 const TEXT_SIZE_OPTIONS: ReadonlyArray<{ id: TextSize; label: string }> = [
   { id: 'standard', label: 'Standard' },
@@ -40,16 +43,14 @@ interface SettingsSheetProps {
   coreCompleted: number;
   coreTotal: number;
   totalCompleted: number;
-  learningModulesCompleted: number;
-  learningActiveCards: number;
-  learningActivityCount: number;
+  learningStore: ParallaxLearningStore;
+  learningStatus: LearningStorageStatus;
   isRefreshing: boolean;
   onSelectSurface: (surface: SurfaceTheme) => void;
   onSelectAccent: (accent: AccentTheme) => void;
   onSelectTextSize: (size: TextSize) => void;
   onSelectDefaultTrack: (trackId: TrackId) => void;
-  onExportLearningJson: () => string;
-  onImportLearningJson: (rawJson: string) => boolean;
+  onReplaceLearningStore: (incoming: ParallaxLearningStore) => Promise<boolean>;
   onRefresh: () => void;
   onResetTodayProgress: () => void;
   onResetAllProgress: () => void;
@@ -66,16 +67,14 @@ export function SettingsSheet({
   coreCompleted,
   coreTotal,
   totalCompleted,
-  learningModulesCompleted,
-  learningActiveCards,
-  learningActivityCount,
+  learningStore,
+  learningStatus,
   isRefreshing,
   onSelectSurface,
   onSelectAccent,
   onSelectTextSize,
   onSelectDefaultTrack,
-  onExportLearningJson,
-  onImportLearningJson,
+  onReplaceLearningStore,
   onRefresh,
   onResetTodayProgress,
   onResetAllProgress,
@@ -87,14 +86,11 @@ export function SettingsSheet({
   const [confirmClearAll, setConfirmClearAll] = useState(false);
   const [cacheStats, setCacheStats] = useState(() => getNativeCacheStats());
   const [cacheMessage, setCacheMessage] = useState<string | null>(null);
-  const [learningMessage, setLearningMessage] = useState<string | null>(null);
-  const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     if (!isOpen) return;
     setConfirmClearAll(false);
     setCacheMessage(null);
-    setLearningMessage(null);
     setCacheStats(getNativeCacheStats());
   }, [isOpen]);
 
@@ -102,82 +98,6 @@ export function SettingsSheet({
     clearNativeEditionCache();
     setCacheStats(getNativeCacheStats());
     setCacheMessage('Cached editions cleared.');
-  };
-
-  const handleExportDownload = () => {
-    try {
-      const json = onExportLearningJson();
-      const stamp = new Date().toISOString().slice(0, 10);
-      const filename = `parallax-learning-${stamp}.json`;
-
-      if (
-        typeof navigator !== 'undefined' &&
-        typeof navigator.share === 'function' &&
-        isNativeCapacitorRuntime()
-      ) {
-        void navigator
-          .share({
-            title: filename,
-            text: json,
-          })
-          .then(() => {
-            setLearningMessage('Shared learning & activity log JSON.');
-          })
-          .catch(() => {});
-        return;
-      }
-
-      const blob = new Blob([json], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const anchor = document.createElement('a');
-      anchor.href = url;
-      anchor.download = filename;
-      document.body.appendChild(anchor);
-      anchor.click();
-      document.body.removeChild(anchor);
-      URL.revokeObjectURL(url);
-      setLearningMessage(`Exported ${filename}.`);
-    } catch {
-      setLearningMessage('Unable to export file — try Copy JSON instead.');
-    }
-  };
-
-  const handleCopyJson = () => {
-    const json = onExportLearningJson();
-    if (typeof navigator !== 'undefined' && 'clipboard' in navigator) {
-      void navigator.clipboard
-        .writeText(json)
-        .then(() => {
-          setLearningMessage('Copied learning & activity JSON to clipboard.');
-        })
-        .catch(() => {
-          setLearningMessage('Clipboard unavailable in this environment.');
-        });
-    } else {
-      setLearningMessage('Clipboard unavailable in this environment.');
-    }
-  };
-
-  const handleImportFileChange = (
-    event: React.ChangeEvent<HTMLInputElement>,
-  ) => {
-    const file = event.target.files?.[0];
-    event.target.value = '';
-    if (!file) return;
-
-    void file
-      .text()
-      .then((raw) => {
-        const ok = onImportLearningJson(raw);
-        setLearningMessage(
-          ok
-            ? '✓ Restored FSRS schedules & activity history.'
-            : 'Invalid Parallax learning backup JSON.',
-        );
-      })
-      .catch(() => {
-        setLearningMessage('Could not read selected file.');
-      });
   };
 
   return (
@@ -378,7 +298,7 @@ export function SettingsSheet({
           </div>
         </section>
 
-        {/* Group 2: Learning & Activity Log (v2.0 FSRS + Telemetry) */}
+        {/* Group 2: Learning Data (backup, restore & saved copies) */}
         <section
           aria-labelledby="settings-group-learning"
           className="pt-5 border-t border-line"
@@ -387,67 +307,14 @@ export function SettingsSheet({
             id="settings-group-learning"
             className="text-xs font-bold uppercase tracking-wider text-accent mb-3"
           >
-            Learning &amp; Activity Log
+            Learning Data
           </h4>
 
-          <div className="rounded-xl border border-line bg-paper p-3.5 space-y-3">
-            <div>
-              <div className="text-sm font-semibold text-ink">
-                {String(learningModulesCompleted)}{' '}
-                {learningModulesCompleted === 1 ? 'module' : 'modules'} learned
-                · {String(learningActiveCards)} active FSRS{' '}
-                {learningActiveCards === 1 ? 'card' : 'cards'}
-              </div>
-              <div className="text-xs text-muted mt-0.5">
-                {String(learningActivityCount)} on-device activity{' '}
-                {learningActivityCount === 1 ? 'event' : 'events'} recorded for
-                review &amp; phone backup
-              </div>
-            </div>
-
-            {learningMessage && (
-              <div className="text-xs font-medium text-accent">
-                {learningMessage}
-              </div>
-            )}
-
-            <div className="flex flex-wrap gap-2">
-              <button
-                type="button"
-                onClick={handleExportDownload}
-                className="min-h-[40px] px-3.5 py-1.5 rounded-xl bg-accent-solid text-accent-ink text-xs font-semibold hover:opacity-90 cursor-pointer"
-              >
-                Export JSON
-              </button>
-
-              <button
-                type="button"
-                onClick={handleCopyJson}
-                className="min-h-[40px] px-3 py-1.5 rounded-xl border border-line bg-card text-xs font-medium text-ink hover:border-accent cursor-pointer"
-              >
-                Copy JSON
-              </button>
-
-              <button
-                type="button"
-                onClick={() => {
-                  fileInputRef.current?.click();
-                }}
-                className="min-h-[40px] px-3 py-1.5 rounded-xl border border-line bg-card text-xs font-medium text-ink hover:border-accent cursor-pointer"
-              >
-                Import Backup
-              </button>
-
-              <input
-                ref={fileInputRef}
-                type="file"
-                accept="application/json,.json"
-                onChange={handleImportFileChange}
-                className="hidden"
-                aria-label="Import learning backup JSON"
-              />
-            </div>
-          </div>
+          <LearningDataPanel
+            store={learningStore}
+            status={learningStatus}
+            onReplace={onReplaceLearningStore}
+          />
         </section>
 
         {/* Group 3: Briefing & Data */}

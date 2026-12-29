@@ -2,13 +2,11 @@
  * Client-side FSRS Spaced Repetition & Durable Activity Telemetry (`parallax.learning.v1`).
  *
  * - Runs `open-spaced-repetition/ts-fsrs` (FSRS-6 model) 100% locally on-device.
- * - Dual-writes to `localStorage` (0ms synchronous cold-boot) and `@capacitor/preferences`
- *   (durable Android `SharedPreferences` surviving WebView cache evictions).
+ * - Loading, saving and safety copies live in `learningStorage.ts`.
  * - Maintains a bounded 2,000-event activity journal + portable JSON backup/export
  *   for offline curriculum and pacing review at $0.00/month.
  */
 
-import { Preferences } from '@capacitor/preferences';
 import {
   dateChrono,
   defaultRelearningSteps,
@@ -28,9 +26,9 @@ import {
   FSRS6Model,
 } from 'ts-fsrs/models/fsrs-6';
 import { isPillarId, type PillarId } from '../types/modules';
-import { isNativeCapacitorRuntime } from './api';
 
 export const LEARNING_STORAGE_KEY = 'parallax.learning.v1';
+export const LEARNING_STORE_VERSION = 1;
 export const MAX_ACTIVITY_LOG_EVENTS = 2000;
 export const REVIEW_SESSION_CAP = 5;
 
@@ -532,7 +530,7 @@ export function getDueRecallSummary(
   };
 }
 
-// --- Parsing, Durable Persistence & Portable JSON Backup/Telemetry ---
+// --- Parsing, Versioned Migration & Portable JSON Backup/Telemetry ---
 
 function parseStoredRecallCard(raw: unknown): StoredRecallCard | null {
   if (!isRecord(raw)) return null;
@@ -588,20 +586,58 @@ function parseStoredRecallCard(raw: unknown): StoredRecallCard | null {
   };
 }
 
-export function parseLearningStoreJson(
-  rawJson: string,
-): ParallaxLearningStore | null {
+/** Upgrades raw data by exactly one version, e.g. entry `1` turns v1 into v2. */
+export type LearningMigrations = Readonly<
+  Record<number, (data: Record<string, unknown>) => Record<string, unknown>>
+>;
+
+// When the stored shape changes: bump LEARNING_STORE_VERSION and add one entry here.
+const LEARNING_MIGRATIONS: LearningMigrations = {};
+
+/** Runs every migration step in order, or returns null if a step is missing. */
+export function migrateLearningData(
+  data: Record<string, unknown>,
+  fromVersion: number,
+  toVersion: number = LEARNING_STORE_VERSION,
+  migrations: LearningMigrations = LEARNING_MIGRATIONS,
+): Record<string, unknown> | null {
+  let current = data;
+  for (let version = fromVersion; version < toVersion; version += 1) {
+    const step = migrations[version];
+    if (!step) return null;
+    current = { ...step(current), version: version + 1 };
+  }
+  return current;
+}
+
+export type LearningReadResult =
+  | {
+      status: 'ok';
+      store: ParallaxLearningStore;
+      /** Records that could not be read and are missing from `store`. */
+      droppedCount: number;
+      migrated: boolean;
+    }
+  | { status: 'corrupt' }
+  | { status: 'newer' };
+
+export function readLearningStoreJson(rawJson: string): LearningReadResult {
   try {
     const parsed: unknown = JSON.parse(rawJson);
-    if (!isRecord(parsed)) return null;
+    if (!isRecord(parsed)) return { status: 'corrupt' };
 
     // Support both raw ParallaxLearningStore and wrapped ExportBundle (`store` field)
-    const candidate = isRecord(parsed['store']) ? parsed['store'] : parsed;
-    if (candidate['version'] !== 1) return null;
+    const original = isRecord(parsed['store']) ? parsed['store'] : parsed;
+    const version = original['version'];
+    if (typeof version !== 'number' || !Number.isInteger(version)) {
+      return { status: 'corrupt' };
+    }
+    if (version > LEARNING_STORE_VERSION) return { status: 'newer' };
 
-    const updatedAt = isValidIsoTimestamp(candidate['updatedAt'])
-      ? candidate['updatedAt']
-      : new Date().toISOString();
+    const candidate = migrateLearningData(original, version);
+    if (!candidate) return { status: 'corrupt' };
+
+    let droppedCount = 0;
 
     const completedModules: Record<string, ModuleCompletionRecord> = {};
     if (isRecord(candidate['completedModules'])) {
@@ -617,8 +653,12 @@ export function parseLearningStoreJson(
             readCount: rec['readCount'],
             lastDurationSec: rec['lastDurationSec'],
           };
+        } else {
+          droppedCount += 1;
         }
       }
+    } else {
+      droppedCount += 1;
     }
 
     const cards: Record<string, StoredRecallCard> = {};
@@ -627,8 +667,12 @@ export function parseLearningStoreJson(
         const validCard = parseStoredRecallCard(rawCard);
         if (validCard) {
           cards[id] = validCard;
+        } else {
+          droppedCount += 1;
         }
       }
+    } else {
+      droppedCount += 1;
     }
 
     const activityLog: LearningActivityEvent[] = [];
@@ -640,96 +684,39 @@ export function parseLearningStoreJson(
           isValidIsoTimestamp(item['at'])
         ) {
           activityLog.push(item as unknown as LearningActivityEvent);
+        } else {
+          droppedCount += 1;
         }
       }
+    } else {
+      droppedCount += 1;
     }
 
     return {
-      version: 1,
-      updatedAt,
-      completedModules,
-      cards,
-      activityLog: activityLog.slice(-MAX_ACTIVITY_LOG_EVENTS),
+      status: 'ok',
+      droppedCount,
+      migrated: version < LEARNING_STORE_VERSION,
+      store: {
+        version: LEARNING_STORE_VERSION,
+        // An unknown save time must never look newer than a real one
+        updatedAt: isValidIsoTimestamp(candidate['updatedAt'])
+          ? candidate['updatedAt']
+          : new Date(0).toISOString(),
+        completedModules,
+        cards,
+        activityLog: activityLog.slice(-MAX_ACTIVITY_LOG_EVENTS),
+      },
     };
   } catch {
-    return null;
+    return { status: 'corrupt' };
   }
 }
 
-export function loadLearningStore(): ParallaxLearningStore {
-  if (typeof window === 'undefined') return createEmptyLearningStore();
-  try {
-    const raw = window.localStorage.getItem(LEARNING_STORAGE_KEY);
-    if (!raw) return createEmptyLearningStore();
-    return parseLearningStoreJson(raw) ?? createEmptyLearningStore();
-  } catch {
-    return createEmptyLearningStore();
-  }
-}
-
-export function saveLearningStore(store: ParallaxLearningStore): void {
-  const serialized = JSON.stringify(store);
-  if (typeof window !== 'undefined') {
-    try {
-      window.localStorage.setItem(LEARNING_STORAGE_KEY, serialized);
-    } catch {
-      // Ignore WebView localStorage quota warnings
-    }
-  }
-  if (isNativeCapacitorRuntime()) {
-    void Preferences.set({
-      key: LEARNING_STORAGE_KEY,
-      value: serialized,
-    }).catch(() => {});
-  }
-}
-
-export async function hydrateLearningStoreFromPreferences(
-  current: ParallaxLearningStore,
-): Promise<ParallaxLearningStore | null> {
-  if (!isNativeCapacitorRuntime()) return null;
-  try {
-    const { value } = await Preferences.get({ key: LEARNING_STORAGE_KEY });
-    if (!value) {
-      // Seed native SharedPreferences if localStorage already has records
-      if (
-        Object.keys(current.cards).length > 0 ||
-        current.activityLog.length > 0
-      ) {
-        await Preferences.set({
-          key: LEARNING_STORAGE_KEY,
-          value: JSON.stringify(current),
-        });
-      }
-      return null;
-    }
-
-    const fromNative = parseLearningStoreJson(value);
-    if (!fromNative) return null;
-
-    const currentHasData =
-      Object.keys(current.cards).length > 0 ||
-      Object.keys(current.completedModules).length > 0 ||
-      current.activityLog.length > 0;
-
-    // Restore from native SharedPreferences if localStorage was empty/evicted
-    // or if native preferences has a newer timestamp
-    if (
-      !currentHasData ||
-      Date.parse(fromNative.updatedAt) > Date.parse(current.updatedAt)
-    ) {
-      if (typeof window !== 'undefined') {
-        window.localStorage.setItem(
-          LEARNING_STORAGE_KEY,
-          JSON.stringify(fromNative),
-        );
-      }
-      return fromNative;
-    }
-    return null;
-  } catch {
-    return null;
-  }
+export function parseLearningStoreJson(
+  rawJson: string,
+): ParallaxLearningStore | null {
+  const result = readLearningStoreJson(rawJson);
+  return result.status === 'ok' ? result.store : null;
 }
 
 export interface LearningExportBundle {

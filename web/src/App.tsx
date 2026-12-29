@@ -12,14 +12,9 @@ import {
 } from './lib/api';
 import {
   appendActivityEvent,
-  buildLearningExportJson,
   getDueRecallSummary,
-  hydrateLearningStoreFromPreferences,
-  loadLearningStore,
   markModuleCompleted,
-  parseLearningStoreJson,
   rateRecallCard,
-  saveLearningStore,
   setRecallCardArchived,
   type AppMode,
   type ParallaxLearningStore,
@@ -27,6 +22,14 @@ import {
   type RecallRatingLabel,
   type StoredRecallCard,
 } from './lib/learning';
+import {
+  keepLearningCopy,
+  openLearningStore,
+  peekLearningStore,
+  saveLearningStore,
+  STILL_LOADING_NOTICE,
+  type LearningStorageStatus,
+} from './lib/learningStorage';
 import {
   loadLocalState,
   saveLocalState,
@@ -74,13 +77,23 @@ interface ActiveThreadState {
   date: string;
 }
 
+type LearningUpdate = (prev: ParallaxLearningStore) => ParallaxLearningStore;
+
 export function App() {
   const [localState, setLocalState] = useState<Required<ParallaxLocalState>>(
     () => loadLocalState(),
   );
-  const [learningStore, setLearningStore] = useState<ParallaxLearningStore>(
-    () => loadLearningStore(),
-  );
+  const [learningStore, setLearningStoreState] =
+    useState<ParallaxLearningStore>(() => peekLearningStore());
+  const [learningStatus, setLearningStatus] =
+    useState<LearningStorageStatus>('loading');
+  const [learningNotice, setLearningNotice] = useState<string | null>(null);
+  // Changes made before storage has loaded, replayed onto the loaded data
+  const pendingLearningUpdatesRef = useRef<LearningUpdate[] | null>([]);
+  const setLearningStore = useCallback((update: LearningUpdate) => {
+    pendingLearningUpdatesRef.current?.push(update);
+    setLearningStoreState(update);
+  }, []);
   const [mode, setMode] = useState<AppMode>('briefing');
 
   // Briefing states
@@ -132,25 +145,40 @@ export function App() {
     [learningStore],
   );
 
-  // Hydrate durable Android SharedPreferences for FSRS & telemetry on mount
+  // Open saved learning data. Nothing is written until this has finished.
   useEffect(() => {
     let cancelled = false;
-    void hydrateLearningStoreFromPreferences(learningStore).then((restored) => {
-      if (!cancelled && restored) {
-        setLearningStore(restored);
-      }
+    const slowTimer = window.setTimeout(() => {
+      setLearningNotice(STILL_LOADING_NOTICE);
+    }, 5000);
+    void openLearningStore().then((opened) => {
+      window.clearTimeout(slowTimer);
+      if (cancelled) return;
+      const pending = pendingLearningUpdatesRef.current ?? [];
+      pendingLearningUpdatesRef.current = null;
+      setLearningStoreState(
+        pending.reduce((store, update) => update(store), opened.store),
+      );
+      setLearningNotice(opened.notice);
+      setLearningStatus(opened.canSave ? 'ready' : 'blocked');
     });
     return () => {
       cancelled = true;
+      window.clearTimeout(slowTimer);
     };
-    // Run once on cold boot
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Persist learning store whenever FSRS records or telemetry events change
+  // Persist learning data whenever it changes, once storage is safely open
   useEffect(() => {
-    saveLearningStore(learningStore);
-  }, [learningStore]);
+    if (learningStatus !== 'ready') return;
+    void saveLearningStore(learningStore).then((saved) => {
+      if (!saved) {
+        setLearningNotice(
+          'Your latest learning progress could not be saved. Save a backup file from Settings, then restart Parallax.',
+        );
+      }
+    });
+  }, [learningStatus, learningStore]);
 
   // Sync reading surface + accent + text size + Android native system bars
   useEffect(() => {
@@ -424,7 +452,7 @@ export function App() {
       );
       window.scrollTo({ top: 0, behavior: 'smooth' });
     },
-    [mode],
+    [mode, setLearningStore],
   );
 
   const setSurface = useCallback((nextSurface: SurfaceTheme) => {
@@ -512,7 +540,7 @@ export function App() {
         }),
       );
     },
-    [activeDate, activeTrackId, edition],
+    [activeDate, activeTrackId, edition, setLearningStore],
   );
 
   // --- Microlearning & FSRS Handlers ---
@@ -548,7 +576,7 @@ export function App() {
           setOpeningModuleId(null);
         });
     },
-    [],
+    [setLearningStore],
   );
 
   const handleOpenModuleEntry = useCallback(
@@ -572,7 +600,7 @@ export function App() {
       });
       return { scheduledLabel: labelOut || 'soon' };
     },
-    [],
+    [setLearningStore],
   );
 
   const handleRateQueueRecall = useCallback(
@@ -585,7 +613,7 @@ export function App() {
         return res.nextStore;
       });
     },
-    [],
+    [setLearningStore],
   );
 
   const handleCompleteModule = useCallback(
@@ -603,12 +631,12 @@ export function App() {
         }),
       );
     },
-    [],
+    [setLearningStore],
   );
 
   const handleArchiveCard = useCallback((cardId: string) => {
     setLearningStore((prev) => setRecallCardArchived(prev, cardId, true));
-  }, []);
+  }, [setLearningStore]);
 
   const handleJumpToModuleFromReview = useCallback(
     (cardId: string, moduleId: string) => {
@@ -623,19 +651,25 @@ export function App() {
       setReviewSessionQueue(null);
       openModuleById(moduleId);
     },
-    [openModuleById],
+    [openModuleById, setLearningStore],
   );
 
-  const handleExportLearningJson = useCallback(() => {
-    return buildLearningExportJson(learningStore);
-  }, [learningStore]);
-
-  const handleImportLearningJson = useCallback((rawJson: string): boolean => {
-    const parsed = parseLearningStoreJson(rawJson);
-    if (!parsed) return false;
-    setLearningStore(parsed);
-    return true;
-  }, []);
+  const handleReplaceLearningStore = useCallback(
+    async (incoming: ParallaxLearningStore): Promise<boolean> => {
+      if (learningStatus !== 'ready') return false;
+      const kept = await keepLearningCopy(
+        JSON.stringify(learningStore),
+        'before-restore',
+      );
+      if (!kept) return false;
+      setLearningStore(() => ({
+        ...incoming,
+        updatedAt: new Date().toISOString(),
+      }));
+      return true;
+    },
+    [learningStatus, learningStore, setLearningStore],
+  );
 
   const coreTrack = useMemo(
     () => edition?.tracks.find((t) => t.id === 'core-geopolitics') ?? null,
@@ -818,6 +852,23 @@ export function App() {
 
       {/* Spacious Editorial Reading Canvas */}
       <main className="flex-1 max-w-xl w-full mx-auto px-4 pt-5 pb-6 flex flex-col">
+        {learningNotice && (
+          <div
+            role="alert"
+            className="mb-4 rounded-xl border border-accent bg-card p-3.5 flex items-start justify-between gap-3"
+          >
+            <p className="text-xs leading-relaxed text-ink">{learningNotice}</p>
+            <button
+              type="button"
+              onClick={() => {
+                setLearningNotice(null);
+              }}
+              className="shrink-0 min-h-[36px] px-2 text-xs font-semibold underline text-accent cursor-pointer"
+            >
+              Dismiss
+            </button>
+          </div>
+        )}
         {mode === 'learn' ? (
           <LearnView
             manifest={modulesManifest}
@@ -1156,18 +1207,14 @@ export function App() {
         coreCompleted={coreStats.completed}
         coreTotal={coreStats.total}
         totalCompleted={totalCompletedCount}
-        learningModulesCompleted={
-          Object.keys(learningStore.completedModules).length
-        }
-        learningActiveCards={dueSummary.activeCardCount}
-        learningActivityCount={learningStore.activityLog.length}
+        learningStore={learningStore}
+        learningStatus={learningStatus}
         isRefreshing={isRefreshingIndex}
         onSelectSurface={setSurface}
         onSelectAccent={setAccent}
         onSelectTextSize={setTextSize}
         onSelectDefaultTrack={setDefaultTrack}
-        onExportLearningJson={handleExportLearningJson}
-        onImportLearningJson={handleImportLearningJson}
+        onReplaceLearningStore={handleReplaceLearningStore}
         onRefresh={handleRefreshIndex}
         onResetTodayProgress={resetTodayProgress}
         onResetAllProgress={resetAllProgress}

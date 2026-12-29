@@ -68,3 +68,35 @@ This replays frozen RSS fixtures in `evals/fixtures/` through the synthesis and 
 
 - **Daily Health Check:** Every `daily-briefing.yml` execution writes a **Markdown Job Summary** visible in the GitHub Actions tab showing feeds fetched vs. failed, candidate items triaged, decks published, token usage, and latency.
 - **If a Morning Run Fails:** Atomic staging guarantees the live GitHub Pages app continues serving the existing 7-day editions unbroken, while the workflow opens/updates a `pipeline-alert` issue for visibility.
+
+---
+
+## 7. Updating the Phone App Without Losing Learning Data
+
+Learning data lives only on the phone. An **in-place update** keeps it. **Uninstalling the app or clearing its data deletes it**, so never do either to fix an update.
+
+### The signing key
+Android only updates an app in place if the new APK is signed with the same key as the installed one. Parallax uses the debug key on the owner's PC: `%USERPROFILE%\.android\debug.keystore` (certificate SHA-256 starts `788d83de`).
+- Keep a private copy of that file somewhere other than this PC. If it is lost, no future APK can update the installed app in place.
+- Never commit it.
+- Do **not** install the `parallax-debug-apk` file from GitHub Actions. GitHub signs it with a different, temporary key.
+
+### Update steps
+1. In the app: **Settings → Learning Data → Save backup file**. Check the file exists before continuing.
+2. In `web/android/app/build.gradle`, increase `versionCode` by at least 1.
+3. Build, from the repository root:
+   ```powershell
+   npm.cmd --prefix web run build
+   Push-Location web; npx.cmd cap sync android; Pop-Location
+   web\android\gradlew.bat -p web\android assembleDebug
+   ```
+4. Install over the existing app. The `-r` keeps its data:
+   ```powershell
+   & "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" install -r web\android\app\build\outputs\apk\debug\app-debug.apk
+   ```
+5. Open Learn and check that the module and card counts match.
+
+If step 4 fails with `INSTALL_FAILED_UPDATE_INCOMPATIBLE` (wrong key) or `INSTALL_FAILED_VERSION_DOWNGRADE` (older version), **stop**. The installed app and its data are untouched. Fix the APK, not the phone.
+
+### If the app says learning data could not be read
+The original is kept unchanged under **Settings → Learning Data → Saved copies**. Save that copy to a file before trying anything else.

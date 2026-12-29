@@ -5,6 +5,17 @@ All notable changes to **Parallax** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- Learn tab: five starter modules, on-device FSRS recall and an activity log (ADR-006).
+- Restore preview with confirmation, automatic safety copies, and real backup files on Android (`BackupFilePlugin`).
+- Versioned migration path for learning data, and a safe phone-update guide in `docs/operations.md`.
+
+### Fixed
+- Learning data is no longer saved before native storage has loaded, and unreadable data is copied unchanged before anything is written over it.
+- Failed loads, saves and exports are now reported instead of ignored.
+
 ## [1.2.1] - 2026-12-24
 
 ### Changed
