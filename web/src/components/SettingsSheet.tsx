@@ -482,7 +482,7 @@ export function SettingsSheet({
             About Parallax
           </h4>
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
-            <span>Version 2.0.0-m1 · Schema v1.0</span>
+            <span>Version 2.0.0-m2 · Schema v1.0</span>
             <span>
               {isNativeCapacitorRuntime()
                 ? 'Offline-ready Android APK'
