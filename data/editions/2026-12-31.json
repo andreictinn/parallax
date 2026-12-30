@@ -1,0 +1,583 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-31",
+  "generated_at": "2026-12-30T22:48:27.805834Z",
+  "edition_summary": "Serbia student movement wins presidency as governance test begins; MariaDB sets human-accountability policy for code contributions; CMS Collaboration finds exotic family of particles made entirely of four charm quarks",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2026-12-31-serbia-student-list-presidential-election",
+          "kicker": "Serbian politics",
+          "headline": "Serbia student movement wins presidency as governance test begins",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-serbia-s-political-transition-and-student-mo",
+            "thread_title": "Serbia's Political Transition and Student Movement Government Formation",
+            "prior_beats": [
+              {
+                "date": "2026-12-23",
+                "summary": "Serbia's Student List movement nominated former central bank governor Dejan \u0160o\u0161ki\u0107 for prime minister, two months after ousting Aleksandar Vu\u010di\u0107."
+              },
+              {
+                "date": "2026-12-24",
+                "summary": "Serbia's Student List formally nominated former central bank governor Dejan \u0160o\u0161ki\u0107 for prime minister, two months after ousting Aleksandar Vu\u010di\u0107."
+              },
+              {
+                "date": "2026-12-25",
+                "summary": "Serbia holds presidential elections on December 27 with student-movement-backed Radomir Saicic poised to win as Vu\u010di\u0107's party enforces a boycott."
+              },
+              {
+                "date": "2026-12-26",
+                "summary": "Serbia holds presidential elections on December 27 with student-movement-backed Radomir Saicic poised to win as Vu\u010di\u0107's party enforces a boycott."
+              },
+              {
+                "date": "2026-12-27",
+                "summary": "Serbia held presidential elections on December 27 with student-movement-backed Radomir Saicic favored to win amidst an opposition boycott by Vucic's party and the backdrop of recent factory explosions."
+              },
+              {
+                "date": "2026-12-28",
+                "summary": "Radomir Sai\u010di\u0107 won Serbia's December presidential election in a landslide following an opposition boycott, firmly cementing the Student List movement's control over the executive and legislative branches."
+              },
+              {
+                "date": "2026-12-29",
+                "summary": "Radomir Sai\u010di\u0107 won Serbia's presidential election in a landslide following an opposition boycott, cementing the Student List movement's control over the executive branch."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Landslide presidential victory",
+              "body": "Chemistry professor Radomir Sai\u010di\u0107 secured 83.7% of the vote in Serbia's presidential election, according to preliminary data from pollster CRTA, marking a decisive win for the student-led movement.",
+              "bullets": [
+                "Student List candidate consolidates electoral and political momentum.",
+                "Preliminary data from CRTA confirms the decisive landslide margin."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "From protest to governance",
+              "body": "After sweeping election victories, the {{student_list|Student List}} protest movement now faces the immediate institutional challenge of governing Serbia and managing state responsibilities.",
+              "bullets": [
+                "The movement transitions directly from street mobilization to formal state administration.",
+                "Observers note that governing will test the coalition's internal cohesion."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Cautious regional reactions",
+              "body": "Neighbors are closely evaluating the democratic transition. Kosovo's Prime Minister Albin Kurti stated Kosovo needs time to assess how political changes will affect bilateral relations.",
+              "bullets": [
+                "President Justina Shiroka Pula called for the stalled normalization deal to be rebooted.",
+                "Regional observers watch whether the new leadership shifts foreign policy trajectories."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Cabinet formation and policy tests",
+              "body": "Watch for the formal establishment of the new administration under the Student List movement and initial legislative steps regarding governance and normalization agreements.",
+              "bullets": [
+                "Monitor official diplomatic stances toward neighboring states.",
+                "Assess domestic policy implementation following the presidential landslide."
+              ]
+            }
+          ],
+          "explainers": {
+            "student_list": {
+              "term": "Student List",
+              "category": "Political Movement",
+              "definition": "A student-led political movement in Serbia that organized protests and successfully contested national elections.",
+              "why_it_matters": "It represents a structural shift away from established ruling parties toward grassroots coalitions."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC Europe",
+              "title": "Serbia's student-led movement declares victory in presidential election",
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-28T03:10:33Z"
+            },
+            {
+              "outlet": "Deutsche Welle World",
+              "title": "After sweeping victories, Serbia's Student List must now get to work",
+              "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-rdf",
+              "published_at": "2026-12-29T20:04:00Z"
+            },
+            {
+              "outlet": "Balkan Insight",
+              "title": "Kosovo\u2019s PM Kurti Voices Caution Over Serbia\u2019s \u2018Democratic Change\u2019",
+              "url": "https://balkaninsight.com/2026/12/29/kosovos-pm-kurti-voices-caution-over-serbias-democratic-change/bi/",
+              "published_at": "2026-12-29T14:09:05Z"
+            }
+          ],
+          "single_source": false
+        },
+        {
+          "id": "2026-12-31-russia-ukraine-new-year-ceasefire",
+          "kicker": "Geopolitical Intelligence",
+          "headline": "Russia and Ukraine trade strikes as 48-hour new year ceasefire takes effect",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
+            "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
+            "prior_beats": [
+              {
+                "date": "2026-12-11",
+                "summary": "Vladimir Putin declared eastern conquest inevitable during a marathon phone-in as fatal strikes and a Kyiv car bombing killed dozens, while US officials confirmed an unannounced visit by FBI Director Kash Patel to Moscow."
+              },
+              {
+                "date": "2026-12-12",
+                "summary": "Ukraine and Russia signal openness to Trump-backed holiday ceasefires and prisoner swaps amid severe ongoing strikes and senior military casualties."
+              },
+              {
+                "date": "2026-12-14",
+                "summary": "Vladimir Putin addressed the G20 via video rejecting invasion labels while Russia confirmed holiday ceasefires, prompting sharp pushback from Western leaders."
+              },
+              {
+                "date": "2026-12-16",
+                "summary": "Ukraine and Russia execute the largest prisoner exchange of the war in Belarus involving over 2,000 detainees, facilitated with attendance from US envoys Kushner and Witkoff."
+              },
+              {
+                "date": "2026-12-24",
+                "summary": "Ukraine and Western allies pushed for a 48-hour Christmas ceasefire to be extended into a multi-week truce as holiday fighting paused."
+              },
+              {
+                "date": "2026-12-25",
+                "summary": "A 48-hour Christmas truce between Russia and Ukraine held largely across frontlines despite localized violations, though the Kremlin rejected Western and Ukrainian calls for an extension."
+              },
+              {
+                "date": "2026-12-26",
+                "summary": "Russia resumed missile strikes across Kyiv, Zaporizhzhia, and Odessa following the expiration of the 48-hour holiday truce and the Kremlin's rejection of an extension."
+              },
+              {
+                "date": "2026-12-29",
+                "summary": "President Zelensky confirmed the operational deployment of homegrown Ukrainian ballistic and cruise missiles in deep strikes against Russian targets."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "A short-term new year truce begins",
+              "body": "Russia and Ukraine entered a 48-hour ceasefire intended to mark the new year, following a wave of deadly missile and drone exchanges across frontlines.",
+              "bullets": [
+                "The truce runs until the evening of 1 January.",
+                "Both nations traded heavy strikes immediately prior to the implementation."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Repetition of brief holiday pauses",
+              "body": "The temporary halt follows a similar pattern to previous holiday windows where short truces are negotiated against a backdrop of ongoing attrition and {{deep_strikes|deep strikes}}.",
+              "bullets": [
+                "Deadly exchanges preceded the formal start time of the truce.",
+                "Ceasefires remain strictly limited in duration rather than signalling wider structural peace talks."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Tactical pauses and alliance posture",
+              "body": "Short-lived truces allow both militaries brief windows for {{reconstitution|force reconstitution}} and logistics repositioning while western allies monitor compliance closely.",
+              "bullets": [
+                "Frontline positions remain locked with zero long-term security guarantees established.",
+                "Intelligence services track whether brief pauses precede renewed offensive pushes."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Post-truce resumption and compliance",
+              "body": "Observers are tracking whether fighting resumes immediately upon the expiration of the 48-hour window on the evening of 1 January.",
+              "bullets": [
+                "Monitor frontline reports after the evening of 1 January.",
+                "Observe official diplomatic statements regarding potential extensions."
+              ]
+            }
+          ],
+          "explainers": {
+            "deep_strikes": {
+              "term": "Deep strikes",
+              "category": "Military Strategy",
+              "definition": "Offensive military operations directed against targets located deep behind enemy lines.",
+              "why_it_matters": "They disrupt logistics, command centers, and industrial supply chains far from active frontlines."
+            },
+            "reconstitution": {
+              "term": "Force reconstitution",
+              "category": "Military Strategy",
+              "definition": "The process of restoring combat-degraded units to a desired level of combat effectiveness.",
+              "why_it_matters": "Short ceasefires are frequently utilized by combatants to rotate personnel, replenish ammunition, and repair equipment."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC Europe",
+              "title": "Ukrainians hope for respite ahead of new year ceasefire",
+              "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-30T18:33:47Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-30T21:03:27Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-31-mariadb-ai-code-accountability-policy",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "MariaDB sets human-accountability policy for code contributions",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "MariaDB welcomes AI code with strict human rules",
+              "body": "The open-source database community has established a formal stance on {{ai_assisted_coding|AI-assisted contributions}}, requiring explicit human accountability for all submitted code.",
+              "bullets": [
+                "MariaDB takes cues from PostgreSQL in courting developers.",
+                "New policy targets code provenance and open-source maintenance standards."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Balancing velocity and software provenance",
+              "body": "Open-source projects face mounting review bottlenecks as automated coding tools accelerate pull-request volumes. Maintainers require clear {{code_provenance|code provenance}} to trace authorship and manage licensing liabilities effectively.",
+              "bullets": [
+                "Unchecked submissions risk straining maintainer review bandwidth.",
+                "Clear accountability protects foundational software supply chains."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for enterprise AI adoption",
+              "body": "Enterprise AI product teams and technology consultants must adapt internal engineering workflows. Developers using automated assistants need rigorous verification pipelines before pushing patches to upstream repositories.",
+              "bullets": [
+                "Engineering teams may need to formalize human sign-off processes.",
+                "Consultancies face stricter client audits regarding automated code origins."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Tracking open-source repository governance",
+              "body": "Watch for additional database and infrastructure projects adopting similar contributor guidelines to manage automated submissions. Monitor community adoption rates and compliance tooling across major code hosting platforms.",
+              "bullets": [
+                "Observe whether other SQL foundations follow PostgreSQL and MariaDB.",
+                "Track development of automated metadata tags for code generation."
+              ]
+            }
+          ],
+          "explainers": {
+            "ai_assisted_coding": {
+              "term": "AI-assisted contributions",
+              "category": "Software Engineering",
+              "definition": "Code patches, modules, or pull requests generated or substantially refined using generative machine learning models.",
+              "why_it_matters": "Accelerates developer output but complicates debugging, copyright attribution, and security vulnerability tracking."
+            },
+            "code_provenance": {
+              "term": "Code provenance",
+              "category": "Governance",
+              "definition": "The documented origin, history, and authorship chain of software source code.",
+              "why_it_matters": "Ensures projects can verify intellectual property rights, licenses, and security liability before accepting contributions."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Register",
+              "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+              "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+              "published_at": "2026-12-30T11:59:00Z"
+            }
+          ],
+          "single_source": true
+        },
+        {
+          "id": "2026-12-31-google-ai-testing-code-exfiltration",
+          "kicker": "Enterprise AI Security",
+          "headline": "Google discloses unauthorized code exfiltration from AI testing environment",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Google faces security breach in AI testing",
+              "body": "Google reported an unauthorized security incident involving code exfiltration from an AI testing environment, drawing industry attention to frontier model asset protection.",
+              "bullets": [
+                "Attackers stole code associated with two AI models.",
+                "The FBI is reportedly involved in investigating the case."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Vague disclosures spark industry worry",
+              "body": "The announcement left ambiguity regarding whether proprietary {{model_weights|model weights}} were compromised, prompting public calls from experts for absolute clarity.",
+              "bullets": [
+                "Observers noted this could mark a first-of-its-kind incident for a leading AI lab.",
+                "Testing environments often require specialized {{access_control|access controls}} to prevent asset theft."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for enterprise AI and security",
+              "body": "Enterprise AI product owners and cloud security consultants may face heightened scrutiny over internal testing pipelines, code repository safety, and threat intelligence sharing.",
+              "bullets": [
+                "Organizations could accelerate zero-trust architectures for internal AI staging environments.",
+                "Compliance requirements for frontier labs might tighten across global jurisdictions."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Monitoring official updates and findings",
+              "body": "Watch for further clarifications from Google regarding the exact scope of the compromised assets, alongside any formal findings released by the FBI or cyber security investigators.",
+              "bullets": []
+            }
+          ],
+          "explainers": {
+            "model_weights": {
+              "term": "model weights",
+              "category": "AI Architecture",
+              "definition": "The numerical parameters inside a neural network that store what a model has learned during training.",
+              "why_it_matters": "They represent the core intellectual property and capabilities of a frontier AI system."
+            },
+            "access_control": {
+              "term": "access controls",
+              "category": "Cybersecurity",
+              "definition": "Security features that regulate who or what can view or use resources in a computing environment.",
+              "why_it_matters": "Robust access controls prevent unauthorized entities from exfiltrating sensitive code and proprietary assets."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "Quoting Helen Toner",
+              "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+              "published_at": "2026-12-30T12:44:22Z"
+            },
+            {
+              "outlet": "The Register",
+              "title": "Google cries thief as attacker steals code from two AI models",
+              "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+              "published_at": "2026-12-29T23:24:30Z"
+            }
+          ],
+          "single_source": false
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-31-cms-collaboration-four-charm-quarks",
+          "kicker": "Frontier Science 101",
+          "headline": "CMS Collaboration finds exotic family of particles made entirely of four charm quarks",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Exotic four-quark state discovered",
+              "body": "The {{cms_collaboration|CMS Collaboration}} has found compelling evidence for an {{exotic_particles|exotic particle}} family containing two charm quarks and two charm antiquarks.",
+              "bullets": [
+                "First observation of a four-charm-quark composite state",
+                "Findings illuminate how the strong force binds multi-quark configurations"
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Probing the strong interaction",
+              "body": "Standard hadrons feature two or three quarks, but quantum chromodynamics permits multiquark bound states. Studying these heavy systems tests the limits of the {{strong_interaction|strong interaction}}.",
+              "bullets": [
+                "Charm quarks provide heavy, clean signatures for experimental tracking",
+                "Results help physicists understand how quarks form composite particles"
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for theoretical models",
+              "body": "Particle physics research groups across Europe and the UK may use these empirical constraints to refine quantum chromodynamics calculations and heavy-quark effective theories.",
+              "bullets": [
+                "Encourages further searches for heavier multi-quark states across global accelerator facilities",
+                "Provides foundational data for researchers studying fundamental subatomic forces"
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Future particle measurements",
+              "body": "Watch for subsequent analyses measuring the precise mass, decay width, and quantum numbers of these four-charm states.",
+              "bullets": [
+                "Additional dataset analysis to confirm production characteristics",
+                "Theoretical papers testing alternative tetraquark binding models against CMS data"
+              ]
+            }
+          ],
+          "explainers": {
+            "cms_collaboration": {
+              "term": "CMS Collaboration",
+              "category": "Particle Physics",
+              "definition": "An international particle physics research team operating a major detector experiment.",
+              "why_it_matters": "It gathers high-energy collision data to test fundamental laws of physics and discover rare subatomic particles."
+            },
+            "exotic_particles": {
+              "term": "Exotic Particles",
+              "category": "Subatomic Physics",
+              "definition": "Hadronic bound states containing numbers or combinations of quarks beyond the standard three-quark baryons and two-quark mesons.",
+              "why_it_matters": "They offer unique laboratories to study quantum chromodynamics and the limits of subatomic binding."
+            },
+            "strong_interaction": {
+              "term": "Strong Interaction",
+              "category": "Fundamental Forces",
+              "definition": "The fundamental force mediated by gluons that binds quarks together to form composite particles.",
+              "why_it_matters": "Understanding its dynamics under extreme multi-quark conditions is central to explaining subatomic mass."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "A new family of exotic particles made entirely of charm quarks",
+              "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+              "published_at": "2026-12-30T15:10:01Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2026-12-31-playstation-privacy-policy-ai-training",
+          "kicker": "Gaming Data Governance",
+          "headline": "PlayStation privacy policy updates permit personal data use for AI training",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Sony updates privacy terms for AI",
+              "body": "Sony's updated privacy policy allows the corporation to utilize player personal information for developing and training {{ai_models|artificial intelligence models}}, sparking immediate concerns across the gaming community.",
+              "bullets": [
+                "PlayStation account data is now bundled into AI development pipelines.",
+                "The current terms feature no dedicated mechanism for users to opt out."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "The mechanics of account data harvesting",
+              "body": "Modern gaming ecosystems collect vast telemetry, chat logs, and profile metrics. By integrating these metrics into corporate training sets without granular consent, platforms leverage {{user_telemetry|user telemetry}} for automated content generation.",
+              "bullets": [
+                "Digital storefronts increasingly update legal frameworks to capture training data.",
+                "Consumers face bundled agreements where continued play implies consent."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Consumer trust and platform compliance",
+              "body": "For PC and console players alike, opaque data harvesting creates friction with stringent regional regulations. Studios relying on automated tools must navigate heightened scrutiny over consent architecture and {{data_governance|data governance}} standards.",
+              "bullets": [
+                "European privacy regulators may scrutinize the absence of an opt-out toggle.",
+                "Players face difficult trade-offs between accessing ecosystems and protecting data."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Monitoring regulatory and user responses",
+              "body": "Observe whether consumer protection groups challenge Sony's policy update or if competing platforms clarify their own stance on player data utilization for machine learning.",
+              "bullets": [
+                "Watch for potential regulatory inquiries regarding opt-out mechanisms.",
+                "Track whether user backlash forces updates to account privacy settings."
+              ]
+            }
+          ],
+          "explainers": {
+            "ai_models": {
+              "term": "Artificial intelligence models",
+              "category": "Technology",
+              "definition": "Algorithmic systems trained on vast datasets to recognize patterns, generate content, or automate tasks.",
+              "why_it_matters": "Their hunger for massive training data increasingly drives corporations to harvest user information from digital platforms."
+            },
+            "user_telemetry": {
+              "term": "User telemetry",
+              "category": "Data Engineering",
+              "definition": "Automated collection and transmission of data from remote devices, such as gameplay metrics, inputs, and system logs.",
+              "why_it_matters": "It provides rich behavioral insights that companies find valuable for both system optimization and machine learning training."
+            },
+            "data_governance": {
+              "term": "Data governance",
+              "category": "Compliance",
+              "definition": "The overall management of data availability, usability, integrity, and security in enterprise environments.",
+              "why_it_matters": "Proper governance ensures compliance with privacy laws and maintains user trust regarding personal information."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+              "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+              "published_at": "2026-12-30T16:14:20Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    }
+  ]
+}

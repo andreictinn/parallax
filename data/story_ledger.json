@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T22:00:15.342912Z",
+  "updated_at": "2026-12-30T22:47:14.878419Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -114,7 +114,7 @@
       "thread_id": "thr-us-russia-intelligence-engagement-ukraine-co",
       "thread_title": "US-Russia Intelligence Engagement & Ukraine Conflict Trajectory",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-29",
+      "last_updated": "2026-12-31",
       "beats": [
         {
           "date": "2026-12-11",
@@ -147,6 +147,10 @@
         {
           "date": "2026-12-29",
           "summary": "President Zelensky confirmed the operational deployment of homegrown Ukrainian ballistic and cruise missiles in deep strikes against Russian targets."
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "Russia and Ukraine traded deadly strikes before a 48-hour new year ceasefire took effect until the evening of 1 January."
         }
       ]
     },
@@ -1302,7 +1306,7 @@
       "thread_id": "thr-serbia-s-political-transition-and-student-mo",
       "thread_title": "Serbia's Political Transition and Student Movement Government Formation",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-29",
+      "last_updated": "2026-12-31",
       "beats": [
         {
           "date": "2026-12-23",
@@ -1331,6 +1335,10 @@
         {
           "date": "2026-12-29",
           "summary": "Radomir Sai\u010di\u0107 won Serbia's presidential election in a landslide following an opposition boycott, cementing the Student List movement's control over the executive branch."
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "Radomir Sai\u010di\u0107 won Serbia's presidential election in a landslide for the Student List movement, prompting cautious regional evaluations from Kosovo's leadership."
         }
       ]
     },
@@ -2195,6 +2203,54 @@
         {
           "date": "2026-12-30",
           "summary": "Pixel by Pixel Studios CEO insists the developer will not abandon generative AI tools for Marbles on Stream despite a Twitch boycott and Steam review backlash."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-mariadb-ai-assisted-code-contribution-govern",
+      "thread_title": "MariaDB AI-Assisted Code Contribution Governance and Human Accountability Policy",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-31",
+      "beats": [
+        {
+          "date": "2026-12-31",
+          "summary": "MariaDB established a formal policy welcoming AI-assisted code contributions while requiring strict human accountability."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-google-ai-model-testing-environment-unauthor",
+      "thread_title": "Google AI Model Testing Environment Unauthorized Code Exfiltration Security Incident",
+      "track_id": "enterprise-ai",
+      "last_updated": "2026-12-31",
+      "beats": [
+        {
+          "date": "2026-12-31",
+          "summary": "Google disclosed an unauthorized code exfiltration incident in an AI testing environment, drawing FBI involvement and expert scrutiny over model asset security."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-cms-collaboration-charm-quark-exotic-particl",
+      "thread_title": "CMS Collaboration Charm Quark Exotic Particles",
+      "track_id": "frontier-science",
+      "last_updated": "2026-12-31",
+      "beats": [
+        {
+          "date": "2026-12-31",
+          "summary": "The CMS Collaboration found evidence for an exotic particle family made of two charm quarks and two charm antiquarks."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-playstation-privacy-policy-ai-training-data-",
+      "thread_title": "PlayStation Privacy Policy AI Training Data Usage",
+      "track_id": "pc-film-sff",
+      "last_updated": "2026-12-31",
+      "beats": [
+        {
+          "date": "2026-12-31",
+          "summary": "Sony's updated PlayStation privacy policy permits the use of player account data for training AI systems without providing a dedicated opt-out mechanism."
         }
       ]
     }
@@ -3139,6 +3195,130 @@
         "name:stream",
         "name:studios",
         "name:twitch"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31",
+      "facts": [
+        "figure:83.7%",
+        "name:crta",
+        "name:list",
+        "name:radomir",
+        "name:saicic",
+        "name:serbia",
+        "name:student"
+      ]
+    },
+    {
+      "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-31",
+      "facts": [
+        "name:after",
+        "name:chemistry",
+        "name:list",
+        "name:now",
+        "name:radomir",
+        "name:saicic",
+        "name:serbia",
+        "name:student"
+      ]
+    },
+    {
+      "url": "https://balkaninsight.com/2026/12/29/kosovos-pm-kurti-voices-caution-over-serbias-democratic-change/bi/",
+      "date": "2026-12-31",
+      "facts": [
+        "name:albin",
+        "name:caution",
+        "name:change",
+        "name:democratic",
+        "name:justina",
+        "name:kosovo",
+        "name:kurti",
+        "name:list",
+        "name:over",
+        "name:pm",
+        "name:pula",
+        "name:serbia",
+        "name:shiroka",
+        "name:student",
+        "name:voices"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31",
+      "facts": [
+        "name:russia",
+        "name:ukraine",
+        "name:ukrainians"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31",
+      "facts": [
+        "day:1-1",
+        "figure:48",
+        "name:january",
+        "name:russia",
+        "name:second",
+        "name:ukraine",
+        "name:year"
+      ]
+    },
+    {
+      "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+      "date": "2026-12-31",
+      "facts": [
+        "name:ai-assisted",
+        "name:mariadb",
+        "name:open",
+        "name:postgresql"
+      ]
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "date": "2026-12-31",
+      "facts": [
+        "name:ai",
+        "name:google",
+        "name:helen",
+        "name:if",
+        "name:quoting",
+        "name:tags",
+        "name:toner",
+        "name:unauthorized"
+      ]
+    },
+    {
+      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+      "date": "2026-12-31",
+      "facts": [
+        "figure:2",
+        "name:ai",
+        "name:fbi",
+        "name:google"
+      ]
+    },
+    {
+      "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+      "date": "2026-12-31",
+      "facts": [
+        "figure:2",
+        "name:cms",
+        "name:collaboration"
+      ]
+    },
+    {
+      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+      "date": "2026-12-31",
+      "facts": [
+        "name:ai",
+        "name:if",
+        "name:playstation",
+        "name:read",
+        "name:sony"
       ]
     }
   ]
