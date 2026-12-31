@@ -1,0 +1,803 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2027-01-01",
+  "generated_at": "2026-12-31T22:41:31.427930Z",
+  "edition_summary": "Havana faces uneasy calm and international fallout after US strikes; Amazon SageMaker HyperPod adds native generative AI inference recommendations; London receives four times more public investment per person than West Midlands, Demos finds",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2027-01-01-cuba-post-strike-fallout-havana-diplomacy",
+          "kicker": "Geopolitics & IR",
+          "headline": "Havana faces uneasy calm and international fallout after US strikes",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-us-cuba-strategic-friction-regime-stability",
+            "thread_title": "US-Cuba Strategic Friction & Regime Stability",
+            "prior_beats": [
+              {
+                "date": "2026-12-27",
+                "summary": "US UN Ambassador Mike Waltz publicly described Cuba's regime as shaky amid rising speculation regarding potential US military and strategic pressure in the Caribbean."
+              },
+              {
+                "date": "2026-12-28",
+                "summary": "US forces executed precision strikes against a naval facility in Havana, marking a major material escalation from previous diplomatic friction and rhetoric."
+              },
+              {
+                "date": "2026-12-30",
+                "summary": "The US defended its precision strike on a Havana naval facility at an emergency UN meeting, drawing sharp criticism from China, Russia, and UN leadership while prompting calls for dialogue from Romania."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Uneasy calm settles over Havana after US airstrikes",
+              "body": "Markets and cafes remain active in Havana following US airstrikes, yet fear and tension persist across the capital. President Donald Trump stated that the US is working to evacuate stranded Americans while citing {{intelligence_briefing|intelligence briefings}} regarding security threats.",
+              "bullets": [
+                "Streets show an uneasy calm while residents question if strikes will improve conditions.",
+                "African governments have formally condemned the US military action against Cuba."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Longstanding international ties shape diplomatic reactions",
+              "body": "Cuba maintains deep-rooted historical relationships with nations across Africa, built on decades of healthcare support and backing for liberation movements. These enduring ties drive widespread international calls for de-escalation from foreign capitals.",
+              "bullets": [
+                "Trump reported receiving security briefings regarding potential threats directed at his Florida estate.",
+                "Former Israeli prime minister denied knowledge of the specific intelligence referenced in briefings."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Regional stability and diplomatic alignments tested",
+              "body": "The escalation may strain diplomatic consensus and challenge broader frameworks across the international community. Observers could face growing friction as foreign partners weigh responses to unilateral military action.",
+              "bullets": [
+                "South American and African diplomatic networks may increase pressure for multilateral dialogue.",
+                "Security postures around diplomatic and domestic assets could see heightened threat monitoring."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Key diplomatic indicators and evacuation progress",
+              "body": "Monitor official updates regarding the safe departure of stranded US citizens from Cuba and any subsequent statements from foreign ministries regarding further de-escalation talks.",
+              "bullets": [
+                "Watch for potential multilateral diplomatic initiatives or emergency sessions.",
+                "Observe whether further military actions materialize or if bilateral channels open."
+              ]
+            }
+          ],
+          "explainers": {
+            "intelligence_briefing": {
+              "term": "Intelligence Briefing",
+              "category": "Geopolitics",
+              "definition": "A formal presentation of analyzed threat data and security assessments delivered to executive leadership.",
+              "why_it_matters": "Informs high-stakes executive decision-making and justifies immediate national security postures during international crises."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Trump says US working to get stranded Americans out of Cuba",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-31T21:46:27Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+              "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-31T21:12:28Z"
+            },
+            {
+              "outlet": "Deutsche Welle World",
+              "title": "After US airstrikes, an uneasy calm in Havana",
+              "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
+              "published_at": "2026-12-31T15:46:00Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "'The toughest year for Cubans' - BBC reports from Havana",
+              "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-31T21:09:02Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "'This is no way to live': Cubans call for change after US strikes",
+              "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-31T17:51:20Z"
+            },
+            {
+              "outlet": "Deutsche Welle World",
+              "title": "African states condemn US strikes on Cuba",
+              "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+              "published_at": "2026-12-30T13:29:00Z"
+            }
+          ],
+          "single_source": false
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2027-01-01-amazon-sagemaker-hyperpod-inference-recommendations",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Amazon SageMaker HyperPod adds native generative AI inference recommendations",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "SageMaker HyperPod automates inference recommendations",
+              "body": "Amazon SageMaker AI inference recommendations now run natively on {{sagemaker_hyperpod|Amazon SageMaker HyperPod}} clusters, benchmarking serving configurations directly against live traffic.",
+              "bullets": [
+                "A recommendation job tests candidate setups on an added node.",
+                "Returns a ranked, deployment-ready {{kubernetes_manifest|Kubernetes manifest}} for each configuration."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Benchmarking serving configurations under production traffic",
+              "body": "Selecting optimal serving configurations for large language models requires balancing latency, throughput, and infrastructure costs. This feature automates experimentation by spinning up dedicated test nodes inside existing clusters to evaluate real workloads safely.",
+              "bullets": [
+                "Evaluates candidate hardware and software stacks against actual usage patterns.",
+                "Eliminates manual trial-and-error in production environment provisioning."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Impact on enterprise AI platform and cloud operations",
+              "body": "Cloud consultants and platform engineering teams managing large-scale infrastructure may significantly reduce deployment cycles. Automated manifests streamline compliance and standardise governance across multi-cluster environments.",
+              "bullets": [
+                "Simplifies resource allocation for heavy generative AI workloads.",
+                "Aids cloud {{finops|Cloud FinOps}} practices by identifying cost-efficient serving tiers."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Adoption metrics and feature expansions",
+              "body": "Watch for enterprise case studies reporting latency improvements and infrastructure cost reductions from automated HyperPod benchmarking.",
+              "bullets": [
+                "Monitor AWS updates for expanded support across additional model architectures.",
+                "Track enterprise migration of production endpoints to recommended manifests."
+              ]
+            }
+          ],
+          "explainers": {
+            "sagemaker_hyperpod": {
+              "term": "Amazon SageMaker HyperPod",
+              "category": "Cloud Infrastructure",
+              "definition": "A resilient distributed training and inference infrastructure service built for large-scale machine learning models.",
+              "why_it_matters": "It reduces infrastructure management overhead for large language model deployments."
+            },
+            "kubernetes_manifest": {
+              "term": "Kubernetes manifest",
+              "category": "Container Orchestration",
+              "definition": "A configuration file used by Kubernetes to define the desired state of cluster resources and applications.",
+              "why_it_matters": "Deployment-ready manifests allow engineers to apply tested configurations instantly."
+            },
+            "finops": {
+              "term": "Cloud FinOps",
+              "category": "Cloud Economics",
+              "definition": "An operational framework that brings financial accountability to the variable spend model of cloud computing.",
+              "why_it_matters": "It aligns engineering choices with business profitability and infrastructure cost limits."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "AWS Machine Learning Blog",
+              "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+              "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+              "published_at": "2026-12-30T23:30:18Z"
+            }
+          ],
+          "single_source": true
+        },
+        {
+          "id": "2027-01-01-dropbox-aws-quick-launch-readiness",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "Dropbox deploys AWS Quick to automate product launch readiness",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Dropbox automates launch documentation",
+              "body": "Dropbox transformed its product launch process by deploying {{aws_quick|AWS Quick}} to automate the synthesis of release notes, FAQs, and support guides across multiple systems.",
+              "bullets": [
+                "Replaces a 40-hour manual compilation process",
+                "Pulls documentation from more than 20 distinct systems",
+                "Built on AWS Quick Flows and Knowledge Bases"
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "The launch readiness Content orchestration Platform",
+              "body": "Known as the Launch Readiness Content Orchestration Platform (LRCOP), the system uses an AI pipeline designed so that non-technical teams can directly own and maintain release workflows.",
+              "bullets": [
+                "Eliminates traditional bottlenecks between product and writing teams",
+                "Centralizes unstructured operational data into accessible knowledge stores"
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for enterprise cloud workflows",
+              "body": "Enterprise cloud consultants and product operations leads may view this deployment as a blueprint for reducing cross-departmental administrative overhead in large-scale software releases.",
+              "bullets": [
+                "Could accelerate time-to-market for iterative software updates",
+                "Highlights a shift toward business-unit ownership of enterprise AI pipelines"
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Future workflow automation metrics",
+              "body": "Watch for enterprise adoption metrics regarding how business-owned AI orchestration platforms impact compliance turnaround times and internal documentation accuracy.",
+              "bullets": [
+                "Monitor expansion of similar Quick Flows across other cloud ecosystems",
+                "Track reported time savings beyond the initial 40-hour benchmark"
+              ]
+            }
+          ],
+          "explainers": {
+            "aws_quick": {
+              "term": "AWS Quick",
+              "category": "Cloud Platform",
+              "definition": "A managed toolset for building artificial intelligence workflows and knowledge integration pipelines on Amazon Web Services.",
+              "why_it_matters": "Enables non-technical business units to deploy production-ready AI pipelines without deep engineering resource allocation."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "AWS Machine Learning Blog",
+              "title": "Dropbox transforms product launch process with AWS Quick",
+              "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+              "published_at": "2026-12-30T16:32:47Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2027-01-01-demos-regional-funding-disparities",
+          "kicker": "UK Economic Policy",
+          "headline": "London receives four times more public investment per person than West Midlands, Demos finds",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Regional funding disparity threatens growth goals",
+              "body": "A report by the {{demos|Demos}} think tank warns that British public financial institutions invest four times as much per person in London compared to the West Midlands.",
+              "bullets": [
+                "Andy Burnham's growth strategy is challenged by the current capital-heavy public spending model.",
+                "The regional funding gap in Britain is wider than comparable gaps in France or Germany."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Imbalanced capital allocation by public lenders",
+              "body": "The disparity is driven by the deployment patterns of key public institutions tasked with stimulating economic activity across the country.",
+              "bullets": [
+                "The {{british_business_bank|British Business Bank}} and the {{national_wealth_fund|National Wealth Fund}} concentrate significantly higher per-capita funds in London.",
+                "Without rebalancing, achieving economic expansion across every postcode remains structurally constrained."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for Northern growth and devolution",
+              "body": "For regions like Greater Manchester and the wider North West, the findings expose structural headwinds facing local leaders attempting to attract venture capital and industrial investment.",
+              "bullets": [
+                "Decentralised growth strategies may underperform without a deliberate shift in central public banking allocations.",
+                "Regional consultants and enterprise planners face persistent funding imbalances compared to London peers."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Tracking upcoming funding realignments",
+              "body": "Observers should monitor whether the government adjusts the investment mandates of national financial institutions to satisfy regional equity demands.",
+              "bullets": [
+                "Watch for potential policy shifts or revised lending targets from the British Business Bank and National Wealth Fund.",
+                "Assess how regional mayors respond to the Demos report in upcoming devolution budget negotiations."
+              ]
+            }
+          ],
+          "explainers": {
+            "demos": {
+              "term": "Demos",
+              "category": "Think Tank",
+              "definition": "A prominent British cross-party think tank that conducts research on public policy, governance, and economic inequality.",
+              "why_it_matters": "Its findings frequently influence national political debates and regional devolution strategies in the UK."
+            },
+            "british_business_bank": {
+              "term": "British Business Bank",
+              "category": "Public Financial Institution",
+              "definition": "A government-owned development bank dedicated to making finance markets work better for smaller businesses across the UK.",
+              "why_it_matters": "Its lending distribution directly dictates how much early-stage capital reaches regions outside London."
+            },
+            "national_wealth_fund": {
+              "term": "National Wealth Fund",
+              "category": "Public Financial Institution",
+              "definition": "A public institution designed to invest in major infrastructure and green industries to support national economic growth.",
+              "why_it_matters": "Its investment geography shapes whether industrial transition benefits the North and Midlands equally."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Guardian Economics",
+              "title": "Burnham\u2019s \u2018growth in every postcode\u2019 goal will fail unless less is spent in London, says thinktank",
+              "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+              "published_at": "2026-12-31T15:51:05Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2027-01-01-spains-solar-surge-lowers-electricity-prices",
+          "kicker": "Macro, energy and climate",
+          "headline": "Spain goes all out for solar as it keeps electricity prices low",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Spain scales solar generation amid crisis",
+              "body": "Spain has expanded its national solar capacity significantly, with solar now surpassing wind power.",
+              "bullets": [
+                "Solar installation increased rapidly over recent years.",
+                "Renewables now represent sixty percent of Spain's total power capacity.",
+                "Surging solar output has kept national electricity prices low and stable."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Tax incentives drive home installations",
+              "body": "As conflicts in Ukraine and Iran continue to drive up {{fossil_fuel|fossil fuel}} prices, Spain has leaned heavily into its domestic sunlight resources.",
+              "bullets": [
+                "The government introduced innovative tax breaks to encourage household green technology adoption.",
+                "Rapid domestic home installations supported the broader national capacity boom."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Renewable models for regional security",
+              "body": "Spain's rapid transition offers a tangible blueprint for nations seeking to insulate consumers from external supply shocks.",
+              "bullets": [
+                "Similar tax incentives could be adopted to accelerate decentralized generation.",
+                "Sustained low prices could bolster regional industrial competitiveness during ongoing energy volatility."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Monitoring future capacity and pricing trends",
+              "body": "Observers should monitor whether nations can maintain price stability as renewable shares grow further and assess if other states adopt similar tax frameworks.",
+              "bullets": [
+                "Track subsequent national energy regulator reports on grid absorption capacity.",
+                "Watch for potential replication of household tax break mechanisms across other jurisdictions."
+              ]
+            }
+          ],
+          "explainers": {
+            "fossil_fuel": {
+              "term": "Fossil fuel",
+              "category": "Energy Economics",
+              "definition": "Hydrocarbon-based energy sources such as coal, oil, and natural gas formed from ancient organic matter.",
+              "why_it_matters": "Geopolitical conflicts in supplier regions can disrupt global markets, creating severe price volatility that domestic renewables help mitigate."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Guardian Energy",
+              "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+              "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+              "published_at": "2026-12-31T15:38:06Z"
+            }
+          ],
+          "single_source": true
+        },
+        {
+          "id": "2027-01-01-india-solar-record-adani-battery",
+          "kicker": "Macro, Energy & Climate",
+          "headline": "India records 44.7 gigawatts of solar Additions as Adani Leads battery buildout",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "India hits record solar milestone",
+              "body": "India installed a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, marking a 27.9% year-on-year increase.",
+              "bullets": [
+                "Surpasses the 37.9 GW installed across all of 2025.",
+                "Adani Green Energy Limited reached 20.76 GW of {{renewable_energy|renewable energy}} capacity."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Scale of the renewable energy push",
+              "body": "As India expands its capacity, firms like Adani Green Energy are scaling up storage infrastructure to stabilize power networks against intermittent generation.",
+              "bullets": [
+                "Adani Green Energy operates as India's largest pure-play renewable power producer.",
+                "Infrastructure buildout targets rapid domestic demand growth."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for global supply chains",
+              "body": "Massive emerging-market deployment speeds up component manufacturing demand and alters global pricing benchmarks for solar panels and storage cells.",
+              "bullets": [
+                "European and UK clean tech developers may face tighter competition for hardware.",
+                "Grid integration challenges could prompt new software and storage investments."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Tracking full-year capacity and storage data",
+              "body": "Watch for final December figures to confirm total 2026 solar installations and monitor further announcements on Adani's battery storage integration timelines.",
+              "bullets": [
+                "Track subsequent regulatory filings from Adani Green Energy.",
+                "Observe government policy updates regarding domestic manufacturing targets."
+              ]
+            }
+          ],
+          "explainers": {
+            "renewable_energy": {
+              "term": "Renewable energy",
+              "category": "Clean Energy",
+              "definition": "Energy derived from natural resources that replenish themselves at a higher rate than they are consumed, such as solar, wind, and hydro.",
+              "why_it_matters": "Replaces fossil fuel generation to lower greenhouse gas emissions on national power grids."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "CleanTechnica",
+              "title": "India\u2019s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+              "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+              "published_at": "2026-12-31T02:55:40Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2027-01-01-first-evidence-solar-neutrino-absorption-argon",
+          "kicker": "Frontier Science 101",
+          "headline": "Experiment finds first evidence of solar neutrino absorption on argon",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "First detection of solar neutrino absorption on argon",
+              "body": "Physicists have captured the first evidence of solar {{neutrino|neutrinos}} being absorbed by {{argon|argon}}, marking a significant experimental milestone in particle physics.",
+              "bullets": [
+                "Neutrinos are neutral elementary particles that interact very weakly with other matter.",
+                "Sun fusion reactions produce vast numbers of these elusive particles continuously."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Overcoming detection challenges in particle physics",
+              "body": "Because neutrinos possess no electric charge and rarely collide with other substances, capturing interactions requires exceptionally sensitive instruments capable of registering extremely rare collision events.",
+              "bullets": [
+                "Detecting these weak interactions provides direct insight into stellar core mechanics.",
+                "Argon offers a distinct medium for tracking these elusive particle reactions."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for astrophysics research and detectors",
+              "body": "This breakthrough could refine how researchers study stellar interiors and neutrino oscillations, improving large-scale detector design for future physics experiments.",
+              "bullets": [
+                "European laboratories and global neutrino observatories may adopt these findings to calibrate detectors.",
+                "Enhances our empirical mapping of solar fusion and particle physics models."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Upcoming milestones in neutrino physics",
+              "body": "Watch for follow-up publications detailing refined cross-section measurements and expanded data sets from argon-based detectors.",
+              "bullets": [
+                "Look for independent confirmation and peer-reviewed measurement updates.",
+                "Monitor technological upgrades in underground particle detector facilities."
+              ]
+            }
+          ],
+          "explainers": {
+            "neutrino": {
+              "term": "Neutrinos",
+              "category": "Particle Physics",
+              "definition": "Subatomic elementary particles possessing almost no mass and zero electrical charge, allowing them to pass through matter almost entirely unhindered.",
+              "why_it_matters": "Studying neutrinos helps scientists understand nuclear reactions inside stars like the sun and fundamental forces in the universe."
+            },
+            "argon": {
+              "term": "Argon",
+              "category": "Materials & Chemistry",
+              "definition": "A chemical element and noble gas used in specialized particle detectors as a target medium to capture rare subatomic interactions.",
+              "why_it_matters": "Using argon helps physicists isolate and record signals from neutral particles that would otherwise pass through detectors unnoticed."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+              "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+              "published_at": "2026-12-31T14:40:01Z"
+            }
+          ],
+          "single_source": true
+        },
+        {
+          "id": "2027-01-01-rubies-166691-cosmic-dawn-ring",
+          "kicker": "Frontier Science 101",
+          "headline": "Early massive galaxy rubies-166691 builds stars in unexpected outer ring",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Cosmic dawn galaxy surprises astronomers",
+              "body": "Observations from the {{jwst|James Webb Space Telescope}} reveal an unusual ring-like star formation structure in rubies-166691, a massive galaxy seen when the universe was roughly 1.5 billion years old.",
+              "bullets": [
+                "Nearly half of ongoing star formation occurs in an extended outer ring.",
+                "Most of the galaxy's stellar mass remains concentrated near its center.",
+                "Findings were detailed in an arXiv preprint posted on Dec. 18."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Anatomy of an early cosmic behemoth",
+              "body": "During the {{cosmic_dawn|cosmic dawn}}, massive galaxies typically concentrate their gas and star-making activity inward. rubies-166691 challenges standard models by distributing its active stellar nurseries across a vast outer perimeter.",
+              "bullets": [
+                "The galaxy is heavily obscured by cosmic dust, hiding interior details.",
+                "Infrared capabilities allow astronomers to peer through the dust shroud.",
+                "Outer ring dynamics suggest alternative pathways for early galactic evolution."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for early galaxy models",
+              "body": "This discovery may force astrophysicists to revise simulations of how gas aggregates and forms stars in the infant universe, shifting assumptions about early structural growth.",
+              "bullets": [
+                "Researchers across European institutions are re-evaluating dust-obscured galaxy datasets.",
+                "Future spectroscopic surveys could uncover similar ring structures in adjacent cosmic epochs."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Next steps in infrared astronomy",
+              "body": "Watch for the formal peer-reviewed publication of the paper and subsequent targeted telescope observations aimed at measuring the rotational velocity and gas density of the outer ring.",
+              "bullets": [
+                "Track follow-up spectroscopic analysis via the arXiv preprint server.",
+                "Look for extended space-based infrared telescope observation cycles targeting similar high-redshift systems."
+              ]
+            }
+          ],
+          "explainers": {
+            "jwst": {
+              "term": "James Webb Space Telescope",
+              "category": "Astronomy",
+              "definition": "A large, space-based infrared telescope optimized to observe the earliest galaxies and stars formed after the Big Bang.",
+              "why_it_matters": "Its infrared sensitivity lets scientists peer through dense cosmic dust to reveal structural details hidden from older optical telescopes."
+            },
+            "cosmic_dawn": {
+              "term": "Cosmic dawn",
+              "category": "Astrophysics",
+              "definition": "The epoch in the universe's history when the first stars and galaxies ignited, ending hundreds of millions of years of post-Big Bang darkness.",
+              "why_it_matters": "Studying this era helps researchers understand how the primordial universe transitioned into structured cosmic ecosystems."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+              "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+              "published_at": "2026-12-31T12:20:01Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2027-01-01-russia-declares-4a-games-undesirable",
+          "kicker": "PC gaming & sff",
+          "headline": "Russia declares Metro developer 4A Games undesirable weeks before Metro 2039 release",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Developer labeled undesirable",
+              "body": "Russia has officially designated Metro 2039 developer 4A Games as an {{undesirable_organisation|undesirable organisation}} just weeks prior to the commercial release of Metro 2039.",
+              "bullets": [
+                "The designation was reported by Eurogamer.",
+                "Timing coincides directly with the upcoming launch of Metro 2039."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Political pressure on studios",
+              "body": "The undesirable label is a severe legal instrument used by Russian authorities against entities operating in creative and commercial sectors.",
+              "bullets": [
+                "It criminalises association, funding, or cooperation with the designated entity.",
+                "The action arrives right ahead of the scheduled game release."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Risks for PC developers",
+              "body": "For PC studios navigating geopolitical flashpoints, such designations threaten distribution, staff safety, and corporate continuity across regional markets.",
+              "bullets": [
+                "Publishers may face severe compliance hurdles distributing titles linked to designated developers.",
+                "Studios could experience restricted access to regional storefronts and platforms."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Storefront and launch responses",
+              "body": "Watch for regional storefront availability changes and official statements from distribution partners regarding the upcoming launch.",
+              "bullets": [
+                "Monitor digital platform accessibility for Metro 2039 in target regions.",
+                "Observe how publishing partners handle legal compliance following the designation."
+              ]
+            }
+          ],
+          "explainers": {
+            "undesirable_organisation": {
+              "term": "Undesirable organisation",
+              "category": "Legal & Geopolitics",
+              "definition": "A legal classification used by Russian authorities to ban foreign or international organisations and commercial entities from operating within the country.",
+              "why_it_matters": "It imposes severe criminal penalties on anyone cooperating with, funding, or distributing materials from the designated entity."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+              "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+              "published_at": "2026-12-31T16:57:30Z"
+            }
+          ],
+          "single_source": true
+        },
+        {
+          "id": "2027-01-01-kingdom-come-director-ai-rpg",
+          "kicker": "Industry Shifts",
+          "headline": "Kingdom Come: Deliverance 2 director Daniel V\u00e1vra is building an open-world RPG on his own with AI",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Solo development with AI",
+              "body": "Daniel V\u00e1vra, director of Kingdom Come: Deliverance 2, is independently building a new open-world RPG prototype using {{unreal_engine|Unreal Engine}} and generative artificial intelligence tools.",
+              "bullets": [
+                "The project is being constructed entirely on his own.",
+                "It leverages generative AI alongside standard game development software."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "The shift in indie production",
+              "body": "Industry veterans are beginning to experiment with standalone prototypes, combining established engines like Unreal with AI workflows to bypass traditional studio constraints and scale solo output.",
+              "bullets": [
+                "Generative tools reduce early prototyping bottlenecks for single creators.",
+                "Engine versatility allows rapid iteration on large-scale open-world environments."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Studio economics and AA prospects",
+              "body": "Independent developers and AA studios in the UK and European markets may increasingly adopt AI prototyping pipelines to validate concepts before securing publisher funding.",
+              "bullets": [
+                "Solo creators could test massive world designs with minimal initial headcount.",
+                "Pressure on early-stage technical artist and prototyping budgets may shift."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "What to look for next",
+              "body": "Watch for further technical breakdowns or gameplay demonstrations from V\u00e1vra regarding how generative tools were integrated into the Unreal workflow.",
+              "bullets": [
+                "Public reveals of gameplay footage or prototype feature sets.",
+                "Comments from industry peers regarding solo generative production."
+              ]
+            }
+          ],
+          "explainers": {
+            "unreal_engine": {
+              "term": "Unreal Engine",
+              "category": "Technology",
+              "definition": "A comprehensive suite of 3D creation tools used for building real-time games, simulations, and visualizations across PC and console platforms.",
+              "why_it_matters": "It provides industry-standard rendering and physics pipelines that enable solo developers to build complex environments rapidly."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Eurogamer",
+              "title": "Kingdom Come: Deliverance 2 director Daniel V\u00e1vra is building an open-world RPG on his own with AI",
+              "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+              "published_at": "2026-12-31T14:13:40Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    }
+  ]
+}

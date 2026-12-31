@@ -1,8 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30T22:48:27.805834Z",
-  "latest_date": "2026-12-31",
+  "updated_at": "2026-12-31T22:41:31.427930Z",
+  "latest_date": "2027-01-01",
   "editions": [
+    {
+      "date": "2027-01-01",
+      "summary": "Havana faces uneasy calm and international fallout after US strikes; Amazon SageMaker HyperPod adds native generative AI inference recommendations; London receives four times more public investment per person than West Midlands, Demos finds",
+      "deck_count": 10,
+      "core_count": 1
+    },
     {
       "date": "2026-12-31",
       "summary": "Serbia student movement wins presidency as governance test begins; MariaDB sets human-accountability policy for code contributions; CMS Collaboration finds exotic family of particles made entirely of four charm quarks",
@@ -37,12 +43,6 @@
       "date": "2026-12-26",
       "summary": "Russian Strikes Resume Across Ukraine as Holiday Truce Expires; Amazon Bedrock AgentCore Adds Third-Party Security Guardrails and Decoupled Policy Enforcement; MCR Property Caps 2026 Deal Activity With Quay Street Bauhaus Purchase",
       "deck_count": 19,
-      "core_count": 4
-    },
-    {
-      "date": "2026-12-25",
-      "summary": "Christmas Truce Holds Across Frontlines as Kremlin Resists Extension; Amazon Bedrock AgentCore Expands Third-Party Guardrails Support; MCR Property Group Concludes 2026 Drive With Manchester Bauhaus Office Acquisition",
-      "deck_count": 20,
       "core_count": 4
     }
   ]

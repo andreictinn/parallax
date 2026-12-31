@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30T22:47:14.878419Z",
+  "updated_at": "2026-12-31T22:40:05.749438Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -1758,7 +1758,7 @@
       "thread_id": "thr-us-cuba-strategic-friction-regime-stability",
       "thread_title": "US-Cuba Strategic Friction & Regime Stability",
       "track_id": "core-geopolitics",
-      "last_updated": "2026-12-30",
+      "last_updated": "2027-01-01",
       "beats": [
         {
           "date": "2026-12-27",
@@ -1771,6 +1771,10 @@
         {
           "date": "2026-12-30",
           "summary": "The US defended its precision strike on a Havana naval facility at an emergency UN meeting, drawing sharp criticism from China, Russia, and UN leadership while prompting calls for dialogue from Romania."
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "Following US airstrikes, Havana experiences an uneasy calm while residents voice anxiety, African states condemn the strikes, and Trump addresses evacuation efforts and security briefings."
         }
       ]
     },
@@ -2251,6 +2255,114 @@
         {
           "date": "2026-12-31",
           "summary": "Sony's updated PlayStation privacy policy permits the use of player account data for training AI systems without providing a dedicated opt-out mechanism."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-amazon-sagemaker-hyperpod-inference-recommen",
+      "thread_title": "Amazon SageMaker HyperPod Inference Recommendations Integration",
+      "track_id": "enterprise-ai",
+      "last_updated": "2027-01-01",
+      "beats": [
+        {
+          "date": "2027-01-01",
+          "summary": "Amazon SageMaker AI inference recommendations now run natively on SageMaker HyperPod clusters, benchmarking configurations and returning deployment-ready Kubernetes manifests."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-dropbox-aws-quick-launch-readiness-automatio",
+      "thread_title": "Dropbox AWS Quick Launch Readiness Automation",
+      "track_id": "enterprise-ai",
+      "last_updated": "2027-01-01",
+      "beats": [
+        {
+          "date": "2027-01-01",
+          "summary": "Dropbox deployed AWS Quick to create the Launch Readiness Content Orchestration Platform, replacing a 40-hour manual documentation process with an AI pipeline."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-demos-regional-public-funding-disparity-repo",
+      "thread_title": "Demos Regional Public Funding Disparity Report",
+      "track_id": "uk-northwest-money",
+      "last_updated": "2027-01-01",
+      "beats": [
+        {
+          "date": "2027-01-01",
+          "summary": "A Demos think tank report reveals that public financial institutions invest four times more per person in London than the West Midlands."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-spain-solar-capacity-and-price-stabilization",
+      "thread_title": "Spain Solar Capacity and Price Stabilization",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2027-01-01",
+      "beats": [
+        {
+          "date": "2027-01-01",
+          "summary": "Spain expanded solar capacity using government tax breaks, keeping electricity prices low and stable amid ongoing global energy crises."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-india-2026-solar-and-storage-record-expansio",
+      "thread_title": "India 2026 Solar and Storage Record Expansion",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2027-01-01",
+      "beats": [
+        {
+          "date": "2027-01-01",
+          "summary": "India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026 as Adani Green Energy reached 20.76 GW."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-first-evidence-of-solar-neutrino-absorption-",
+      "thread_title": "First Evidence of Solar Neutrino Absorption on Argon",
+      "track_id": "frontier-science",
+      "last_updated": "2027-01-01",
+      "beats": [
+        {
+          "date": "2027-01-01",
+          "summary": "An experiment has yielded the first evidence of solar neutrino absorption on argon, overcoming major detection challenges for these weakly interacting particles."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-extended-outer-ring-star-formation-in-cosmic",
+      "thread_title": "Extended Outer Ring Star Formation in Cosmic Dawn Galaxy RUBIES-166691",
+      "track_id": "frontier-science",
+      "last_updated": "2027-01-01",
+      "beats": [
+        {
+          "date": "2027-01-01",
+          "summary": "Observations reveal that the early massive galaxy rubies-166691 forms nearly half its stars in an unexpected outer ring."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-russia-declares-metro-developer-4a-games-und",
+      "thread_title": "Russia Declares Metro Developer 4A Games Undesirable",
+      "track_id": "pc-film-sff",
+      "last_updated": "2027-01-01",
+      "beats": [
+        {
+          "date": "2027-01-01",
+          "summary": "Russia has designated Metro 2039 developer 4A Games as an undesirable organisation weeks before the game's release."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-kingdom-come-deliverance-2-director-daniel-v",
+      "thread_title": "Kingdom Come Deliverance 2 Director Daniel V\u00e1vra Solitary AI RPG Project",
+      "track_id": "pc-film-sff",
+      "last_updated": "2027-01-01",
+      "beats": [
+        {
+          "date": "2027-01-01",
+          "summary": "Kingdom Come: Deliverance 2 director Daniel V\u00e1vra is independently developing an open-world RPG prototype using Unreal Engine and AI tools."
         }
       ]
     }
@@ -3319,6 +3431,243 @@
         "name:playstation",
         "name:read",
         "name:sony"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01",
+      "facts": [
+        "name:americans",
+        "name:cuba",
+        "name:florida",
+        "name:israel",
+        "name:israeli",
+        "name:trump",
+        "name:us"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01",
+      "facts": [
+        "name:bbc",
+        "name:cuba",
+        "name:cubans",
+        "name:following",
+        "name:havana",
+        "name:us"
+      ]
+    },
+    {
+      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
+      "date": "2027-01-01",
+      "facts": [
+        "name:after",
+        "name:but",
+        "name:cuba",
+        "name:havana",
+        "name:trump",
+        "name:us",
+        "name:will"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01",
+      "facts": [
+        "name:bbc",
+        "name:cuba",
+        "name:cubans",
+        "name:grant",
+        "name:havana",
+        "name:us",
+        "name:will"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01",
+      "facts": [
+        "name:bbc",
+        "name:cubans",
+        "name:havana",
+        "name:us"
+      ]
+    },
+    {
+      "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+      "date": "2027-01-01",
+      "facts": [
+        "name:africa",
+        "name:african",
+        "name:cuba",
+        "name:from",
+        "name:havana",
+        "name:us"
+      ]
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "date": "2027-01-01",
+      "facts": [
+        "figure:1",
+        "name:ai",
+        "name:amazon",
+        "name:generative",
+        "name:hyperpod",
+        "name:kubernetes",
+        "name:optimized",
+        "name:sagemaker"
+      ]
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "date": "2027-01-01",
+      "facts": [
+        "figure:20",
+        "figure:40",
+        "name:ai",
+        "name:aws",
+        "name:bases",
+        "name:content",
+        "name:dropbox",
+        "name:faqs",
+        "name:flows",
+        "name:knowledge",
+        "name:launch",
+        "name:learn",
+        "name:lrcop",
+        "name:orchestration",
+        "name:platform",
+        "name:quick",
+        "name:readiness"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+      "date": "2027-01-01",
+      "facts": [
+        "figure:4",
+        "name:andy",
+        "name:bank",
+        "name:bbb",
+        "name:britain",
+        "name:british",
+        "name:burnham",
+        "name:business",
+        "name:continue",
+        "name:demos",
+        "name:france",
+        "name:fund",
+        "name:germany",
+        "name:london",
+        "name:midlands",
+        "name:national",
+        "name:nwf",
+        "name:research",
+        "name:wealth"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+      "date": "2027-01-01",
+      "facts": [
+        "figure:2018",
+        "figure:2025",
+        "figure:41",
+        "figure:6",
+        "figure:60%",
+        "name:as",
+        "name:continue",
+        "name:iran",
+        "name:renewables",
+        "name:solar",
+        "name:spain",
+        "name:sunny",
+        "name:ukraine"
+      ]
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+      "date": "2027-01-01",
+      "facts": [
+        "figure:11",
+        "figure:20.76",
+        "figure:2025",
+        "figure:2026",
+        "figure:27.9%",
+        "figure:28%",
+        "figure:37.9",
+        "figure:44.7",
+        "name:adani",
+        "name:additions",
+        "name:ahmedabad",
+        "name:battery",
+        "name:buildout",
+        "name:cleantechnica",
+        "name:energy",
+        "name:green",
+        "name:gw",
+        "name:india",
+        "name:leads",
+        "name:limited",
+        "name:record",
+        "name:rise",
+        "name:solar"
+      ]
+    },
+    {
+      "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+      "date": "2027-01-01",
+      "facts": [
+        "name:experiment",
+        "name:neutrinos",
+        "name:while"
+      ]
+    },
+    {
+      "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+      "date": "2027-01-01",
+      "facts": [
+        "day:12-18",
+        "figure:1.5e+09",
+        "name:astronomers",
+        "name:dec",
+        "name:giant",
+        "name:james",
+        "name:rubies-166691",
+        "name:space",
+        "name:telescope",
+        "name:webb"
+      ]
+    },
+    {
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "date": "2027-01-01",
+      "facts": [
+        "figure:2039",
+        "name:games",
+        "name:metro",
+        "name:read",
+        "name:russia"
+      ]
+    },
+    {
+      "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+      "date": "2027-01-01",
+      "facts": [
+        "figure:2",
+        "name:ai",
+        "name:come",
+        "name:daniel",
+        "name:deliverance",
+        "name:engine",
+        "name:kingdom",
+        "name:read",
+        "name:rpg",
+        "name:unreal",
+        "name:v",
+        "name:vavra"
       ]
     }
   ]
