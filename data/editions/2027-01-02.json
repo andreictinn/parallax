@@ -1,0 +1,577 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2027-01-02",
+  "generated_at": "2027-01-01T22:46:40.650856Z",
+  "edition_summary": "Cuba claims targeted drones were defensive as journalists inspect Havana naval shipyard; SpaceXSI releases Grok 5 trained on 220,000 NVIDIA GPUs; UK electricity demand rises for third consecutive year on EV and data centre surge",
+  "tracks": [
+    {
+      "id": "core-geopolitics",
+      "title": "Core: Geopolitics & IR",
+      "layer": "push",
+      "daily_cap": 3,
+      "decks": [
+        {
+          "id": "2027-01-02-us-strike-havana-military-facility-fallout",
+          "kicker": "Geopolitics",
+          "headline": "Cuba claims targeted drones were defensive as journalists inspect Havana naval shipyard",
+          "reading_seconds": 45,
+          "thread": {
+            "thread_id": "thr-us-cuba-strategic-friction-regime-stability",
+            "thread_title": "US-Cuba Strategic Friction & Regime Stability",
+            "prior_beats": [
+              {
+                "date": "2026-12-27",
+                "summary": "US UN Ambassador Mike Waltz publicly described Cuba's regime as shaky amid rising speculation regarding potential US military and strategic pressure in the Caribbean."
+              },
+              {
+                "date": "2026-12-28",
+                "summary": "US forces executed precision strikes against a naval facility in Havana, marking a major material escalation from previous diplomatic friction and rhetoric."
+              },
+              {
+                "date": "2026-12-30",
+                "summary": "The US defended its precision strike on a Havana naval facility at an emergency UN meeting, drawing sharp criticism from China, Russia, and UN leadership while prompting calls for dialogue from Romania."
+              },
+              {
+                "date": "2027-01-01",
+                "summary": "Following US airstrikes, Havana experiences an uneasy calm while residents voice anxiety, African states condemn the strikes, and Trump addresses evacuation efforts and security briefings."
+              }
+            ]
+          },
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Military facility houses defensive drones",
+              "body": "Cuba stated that aerial and naval drones housed inside the targeted military complex were strictly for defensive use.",
+              "bullets": [
+                "The head of the military complex reported housing up to 30 aerial and 50 naval drones.",
+                "None of the targeted hardware was intended for offensive operations, according to military officials."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Inspecting the damaged shipyard",
+              "body": "Days after the US strike, BBC correspondent Will Grant gained access inside the destroyed Cuban military facility and naval shipyard.",
+              "bullets": [
+                "The site visit provided a firsthand view of the structural damage sustained during the precision strikes.",
+                "The facility served as a central hub for naval and aerial asset storage prior to the kinetic escalation."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Strategic signaling and regional security",
+              "body": "The public acknowledgment of {{strategic_drone_inventories|defensive drone inventories}} highlights evolving uncrewed asset inventories in state arsenals.",
+              "bullets": [
+                "International observers and regional states may reassess maritime monitoring around affected zones.",
+                "Intelligence analysts could scrutinize the integration of uncrewed systems in bilateral defense postures."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Evaluating further diplomatic fallout",
+              "body": "Monitor upcoming statements from international bodies and foreign ministries regarding the verified composition of the destroyed shipyard assets.",
+              "bullets": [
+                "Watch for potential diplomatic responses from regional actors addressing the presence of uncrewed systems.",
+                "Look for further journalistic assessments or official reports detailing structural damage at the Havana facility."
+              ]
+            }
+          ],
+          "explainers": {
+            "strategic_drone_inventories": {
+              "term": "defensive drone inventories",
+              "category": "Military Technology",
+              "definition": "Stockpiles of uncrewed aerial and naval systems designated by a state for surveillance, reconnaissance, or localized coastal protection rather than long-range power projection.",
+              "why_it_matters": "The specific composition and stated purpose of such hardware influence international legal assessments of military proportionality and attribution during kinetic escalations."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "BBC World",
+              "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+              "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2027-01-01T18:18:02Z"
+            },
+            {
+              "outlet": "BBC World",
+              "title": "Inside Havana shipyard targeted by US strikes",
+              "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+              "published_at": "2027-01-01T17:12:38Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "enterprise-ai",
+      "title": "Enterprise AI & Cloud",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2027-01-02-spacexsi-grok-5-release",
+          "kicker": "Enterprise AI & Cloud",
+          "headline": "SpaceXSI releases Grok 5 trained on 220,000 NVIDIA GPUs",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "SpaceXSI launches Grok 5 frontier model",
+              "body": "SpaceX Super Intelligence announced {{grok_5|Grok 5}}, a 1.8 trillion parameter {{looped_transformer|looped transformer}} model trained on 100 trillion tokens.",
+              "bullets": [
+                "Trained across 220,000 NVIDIA GPUs in 11 days.",
+                "Scores 60 on Artificial Analysis, matching Gemini 4 Neon.",
+                "Exceeds SpaceX and Tesla internal engineering benchmarks."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Infrastructure metrics and power usage",
+              "body": "The lab disclosed rare infrastructure details, utilizing a new C++ stack and operating hardware close to rated maximums during training.",
+              "bullets": [
+                "Each GB300 NVL72 rack is rated for 136 kilowatts of power.",
+                "Trained using a new C++ stack across 220,000 NVIDIA GPUs.",
+                "Represents a 25-point jump over the previous Grok 4.7 model."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for enterprise AI and cloud",
+              "body": "The unprecedented scale of 220,000-GPU clusters signals a major shift in compute density requirements for enterprise AI consulting and cloud architecture teams.",
+              "bullets": [
+                "Power and cooling demands mirror industrial-scale data center constraints.",
+                "New training stacks may influence future enterprise deployment efficiencies."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Key indicators to track next",
+              "body": "Enterprise practitioners should monitor independent evaluations of Grok 5 and adoption rates of the new C++ training stack across cloud ecosystems.",
+              "bullets": [
+                "Independent benchmark performance against competing frontier labs.",
+                "Further disclosures on multi-node cluster reliability and scaling efficiency."
+              ]
+            }
+          ],
+          "explainers": {
+            "grok_5": {
+              "term": "Grok 5",
+              "category": "AI Models",
+              "definition": "A 1.8 trillion parameter frontier model developed by SpaceX Super Intelligence.",
+              "why_it_matters": "Demonstrates current upper limits in parameter scale and multi-GPU cluster training speed."
+            },
+            "looped_transformer": {
+              "term": "Looped transformer",
+              "category": "Model Architecture",
+              "definition": "An artificial neural network architecture that reuses computational layers iteratively during inference or training.",
+              "why_it_matters": "Can improve reasoning depth and parameter efficiency compared to standard feed-forward transformer stacks."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Simon Willison Weblog",
+              "title": "Grok 5 and River-1-Base",
+              "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+              "published_at": "2026-12-31T23:33:36Z"
+            }
+          ],
+          "single_source": true
+        },
+        {
+          "id": "2027-01-02-anomaly-blood-agent-language",
+          "kicker": "Enterprise AI",
+          "headline": "Anomaly releases agent-first programming language Blood",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Blood language gains 31k GitHub stars",
+              "body": "Anomaly has released Blood, an {{agent_first|agent-first programming language}} designed specifically for autonomous software engineering toolchains, drawing rapid adoption from coders.",
+              "bullets": [
+                "Reached 31,000 GitHub stars rapidly",
+                "Encounters standard pre-alpha growing pains",
+                "Built for autonomous coding agents"
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Designed for machine execution",
+              "body": "Traditional programming languages are built for human readability and syntax strictness. Blood reimagines syntax around machine execution logic and LLM workflows to reduce agent token waste.",
+              "bullets": [
+                "Optimised for autonomous agent workflows",
+                "Addresses limitations of traditional human-centric syntaxes"
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for enterprise software teams",
+              "body": "As developer tooling shifts toward agentic architectures, engineering leaders and enterprise tech consultants may need to adapt governance models for machine-authored codebases.",
+              "bullets": [
+                "New architectural patterns for enterprise software",
+                "Potential shift in developer toolchain adoption across UK and European consultancies"
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Monitoring stability and production readiness",
+              "body": "Watch for enterprise pilot projects moving beyond pre-alpha experimentation, alongside updates from Anomaly addressing early stability and compilation issues in production environments.",
+              "bullets": [
+                "Transition from pre-alpha to stable releases",
+                "Adoption metrics among enterprise software engineering teams"
+              ]
+            }
+          ],
+          "explainers": {
+            "agent_first": {
+              "term": "Agent-first programming language",
+              "category": "Enterprise AI",
+              "definition": "A programming language built explicitly for autonomous software agents to write, parse, and execute code efficiently rather than prioritising human readability.",
+              "why_it_matters": "Reduces syntax friction and token overhead for LLMs, potentially accelerating autonomous software development cycles."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Register",
+              "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+              "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+              "published_at": "2027-01-01T16:30:00Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "uk-northwest-money",
+      "title": "UK, North West & Money",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    },
+    {
+      "id": "macro-energy-climate",
+      "title": "Macro, Energy & Climate",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2027-01-02-uk-electricity-demand-rises-2026",
+          "kicker": "Macro, energy & climate",
+          "headline": "UK electricity demand rises for third consecutive year on EV and data centre surge",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "UK power demand rises for third year",
+              "body": "Carbon Brief analysis shows that UK electricity consumption increased through 2026, marking the third straight year of rising demand driven by changing infrastructure needs.",
+              "bullets": [
+                "EV adoption and growing data centres accelerated consumption",
+                "Summer heat also contributed to the upward demand trend"
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Drivers of the demand increase",
+              "body": "The sustained rise reflects structural shifts in the economy, where transportation electrification and digital infrastructure expansion increase the load on the national {{electricity_grid|electricity grid}}.",
+              "bullets": [
+                "Electric vehicles expanded their share of the transport sector",
+                "Data centres required additional power for computing operations"
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for grid and policy",
+              "body": "Growing power consumption may place mounting pressure on UK {{grid_infrastructure|grid infrastructure}}, forcing operators to accelerate capacity upgrades and balancing measures to maintain stability.",
+              "bullets": [
+                "North West industrial and digital hubs could face tighter capacity constraints",
+                "Policy makers may need to adjust energy forecasts and capital investment plans"
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Indicators to monitor",
+              "body": "Watch for official energy data releases from the UK government and network operators to see if the multi-year demand trajectory persists across subsequent quarters.",
+              "bullets": [
+                "Track upcoming connection queue updates from network operators",
+                "Monitor corporate disclosures from major data centre operators"
+              ]
+            }
+          ],
+          "explainers": {
+            "electricity_grid": {
+              "term": "electricity grid",
+              "category": "Macro & Energy",
+              "definition": "An interconnected network for delivering electricity from producers to consumers.",
+              "why_it_matters": "Understanding grid capacity constraints helps analysts evaluate whether infrastructure can support accelerated electrification."
+            },
+            "grid_infrastructure": {
+              "term": "grid infrastructure",
+              "category": "Hard Infrastructure",
+              "definition": "The physical assets including substations, transformers, and transmission lines required to transmit electrical power.",
+              "why_it_matters": "Upgrading physical transmission lines is essential to prevent bottlenecks as renewable generation and demand centers expand."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Carbon Brief",
+              "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+              "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+              "published_at": "2027-01-01T06:00:00Z"
+            }
+          ],
+          "single_source": true
+        },
+        {
+          "id": "2027-01-02-welsh-micro-nuclear-plant-devolution-loophole",
+          "kicker": "Macro, Energy & Climate",
+          "headline": "Devolution loophole opens path for Welsh micro nuclear plant without UK government signoff",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Private micro nuclear plant planned in south Wales",
+              "body": "An untested area of {{devolution_law|devolved planning laws}} in Wales means a private micro nuclear energy plant could be built at Llynfi without UK government permission, raising national oversight questions.",
+              "bullets": [
+                "Plans for the plant were announced in October 2024 by US company Last Energy.",
+                "The project began the first new UK licence process for nuclear energy production on a new site in nearly 50 years."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "First new nuclear site process in half a century",
+              "body": "Last Energy initiated a licensing process that breaks away from traditional expansions at existing sites such as Sizewell C or Hinkley Point, testing regulatory boundaries.",
+              "bullets": [
+                "The site is located at a former coal-fired power station situated between Bridgend and Maesteg.",
+                "Legal interpretations surrounding devolved powers have created a regulatory pathway independent of standard national consent."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for regional energy and planning oversight",
+              "body": "Energy consultants and regional planners across the UK and Europe may watch this precedent closely as a test case for bypassing central government bottlenecks in critical {{energy_infrastructure|infrastructure development}}.",
+              "bullets": [
+                "Could spark broader constitutional debates over energy security jurisdiction.",
+                "May accelerate private sector interest in deploying localized micro reactors on legacy industrial land."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Regulatory challenges and licensing milestones",
+              "body": "Monitor upcoming regulatory decisions from nuclear safety authorities and any formal legal interventions regarding jurisdictional authority over the Llynfi project.",
+              "bullets": [
+                "Further updates on Last Energy's novel site licensing process with regulators.",
+                "Any formal policy responses addressing the devolved planning loophole."
+              ]
+            }
+          ],
+          "explainers": {
+            "devolution_law": {
+              "term": "Devolved Planning Laws",
+              "category": "Governance",
+              "definition": "Statutory powers transferred from the central government to regional administrations, such as the Welsh Parliament, allowing local control over specific matters like land use and planning.",
+              "why_it_matters": "Ambiguities in how these powers intersect with reserved national security and energy infrastructure can create legal loopholes that bypass central oversight."
+            },
+            "energy_infrastructure": {
+              "term": "Energy Infrastructure",
+              "category": "Hard Assets",
+              "definition": "The physical facilities, networks, and installations required for the generation, transmission, and distribution of power.",
+              "why_it_matters": "Deploying novel technologies like micro nuclear plants on former industrial sites tests the resilience and adaptability of legacy grids and regulatory frameworks."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "The Guardian Energy",
+              "title": "Nuclear plant could be built in south Wales without UK government signoff",
+              "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+              "published_at": "2027-01-01T13:00:20Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "frontier-science",
+      "title": "Frontier Science 101",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": [
+        {
+          "id": "2027-01-02-bacteria-regulate-mammalian-circadian-clocks",
+          "kicker": "Frontier Science 101",
+          "headline": "Common bacteria directly alter mammalian circadian rhythms by hours",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Bacteria control biological clocks",
+              "body": "New research from the University of California, Santa Cruz, reveals that common bacteria can control our biological clocks alongside traditional cues like light and darkness.",
+              "bullets": [
+                "Published in Science Advances",
+                "Soluble bacterial components directly alter {{circadian_rhythms|circadian rhythms}}",
+                "Internal timing of mammalian cells shifts by hours"
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "The microbial timekeeping mechanism",
+              "body": "While biological timekeeping was previously thought to rely primarily on environmental light cycles and behavioral cues, scientists found that molecular signals from the {{microbiome|microbiome}} play a direct physiological role.",
+              "bullets": [
+                "University of California, Santa Cruz study isolates soluble bacterial factors",
+                "Shifts occur inside mammalian cells without neural pathways"
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Broader biological implications",
+              "body": "This discovery could reshape how researchers understand metabolic disorders, sleep disruptions, and drug delivery timing by factoring in microbial influence on cellular clocks.",
+              "bullets": [
+                "Could redefine therapeutic interventions targeting gut health",
+                "Could open new pathways for treating circadian misalignment"
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Future microbial clock research",
+              "body": "Watch for follow-up studies isolating specific bacterial strains and identifying exact soluble molecules responsible for driving these cellular clock shifts.",
+              "bullets": [
+                "Further trials needed to map exact molecular pathways",
+                "Look for clinical implications in human sleep medicine"
+              ]
+            }
+          ],
+          "explainers": {
+            "circadian_rhythms": {
+              "term": "Circadian rhythms",
+              "category": "Biology",
+              "definition": "Natural 24-hour cycles that regulate physiological processes in living organisms.",
+              "why_it_matters": "They govern essential bodily functions, including sleep-wake cycles, hormone release, and metabolism."
+            },
+            "microbiome": {
+              "term": "Microbiome",
+              "category": "Biology",
+              "definition": "The community of microorganisms, including bacteria and fungi, that live in and on the body.",
+              "why_it_matters": "It actively interacts with host immunity, digestion, and now proven cellular timekeeping."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+              "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+              "published_at": "2027-01-01T19:00:06Z"
+            }
+          ],
+          "single_source": true
+        },
+        {
+          "id": "2027-01-02-thaumatin-sweet-taste-molecular-map",
+          "kicker": "Frontier Science 101",
+          "headline": "Molecular map reveals how a West African plant hijacks human sweet taste",
+          "reading_seconds": 45,
+          "thread": null,
+          "cards": [
+            {
+              "slot": "signal",
+              "label": "01 \u00b7 Signal",
+              "title": "Plant protein packs extreme sweetness",
+              "body": "Scientists mapped the molecular structure of {{thaumatin|thaumatin}}, a sweet protein produced by a West African fruit. Molecule for molecule, it is more than 100,000 times sweeter than common table sugar.",
+              "bullets": [
+                "Proteins can trigger intense sweetness without relying on standard sugars.",
+                "The West African plant protein hijacks human biology through precise atomic interactions."
+              ]
+            },
+            {
+              "slot": "context",
+              "label": "02 \u00b7 Context",
+              "title": "Mapping sweet taste receptors",
+              "body": "Proteins like thaumatin engage directly with human {{taste_receptor|sweet taste receptors}} at the molecular level, unlocking new insights into how sensory biology processes intense sweetness.",
+              "bullets": [
+                "Atomic-level precision reveals how non-sugar molecules activate receptors.",
+                "Structural biology exposes the precise geometry of plant-derived sweetness."
+              ]
+            },
+            {
+              "slot": "ripples",
+              "label": "03 \u00b7 Ripples",
+              "title": "Implications for food science and biotechnology",
+              "body": "This atomic mapping could inspire novel low-calorie sweeteners and targeted flavor engineering for global food systems, transforming how researchers design non-sugar sweetening agents.",
+              "bullets": [
+                "May accelerate the development of ultra-potent plant-based sugar substitutes.",
+                "Provides structural templates for protein engineering in commercial food tech."
+              ]
+            },
+            {
+              "slot": "watch_next",
+              "label": "04 \u00b7 Watch Next",
+              "title": "Next steps in structural receptor mapping",
+              "body": "Watch for further biophysical studies testing how engineered variants of sweet proteins bind to human taste receptors under varying conditions.",
+              "bullets": [
+                "Track subsequent structural biology papers detailing exact receptor binding sites.",
+                "Observe commercial applications leveraging plant protein maps for food manufacturing."
+              ]
+            }
+          ],
+          "explainers": {
+            "thaumatin": {
+              "term": "Thaumatin",
+              "category": "Biochemistry",
+              "definition": "An extremely sweet protein extracted from the katemfe fruit of West Africa.",
+              "why_it_matters": "It serves as a model for understanding how non-sugar macromolecules can activate human taste pathways with extreme potency."
+            },
+            "taste_receptor": {
+              "term": "Sweet taste receptors",
+              "category": "Cellular Biology",
+              "definition": "Specialized transmembrane proteins on the tongue that detect sweet-tasting compounds.",
+              "why_it_matters": "Understanding their exact atomic geometry allows scientists to design molecules that trigger sweetness without standard carbohydrates."
+            }
+          },
+          "sources": [
+            {
+              "outlet": "Phys.org Spotlight",
+              "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+              "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+              "published_at": "2026-12-31T16:00:01Z"
+            }
+          ],
+          "single_source": true
+        }
+      ]
+    },
+    {
+      "id": "pc-film-sff",
+      "title": "PC Gaming, Film & Sci-Fi",
+      "layer": "pull",
+      "daily_cap": 2,
+      "decks": []
+    }
+  ]
+}

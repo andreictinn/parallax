@@ -1,8 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-31T22:41:31.427930Z",
-  "latest_date": "2027-01-01",
+  "updated_at": "2027-01-01T22:46:40.650856Z",
+  "latest_date": "2027-01-02",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "summary": "Cuba claims targeted drones were defensive as journalists inspect Havana naval shipyard; SpaceXSI releases Grok 5 trained on 220,000 NVIDIA GPUs; UK electricity demand rises for third consecutive year on EV and data centre surge",
+      "deck_count": 7,
+      "core_count": 1
+    },
     {
       "date": "2027-01-01",
       "summary": "Havana faces uneasy calm and international fallout after US strikes; Amazon SageMaker HyperPod adds native generative AI inference recommendations; London receives four times more public investment per person than West Midlands, Demos finds",
@@ -38,12 +44,6 @@
       "summary": "Israeli Strike Kills Top Hezbollah Commander Amid Regional Tensions; Anthropic Engineers Detail Guardrail Friction and Over-Compliance in Claude 5.6; Floating AI Datacenters Spark Marine Battles Over Grid Escape",
       "deck_count": 18,
       "core_count": 5
-    },
-    {
-      "date": "2026-12-26",
-      "summary": "Russian Strikes Resume Across Ukraine as Holiday Truce Expires; Amazon Bedrock AgentCore Adds Third-Party Security Guardrails and Decoupled Policy Enforcement; MCR Property Caps 2026 Deal Activity With Quay Street Bauhaus Purchase",
-      "deck_count": 19,
-      "core_count": 4
     }
   ]
 }

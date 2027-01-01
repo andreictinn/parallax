@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-31T22:40:05.749438Z",
+  "updated_at": "2027-01-01T22:45:53.713933Z",
   "threads": [
     {
       "thread_id": "thr-black-sea-corridor",
@@ -155,54 +155,6 @@
       ]
     },
     {
-      "thread_id": "thr-orjson-supply-chain-vulnerability-ecosystem-",
-      "thread_title": "orjson Supply Chain Vulnerability & Ecosystem Impact",
-      "track_id": "enterprise-ai",
-      "last_updated": "2026-12-11",
-      "beats": [
-        {
-          "date": "2026-12-11",
-          "summary": "Unpatched critical vulnerabilities discovered in orjson by Trail of Bits leave millions of downstream enterprise AI installations exposed due to maintainer unresponsiveness."
-        }
-      ]
-    },
-    {
-      "thread_id": "thr-blackpool-57m-coastal-defences",
-      "thread_title": "Blackpool \u00a357m Coastal Defences",
-      "track_id": "uk-northwest-money",
-      "last_updated": "2026-12-11",
-      "beats": [
-        {
-          "date": "2026-12-11",
-          "summary": "Blackpool councillors approved a \u00a357 million coastal defence initiative featuring 17 rock groynes to protect 6,000 properties from flooding."
-        }
-      ]
-    },
-    {
-      "thread_id": "thr-tj-hughes-birkenhead-return",
-      "thread_title": "TJ Hughes Birkenhead Return",
-      "track_id": "uk-northwest-money",
-      "last_updated": "2026-12-11",
-      "beats": [
-        {
-          "date": "2026-12-11",
-          "summary": "TJ Hughes has agreed terms on a 19,000 sq ft retail space in Birkenhead, providing a boost to the Wirral town's high street."
-        }
-      ]
-    },
-    {
-      "thread_id": "thr-un-global-land-degradation-report",
-      "thread_title": "UN Global Land Degradation Report",
-      "track_id": "macro-energy-climate",
-      "last_updated": "2026-12-11",
-      "beats": [
-        {
-          "date": "2026-12-11",
-          "summary": "The UN released a major report warning that land degradation and desertification present an immediate and severe threat to global food security, climate stability, and ecosystems."
-        }
-      ]
-    },
-    {
       "thread_id": "thr-bepicolombo-mercury-orbital-arrival",
       "thread_title": "BepiColombo Mercury Orbital Arrival",
       "track_id": "frontier-science",
@@ -215,18 +167,6 @@
         {
           "date": "2026-12-14",
           "summary": "ESA utilized a specially synthesized secret dust called Mercury Y to blindly test BepiColombo analytical instruments and ensure accurate data interpretation from deep space."
-        }
-      ]
-    },
-    {
-      "thread_id": "thr-alphafold-kinase-activity-prediction",
-      "thread_title": "AlphaFold Kinase Activity Prediction",
-      "track_id": "frontier-science",
-      "last_updated": "2026-12-11",
-      "beats": [
-        {
-          "date": "2026-12-11",
-          "summary": "An extension of the AlphaFold model has been unveiled in Nature to predict hidden chemical signals and kinase enzyme activity within cells."
         }
       ]
     },
@@ -255,18 +195,6 @@
         {
           "date": "2026-12-16",
           "summary": "CD Projekt Red detailed Ciri taking over as the playable protagonist in The Witcher 4 while explaining the rationale behind casting Lady Gaga for a major role."
-        }
-      ]
-    },
-    {
-      "thread_id": "thr-balkan-bilateral-friction-eu-enlargement-roa",
-      "thread_title": "Balkan Bilateral Friction & EU Enlargement Roadblocks",
-      "track_id": "core-geopolitics",
-      "last_updated": "2026-12-11",
-      "beats": [
-        {
-          "date": "2026-12-11",
-          "summary": "EU enlargement faces mounting institutional friction due to delayed budget showdowns, bilateral disputes between member states and candidates, and US blockages on OECD accession."
         }
       ]
     },
@@ -319,18 +247,6 @@
       ]
     },
     {
-      "thread_id": "thr-panama-cop31-petroleum-mafia-stance",
-      "thread_title": "Panama COP31 Petroleum Mafia Stance",
-      "track_id": "macro-energy-climate",
-      "last_updated": "2026-12-11",
-      "beats": [
-        {
-          "date": "2026-12-11",
-          "summary": "Panamanian environment minister Juan Carlos Navarro condemned the petroleum mafia at COP31, highlighting ongoing sovereign tensions in global shipping decarbonization negotiations."
-        }
-      ]
-    },
-    {
       "thread_id": "thr-ai-breakthroughs-in-mathematical-problem-sol",
       "thread_title": "AI Breakthroughs in Mathematical Problem Solving",
       "track_id": "frontier-science",
@@ -375,18 +291,6 @@
         {
           "date": "2026-12-12",
           "summary": "The next-generation Band 6 Version 2 receiver for ALMA has achieved first light, marking a key milestone for the telescope's Wideband Sensitivity Upgrade."
-        }
-      ]
-    },
-    {
-      "thread_id": "thr-network-n-restructuring-and-editorial-layoff",
-      "thread_title": "Network N Restructuring and Editorial Layoffs",
-      "track_id": "pc-film-sff",
-      "last_updated": "2026-12-11",
-      "beats": [
-        {
-          "date": "2026-12-11",
-          "summary": "Network N, publisher of PCGamesN and Pocket Tactics, is laying off the majority of its editorial staff due to declining traffic and ad revenues."
         }
       ]
     },
@@ -1758,7 +1662,7 @@
       "thread_id": "thr-us-cuba-strategic-friction-regime-stability",
       "thread_title": "US-Cuba Strategic Friction & Regime Stability",
       "track_id": "core-geopolitics",
-      "last_updated": "2027-01-01",
+      "last_updated": "2027-01-02",
       "beats": [
         {
           "date": "2026-12-27",
@@ -1775,6 +1679,10 @@
         {
           "date": "2027-01-01",
           "summary": "Following US airstrikes, Havana experiences an uneasy calm while residents voice anxiety, African states condemn the strikes, and Trump addresses evacuation efforts and security briefings."
+        },
+        {
+          "date": "2027-01-02",
+          "summary": "Cuba asserted that drones housed in the targeted Havana naval facility were strictly for defensive use, as journalists inspected the destroyed shipyard."
         }
       ]
     },
@@ -2363,6 +2271,78 @@
         {
           "date": "2027-01-01",
           "summary": "Kingdom Come: Deliverance 2 director Daniel V\u00e1vra is independently developing an open-world RPG prototype using Unreal Engine and AI tools."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-spacexsi-grok-5-frontier-model-release-and-c",
+      "thread_title": "SpaceXSI Grok 5 Frontier Model Release and Cluster Architecture",
+      "track_id": "enterprise-ai",
+      "last_updated": "2027-01-02",
+      "beats": [
+        {
+          "date": "2027-01-02",
+          "summary": "SpaceXSI announced Grok 5, a 1.8 trillion parameter looped transformer trained on 220,000 NVIDIA GPUs in 11 days."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-anomaly-agent-first-programming-language-blo",
+      "thread_title": "Anomaly Agent-First Programming Language Blood",
+      "track_id": "enterprise-ai",
+      "last_updated": "2027-01-02",
+      "beats": [
+        {
+          "date": "2027-01-02",
+          "summary": "Anomaly has released Blood, an agent-first programming language that achieved 31,000 GitHub stars despite initial pre-alpha growing pains."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-uk-2026-electricity-demand-rise-driven-by-ev",
+      "thread_title": "UK 2026 Electricity Demand Rise Driven by EVs and Datacentres",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2027-01-02",
+      "beats": [
+        {
+          "date": "2027-01-02",
+          "summary": "Carbon Brief analysis reveals that UK electricity demand rose for the third consecutive year in 2026 due to EV adoption, data centres, and summer heat."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-welsh-micro-nuclear-plant-devolution-plannin",
+      "thread_title": "Welsh Micro Nuclear Plant Devolution Planning Loophole",
+      "track_id": "macro-energy-climate",
+      "last_updated": "2027-01-02",
+      "beats": [
+        {
+          "date": "2027-01-02",
+          "summary": "An untested area of devolved planning laws in Wales could allow a private micro nuclear energy plant by Last Energy at Llynfi to bypass UK government signoff."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-common-bacteria-directly-shift-mammalian-cir",
+      "thread_title": "Common Bacteria Directly Shift Mammalian Circadian Clocks",
+      "track_id": "frontier-science",
+      "last_updated": "2027-01-02",
+      "beats": [
+        {
+          "date": "2027-01-02",
+          "summary": "Research from the University of California, Santa Cruz, published in Science Advances shows soluble bacterial components directly alter mammalian circadian rhythms by hours."
+        }
+      ]
+    },
+    {
+      "thread_id": "thr-molecular-map-of-west-african-thaumatin-swee",
+      "thread_title": "Molecular Map of West African Thaumatin Sweet Taste Receptor Interaction",
+      "track_id": "frontier-science",
+      "last_updated": "2027-01-02",
+      "beats": [
+        {
+          "date": "2027-01-02",
+          "summary": "Researchers published a molecular map showing how the West African plant protein thaumatin is over 100,000 times sweeter than sugar by hijacking human taste receptors."
         }
       ]
     }
@@ -3668,6 +3648,155 @@
         "name:unreal",
         "name:v",
         "name:vavra"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02",
+      "facts": [
+        "figure:30",
+        "figure:50",
+        "name:cuba",
+        "name:us"
+      ]
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02",
+      "facts": [
+        "name:bbc",
+        "name:cuban",
+        "name:grant",
+        "name:havana",
+        "name:inside",
+        "name:us",
+        "name:will"
+      ]
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "date": "2027-01-02",
+      "facts": [
+        "day:10-12",
+        "figure:1",
+        "figure:1.8e+12",
+        "figure:11",
+        "figure:136",
+        "figure:1e+14",
+        "figure:2",
+        "figure:2026",
+        "figure:220000",
+        "figure:25",
+        "figure:4",
+        "figure:4.7",
+        "figure:5",
+        "figure:60",
+        "name:analysis",
+        "name:anthropic",
+        "name:artificial",
+        "name:c",
+        "name:during",
+        "name:each",
+        "name:gb300",
+        "name:gemini",
+        "name:gpus",
+        "name:grok",
+        "name:intelligence",
+        "name:neon",
+        "name:nvidia",
+        "name:nvl72",
+        "name:october",
+        "name:openai",
+        "name:our",
+        "name:river-1-base",
+        "name:service",
+        "name:si",
+        "name:spacex",
+        "name:spacexsi",
+        "name:super",
+        "name:terms",
+        "name:tesla",
+        "name:their",
+        "name:they",
+        "name:we"
+      ]
+    },
+    {
+      "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+      "date": "2027-01-02",
+      "facts": [
+        "figure:31",
+        "figure:31000",
+        "name:anomaly",
+        "name:blood",
+        "name:github",
+        "name:meet"
+      ]
+    },
+    {
+      "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "date": "2027-01-02",
+      "facts": [
+        "figure:2026",
+        "name:analysis",
+        "name:brief",
+        "name:carbon",
+        "name:ev",
+        "name:evs",
+        "name:uk"
+      ]
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+      "date": "2027-01-02",
+      "facts": [
+        "figure:2024",
+        "figure:50",
+        "month:10",
+        "name:bridgend",
+        "name:c",
+        "name:continue",
+        "name:energy",
+        "name:hinkley",
+        "name:last",
+        "name:llynfi",
+        "name:maesteg",
+        "name:nuclear",
+        "name:october",
+        "name:plans",
+        "name:point",
+        "name:sizewell",
+        "name:uk",
+        "name:untested",
+        "name:us",
+        "name:wales"
+      ]
+    },
+    {
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+      "date": "2027-01-02",
+      "facts": [
+        "day:1-1",
+        "name:advances",
+        "name:california",
+        "name:common",
+        "name:cruz",
+        "name:jan",
+        "name:santa",
+        "name:science",
+        "name:university"
+      ]
+    },
+    {
+      "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+      "date": "2027-01-02",
+      "facts": [
+        "figure:100000",
+        "name:african",
+        "name:molecular",
+        "name:molecule",
+        "name:proteins",
+        "name:sweetness"
       ]
     }
   ]
